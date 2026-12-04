@@ -1,0 +1,270 @@
+{
+  "fields": {
+    "claim_id": "claim_0151",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "GREENVALLEY REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "4140 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205"
+      },
+      "phone": "(303) 555-0121",
+      "npi": "2774888723"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "442980467",
+    "medical_record_number": "M48078790",
+    "type_of_bill": "0111",
+    "federal_tax_id": "71-3907875",
+    "statement_period": {
+      "from": "2026-10-26",
+      "through": "2026-10-28"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "BROOKS",
+        "first": "WEI",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1558 COLLEGE LN",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205"
+      },
+      "date_of_birth": "1945-06-14",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-10-26",
+      "hour": "07",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "13",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "BROOKS",
+        "first": "WEI",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1558 COLLEGE LN",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2491.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4982.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3049.62,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 39,
+        "total_charges": 8336.64,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 1082.76,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 2726.16,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 155.92,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 185.0,
+        "non_covered_charges": null,
+        "line_number": 7
+      }
+    ],
+    "total_charges": 20518.1,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-11-05",
+    "payers": [
+      {
+        "name": "MEDICARE PART A - NOVITAS SOLUTIONS",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "BROOKS",
+          "first": "WEI",
+          "middle_initial": "S",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "7WA7CF9DM91",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "A08.4",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E86.0",
+        "poa": "Y"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "F32.A",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "392",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1631245424",
+      "last": "PARK",
+      "first": "ELIJAH"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_gastroenteritis",
+    "setting": "inpatient",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 81,
+    "length_of_stay": 2,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0730": "EKG/ECG"
+      },
+      "icd10cm": {
+        "A08.4": "Viral intestinal infection, unspecified",
+        "E86.0": "Dehydration",
+        "I10": "Essential (primary) hypertension",
+        "F32.A": "Depression, unspecified",
+        "R10.9": "Unspecified abdominal pain"
+      }
+    },
+    "rng_key": "20261204:151:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

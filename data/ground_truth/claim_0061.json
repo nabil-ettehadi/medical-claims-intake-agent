@@ -1,0 +1,215 @@
+{
+  "fields": {
+    "claim_id": "claim_0061",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+      "address": {
+        "line1": "PO BOX 673642",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40201"
+      }
+    },
+    "insurance_type": "TRICARE",
+    "insured": {
+      "id": "07574648712",
+      "name": {
+        "last": "PEREZ",
+        "first": "MIA",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1222 S FOREST WAY",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1966-04-10",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "TRICARE SELECT"
+    },
+    "patient": {
+      "name": {
+        "last": "PEREZ",
+        "first": "MIA",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "date_of_birth": "1966-04-10",
+      "sex": "F",
+      "address": {
+        "line1": "1222 S FOREST WAY",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": "(404) 555-0192",
+      "relationship_to_insured": "self",
+      "account_number": "6077310"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-05-26"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "I48.91",
+      "R00.2"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-20",
+        "date_to": "2026-05-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99215",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 333.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1202134981",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-20",
+        "date_to": "2026-05-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "93000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 74.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1202134981",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-05-20",
+        "date_to": "2026-05-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "93306",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 1270.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1202134981",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "27-2113383",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1677.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "ETHAN R LEWIS DO",
+      "date": "2026-05-26"
+    },
+    "service_facility": {
+      "name": "ATLANTA HEART AND VASCULAR PLLC",
+      "address": {
+        "line1": "1153 MILL ST",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "npi": "2666646890"
+    },
+    "billing_provider": {
+      "name": "ATLANTA HEART AND VASCULAR PLLC",
+      "address": {
+        "line1": "1153 MILL ST",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": "(404) 555-0169",
+      "npi": "2666646890",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "cardiology_afib",
+    "specialty": "Cardiology",
+    "setting": "professional",
+    "payer_category": "tricare",
+    "payer_subtype": null,
+    "payer_plan": "TRICARE SELECT",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 60,
+    "rendering_provider": {
+      "name": "ETHAN R LEWIS DO",
+      "npi": "1202134981",
+      "taxonomy": "207RC0000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99215": "Office visit, established, high complexity",
+        "93000": "ECG, routine 12-lead, with interpretation and report",
+        "93306": "Echocardiography, transthoracic, complete with Doppler"
+      },
+      "icd10cm": {
+        "I48.91": "Unspecified atrial fibrillation",
+        "R00.2": "Palpitations"
+      }
+    },
+    "rng_key": "20261204:61:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

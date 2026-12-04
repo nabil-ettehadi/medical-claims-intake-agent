@@ -1,0 +1,226 @@
+{
+  "fields": {
+    "claim_id": "claim_0074",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+      "address": {
+        "line1": "PO BOX 91152",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40201"
+      }
+    },
+    "insurance_type": "TRICARE",
+    "insured": {
+      "id": "64755587610",
+      "name": {
+        "last": "AL-RASHID",
+        "first": "EMMA",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "address": {
+        "line1": "4882 HICKORY DR",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28210"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1970-03-10",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "TRICARE PRIME"
+    },
+    "patient": {
+      "name": {
+        "last": "AL-RASHID",
+        "first": "EMMA",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "date_of_birth": "1970-03-10",
+      "sex": "F",
+      "address": {
+        "line1": "4882 HICKORY DR",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28210"
+      },
+      "phone": "(704) 555-0111",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT12226962"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M17.11"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-27",
+        "date_to": "2026-10-27",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99214",
+        "modifiers": [
+          "25"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 288.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1021404425",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-10-27",
+        "date_to": "2026-10-27",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "20610",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 282.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1021404425",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-10-27",
+        "date_to": "2026-10-27",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "J3301",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 52.0,
+        "units": 4,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1021404425",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-10-27",
+        "date_to": "2026-10-27",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "73562",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 192.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1021404425",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "58-6754365",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 814.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "OLIVIA D MARTIN DO",
+      "date": "2026-10-31"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PINECREST ORTHOPEDIC GROUP PLLC",
+      "address": {
+        "line1": "7422 OAK AVE",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "phone": "(704) 555-0185",
+      "npi": "2382432617",
+      "other_id": "ZZ207X00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ortho_knee_injection",
+    "specialty": "Orthopedic Surgery",
+    "setting": "professional",
+    "payer_category": "tricare",
+    "payer_subtype": null,
+    "payer_plan": "TRICARE PRIME",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 56,
+    "rendering_provider": {
+      "name": "OLIVIA D MARTIN DO",
+      "npi": "1021404425",
+      "taxonomy": "207X00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99214": "Office visit, established, moderate complexity",
+        "20610": "Arthrocentesis/injection, major joint, without ultrasound",
+        "J3301": "Injection, triamcinolone acetonide, per 10 mg",
+        "73562": "Knee X-ray, 3 views"
+      },
+      "icd10cm": {
+        "M17.11": "Unilateral primary osteoarthritis, right knee"
+      }
+    },
+    "rng_key": "20261204:74:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

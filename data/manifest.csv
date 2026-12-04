@@ -1,0 +1,201 @@
+claim_id,split,form_type,setting,scenario,payer_category,payer_name,difficulty,has_planted_issues,n_planted_issues,planted_issue_types,page_count,n_service_lines,n_diagnoses,has_secondary_insurance,total_charges,pdf_path,ground_truth_path
+claim_0001,eval,UB-04,outpatient,op_dialysis_month,commercial,OSCAR HEALTH,hard,False,0,,2,28,4,False,27103.92,data/pdfs/claim_0001.pdf,data/ground_truth/claim_0001.json
+claim_0002,dev,UB-04,inpatient,ip_sepsis,medicare,MEDICARE PART A - NORIDIAN HEALTHCARE SOLUTIONS,moderate,False,0,,1,10,4,False,26196.32,data/pdfs/claim_0002.pdf,data/ground_truth/claim_0002.json
+claim_0003,eval,CMS-1500,professional,hospitalist_admission,commercial,BLUECROSS BLUESHIELD OF TENNESSEE,moderate,False,0,,1,4,3,False,939.0,data/pdfs/claim_0003.pdf,data/ground_truth/claim_0003.json
+claim_0004,eval,CMS-1500,professional,well_child,commercial,CIGNA HEALTHCARE,moderate,False,0,,1,6,2,False,507.0,data/pdfs/claim_0004.pdf,data/ground_truth/claim_0004.json
+claim_0005,dev,CMS-1500,professional,hospitalist_admission,medicaid,MOLINA HEALTHCARE OF NEBRASKA,moderate,False,0,,1,4,2,False,1186.0,data/pdfs/claim_0005.pdf,data/ground_truth/claim_0005.json
+claim_0006,dev,CMS-1500,professional,dermatology_lesions,commercial,AETNA,moderate,False,0,,1,3,2,False,572.0,data/pdfs/claim_0006.pdf,data/ground_truth/claim_0006.json
+claim_0007,eval,UB-04,outpatient,op_mri_knee,commercial,ANTHEM BLUE CROSS AND BLUE SHIELD,moderate,False,0,,1,1,1,True,2984.5,data/pdfs/claim_0007.pdf,data/ground_truth/claim_0007.json
+claim_0008,eval,UB-04,inpatient,ip_gi_bleed,medicaid,NC MEDICAID,moderate,False,0,,1,10,6,False,20597.44,data/pdfs/claim_0008.pdf,data/ground_truth/claim_0008.json
+claim_0009,eval,CMS-1500,professional,physical_therapy_series,medicare,MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5),easy,False,0,,1,5,1,False,917.0,data/pdfs/claim_0009.pdf,data/ground_truth/claim_0009.json
+claim_0010,dev,UB-04,inpatient,ip_appendectomy,medicare,MEDICARE PART A - NOVITAS SOLUTIONS,easy,False,0,,1,11,2,False,29895.21,data/pdfs/claim_0010.pdf,data/ground_truth/claim_0010.json
+claim_0011,eval,CMS-1500,professional,preventive_adult,commercial,BLUE CROSS AND BLUE SHIELD OF ALABAMA,easy,True,1,total_charge_mismatch,1,2,2,False,472.0,data/pdfs/claim_0011.pdf,data/ground_truth/claim_0011.json
+claim_0012,dev,UB-04,inpatient,ip_covid_pneumonia,commercial,ANTHEM BLUE CROSS AND BLUE SHIELD,moderate,False,0,,1,8,7,False,25353.61,data/pdfs/claim_0012.pdf,data/ground_truth/claim_0012.json
+claim_0013,eval,CMS-1500,professional,physical_therapy_series,commercial,BLUE CROSS AND BLUE SHIELD OF TEXAS,hard,False,0,,2,10,1,True,2033.0,data/pdfs/claim_0013.pdf,data/ground_truth/claim_0013.json
+claim_0014,eval,CMS-1500,professional,preventive_adult,commercial,BLUE CROSS AND BLUE SHIELD OF ALABAMA,easy,False,0,,1,2,2,False,314.0,data/pdfs/claim_0014.pdf,data/ground_truth/claim_0014.json
+claim_0015,eval,CMS-1500,professional,medicare_flu_shot,medicare_advantage,HUMANA,moderate,True,1,diagnosis_pointer_out_of_range,1,2,1,False,84.0,data/pdfs/claim_0015.pdf,data/ground_truth/claim_0015.json
+claim_0016,eval,CMS-1500,professional,cardiology_afib,medicaid,GEORGIA MEDICAID,moderate,False,0,,1,2,2,False,519.0,data/pdfs/claim_0016.pdf,data/ground_truth/claim_0016.json
+claim_0017,eval,CMS-1500,professional,radiology_chest_read,medicare,MEDICARE PART B - FIRST COAST SERVICE OPTIONS (JN),easy,False,0,,1,1,1,False,221.0,data/pdfs/claim_0017.pdf,data/ground_truth/claim_0017.json
+claim_0018,eval,UB-04,inpatient,ip_sepsis,medicare_advantage,HUMANA,hard,False,0,,2,38,10,False,32495.49,data/pdfs/claim_0018.pdf,data/ground_truth/claim_0018.json
+claim_0019,eval,CMS-1500,professional,physical_therapy_series,tricare,TRICARE WEST REGION (TRIWEST),moderate,False,0,,2,10,1,False,1616.0,data/pdfs/claim_0019.pdf,data/ground_truth/claim_0019.json
+claim_0020,eval,CMS-1500,professional,radiology_ct_head_read,medicare,MEDICARE PART B - CGS ADMINISTRATORS (J15),easy,False,0,,1,1,1,False,509.0,data/pdfs/claim_0020.pdf,data/ground_truth/claim_0020.json
+claim_0021,eval,UB-04,inpatient,ip_appendectomy,medicaid,MARYLAND HEALTHCHOICE,moderate,False,0,,1,12,4,False,34795.61,data/pdfs/claim_0021.pdf,data/ground_truth/claim_0021.json
+claim_0022,dev,UB-04,inpatient,ip_gastroenteritis,medicare,MEDICARE PART A - NOVITAS SOLUTIONS,hard,False,0,,2,24,8,True,25011.9,data/pdfs/claim_0022.pdf,data/ground_truth/claim_0022.json
+claim_0023,eval,UB-04,outpatient,op_ed_laceration,commercial,BLUE CROSS BLUE SHIELD OF MICHIGAN,easy,False,0,,1,3,1,False,2244.01,data/pdfs/claim_0023.pdf,data/ground_truth/claim_0023.json
+claim_0024,eval,CMS-1500,professional,physical_therapy_series,medicare_advantage,AETNA MEDICARE,hard,False,0,,3,13,1,False,2301.0,data/pdfs/claim_0024.pdf,data/ground_truth/claim_0024.json
+claim_0025,eval,CMS-1500,professional,psych_diagnostic_eval,commercial,AETNA,moderate,False,0,,1,1,1,True,316.0,data/pdfs/claim_0025.pdf,data/ground_truth/claim_0025.json
+claim_0026,dev,CMS-1500,professional,independent_lab,medicare,MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF),easy,False,0,,1,3,1,False,193.0,data/pdfs/claim_0026.pdf,data/ground_truth/claim_0026.json
+claim_0027,dev,UB-04,outpatient,op_observation,commercial,BLUE CROSS OF IDAHO,moderate,False,0,,1,8,3,False,11790.5,data/pdfs/claim_0027.pdf,data/ground_truth/claim_0027.json
+claim_0028,dev,CMS-1500,professional,surgeon_total_knee,commercial,ANTHEM BLUE CROSS AND BLUE SHIELD,easy,False,0,,1,1,1,False,6698.0,data/pdfs/claim_0028.pdf,data/ground_truth/claim_0028.json
+claim_0029,dev,CMS-1500,professional,well_child,medicaid,NEBRASKA HERITAGE HEALTH,hard,True,1,invalid_npi_check_digit,2,8,2,False,907.0,data/pdfs/claim_0029.pdf,data/ground_truth/claim_0029.json
+claim_0030,eval,CMS-1500,professional,urgent_care_uti,commercial,BLUE CROSS AND BLUE SHIELD OF NEW MEXICO,moderate,False,0,,1,3,2,False,410.0,data/pdfs/claim_0030.pdf,data/ground_truth/claim_0030.json
+claim_0031,dev,CMS-1500,professional,physical_therapy_series,medicare_advantage,UNITEDHEALTHCARE,hard,False,0,,2,8,1,False,1246.0,data/pdfs/claim_0031.pdf,data/ground_truth/claim_0031.json
+claim_0032,eval,CMS-1500,professional,cardiology_afib,medicaid,MO HEALTHNET,moderate,False,0,,1,2,2,False,569.0,data/pdfs/claim_0032.pdf,data/ground_truth/claim_0032.json
+claim_0033,dev,UB-04,outpatient,op_ed_uti,medicare,MEDICARE PART A - CGS ADMINISTRATORS,easy,False,0,,1,3,1,False,2071.33,data/pdfs/claim_0033.pdf,data/ground_truth/claim_0033.json
+claim_0034,eval,UB-04,inpatient,ip_lap_chole,medicaid,IDAHO MEDICAID,moderate,True,1,invalid_npi_check_digit,1,12,6,False,25103.36,data/pdfs/claim_0034.pdf,data/ground_truth/claim_0034.json
+claim_0035,eval,CMS-1500,professional,pcp_diabetes_followup,commercial,AMBETTER FROM CENTENE,easy,False,0,,1,4,2,False,415.0,data/pdfs/claim_0035.pdf,data/ground_truth/claim_0035.json
+claim_0036,eval,CMS-1500,professional,cardiology_afib,commercial,UNITEDHEALTHCARE,easy,True,1,missing_insured_id,1,3,2,False,1757.0,data/pdfs/claim_0036.pdf,data/ground_truth/claim_0036.json
+claim_0037,eval,UB-04,inpatient,ip_vaginal_delivery,commercial,AETNA,moderate,False,0,,1,7,3,False,16862.14,data/pdfs/claim_0037.pdf,data/ground_truth/claim_0037.json
+claim_0038,eval,CMS-1500,professional,pcp_diabetes_followup,commercial,BLUE CROSS AND BLUE SHIELD OF TEXAS,moderate,False,0,,1,4,4,False,335.0,data/pdfs/claim_0038.pdf,data/ground_truth/claim_0038.json
+claim_0039,eval,UB-04,inpatient,ip_total_knee,medicare,MEDICARE PART A - NORIDIAN HEALTHCARE SOLUTIONS,easy,False,0,,1,15,1,False,49732.07,data/pdfs/claim_0039.pdf,data/ground_truth/claim_0039.json
+claim_0040,eval,CMS-1500,professional,pcp_diabetes_followup,medicaid,IDAHO MEDICAID,easy,False,0,,1,4,2,False,459.0,data/pdfs/claim_0040.pdf,data/ground_truth/claim_0040.json
+claim_0041,eval,UB-04,outpatient,op_colonoscopy,commercial,BLUECROSS BLUESHIELD OF TENNESSEE,easy,False,0,,1,5,1,False,9483.31,data/pdfs/claim_0041.pdf,data/ground_truth/claim_0041.json
+claim_0042,eval,UB-04,inpatient,ip_heart_failure,commercial,UNITEDHEALTHCARE,easy,False,0,,1,8,4,False,29216.22,data/pdfs/claim_0042.pdf,data/ground_truth/claim_0042.json
+claim_0043,eval,UB-04,outpatient,op_ed_laceration,medicare,MEDICARE PART A - WISCONSIN PHYSICIANS SERVICE,easy,False,0,,1,3,1,False,3086.44,data/pdfs/claim_0043.pdf,data/ground_truth/claim_0043.json
+claim_0044,eval,UB-04,inpatient,ip_pneumonia,commercial,UNITEDHEALTHCARE,moderate,False,0,,1,9,4,False,22035.56,data/pdfs/claim_0044.pdf,data/ground_truth/claim_0044.json
+claim_0045,eval,UB-04,outpatient,op_ed_laceration,commercial,BLUE CROSS AND BLUE SHIELD OF MINNESOTA,moderate,True,1,missing_insured_id,1,3,1,False,2750.87,data/pdfs/claim_0045.pdf,data/ground_truth/claim_0045.json
+claim_0046,eval,UB-04,outpatient,op_observation,tricare,TRICARE WEST REGION (TRIWEST),moderate,False,0,,1,7,3,False,9417.66,data/pdfs/claim_0046.pdf,data/ground_truth/claim_0046.json
+claim_0047,dev,UB-04,inpatient,ip_pneumonia,medicare_advantage,AETNA MEDICARE,moderate,False,0,,1,10,6,False,24704.83,data/pdfs/claim_0047.pdf,data/ground_truth/claim_0047.json
+claim_0048,dev,UB-04,outpatient,op_ed_uti,medicaid,MOLINA HEALTHCARE OF NEW MEXICO,easy,False,0,,1,3,2,False,1872.59,data/pdfs/claim_0048.pdf,data/ground_truth/claim_0048.json
+claim_0049,dev,CMS-1500,professional,ortho_knee_injection,medicare_advantage,AETNA MEDICARE,easy,False,0,,1,3,1,False,542.0,data/pdfs/claim_0049.pdf,data/ground_truth/claim_0049.json
+claim_0050,eval,CMS-1500,professional,physical_therapy_series,commercial,HIGHMARK BLUE CROSS BLUE SHIELD,hard,False,0,,3,14,1,False,2097.0,data/pdfs/claim_0050.pdf,data/ground_truth/claim_0050.json
+claim_0051,dev,CMS-1500,professional,ophthalmology_cataract,commercial,CIGNA HEALTHCARE,easy,True,1,duplicate_service_line,1,2,1,False,594.0,data/pdfs/claim_0051.pdf,data/ground_truth/claim_0051.json
+claim_0052,dev,UB-04,outpatient,op_ed_laceration,medicare_advantage,UNITEDHEALTHCARE,easy,False,0,,1,3,1,False,3122.9,data/pdfs/claim_0052.pdf,data/ground_truth/claim_0052.json
+claim_0053,eval,CMS-1500,professional,physical_therapy_series,medicaid,HEALTHPARTNERS,hard,False,0,,3,13,1,False,1752.0,data/pdfs/claim_0053.pdf,data/ground_truth/claim_0053.json
+claim_0054,dev,UB-04,inpatient,ip_copd_exacerbation,medicare,MEDICARE PART A - FIRST COAST SERVICE OPTIONS,hard,False,0,,2,29,9,True,28265.18,data/pdfs/claim_0054.pdf,data/ground_truth/claim_0054.json
+claim_0055,eval,CMS-1500,professional,telehealth_followup,medicare,MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5),moderate,False,0,,1,1,3,False,333.0,data/pdfs/claim_0055.pdf,data/ground_truth/claim_0055.json
+claim_0056,eval,CMS-1500,professional,dermatology_lesions,medicare,MEDICARE PART B - CGS ADMINISTRATORS (J15),moderate,False,0,,1,2,2,False,359.0,data/pdfs/claim_0056.pdf,data/ground_truth/claim_0056.json
+claim_0057,dev,UB-04,outpatient,op_chemotherapy,commercial,UNITEDHEALTHCARE,easy,False,0,,1,7,3,False,23480.26,data/pdfs/claim_0057.pdf,data/ground_truth/claim_0057.json
+claim_0058,eval,CMS-1500,professional,psych_diagnostic_eval,medicare_advantage,UNITEDHEALTHCARE,easy,False,0,,1,1,1,False,331.0,data/pdfs/claim_0058.pdf,data/ground_truth/claim_0058.json
+claim_0059,eval,UB-04,inpatient,ip_heart_failure,medicare,MEDICARE PART A - CGS ADMINISTRATORS,hard,False,0,,2,30,11,False,25679.52,data/pdfs/claim_0059.pdf,data/ground_truth/claim_0059.json
+claim_0060,dev,CMS-1500,professional,colonoscopy,medicare,MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF),easy,False,0,,1,1,2,False,1186.0,data/pdfs/claim_0060.pdf,data/ground_truth/claim_0060.json
+claim_0061,eval,CMS-1500,professional,cardiology_afib,tricare,TRICARE EAST REGION (HUMANA MILITARY),easy,False,0,,1,3,2,False,1677.0,data/pdfs/claim_0061.pdf,data/ground_truth/claim_0061.json
+claim_0062,dev,CMS-1500,professional,preventive_adult,commercial,OSCAR HEALTH,easy,False,0,,1,2,2,False,328.0,data/pdfs/claim_0062.pdf,data/ground_truth/claim_0062.json
+claim_0063,eval,CMS-1500,professional,preventive_adult,medicaid,NC MEDICAID,easy,False,0,,1,3,2,False,451.0,data/pdfs/claim_0063.pdf,data/ground_truth/claim_0063.json
+claim_0064,eval,CMS-1500,professional,physical_therapy_series,medicaid,HEALTH FIRST COLORADO,hard,False,0,,3,15,1,False,2894.0,data/pdfs/claim_0064.pdf,data/ground_truth/claim_0064.json
+claim_0065,dev,UB-04,inpatient,ip_vaginal_delivery,commercial,UNITEDHEALTHCARE,easy,False,0,,1,6,3,False,21022.66,data/pdfs/claim_0065.pdf,data/ground_truth/claim_0065.json
+claim_0066,dev,CMS-1500,professional,physical_therapy_series,commercial,UNITEDHEALTHCARE,moderate,False,0,,2,12,1,False,2039.0,data/pdfs/claim_0066.pdf,data/ground_truth/claim_0066.json
+claim_0067,eval,UB-04,inpatient,ip_acute_kidney_injury,commercial,AETNA,moderate,False,0,,1,8,5,True,26510.24,data/pdfs/claim_0067.pdf,data/ground_truth/claim_0067.json
+claim_0068,eval,UB-04,outpatient,op_ed_chest_pain,commercial,UNITEDHEALTHCARE,moderate,False,0,,1,6,1,False,3931.65,data/pdfs/claim_0068.pdf,data/ground_truth/claim_0068.json
+claim_0069,eval,CMS-1500,professional,pcp_diabetes_followup,medicare_advantage,HUMANA,easy,False,0,,1,3,2,False,273.0,data/pdfs/claim_0069.pdf,data/ground_truth/claim_0069.json
+claim_0070,eval,CMS-1500,professional,ophthalmology_cataract,medicare,MEDICARE PART B - FIRST COAST SERVICE OPTIONS (JN),easy,False,0,,1,1,2,False,253.0,data/pdfs/claim_0070.pdf,data/ground_truth/claim_0070.json
+claim_0071,eval,UB-04,inpatient,ip_stroke,medicare,MEDICARE PART A - NATIONAL GOVERNMENT SERVICES,easy,False,0,,1,11,2,False,25665.26,data/pdfs/claim_0071.pdf,data/ground_truth/claim_0071.json
+claim_0072,eval,UB-04,inpatient,ip_appendectomy,medicare_advantage,HUMANA,easy,False,0,,1,12,2,False,36188.9,data/pdfs/claim_0072.pdf,data/ground_truth/claim_0072.json
+claim_0073,eval,CMS-1500,professional,radiology_mri_knee_read,medicare,MEDICARE PART B - NOVITAS SOLUTIONS (JL),moderate,False,0,,1,1,1,False,565.0,data/pdfs/claim_0073.pdf,data/ground_truth/claim_0073.json
+claim_0074,dev,CMS-1500,professional,ortho_knee_injection,tricare,TRICARE EAST REGION (HUMANA MILITARY),moderate,False,0,,1,4,1,False,814.0,data/pdfs/claim_0074.pdf,data/ground_truth/claim_0074.json
+claim_0075,eval,CMS-1500,professional,pcp_diabetes_followup,commercial,AETNA,moderate,False,0,,1,3,2,False,295.0,data/pdfs/claim_0075.pdf,data/ground_truth/claim_0075.json
+claim_0076,eval,CMS-1500,professional,physical_therapy_series,medicaid,HOME STATE HEALTH,hard,False,0,,2,10,1,False,1863.0,data/pdfs/claim_0076.pdf,data/ground_truth/claim_0076.json
+claim_0077,eval,CMS-1500,professional,ortho_knee_injection,commercial,BLUE CROSS BLUE SHIELD OF ARIZONA,easy,False,0,,1,4,1,False,746.0,data/pdfs/claim_0077.pdf,data/ground_truth/claim_0077.json
+claim_0078,eval,UB-04,inpatient,ip_copd_exacerbation,medicare_advantage,UNITEDHEALTHCARE,easy,False,0,,1,10,3,False,21789.47,data/pdfs/claim_0078.pdf,data/ground_truth/claim_0078.json
+claim_0079,dev,CMS-1500,professional,well_child,medicaid,OHIO MEDICAID,moderate,False,0,,1,5,2,False,500.0,data/pdfs/claim_0079.pdf,data/ground_truth/claim_0079.json
+claim_0080,eval,CMS-1500,professional,physical_therapy_series,medicare_advantage,UNITEDHEALTHCARE,hard,False,0,,2,12,1,False,1658.0,data/pdfs/claim_0080.pdf,data/ground_truth/claim_0080.json
+claim_0081,eval,CMS-1500,professional,pcp_hypertension,medicaid,MERCY CARE,easy,False,0,,1,2,1,False,259.0,data/pdfs/claim_0081.pdf,data/ground_truth/claim_0081.json
+claim_0082,eval,UB-04,inpatient,ip_heart_failure,medicare_advantage,WELLCARE,moderate,False,0,,1,9,6,False,31177.01,data/pdfs/claim_0082.pdf,data/ground_truth/claim_0082.json
+claim_0083,eval,CMS-1500,professional,psych_diagnostic_eval,medicare,MEDICARE PART B - NOVITAS SOLUTIONS (JH),easy,False,0,,1,1,1,False,393.0,data/pdfs/claim_0083.pdf,data/ground_truth/claim_0083.json
+claim_0084,dev,CMS-1500,professional,psych_diagnostic_eval,tricare,TRICARE EAST REGION (HUMANA MILITARY),easy,False,0,,1,1,1,False,400.0,data/pdfs/claim_0084.pdf,data/ground_truth/claim_0084.json
+claim_0085,eval,UB-04,inpatient,ip_heart_failure,medicaid,MINNESOTA MEDICAL ASSISTANCE,easy,False,0,,1,7,4,False,27425.87,data/pdfs/claim_0085.pdf,data/ground_truth/claim_0085.json
+claim_0086,eval,CMS-1500,professional,independent_lab,medicaid,UPMC FOR YOU,moderate,False,0,,1,4,2,False,226.0,data/pdfs/claim_0086.pdf,data/ground_truth/claim_0086.json
+claim_0087,dev,CMS-1500,professional,physical_therapy_series,medicaid,MOLINA HEALTHCARE OF NEBRASKA,hard,False,0,,3,13,1,False,1733.0,data/pdfs/claim_0087.pdf,data/ground_truth/claim_0087.json
+claim_0088,eval,CMS-1500,professional,colonoscopy,medicare,MEDICARE PART B - PALMETTO GBA (JJ),easy,False,0,,1,1,1,False,1000.0,data/pdfs/claim_0088.pdf,data/ground_truth/claim_0088.json
+claim_0089,eval,UB-04,outpatient,op_colonoscopy,commercial,CIGNA HEALTHCARE,moderate,False,0,,1,6,3,False,10213.65,data/pdfs/claim_0089.pdf,data/ground_truth/claim_0089.json
+claim_0090,eval,UB-04,inpatient,ip_sepsis,commercial,AETNA,moderate,False,0,,1,10,4,False,26900.81,data/pdfs/claim_0090.pdf,data/ground_truth/claim_0090.json
+claim_0091,dev,UB-04,outpatient,op_physical_therapy,commercial,AETNA,moderate,False,0,,1,14,1,False,3702.58,data/pdfs/claim_0091.pdf,data/ground_truth/claim_0091.json
+claim_0092,eval,CMS-1500,professional,allergy_testing,medicare,MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5),easy,False,0,,1,2,2,False,795.0,data/pdfs/claim_0092.pdf,data/ground_truth/claim_0092.json
+claim_0093,eval,UB-04,inpatient,ip_heart_failure,medicaid,NEW MEXICO TURQUOISE CARE,moderate,False,0,,1,8,4,False,24461.77,data/pdfs/claim_0093.pdf,data/ground_truth/claim_0093.json
+claim_0094,eval,UB-04,outpatient,op_physical_therapy,medicare_advantage,AETNA MEDICARE,moderate,True,1,line_date_outside_statement_period,1,11,1,False,2881.82,data/pdfs/claim_0094.pdf,data/ground_truth/claim_0094.json
+claim_0095,eval,CMS-1500,professional,pcp_hypertension,medicare,MEDICARE PART B - PALMETTO GBA (JJ),moderate,False,0,,1,3,4,False,233.0,data/pdfs/claim_0095.pdf,data/ground_truth/claim_0095.json
+claim_0096,dev,CMS-1500,professional,hospitalist_admission,medicare,MEDICARE PART B - NOVITAS SOLUTIONS (JH),moderate,True,1,duplicate_service_line,1,6,2,False,1539.0,data/pdfs/claim_0096.pdf,data/ground_truth/claim_0096.json
+claim_0097,dev,CMS-1500,professional,telehealth_psychotherapy,commercial,OSCAR HEALTH,moderate,False,0,,1,3,1,True,580.0,data/pdfs/claim_0097.pdf,data/ground_truth/claim_0097.json
+claim_0098,eval,CMS-1500,professional,pcp_diabetes_followup,commercial,AETNA,easy,False,0,,1,4,2,False,388.0,data/pdfs/claim_0098.pdf,data/ground_truth/claim_0098.json
+claim_0099,eval,CMS-1500,professional,pcp_diabetes_followup,medicare,MEDICARE PART B - CGS ADMINISTRATORS (J15),easy,False,0,,1,3,2,False,352.0,data/pdfs/claim_0099.pdf,data/ground_truth/claim_0099.json
+claim_0100,eval,UB-04,outpatient,op_observation,medicaid,PEACH STATE HEALTH PLAN,moderate,False,0,,1,7,2,False,6530.25,data/pdfs/claim_0100.pdf,data/ground_truth/claim_0100.json
+claim_0101,eval,UB-04,inpatient,ip_gastroenteritis,medicaid,WELLPOINT TEXAS,moderate,False,0,,1,7,3,False,10919.76,data/pdfs/claim_0101.pdf,data/ground_truth/claim_0101.json
+claim_0102,dev,CMS-1500,professional,urgent_care_uti,medicaid,NEW MEXICO TURQUOISE CARE,easy,False,0,,1,2,1,False,241.0,data/pdfs/claim_0102.pdf,data/ground_truth/claim_0102.json
+claim_0103,dev,UB-04,inpatient,ip_sepsis,commercial,BLUE CROSS AND BLUE SHIELD OF MINNESOTA,hard,True,2,covered_days_mismatch;missing_insured_id,2,34,9,True,33638.11,data/pdfs/claim_0103.pdf,data/ground_truth/claim_0103.json
+claim_0104,dev,CMS-1500,professional,physical_therapy_series,commercial,OSCAR HEALTH,hard,False,0,,2,11,1,True,1834.0,data/pdfs/claim_0104.pdf,data/ground_truth/claim_0104.json
+claim_0105,eval,CMS-1500,professional,physical_therapy_series,medicare,MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF),moderate,False,0,,1,2,1,False,355.0,data/pdfs/claim_0105.pdf,data/ground_truth/claim_0105.json
+claim_0106,eval,CMS-1500,professional,pcp_diabetes_followup,commercial,UNITEDHEALTHCARE,easy,False,0,,1,3,2,False,428.0,data/pdfs/claim_0106.pdf,data/ground_truth/claim_0106.json
+claim_0107,dev,UB-04,inpatient,ip_total_hip,medicare,MEDICARE PART A - WISCONSIN PHYSICIANS SERVICE,moderate,False,0,,1,14,3,False,46553.08,data/pdfs/claim_0107.pdf,data/ground_truth/claim_0107.json
+claim_0108,eval,CMS-1500,professional,cardiology_afib,medicare,MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF),moderate,False,0,,1,2,3,False,558.0,data/pdfs/claim_0108.pdf,data/ground_truth/claim_0108.json
+claim_0109,dev,CMS-1500,professional,pcp_hypertension,commercial,BLUE SHIELD OF CALIFORNIA,moderate,False,0,,1,2,1,False,285.0,data/pdfs/claim_0109.pdf,data/ground_truth/claim_0109.json
+claim_0110,eval,CMS-1500,professional,radiology_mri_knee_read,medicare,MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J8),easy,False,0,,1,1,1,False,574.0,data/pdfs/claim_0110.pdf,data/ground_truth/claim_0110.json
+claim_0111,dev,CMS-1500,professional,cardiology_afib,medicare_advantage,AETNA MEDICARE,moderate,False,0,,1,3,2,False,1907.0,data/pdfs/claim_0111.pdf,data/ground_truth/claim_0111.json
+claim_0112,eval,CMS-1500,professional,hospitalist_admission,medicare,MEDICARE PART B - PALMETTO GBA (JJ),moderate,True,1,invalid_diagnosis_code,1,5,4,False,1239.0,data/pdfs/claim_0112.pdf,data/ground_truth/claim_0112.json
+claim_0113,eval,UB-04,inpatient,ip_copd_exacerbation,medicare,MEDICARE PART A - NORIDIAN HEALTHCARE SOLUTIONS,moderate,True,1,total_charge_mismatch,1,8,4,False,16822.1,data/pdfs/claim_0113.pdf,data/ground_truth/claim_0113.json
+claim_0114,eval,CMS-1500,professional,colonoscopy,medicare,MEDICARE PART B - NOVITAS SOLUTIONS (JL),moderate,False,0,,1,1,1,False,1062.0,data/pdfs/claim_0114.pdf,data/ground_truth/claim_0114.json
+claim_0115,eval,CMS-1500,professional,colonoscopy,commercial,BLUECROSS BLUESHIELD OF TENNESSEE,moderate,False,0,,1,1,2,False,1396.0,data/pdfs/claim_0115.pdf,data/ground_truth/claim_0115.json
+claim_0116,dev,UB-04,outpatient,op_reference_lab,medicaid,NEW MEXICO TURQUOISE CARE,moderate,False,0,,1,5,2,False,644.69,data/pdfs/claim_0116.pdf,data/ground_truth/claim_0116.json
+claim_0117,eval,UB-04,outpatient,op_ed_chest_pain,medicare_advantage,AETNA MEDICARE,moderate,False,0,,1,6,3,False,3944.87,data/pdfs/claim_0117.pdf,data/ground_truth/claim_0117.json
+claim_0118,dev,UB-04,inpatient,ip_sepsis,medicare_advantage,UNITEDHEALTHCARE,moderate,True,1,room_units_los_mismatch,1,10,5,False,29022.2,data/pdfs/claim_0118.pdf,data/ground_truth/claim_0118.json
+claim_0119,eval,UB-04,outpatient,op_colonoscopy,tricare,TRICARE EAST REGION (HUMANA MILITARY),easy,False,0,,1,5,2,False,8979.1,data/pdfs/claim_0119.pdf,data/ground_truth/claim_0119.json
+claim_0120,eval,CMS-1500,professional,physical_therapy_series,medicaid,TEXAS MEDICAID,moderate,False,0,,2,9,1,False,1604.0,data/pdfs/claim_0120.pdf,data/ground_truth/claim_0120.json
+claim_0121,eval,UB-04,inpatient,ip_vaginal_delivery,commercial,AMBETTER FROM CENTENE,moderate,False,0,,1,7,3,False,23624.69,data/pdfs/claim_0121.pdf,data/ground_truth/claim_0121.json
+claim_0122,eval,CMS-1500,professional,ortho_knee_injection,medicaid,TEXAS MEDICAID,moderate,False,0,,1,4,1,False,681.0,data/pdfs/claim_0122.pdf,data/ground_truth/claim_0122.json
+claim_0123,dev,UB-04,inpatient,ip_acute_kidney_injury,commercial,BLUE CROSS AND BLUE SHIELD OF KANSAS CITY,moderate,False,0,,1,7,5,False,20640.84,data/pdfs/claim_0123.pdf,data/ground_truth/claim_0123.json
+claim_0124,eval,CMS-1500,professional,telehealth_followup,medicare,MEDICARE PART B - PALMETTO GBA (JJ),easy,False,0,,1,1,2,False,167.0,data/pdfs/claim_0124.pdf,data/ground_truth/claim_0124.json
+claim_0125,dev,CMS-1500,professional,pcp_htn_ckd,commercial,AETNA,moderate,False,0,,1,3,4,False,378.0,data/pdfs/claim_0125.pdf,data/ground_truth/claim_0125.json
+claim_0126,eval,CMS-1500,professional,ed_physician,commercial,ANTHEM BLUE CROSS AND BLUE SHIELD,moderate,False,0,,1,2,3,False,386.0,data/pdfs/claim_0126.pdf,data/ground_truth/claim_0126.json
+claim_0127,eval,UB-04,outpatient,op_colonoscopy,medicare,MEDICARE PART A - CGS ADMINISTRATORS,moderate,False,0,,1,5,1,False,10170.61,data/pdfs/claim_0127.pdf,data/ground_truth/claim_0127.json
+claim_0128,eval,UB-04,inpatient,ip_appendectomy,medicare_advantage,AETNA MEDICARE,hard,False,0,,2,24,8,False,37144.0,data/pdfs/claim_0128.pdf,data/ground_truth/claim_0128.json
+claim_0129,dev,UB-04,inpatient,ip_vaginal_delivery,medicaid,CARESOURCE GEORGIA,moderate,False,0,,1,7,3,False,21359.69,data/pdfs/claim_0129.pdf,data/ground_truth/claim_0129.json
+claim_0130,eval,UB-04,outpatient,op_ed_abdominal_pain,commercial,OSCAR HEALTH,easy,False,0,,1,9,2,False,8515.3,data/pdfs/claim_0130.pdf,data/ground_truth/claim_0130.json
+claim_0131,dev,UB-04,inpatient,ip_pneumonia,commercial,UNITEDHEALTHCARE,easy,False,0,,1,9,2,False,19410.49,data/pdfs/claim_0131.pdf,data/ground_truth/claim_0131.json
+claim_0132,eval,CMS-1500,professional,surgeon_lap_chole,commercial,ANTHEM BLUE CROSS AND BLUE SHIELD,moderate,False,0,,1,1,1,True,3323.0,data/pdfs/claim_0132.pdf,data/ground_truth/claim_0132.json
+claim_0133,eval,UB-04,inpatient,ip_nstemi_pci,commercial,BLUE CROSS AND BLUE SHIELD OF NEW MEXICO,moderate,False,0,,1,10,4,False,51380.39,data/pdfs/claim_0133.pdf,data/ground_truth/claim_0133.json
+claim_0134,dev,UB-04,outpatient,op_ed_laceration,medicaid,OREGON HEALTH PLAN,easy,False,0,,1,3,1,False,3131.82,data/pdfs/claim_0134.pdf,data/ground_truth/claim_0134.json
+claim_0135,eval,CMS-1500,professional,allergy_testing,medicare_advantage,AETNA MEDICARE,easy,False,0,,1,2,2,False,877.0,data/pdfs/claim_0135.pdf,data/ground_truth/claim_0135.json
+claim_0136,dev,UB-04,inpatient,ip_vaginal_delivery,commercial,BLUE CROSS AND BLUE SHIELD OF NEW MEXICO,easy,False,0,,1,6,3,False,19274.76,data/pdfs/claim_0136.pdf,data/ground_truth/claim_0136.json
+claim_0137,eval,CMS-1500,professional,preventive_adult,commercial,AETNA,moderate,False,0,,1,4,3,False,374.0,data/pdfs/claim_0137.pdf,data/ground_truth/claim_0137.json
+claim_0138,eval,CMS-1500,professional,preventive_adult,commercial,AMBETTER FROM CENTENE,moderate,True,1,signature_date_before_service,1,3,2,True,399.0,data/pdfs/claim_0138.pdf,data/ground_truth/claim_0138.json
+claim_0139,eval,CMS-1500,professional,radiology_chest_read,commercial,UNITEDHEALTHCARE,moderate,False,0,,1,1,2,False,239.0,data/pdfs/claim_0139.pdf,data/ground_truth/claim_0139.json
+claim_0140,eval,UB-04,inpatient,ip_covid_pneumonia,medicare,MEDICARE PART A - NORIDIAN HEALTHCARE SOLUTIONS,hard,True,1,missing_drg,3,53,10,True,30777.23,data/pdfs/claim_0140.pdf,data/ground_truth/claim_0140.json
+claim_0141,dev,CMS-1500,professional,pcp_hypertension,commercial,AETNA,moderate,False,0,,1,2,2,True,289.0,data/pdfs/claim_0141.pdf,data/ground_truth/claim_0141.json
+claim_0142,dev,CMS-1500,professional,independent_lab,medicare,MEDICARE PART B - CGS ADMINISTRATORS (J15),moderate,False,0,,1,2,2,False,76.0,data/pdfs/claim_0142.pdf,data/ground_truth/claim_0142.json
+claim_0143,eval,CMS-1500,professional,physical_therapy_series,medicaid,SIMPLY HEALTHCARE PLANS,hard,True,2,diagnosis_pointer_out_of_range;total_charge_mismatch,2,11,1,False,1780.0,data/pdfs/claim_0143.pdf,data/ground_truth/claim_0143.json
+claim_0144,eval,CMS-1500,professional,preventive_adult,commercial,UNITEDHEALTHCARE,moderate,False,0,,1,6,2,False,638.0,data/pdfs/claim_0144.pdf,data/ground_truth/claim_0144.json
+claim_0145,eval,CMS-1500,professional,ed_physician,commercial,AETNA,easy,False,0,,1,2,1,False,538.0,data/pdfs/claim_0145.pdf,data/ground_truth/claim_0145.json
+claim_0146,eval,UB-04,inpatient,ip_heart_failure,medicare,MEDICARE PART A - NOVITAS SOLUTIONS,hard,False,0,,2,29,10,True,23677.54,data/pdfs/claim_0146.pdf,data/ground_truth/claim_0146.json
+claim_0147,eval,CMS-1500,professional,pcp_diabetes_followup,medicare_advantage,AETNA MEDICARE,moderate,False,0,,1,4,2,False,398.0,data/pdfs/claim_0147.pdf,data/ground_truth/claim_0147.json
+claim_0148,eval,CMS-1500,professional,telehealth_psychotherapy,medicare_advantage,WELLCARE,hard,False,0,,1,4,3,False,734.0,data/pdfs/claim_0148.pdf,data/ground_truth/claim_0148.json
+claim_0149,eval,CMS-1500,professional,ortho_knee_injection,commercial,FLORIDA BLUE,moderate,False,0,,1,4,2,True,602.0,data/pdfs/claim_0149.pdf,data/ground_truth/claim_0149.json
+claim_0150,eval,UB-04,inpatient,ip_sepsis,medicare_advantage,HUMANA,moderate,False,0,,1,10,8,False,25148.42,data/pdfs/claim_0150.pdf,data/ground_truth/claim_0150.json
+claim_0151,eval,UB-04,inpatient,ip_gastroenteritis,medicare,MEDICARE PART A - NOVITAS SOLUTIONS,moderate,False,0,,1,7,4,False,20518.1,data/pdfs/claim_0151.pdf,data/ground_truth/claim_0151.json
+claim_0152,eval,UB-04,outpatient,op_reference_lab,commercial,AETNA,easy,True,1,total_charge_mismatch,1,3,2,False,479.08,data/pdfs/claim_0152.pdf,data/ground_truth/claim_0152.json
+claim_0153,dev,CMS-1500,professional,pcp_htn_ckd,commercial,AETNA,moderate,False,0,,1,4,4,False,427.0,data/pdfs/claim_0153.pdf,data/ground_truth/claim_0153.json
+claim_0154,dev,CMS-1500,professional,surgeon_total_knee,medicare,MEDICARE PART B - NOVITAS SOLUTIONS (JL),easy,False,0,,1,1,1,False,7872.0,data/pdfs/claim_0154.pdf,data/ground_truth/claim_0154.json
+claim_0155,dev,CMS-1500,professional,physical_therapy_series,commercial,ANTHEM BLUE CROSS AND BLUE SHIELD,easy,False,0,,2,7,1,False,998.0,data/pdfs/claim_0155.pdf,data/ground_truth/claim_0155.json
+claim_0156,eval,CMS-1500,professional,pcp_diabetes_followup,medicare_advantage,WELLCARE,moderate,False,0,,1,3,2,False,289.0,data/pdfs/claim_0156.pdf,data/ground_truth/claim_0156.json
+claim_0157,eval,UB-04,outpatient,op_ed_abdominal_pain,medicare,MEDICARE PART A - NORIDIAN HEALTHCARE SOLUTIONS,easy,False,0,,1,10,2,False,11767.83,data/pdfs/claim_0157.pdf,data/ground_truth/claim_0157.json
+claim_0158,dev,UB-04,inpatient,ip_heart_failure,medicaid,WELLCARE OF KENTUCKY,hard,False,0,,2,37,8,False,32743.78,data/pdfs/claim_0158.pdf,data/ground_truth/claim_0158.json
+claim_0159,eval,CMS-1500,professional,ortho_knee_injection,medicare_advantage,HUMANA,easy,False,0,,1,4,1,False,734.0,data/pdfs/claim_0159.pdf,data/ground_truth/claim_0159.json
+claim_0160,eval,CMS-1500,professional,pcp_hypertension,commercial,UNITEDHEALTHCARE,easy,False,0,,1,3,2,False,270.0,data/pdfs/claim_0160.pdf,data/ground_truth/claim_0160.json
+claim_0161,eval,UB-04,outpatient,op_ed_chest_pain,medicare,MEDICARE PART A - NOVITAS SOLUTIONS,easy,False,0,,1,6,1,False,5871.5,data/pdfs/claim_0161.pdf,data/ground_truth/claim_0161.json
+claim_0162,dev,CMS-1500,professional,urgent_care_respiratory,medicaid,MARYLAND PHYSICIANS CARE,moderate,True,1,total_charge_mismatch,1,1,1,False,27.0,data/pdfs/claim_0162.pdf,data/ground_truth/claim_0162.json
+claim_0163,eval,UB-04,inpatient,ip_copd_exacerbation,commercial,AETNA,easy,False,0,,1,8,2,False,27887.39,data/pdfs/claim_0163.pdf,data/ground_truth/claim_0163.json
+claim_0164,dev,CMS-1500,professional,independent_lab,commercial,UNITEDHEALTHCARE,easy,False,0,,1,5,1,False,273.0,data/pdfs/claim_0164.pdf,data/ground_truth/claim_0164.json
+claim_0165,eval,UB-04,inpatient,ip_acute_kidney_injury,medicare,MEDICARE PART A - PALMETTO GBA,moderate,False,0,,1,7,4,True,17038.64,data/pdfs/claim_0165.pdf,data/ground_truth/claim_0165.json
+claim_0166,eval,CMS-1500,professional,ophthalmology_cataract,commercial,OSCAR HEALTH,easy,True,1,duplicate_service_line,1,2,1,False,610.0,data/pdfs/claim_0166.pdf,data/ground_truth/claim_0166.json
+claim_0167,eval,UB-04,inpatient,ip_appendectomy,medicare,MEDICARE PART A - PALMETTO GBA,hard,False,0,,2,24,7,False,38488.22,data/pdfs/claim_0167.pdf,data/ground_truth/claim_0167.json
+claim_0168,dev,CMS-1500,professional,allergy_testing,medicare,MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J8),moderate,False,0,,1,2,1,True,1029.0,data/pdfs/claim_0168.pdf,data/ground_truth/claim_0168.json
+claim_0169,dev,CMS-1500,professional,physical_therapy_series,medicare,MEDICARE PART B - PALMETTO GBA (JJ),hard,False,0,,2,12,1,False,1579.0,data/pdfs/claim_0169.pdf,data/ground_truth/claim_0169.json
+claim_0170,eval,CMS-1500,professional,pcp_htn_ckd,medicaid,MERIDIAN,moderate,False,0,,1,4,3,False,449.0,data/pdfs/claim_0170.pdf,data/ground_truth/claim_0170.json
+claim_0171,dev,UB-04,outpatient,op_chemotherapy,tricare,TRICARE EAST REGION (HUMANA MILITARY),moderate,False,0,,1,6,3,False,27285.47,data/pdfs/claim_0171.pdf,data/ground_truth/claim_0171.json
+claim_0172,eval,CMS-1500,professional,radiology_ct_head_read,medicaid,MOLINA HEALTHCARE OF NEW MEXICO,easy,False,0,,1,1,1,False,456.0,data/pdfs/claim_0172.pdf,data/ground_truth/claim_0172.json
+claim_0173,eval,CMS-1500,professional,radiology_mri_knee_read,commercial,AETNA,easy,False,0,,1,1,1,False,494.0,data/pdfs/claim_0173.pdf,data/ground_truth/claim_0173.json
+claim_0174,eval,UB-04,inpatient,ip_stroke,medicaid,MO HEALTHNET,easy,False,0,,1,11,3,False,32894.69,data/pdfs/claim_0174.pdf,data/ground_truth/claim_0174.json
+claim_0175,eval,CMS-1500,professional,cardiology_afib,medicare_advantage,UNITEDHEALTHCARE,moderate,False,0,,1,2,2,False,524.0,data/pdfs/claim_0175.pdf,data/ground_truth/claim_0175.json
+claim_0176,eval,CMS-1500,professional,well_child,commercial,UNITEDHEALTHCARE,hard,False,0,,2,7,2,True,933.0,data/pdfs/claim_0176.pdf,data/ground_truth/claim_0176.json
+claim_0177,eval,CMS-1500,professional,psych_diagnostic_eval,commercial,CIGNA HEALTHCARE,easy,False,0,,1,1,1,False,392.0,data/pdfs/claim_0177.pdf,data/ground_truth/claim_0177.json
+claim_0178,eval,UB-04,outpatient,op_mri_knee,medicaid,PRESBYTERIAN TURQUOISE CARE,easy,False,0,,1,1,1,False,2949.84,data/pdfs/claim_0178.pdf,data/ground_truth/claim_0178.json
+claim_0179,eval,CMS-1500,professional,hospitalist_admission,medicare_advantage,UNITEDHEALTHCARE,easy,False,0,,1,2,2,False,822.0,data/pdfs/claim_0179.pdf,data/ground_truth/claim_0179.json
+claim_0180,eval,CMS-1500,professional,medicare_flu_shot,medicare,MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J8),hard,False,0,,1,2,1,False,88.0,data/pdfs/claim_0180.pdf,data/ground_truth/claim_0180.json
+claim_0181,eval,UB-04,outpatient,op_ed_uti,commercial,OSCAR HEALTH,easy,False,0,,1,3,2,False,1807.5,data/pdfs/claim_0181.pdf,data/ground_truth/claim_0181.json
+claim_0182,dev,CMS-1500,professional,pcp_htn_ckd,medicare,MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF),moderate,False,0,,1,3,2,False,420.0,data/pdfs/claim_0182.pdf,data/ground_truth/claim_0182.json
+claim_0183,eval,CMS-1500,professional,preventive_adult,commercial,BLUECROSS BLUESHIELD OF TENNESSEE,moderate,False,0,,1,3,2,True,357.0,data/pdfs/claim_0183.pdf,data/ground_truth/claim_0183.json
+claim_0184,eval,UB-04,inpatient,ip_copd_exacerbation,commercial,BLUE CROSS AND BLUE SHIELD OF NEBRASKA,easy,False,0,,1,9,3,False,19892.29,data/pdfs/claim_0184.pdf,data/ground_truth/claim_0184.json
+claim_0185,dev,CMS-1500,professional,surgeon_lap_chole,medicare_advantage,WELLCARE,easy,False,0,,1,1,1,False,4048.0,data/pdfs/claim_0185.pdf,data/ground_truth/claim_0185.json
+claim_0186,eval,CMS-1500,professional,radiology_chest_read,medicaid,MERCY CARE,moderate,True,1,invalid_npi_check_digit,1,1,2,False,215.0,data/pdfs/claim_0186.pdf,data/ground_truth/claim_0186.json
+claim_0187,eval,UB-04,inpatient,ip_sepsis,commercial,ANTHEM BLUE CROSS AND BLUE SHIELD,easy,False,0,,1,10,3,False,26997.43,data/pdfs/claim_0187.pdf,data/ground_truth/claim_0187.json
+claim_0188,eval,CMS-1500,professional,well_child,medicaid,UNITEDHEALTHCARE COMMUNITY PLAN,easy,False,0,,1,5,2,False,460.0,data/pdfs/claim_0188.pdf,data/ground_truth/claim_0188.json
+claim_0189,eval,CMS-1500,professional,urgent_care_respiratory,medicare,MEDICARE PART B - CGS ADMINISTRATORS (J15),moderate,False,0,,1,2,3,True,290.0,data/pdfs/claim_0189.pdf,data/ground_truth/claim_0189.json
+claim_0190,eval,UB-04,outpatient,op_ed_uti,medicaid,FLORIDA MEDICAID,easy,False,0,,1,3,1,False,1848.86,data/pdfs/claim_0190.pdf,data/ground_truth/claim_0190.json
+claim_0191,eval,CMS-1500,professional,allergy_testing,commercial,BLUE CROSS AND BLUE SHIELD OF KANSAS CITY,moderate,False,0,,1,2,2,False,972.0,data/pdfs/claim_0191.pdf,data/ground_truth/claim_0191.json
+claim_0192,dev,CMS-1500,professional,pcp_diabetes_followup,medicare,MEDICARE PART B - PALMETTO GBA (JJ),easy,False,0,,1,3,2,False,370.0,data/pdfs/claim_0192.pdf,data/ground_truth/claim_0192.json
+claim_0193,dev,CMS-1500,professional,cardiology_afib,medicaid,UPMC FOR YOU,easy,False,0,,1,3,2,False,1849.0,data/pdfs/claim_0193.pdf,data/ground_truth/claim_0193.json
+claim_0194,eval,CMS-1500,professional,physical_therapy_series,commercial,UNITEDHEALTHCARE,hard,False,0,,2,12,1,True,2082.0,data/pdfs/claim_0194.pdf,data/ground_truth/claim_0194.json
+claim_0195,eval,CMS-1500,professional,dermatology_lesions,medicaid,MHS HEALTH WISCONSIN,easy,False,0,,1,3,1,False,440.0,data/pdfs/claim_0195.pdf,data/ground_truth/claim_0195.json
+claim_0196,dev,CMS-1500,professional,pcp_hypertension,medicare_advantage,UNITEDHEALTHCARE,moderate,False,0,,1,3,4,False,352.0,data/pdfs/claim_0196.pdf,data/ground_truth/claim_0196.json
+claim_0197,eval,UB-04,inpatient,ip_appendectomy,commercial,ANTHEM BLUE CROSS AND BLUE SHIELD,easy,False,0,,1,11,1,False,35192.68,data/pdfs/claim_0197.pdf,data/ground_truth/claim_0197.json
+claim_0198,eval,UB-04,inpatient,ip_gastroenteritis,medicaid,HEALTH NET,hard,False,0,,2,24,9,False,24898.1,data/pdfs/claim_0198.pdf,data/ground_truth/claim_0198.json
+claim_0199,eval,CMS-1500,professional,well_child,tricare,TRICARE WEST REGION (TRIWEST),hard,False,0,,2,8,2,False,1168.0,data/pdfs/claim_0199.pdf,data/ground_truth/claim_0199.json
+claim_0200,eval,UB-04,inpatient,ip_gi_bleed,commercial,UNITEDHEALTHCARE,easy,False,0,,1,9,3,False,16448.01,data/pdfs/claim_0200.pdf,data/ground_truth/claim_0200.json

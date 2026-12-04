@@ -1,0 +1,311 @@
+{
+  "fields": {
+    "claim_id": "claim_0071",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "MILWAUKEE GENERAL HOSPITAL",
+      "address": {
+        "line1": "1006 HEALTH PKWY",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222"
+      },
+      "phone": "(414) 555-0164",
+      "npi": "2659067971"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "665861801",
+    "medical_record_number": "M914673",
+    "type_of_bill": "0111",
+    "federal_tax_id": "56-3428567",
+    "statement_period": {
+      "from": "2026-08-22",
+      "through": "2026-08-25"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "ALLEN",
+        "first": "EMMA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1722 HIGH AVE STE 34",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      },
+      "date_of_birth": "1954-02-13",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-08-22",
+      "hour": "21",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "13",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "ALLEN",
+        "first": "EMMA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1722 HIGH AVE STE 34",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2249.0,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 6747.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2913.41,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 15,
+        "total_charges": 2690.85,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 879.66,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 16,
+        "total_charges": 3144.8,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 1423.5,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0351",
+        "description": "CT SCAN/HEAD",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2156.73,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0610",
+        "description": "MRI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3659.14,
+        "non_covered_charges": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 1138.08,
+        "non_covered_charges": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 357.09,
+        "non_covered_charges": null,
+        "line_number": 11
+      }
+    ],
+    "total_charges": 25665.26,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-08-27",
+    "payers": [
+      {
+        "name": "MEDICARE PART A - NATIONAL GOVERNMENT SERVICES",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "ALLEN",
+          "first": "EMMA",
+          "middle_initial": "C",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "9DU2VW6EK47",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "I63.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I48.91",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "I63.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "066",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1222288528",
+      "last": "WILLIAMS",
+      "first": "NOAH"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_stroke",
+    "setting": "inpatient",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 72,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "easy",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0730": "EKG/ECG",
+        "0351": "CT SCAN/HEAD",
+        "0610": "MRI",
+        "0420": "PHYSICAL THERP",
+        "0424": "PHYS THERP/EVAL"
+      },
+      "icd10cm": {
+        "I63.9": "Cerebral infarction, unspecified",
+        "I48.91": "Unspecified atrial fibrillation"
+      }
+    },
+    "rng_key": "20261204:71:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

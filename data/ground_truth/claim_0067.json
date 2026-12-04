@@ -1,0 +1,295 @@
+{
+  "fields": {
+    "claim_id": "claim_0067",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "SACRAMENTO GENERAL HOSPITAL",
+      "address": {
+        "line1": "205 ADAMS LN",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95814"
+      },
+      "phone": "(916) 555-0144",
+      "npi": "2510025036"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "378662164",
+    "medical_record_number": "MR1411002",
+    "type_of_bill": "0111",
+    "federal_tax_id": "47-1167343",
+    "statement_period": {
+      "from": "2026-09-10",
+      "through": "2026-09-14"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "LOPEZ",
+        "first": "STEPHANIE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "5692 LINCOLN CT",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95823"
+      },
+      "date_of_birth": "1978-08-27",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-09-10",
+      "hour": "09",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "12",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 4.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2333.0,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 9332.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3255.45,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 54,
+        "total_charges": 6687.9,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 803.97,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 1931.16,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 3162.36,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 967.4,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 370.0,
+        "non_covered_charges": null,
+        "line_number": 8
+      }
+    ],
+    "total_charges": 26510.24,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-09-16",
+    "payers": [
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "CIGNA HEALTHCARE",
+        "health_plan_id": "62308",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "LOPEZ",
+          "first": "STEPHANIE",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "W754265349",
+        "group_name": "MERIDIAN INSURANCE SERVICES",
+        "group_number": "5125564-761-97466"
+      },
+      {
+        "name": {
+          "last": "LOPEZ",
+          "first": "ARJUN",
+          "middle_initial": "R",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "U6379939801",
+        "group_name": null,
+        "group_number": "8304945"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "MERIDIAN INSURANCE SERVICES"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "N17.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E87.1",
+        "poa": "Y"
+      },
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      },
+      {
+        "code": "D64.9",
+        "poa": "Y"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "N17.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "683",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1998665222",
+      "last": "BROWN",
+      "first": "MALIK"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_acute_kidney_injury",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "AETNA HMO",
+    "secondary_payer": "CIGNA HEALTHCARE",
+    "secondary_payer_category": "commercial",
+    "patient_age": 48,
+    "length_of_stay": 4,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0730": "EKG/ECG"
+      },
+      "icd10cm": {
+        "N17.9": "Acute kidney failure, unspecified",
+        "E87.1": "Hypo-osmolality and hyponatremia",
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "D64.9": "Anemia, unspecified",
+        "I10": "Essential (primary) hypertension"
+      }
+    },
+    "rng_key": "20261204:67:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

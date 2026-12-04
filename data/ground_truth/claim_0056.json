@@ -1,0 +1,187 @@
+{
+  "fields": {
+    "claim_id": "claim_0056",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - CGS ADMINISTRATORS (J15)",
+      "address": {
+        "line1": "PO BOX 316836",
+        "line2": null,
+        "city": "AUGUSTA",
+        "state": "GA",
+        "zip": "30903"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "4RP4AX7ER72",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "BROOKS",
+        "first": "EMILY",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1953-11-25",
+      "sex": "F",
+      "address": {
+        "line1": "6152 MEADOWBROOK WAY UNIT 104",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      },
+      "phone": "(614) 555-0183",
+      "relationship_to_insured": "self",
+      "account_number": "A71204037"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-01-25"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "L57.0",
+      "D49.2"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-19",
+        "date_to": "2026-01-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "17000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 156.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1612262943",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-01-19",
+        "date_to": "2026-01-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "11102",
+        "modifiers": [
+          "59"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 203.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1612262943",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "61-9399143",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 359.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "JOHN H ADAMS DO",
+      "date": "2026-01-25"
+    },
+    "service_facility": {
+      "name": "COLUMBUS SKIN AND CANCER CENTER INC",
+      "address": {
+        "line1": "7648 MADISON ST",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "npi": "2429091228"
+    },
+    "billing_provider": {
+      "name": "COLUMBUS SKIN AND CANCER CENTER INC",
+      "address": {
+        "line1": "7648 MADISON ST",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "phone": "(614) 555-0119",
+      "npi": "2429091228",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "dermatology_lesions",
+    "specialty": "Dermatology",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 72,
+    "rendering_provider": {
+      "name": "JOHN H ADAMS DO",
+      "npi": "1612262943",
+      "taxonomy": "207N00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "17000": "Destruction of premalignant lesion, first lesion",
+        "11102": "Tangential biopsy of skin, single lesion"
+      },
+      "icd10cm": {
+        "L57.0": "Actinic keratosis",
+        "D49.2": "Neoplasm of unspecified behavior of bone, soft tissue, and skin"
+      }
+    },
+    "rng_key": "20261204:56:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

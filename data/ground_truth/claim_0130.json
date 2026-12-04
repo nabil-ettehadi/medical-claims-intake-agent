@@ -1,0 +1,283 @@
+{
+  "fields": {
+    "claim_id": "claim_0130",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "PORTLAND GENERAL HOSPITAL",
+      "address": {
+        "line1": "1434 RIDGE RD",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97214"
+      },
+      "phone": "(503) 555-0163",
+      "npi": "2467978625"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "213647334258",
+    "medical_record_number": "00965160",
+    "type_of_bill": "0131",
+    "federal_tax_id": "81-5873733",
+    "statement_period": {
+      "from": "2026-11-03",
+      "through": "2026-11-03"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "CARTER",
+        "first": "FRANK",
+        "middle_initial": null,
+        "suffix": "II"
+      },
+      "address": {
+        "line1": "4965 JACKSON ST",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97214"
+      },
+      "date_of_birth": "2001-02-13",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-11-03",
+      "hour": "08",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-11-03"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": "J7030",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-03",
+        "units": 1,
+        "total_charges": 56.74,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": "96374",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-03",
+        "units": 1,
+        "total_charges": 549.64,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0300",
+        "description": "LABORATORY",
+        "hcpcs": "81003",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-03",
+        "units": 1,
+        "total_charges": 65.01,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-03",
+        "units": 1,
+        "total_charges": 248.23,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-03",
+        "units": 1,
+        "total_charges": 141.84,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0352",
+        "description": "CT SCAN/BODY",
+        "hcpcs": "74177",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-03",
+        "units": 1,
+        "total_charges": 4609.9,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99284",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-03",
+        "units": 1,
+        "total_charges": 2777.76,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J2405",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-03",
+        "units": 4,
+        "total_charges": 28.36,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J1885",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-03",
+        "units": 1,
+        "total_charges": 37.82,
+        "non_covered_charges": null,
+        "line_number": 9
+      }
+    ],
+    "total_charges": 8515.3,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-11-06",
+    "payers": [
+      {
+        "name": "OSCAR HEALTH",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "CARTER",
+          "first": "FRANK",
+          "middle_initial": null,
+          "suffix": "II"
+        },
+        "relationship_code": "18",
+        "unique_id": "OSC32117674",
+        "group_name": null,
+        "group_number": "800952"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "R10.9",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "K57.30",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "R10.9"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1769550314",
+      "last": "ABDULLAH",
+      "first": "JUAN"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_ed_abdominal_pain",
+    "setting": "outpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "OSCAR BRONZE CLASSIC",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 25,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
+    "code_descriptions": {
+      "revenue": {
+        "0450": "EMERG ROOM",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0300": "LABORATORY",
+        "0352": "CT SCAN/BODY",
+        "0260": "IV THERAPY",
+        "0636": "DRUGS/DETAIL CODE",
+        "0258": "IV SOLUTIONS"
+      },
+      "cpt_hcpcs": {
+        "99284": "ED visit, moderately high complexity",
+        "80053": "Comprehensive metabolic panel",
+        "85025": "Complete blood count with automated differential",
+        "81003": "Urinalysis, automated, without microscopy",
+        "74177": "CT abdomen and pelvis with contrast",
+        "96374": "IV push, single or initial substance/drug",
+        "J2405": "Injection, ondansetron HCl, per 1 mg",
+        "J1885": "Injection, ketorolac tromethamine, per 15 mg",
+        "J7030": "Infusion, normal saline solution, 1000 cc"
+      },
+      "icd10cm": {
+        "R10.9": "Unspecified abdominal pain",
+        "K57.30": "Diverticulosis of large intestine w/o perforation/abscess w/o bleeding"
+      }
+    },
+    "rng_key": "20261204:130:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

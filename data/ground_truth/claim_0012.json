@@ -1,0 +1,298 @@
+{
+  "fields": {
+    "claim_id": "claim_0012",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "COLUMBUS GENERAL HOSPITAL",
+      "address": {
+        "line1": "3882 WASHINGTON PL",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      },
+      "phone": "(614) 555-0148",
+      "npi": "2922632627"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "23880998",
+    "medical_record_number": "92363997",
+    "type_of_bill": "0111",
+    "federal_tax_id": "56-8654167",
+    "statement_period": {
+      "from": "2026-09-08",
+      "through": "2026-09-16"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "CAMPBELL",
+        "first": "STEVEN",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8388 CHURCH WAY",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      },
+      "date_of_birth": "1983-04-10",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-09-08",
+      "hour": "15",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "19",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "CAMPBELL",
+        "first": "ANA",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8388 CHURCH WAY",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 8.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2043.0,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 16344.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3294.3,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 634.92,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 639.0,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 2427.82,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 415.44,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 345.17,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 1252.96,
+        "non_covered_charges": null,
+        "line_number": 8
+      }
+    ],
+    "total_charges": 25353.61,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-09-27",
+    "payers": [
+      {
+        "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "CAMPBELL",
+          "first": "ANA",
+          "middle_initial": "W",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "RTM461067905",
+        "group_name": "BLUE HERON SOFTWARE",
+        "group_number": "DZ200401"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "U07.1",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "J12.82",
+        "poa": "Y"
+      },
+      {
+        "code": "E66.9",
+        "poa": "Y"
+      },
+      {
+        "code": "N17.9",
+        "poa": "N"
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
+      },
+      {
+        "code": "I25.10",
+        "poa": "Y"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R50.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "178",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1113351039",
+      "last": "WASHINGTON",
+      "first": "NANCY"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_covid_pneumonia",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS BLUE CHOICE HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 43,
+    "length_of_stay": 8,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0410": "RESPIRATORY SVC"
+      },
+      "icd10cm": {
+        "U07.1": "COVID-19",
+        "J12.82": "Pneumonia due to coronavirus disease 2019",
+        "E66.9": "Obesity, unspecified",
+        "N17.9": "Acute kidney failure, unspecified",
+        "Z79.01": "Long term (current) use of anticoagulants",
+        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
+        "I10": "Essential (primary) hypertension",
+        "R50.9": "Fever, unspecified"
+      }
+    },
+    "rng_key": "20261204:12:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

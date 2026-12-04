@@ -1,0 +1,200 @@
+{
+  "fields": {
+    "claim_id": "claim_0126",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "address": {
+        "line1": "PO BOX 155729",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "TLM966073416",
+      "name": {
+        "last": "REYES",
+        "first": "MEI",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2707 HIGH RD",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205"
+      },
+      "phone": "(303) 555-0163",
+      "policy_group_or_feca_number": "ES206242",
+      "date_of_birth": "1998-06-29",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "BCBS BLUECARD PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "REYES",
+        "first": "MEI",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1998-06-29",
+      "sex": "F",
+      "address": {
+        "line1": "2707 HIGH RD",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205"
+      },
+      "phone": "(303) 555-0163",
+      "relationship_to_insured": "self",
+      "account_number": "333149201"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "R10.9",
+      "I10",
+      "E86.0"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-22",
+        "date_to": "2026-04-22",
+        "place_of_service": "23",
+        "emergency": true,
+        "procedure_code": "99283",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "charges": 347.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1273835946",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-04-22",
+        "date_to": "2026-04-22",
+        "place_of_service": "23",
+        "emergency": true,
+        "procedure_code": "93010",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 39.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1273835946",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "93-8472681",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 386.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "ARJUN W WRIGHT MD",
+      "date": "2026-05-02"
+    },
+    "service_facility": {
+      "name": "WESTSIDE REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "4078 WELLNESS WAY",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      },
+      "npi": "2486638739"
+    },
+    "billing_provider": {
+      "name": "DENVER EMERGENCY MEDICINE GROUP PC",
+      "address": {
+        "line1": "6539 E PINE TRL",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
+      },
+      "phone": "(303) 555-0184",
+      "npi": "2516551092",
+      "other_id": "ZZ207P00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ed_physician",
+    "specialty": "Emergency Medicine",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS BLUECARD PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 27,
+    "rendering_provider": {
+      "name": "ARJUN W WRIGHT MD",
+      "npi": "1273835946",
+      "taxonomy": "207P00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99283": "ED visit, moderate complexity",
+        "93010": "ECG, routine 12-lead, interpretation and report only"
+      },
+      "icd10cm": {
+        "R10.9": "Unspecified abdominal pain",
+        "I10": "Essential (primary) hypertension",
+        "E86.0": "Dehydration"
+      }
+    },
+    "rng_key": "20261204:126:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

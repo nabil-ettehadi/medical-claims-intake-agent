@@ -1,0 +1,269 @@
+{
+  "fields": {
+    "claim_id": "claim_0112",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+      "address": {
+        "line1": "PO BOX 92727",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46206"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "1NF9F18MC40",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "CAMPBELL",
+        "first": "LIN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1937-06-29",
+      "sex": "F",
+      "address": {
+        "line1": "2910 COLLEGE WAY",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
+      },
+      "phone": "(404) 555-0187",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT160702"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": {
+      "from": "2026-05-27",
+      "to": "2026-05-31"
+    },
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "J18.9",
+      "I10",
+      "N17.9",
+      "J96.0"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-27",
+        "date_to": "2026-05-27",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99223",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 431.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1488337217",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-28",
+        "date_to": "2026-05-28",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99233",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 241.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1488337217",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-05-29",
+        "date_to": "2026-05-29",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99231",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 104.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1488337217",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-05-30",
+        "date_to": "2026-05-30",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99233",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 241.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1488337217",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-05-31",
+        "date_to": "2026-05-31",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99239",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 222.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1488337217",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "56-3094233",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1239.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MARK K ABDULLAH DO",
+      "date": "2026-06-03"
+    },
+    "service_facility": {
+      "name": "STONEBRIDGE COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "1464 ORCHARD AVE",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
+      },
+      "npi": "2594909337"
+    },
+    "billing_provider": {
+      "name": "SILVER CREEK HOSPITALIST GROUP PC",
+      "address": {
+        "line1": "6897 MAPLE LN",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": "(404) 555-0141",
+      "npi": "2813825389",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "hospitalist_admission",
+    "specialty": "Hospitalist",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 88,
+    "rendering_provider": {
+      "name": "MARK K ABDULLAH DO",
+      "npi": "1488337217",
+      "taxonomy": "208M00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99223": "Initial hospital care, high complexity",
+        "99233": "Subsequent hospital care, high",
+        "99231": "Subsequent hospital care, straightforward/low",
+        "99239": "Hospital discharge day management, more than 30 min"
+      },
+      "icd10cm": {
+        "J18.9": "Pneumonia, unspecified organism",
+        "I10": "Essential (primary) hypertension",
+        "N17.9": "Acute kidney failure, unspecified",
+        "J96.01": "Acute respiratory failure with hypoxia"
+      }
+    },
+    "rng_key": "20261204:112:0",
+    "planted_issues": [
+      {
+        "type": "invalid_diagnosis_code",
+        "location": "Box 21D",
+        "field_path": "diagnosis_codes[3]",
+        "printed_value": "J96.0",
+        "expected_value": "J96.01",
+        "description": "Invalid ICD-10-CM code: Non-billable / truncated code (not coded to the highest specificity)."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

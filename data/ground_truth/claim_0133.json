@@ -1,0 +1,325 @@
+{
+  "fields": {
+    "claim_id": "claim_0133",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "RIVERSIDE MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "2407 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102"
+      },
+      "phone": "(505) 555-0188",
+      "npi": "2283626788"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "307656482",
+    "medical_record_number": "MR8758632",
+    "type_of_bill": "0111",
+    "federal_tax_id": "74-1518719",
+    "statement_period": {
+      "from": "2026-08-20",
+      "through": "2026-08-23"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "HALL",
+        "first": "FATIMA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6401 JEFFERSON AVE",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120"
+      },
+      "date_of_birth": "1967-08-13",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-08-20",
+      "hour": "06",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "16",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "HALL",
+        "first": "MATEO",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6401 JEFFERSON AVE",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2319.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4638.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0200",
+        "description": "ICU",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 5825.0,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 5825.0,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2590.75,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 35,
+        "total_charges": 3637.55,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 1221.28,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 17,
+        "total_charges": 1618.4,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 490.5,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 1543.9,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0481",
+        "description": "CARDIAC CATH LAB",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 23759.49,
+        "non_covered_charges": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0278",
+        "description": "SUPPLY/IMPLANTS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 6055.52,
+        "non_covered_charges": null,
+        "line_number": 10
+      }
+    ],
+    "total_charges": 51380.39,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-08-26",
+    "payers": [
+      {
+        "name": "BLUE CROSS AND BLUE SHIELD OF NEW MEXICO",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "HALL",
+          "first": "MATEO",
+          "middle_initial": "S",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "HVP911937172",
+        "group_name": "COPPERLEAF HOSPITALITY",
+        "group_number": "EM450152"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "I21.4",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "R07.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "322",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "4A023N7",
+      "date": "2026-08-20"
+    },
+    "other_procedures": [
+      {
+        "code": "027034Z",
+        "date": "2026-08-20"
+      }
+    ],
+    "attending_provider": {
+      "npi": "1929855785",
+      "last": "PEREZ",
+      "first": "AHMED"
+    },
+    "operating_provider": {
+      "npi": "1929855785",
+      "last": "PEREZ",
+      "first": "AHMED"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_nstemi_pci",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BLUE CROSS AND BLUE SHIELD BLUE CHOICE HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 59,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0200": "ICU",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0481": "CARDIAC CATH LAB",
+        "0278": "SUPPLY/IMPLANTS"
+      },
+      "icd10pcs": {
+        "4A023N7": "Measurement of cardiac sampling and pressure, left heart, percutaneous",
+        "027034Z": "Dilation of coronary artery, one artery, with drug-eluting intraluminal device, percutaneous"
+      },
+      "icd10cm": {
+        "I21.4": "Non-ST elevation (NSTEMI) myocardial infarction",
+        "E78.5": "Hyperlipidemia, unspecified",
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "Z87.891": "Personal history of nicotine dependence",
+        "R07.9": "Chest pain, unspecified"
+      }
+    },
+    "rng_key": "20261204:133:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

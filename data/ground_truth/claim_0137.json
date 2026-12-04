@@ -1,0 +1,224 @@
+{
+  "fields": {
+    "claim_id": "claim_0137",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "AETNA",
+      "address": {
+        "line1": "PO BOX 92834",
+        "line2": null,
+        "city": "EL PASO",
+        "state": "TX",
+        "zip": "79998"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W037917609",
+      "name": {
+        "last": "LEWIS",
+        "first": "MARGARET",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8109 MARKET BLVD",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27601"
+      },
+      "phone": "(919) 555-0181",
+      "policy_group_or_feca_number": "7576516-929-55505",
+      "date_of_birth": "2006-12-20",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "AETNA HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "VAN DYKE",
+        "first": "RUTH",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "2003-03-17",
+      "sex": "F",
+      "address": {
+        "line1": "8109 MARKET BLVD",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27601"
+      },
+      "phone": null,
+      "relationship_to_insured": "spouse",
+      "account_number": "ACCT76910192"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-05-26"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.01",
+      "E78.5",
+      "Z68.30"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-19",
+        "date_to": "2026-05-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99395",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 243.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1707309211",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-19",
+        "date_to": "2026-05-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "85025",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 42.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1707309211",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-05-19",
+        "date_to": "2026-05-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 70.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1707309211",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-05-19",
+        "date_to": "2026-05-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 19.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1707309211",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "86-4857312",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 374.0,
+    "amount_paid": 50.0,
+    "physician_signature": {
+      "name": "CHLOE J LEWIS PA-C",
+      "date": "2026-05-26"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "GREENVALLEY PRIMARY CARE PLLC",
+      "address": {
+        "line1": "1541 MILL TRL",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27615"
+      },
+      "phone": "(919) 555-0173",
+      "npi": "2174076739",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "preventive_adult",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "AETNA HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 23,
+    "rendering_provider": {
+      "name": "CHLOE J LEWIS PA-C",
+      "npi": "1707309211",
+      "taxonomy": "207Q00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99395": "Preventive visit, established, age 18-39",
+        "85025": "Complete blood count with automated differential",
+        "80053": "Comprehensive metabolic panel",
+        "36415": "Routine venipuncture"
+      },
+      "icd10cm": {
+        "Z00.01": "General adult medical exam with abnormal findings",
+        "E78.5": "Hyperlipidemia, unspecified",
+        "Z68.30": "Body mass index [BMI] 30.0-30.9, adult"
+      }
+    },
+    "rng_key": "20261204:137:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "fields": {
+    "claim_id": "claim_0191",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "BLUE CROSS AND BLUE SHIELD OF KANSAS CITY",
+      "address": {
+        "line1": "PO BOX 882248",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "FCZ839688487",
+      "name": {
+        "last": "AL-RASHID",
+        "first": "AISHA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3699 S PARK AVE",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      },
+      "phone": "(816) 555-0144",
+      "policy_group_or_feca_number": "EG089573",
+      "date_of_birth": "1986-02-02",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "BLUE CROSS AND BLUE SHIELD EPO"
+    },
+    "patient": {
+      "name": {
+        "last": "AL-RASHID",
+        "first": "AISHA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1986-02-02",
+      "sex": "F",
+      "address": {
+        "line1": "3699 S PARK AVE",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      },
+      "phone": "(816) 555-0144",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT922489070"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-07-09"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "J30.9",
+      "J45.909"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-01",
+        "date_to": "2026-07-01",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99203",
+        "modifiers": [
+          "25"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 297.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1191480379",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-07-01",
+        "date_to": "2026-07-01",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "95004",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 675.0,
+        "units": 45,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1191480379",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "54-8238897",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 972.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MINH F REYES DO",
+      "date": "2026-07-09"
+    },
+    "service_facility": {
+      "name": "OAK PARK ALLERGY AND ASTHMA INC",
+      "address": {
+        "line1": "1762 PINE TRL",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      },
+      "npi": "2188675245"
+    },
+    "billing_provider": {
+      "name": "OAK PARK ALLERGY AND ASTHMA INC",
+      "address": {
+        "line1": "1762 PINE TRL",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      },
+      "phone": "(816) 555-0169",
+      "npi": "2188675245",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "allergy_testing",
+    "specialty": "Allergy",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BLUE CROSS AND BLUE SHIELD EPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 40,
+    "rendering_provider": {
+      "name": "MINH F REYES DO",
+      "npi": "1191480379",
+      "taxonomy": "207K00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99203": "Office visit, new patient, low complexity",
+        "95004": "Percutaneous allergy skin tests, each allergen"
+      },
+      "icd10cm": {
+        "J30.9": "Allergic rhinitis, unspecified",
+        "J45.909": "Unspecified asthma, uncomplicated"
+      }
+    },
+    "rng_key": "20261204:191:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

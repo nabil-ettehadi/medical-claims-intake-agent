@@ -1,0 +1,326 @@
+{
+  "fields": {
+    "claim_id": "claim_0072",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "PRAIRIE VIEW COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "3619 WELLNESS WAY",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27609"
+      },
+      "phone": "(919) 555-0168",
+      "npi": "2056343660"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "875503294885",
+    "medical_record_number": "MR0557591",
+    "type_of_bill": "0111",
+    "federal_tax_id": "87-0391167",
+    "statement_period": {
+      "from": "2026-09-04",
+      "through": "2026-09-06"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "RAMIREZ",
+        "first": "NORA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "6298 FAIRVIEW LN",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27609"
+      },
+      "date_of_birth": "1960-07-14",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-09-04",
+      "hour": "04",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "19",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-09-02"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2111.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4222.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2789.34,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 13,
+        "total_charges": 1076.53,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 542.88,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 686.4,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 4447.52,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 694.68,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 11810.07,
+        "non_covered_charges": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3070.14,
+        "non_covered_charges": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2154.69,
+        "non_covered_charges": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0352",
+        "description": "CT SCAN/BODY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 4139.65,
+        "non_covered_charges": null,
+        "line_number": 12
+      }
+    ],
+    "total_charges": 36188.9,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-09-16",
+    "payers": [
+      {
+        "name": "HUMANA",
+        "health_plan_id": "61101",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "RAMIREZ",
+          "first": "NORA",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "H03462433",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "K35.80",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "M19.90",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.31",
+    "patient_reason_diagnoses": [],
+    "pps_code": "343",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "0DTJ4ZZ",
+      "date": "2026-09-04"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1839265695",
+      "last": "PHAM",
+      "first": "ISABELLA"
+    },
+    "operating_provider": {
+      "npi": "1839265695",
+      "last": "PHAM",
+      "first": "ISABELLA"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_appendectomy",
+    "setting": "inpatient",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "HUMANA GOLD PLUS HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 66,
+    "length_of_stay": 2,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "easy",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0730": "EKG/ECG",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0710": "RECOVERY ROOM",
+        "0352": "CT SCAN/BODY"
+      },
+      "icd10pcs": {
+        "0DTJ4ZZ": "Resection of appendix, percutaneous endoscopic approach"
+      },
+      "icd10cm": {
+        "K35.80": "Unspecified acute appendicitis",
+        "M19.90": "Unspecified osteoarthritis, unspecified site",
+        "R10.31": "Right lower quadrant pain"
+      }
+    },
+    "rng_key": "20261204:72:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

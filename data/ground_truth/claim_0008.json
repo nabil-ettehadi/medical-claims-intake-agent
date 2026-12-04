@@ -1,0 +1,329 @@
+{
+  "fields": {
+    "claim_id": "claim_0008",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "STONEBRIDGE HEALTH SYSTEM",
+      "address": {
+        "line1": "4382 WELLNESS WAY",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28210"
+      },
+      "phone": "(704) 555-0126",
+      "npi": "2127612333"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "44946376",
+    "medical_record_number": "M646776",
+    "type_of_bill": "0111",
+    "federal_tax_id": "88-5931406",
+    "statement_period": {
+      "from": "2026-06-04",
+      "through": "2026-06-06"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "DE LA CRUZ",
+        "first": "LIAM",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1293 PINE LN",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "date_of_birth": "1981-07-16",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-06-04",
+      "hour": "09",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "12",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-06-02"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "DE LA CRUZ",
+        "first": "LIAM",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1293 PINE LN",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2787.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 5574.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2960.69,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 4058.78,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 655.8,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 1482.36,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 848.52,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 801.24,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 185.0,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0750",
+        "description": "GASTR-INTS SVS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3507.1,
+        "non_covered_charges": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0310",
+        "description": "PATHOLOGY LAB",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 523.95,
+        "non_covered_charges": null,
+        "line_number": 10
+      }
+    ],
+    "total_charges": 20597.44,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-06-09",
+    "payers": [
+      {
+        "name": "NC MEDICAID",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "DE LA CRUZ",
+          "first": "LIAM",
+          "middle_initial": "A",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "438919887012",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "K92.2",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "E86.0",
+        "poa": "Y"
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
+      },
+      {
+        "code": "F41.1",
+        "poa": "Y"
+      },
+      {
+        "code": "Z88.0",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "K92.2",
+    "patient_reason_diagnoses": [],
+    "pps_code": "379",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "0DB68ZX",
+      "date": "2026-06-04"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1661688857",
+      "last": "MITCHELL",
+      "first": "RICHARD"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_gi_bleed",
+    "setting": "inpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "NC MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 44,
+    "length_of_stay": 2,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0730": "EKG/ECG",
+        "0750": "GASTR-INTS SVS",
+        "0310": "PATHOLOGY LAB"
+      },
+      "icd10pcs": {
+        "0DB68ZX": "Excision of stomach, via natural/artificial opening endoscopic, diagnostic"
+      },
+      "icd10cm": {
+        "K92.2": "Gastrointestinal hemorrhage, unspecified",
+        "I10": "Essential (primary) hypertension",
+        "E86.0": "Dehydration",
+        "Z79.01": "Long term (current) use of anticoagulants",
+        "F41.1": "Generalized anxiety disorder",
+        "Z88.0": "Allergy status to penicillin"
+      }
+    },
+    "rng_key": "20261204:8:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

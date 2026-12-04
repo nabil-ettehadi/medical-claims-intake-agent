@@ -1,0 +1,171 @@
+{
+  "fields": {
+    "claim_id": "claim_0017",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - FIRST COAST SERVICE OPTIONS (JN)",
+      "address": {
+        "line1": "PO BOX 00427",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37202"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "6W64E45CJ95",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "ADAMS",
+        "first": "AHMED",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "date_of_birth": "1932-01-15",
+      "sex": "M",
+      "address": {
+        "line1": "9896 HICKORY LN",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33606"
+      },
+      "phone": "(813) 555-0151",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT835700219"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-08-30"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "GEORGE P JACKSON NP",
+      "npi": "1431944036"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "R07.9"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-26",
+        "date_to": "2026-08-26",
+        "place_of_service": "22",
+        "emergency": null,
+        "procedure_code": "71046",
+        "modifiers": [
+          "26"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 221.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1270316858",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "88-0043362",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 221.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "JOHN F PETERSON DO",
+      "date": "2026-08-30"
+    },
+    "service_facility": {
+      "name": "HIGHLAND PARK HEALTH SYSTEM",
+      "address": {
+        "line1": "3299 LINCOLN RD",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33602"
+      },
+      "npi": "2054123114"
+    },
+    "billing_provider": {
+      "name": "OAK PARK RADIOLOGY ASSOCIATES LLC",
+      "address": {
+        "line1": "903 W JACKSON TRL",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33606"
+      },
+      "phone": "(813) 555-0140",
+      "npi": "2660262348",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "radiology_chest_read",
+    "specialty": "Radiology",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 94,
+    "rendering_provider": {
+      "name": "JOHN F PETERSON DO",
+      "npi": "1270316858",
+      "taxonomy": "2085R0202X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "71046": "Chest X-ray, 2 views"
+      },
+      "icd10cm": {
+        "R07.9": "Chest pain, unspecified"
+      }
+    },
+    "rng_key": "20261204:17:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

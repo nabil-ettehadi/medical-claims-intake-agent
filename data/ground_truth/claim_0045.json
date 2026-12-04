@@ -1,0 +1,225 @@
+{
+  "fields": {
+    "claim_id": "claim_0045",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "GREENVALLEY HEALTH SYSTEM",
+      "address": {
+        "line1": "2333 HEALTH PKWY",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55407"
+      },
+      "phone": "(612) 555-0124",
+      "npi": "2669282644"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "364138910093",
+    "medical_record_number": "MR01281614",
+    "type_of_bill": "0131",
+    "federal_tax_id": "54-2205768",
+    "statement_period": {
+      "from": "2026-01-22",
+      "through": "2026-01-22"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "VAN DYKE",
+        "first": "PRIYA",
+        "middle_initial": "E",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1646 OAK LN",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      },
+      "date_of_birth": "2015-08-13",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-01-22",
+      "hour": "07",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "05",
+        "date": "2026-01-22"
+      },
+      {
+        "code": "11",
+        "date": "2026-01-20"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "SAINT-JOHN",
+        "first": "OLIVIA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "1646 OAK LN",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-01-22",
+        "units": 2,
+        "total_charges": 150.86,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99283",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-01-22",
+        "units": 1,
+        "total_charges": 1551.45,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "12002",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-01-22",
+        "units": 1,
+        "total_charges": 1048.56,
+        "non_covered_charges": null,
+        "line_number": 3
+      }
+    ],
+    "total_charges": 2750.87,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-02-02",
+    "payers": [
+      {
+        "name": "BLUE CROSS AND BLUE SHIELD OF MINNESOTA",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "SAINT-JOHN",
+          "first": "OLIVIA",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "19",
+        "unique_id": null,
+        "group_name": "SUMMIT RIDGE ENGINEERING",
+        "group_number": "ST226715"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "S01.81XA",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "S01.81XA"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [
+      {
+        "code": "W22.8XXA",
+        "poa": null
+      }
+    ],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1472899453",
+      "last": "COHEN",
+      "first": "DONNA"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_ed_laceration",
+    "setting": "outpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BLUE CROSS AND BLUE SHIELD PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 10,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0450": "EMERG ROOM",
+        "0270": "MED-SUR SUPPLIES"
+      },
+      "cpt_hcpcs": {
+        "99283": "ED visit, moderate complexity",
+        "12002": "Simple repair of superficial wound, 2.6-7.5 cm"
+      },
+      "icd10cm": {
+        "S01.81XA": "Laceration w/o foreign body of other part of head, initial",
+        "W22.8XXA": "Striking against or struck by other objects, initial"
+      }
+    },
+    "rng_key": "20261204:45:0",
+    "planted_issues": [
+      {
+        "type": "missing_insured_id",
+        "location": "FL60 line A",
+        "field_path": "insureds[0].unique_id",
+        "printed_value": null,
+        "expected_value": "WKN892871076",
+        "description": "Primary insured's unique ID (required) is missing."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

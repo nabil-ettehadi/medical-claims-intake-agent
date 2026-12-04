@@ -1,0 +1,165 @@
+{
+  "fields": {
+    "claim_id": "claim_0114",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JL)",
+      "address": {
+        "line1": "PO BOX 90742",
+        "line2": null,
+        "city": "FARGO",
+        "state": "ND",
+        "zip": "58108"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "5TA0H72CF46",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "KOWALSKI",
+        "first": "EUGENE",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "date_of_birth": "1951-01-07",
+      "sex": "M",
+      "address": {
+        "line1": "2090 PRAIRIE TRL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
+      },
+      "phone": "(412) 555-0103",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT45312266"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z12.11"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-19",
+        "date_to": "2026-06-19",
+        "place_of_service": "22",
+        "emergency": null,
+        "procedure_code": "G0121",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 1062.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1693373247",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "95-8086265",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1062.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "DEBORAH BROOKS MD",
+      "date": "2026-06-23"
+    },
+    "service_facility": {
+      "name": "WESTSIDE HEALTH SYSTEM",
+      "address": {
+        "line1": "2489 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237"
+      },
+      "npi": "2675719597"
+    },
+    "billing_provider": {
+      "name": "EASTWOOD GASTROENTEROLOGY PA",
+      "address": {
+        "line1": "5242 UNION PL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237"
+      },
+      "phone": "(412) 555-0151",
+      "npi": "2604404766",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "colonoscopy",
+    "specialty": "Gastroenterology",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 75,
+    "rendering_provider": {
+      "name": "DEBORAH BROOKS MD",
+      "npi": "1693373247",
+      "taxonomy": "207RG0100X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "G0121": "Colorectal cancer screening; colonoscopy, not high risk"
+      },
+      "icd10cm": {
+        "Z12.11": "Encounter for screening for malignant neoplasm of colon"
+      }
+    },
+    "rng_key": "20261204:114:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

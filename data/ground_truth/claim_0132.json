@@ -1,0 +1,188 @@
+{
+  "fields": {
+    "claim_id": "claim_0132",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "address": {
+        "line1": "PO BOX 95559",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "LJA760531780",
+      "name": {
+        "last": "GUTIERREZ",
+        "first": "ELIJAH",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8531 MADISON RD",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      },
+      "phone": "(317) 555-0182",
+      "policy_group_or_feca_number": "UR065957",
+      "date_of_birth": "1982-01-12",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "BCBS BLUECARD PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "WATSON",
+        "first": "ASHLEY",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1978-12-25",
+      "sex": "F",
+      "address": {
+        "line1": "8531 MADISON RD",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      },
+      "phone": "(317) 555-0182",
+      "relationship_to_insured": "spouse",
+      "account_number": "A986081476"
+    },
+    "other_insured": {
+      "insured_name": {
+        "last": "WATSON",
+        "first": "MARK",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "policy_or_group_number": "111547",
+      "insurance_plan_name": "AMBETTER BALANCED CARE"
+    },
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": {
+      "from": "2026-07-29",
+      "to": "2026-08-02"
+    },
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "K80.10"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": "01468535481",
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-30",
+        "date_to": "2026-07-30",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "47562",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 3323.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1449315229",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "75-4274447",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": true,
+    "total_charge": 3323.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "THOMAS E HARRIS MD",
+      "date": "2026-08-01"
+    },
+    "service_facility": {
+      "name": "HIGHLAND PARK MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "3577 HOSPITAL DR",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46220"
+      },
+      "npi": "2273091092"
+    },
+    "billing_provider": {
+      "name": "PINECREST SURGICAL ASSOCIATES PLLC",
+      "address": {
+        "line1": "809 N HICKORY RD",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46227"
+      },
+      "phone": "(317) 555-0187",
+      "npi": "2123137350",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "surgeon_lap_chole",
+    "specialty": "General Surgery",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS BLUECARD PPO",
+    "secondary_payer": "AMBETTER FROM CENTENE",
+    "secondary_payer_category": "commercial",
+    "patient_age": 47,
+    "rendering_provider": {
+      "name": "THOMAS E HARRIS MD",
+      "npi": "1449315229",
+      "taxonomy": "208600000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "47562": "Laparoscopic cholecystectomy"
+      },
+      "icd10cm": {
+        "K80.10": "Calculus of gallbladder with chronic cholecystitis w/o obstruction"
+      }
+    },
+    "rng_key": "20261204:132:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

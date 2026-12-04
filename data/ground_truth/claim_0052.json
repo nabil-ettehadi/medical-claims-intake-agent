@@ -1,0 +1,202 @@
+{
+  "fields": {
+    "claim_id": "claim_0052",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "MAPLEWOOD REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "125 HEALTH PKWY",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78701"
+      },
+      "phone": "(512) 555-0125",
+      "npi": "2628174569"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "67898325",
+    "medical_record_number": "M292497731",
+    "type_of_bill": "0131",
+    "federal_tax_id": "31-1136449",
+    "statement_period": {
+      "from": "2026-10-28",
+      "through": "2026-10-28"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "RUIZ",
+        "first": "SUSAN",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3679 FOREST BLVD APT 232",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "date_of_birth": "1942-08-22",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-10-28",
+      "hour": "18",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "05",
+        "date": "2026-10-28"
+      },
+      {
+        "code": "11",
+        "date": "2026-10-27"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-10-28",
+        "units": 2,
+        "total_charges": 76.42,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99283",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-10-28",
+        "units": 1,
+        "total_charges": 1817.86,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "12002",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-10-28",
+        "units": 1,
+        "total_charges": 1228.62,
+        "non_covered_charges": null,
+        "line_number": 3
+      }
+    ],
+    "total_charges": 3122.9,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-11-12",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "RUIZ",
+          "first": "SUSAN",
+          "middle_initial": "B",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "610823697",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "S01.81XA",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "S01.81XA"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [
+      {
+        "code": "W22.8XXA",
+        "poa": null
+      }
+    ],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1463879837",
+      "last": "ROBINSON",
+      "first": "OLIVIA"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_ed_laceration",
+    "setting": "outpatient",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "AARP MEDICARE ADVANTAGE CHOICE PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 84,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
+    "code_descriptions": {
+      "revenue": {
+        "0450": "EMERG ROOM",
+        "0270": "MED-SUR SUPPLIES"
+      },
+      "cpt_hcpcs": {
+        "99283": "ED visit, moderate complexity",
+        "12002": "Simple repair of superficial wound, 2.6-7.5 cm"
+      },
+      "icd10cm": {
+        "S01.81XA": "Laceration w/o foreign body of other part of head, initial",
+        "W22.8XXA": "Striking against or struck by other objects, initial"
+      }
+    },
+    "rng_key": "20261204:52:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

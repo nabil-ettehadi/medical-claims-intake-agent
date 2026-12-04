@@ -1,0 +1,288 @@
+{
+  "fields": {
+    "claim_id": "claim_0131",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "STONEBRIDGE REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "1173 HILL PL",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95814"
+      },
+      "phone": "(916) 555-0168",
+      "npi": "2678817398"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "96976828345",
+    "medical_record_number": "M216209577",
+    "type_of_bill": "0111",
+    "federal_tax_id": "46-7997117",
+    "statement_period": {
+      "from": "2026-03-24",
+      "through": "2026-03-27"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "BROWN",
+        "first": "EMILY",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9707 ELM AVE",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95814"
+      },
+      "date_of_birth": "1976-05-19",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-03-24",
+      "hour": "09",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "18",
+    "patient_discharge_status": "06",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "BROWN",
+        "first": "EMILY",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9707 ELM AVE",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95814"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2136.0,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 6408.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2864.94,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 15,
+        "total_charges": 2515.65,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 1401.6,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 266.67,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 769.32,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 1107.27,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 830.82,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 23,
+        "total_charges": 3246.22,
+        "non_covered_charges": null,
+        "line_number": 9
+      }
+    ],
+    "total_charges": 19410.49,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-09",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "BROWN",
+          "first": "EMILY",
+          "middle_initial": "T",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "995907637",
+        "group_name": "COPPERLEAF HOSPITALITY",
+        "group_number": "482514"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "COPPERLEAF HOSPITALITY"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "J18.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "F17.210",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R05.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "195",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1528294972",
+      "last": "MENSAH",
+      "first": "CHRISTOPHER"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_pneumonia",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "UHC CHOICE PLUS",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 49,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "easy",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0410": "RESPIRATORY SVC"
+      },
+      "icd10cm": {
+        "J18.9": "Pneumonia, unspecified organism",
+        "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
+        "R05.9": "Cough, unspecified"
+      }
+    },
+    "rng_key": "20261204:131:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

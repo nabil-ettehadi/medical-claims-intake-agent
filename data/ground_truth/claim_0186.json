@@ -1,0 +1,193 @@
+{
+  "fields": {
+    "claim_id": "claim_0186",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MERCY CARE",
+      "address": {
+        "line1": "PO BOX 610105",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85004"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "776368078",
+      "name": {
+        "last": "DE LA CRUZ",
+        "first": "ELIZABETH",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "address": {
+        "line1": "219 MAGNOLIA TRL",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85004"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "MERCY CARE MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "DE LA CRUZ",
+        "first": "ELIZABETH",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1974-11-06",
+      "sex": "F",
+      "address": {
+        "line1": "219 MAGNOLIA TRL",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85004"
+      },
+      "phone": "(602) 555-0174",
+      "relationship_to_insured": "self",
+      "account_number": "PT581670"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "JENNIFER M GONZALEZ DO",
+      "npi": "1020798538"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "J18.9",
+      "R50.9"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-26",
+        "date_to": "2026-08-26",
+        "place_of_service": "23",
+        "emergency": true,
+        "procedure_code": "71046",
+        "modifiers": [
+          "26"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 215.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1861144545",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "36-7019643",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 215.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MICHELLE ANDERSON MD",
+      "date": "2026-08-30"
+    },
+    "service_facility": {
+      "name": "HARBOR POINT COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "1393 HIGHLAND TRL",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016"
+      },
+      "npi": "2827160542"
+    },
+    "billing_provider": {
+      "name": "PHOENIX IMAGING PHYSICIANS PLLC",
+      "address": {
+        "line1": "1407 MAIN DR",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016"
+      },
+      "phone": "(602) 555-0131",
+      "npi": "2008314184",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "radiology_chest_read",
+    "specialty": "Radiology",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "MERCY CARE MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 51,
+    "rendering_provider": {
+      "name": "MICHELLE ANDERSON MD",
+      "npi": "1861144545",
+      "taxonomy": "2085R0202X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "71046": "Chest X-ray, 2 views"
+      },
+      "icd10cm": {
+        "J18.9": "Pneumonia, unspecified organism",
+        "R50.9": "Fever, unspecified"
+      }
+    },
+    "rng_key": "20261204:186:0",
+    "planted_issues": [
+      {
+        "type": "invalid_npi_check_digit",
+        "location": "Box 33a",
+        "field_path": "billing_provider.npi",
+        "printed_value": "2008314184",
+        "expected_value": "2008314181",
+        "description": "Billing provider NPI fails the NPI Luhn check-digit validation."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

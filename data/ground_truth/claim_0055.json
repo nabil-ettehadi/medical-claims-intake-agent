@@ -1,0 +1,173 @@
+{
+  "fields": {
+    "claim_id": "claim_0055",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5)",
+      "address": {
+        "line1": "PO BOX 464393",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37202"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "2M74VV8EQ37",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "MOORE",
+        "first": "DEBORAH",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1950-07-07",
+      "sex": "F",
+      "address": {
+        "line1": "1204 W RIDGE ST",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64111"
+      },
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "ACCT489314"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "G43.909",
+      "E78.5",
+      "F41.1"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-24",
+        "date_to": "2026-02-24",
+        "place_of_service": "10",
+        "emergency": null,
+        "procedure_code": "99214",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "charges": 333.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1901768105",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "84-3023344",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 333.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "SANDRA NGUYEN DO",
+      "date": "2026-03-08"
+    },
+    "service_facility": {
+      "name": "KANSAS CITY FAMILY MEDICINE PLLC",
+      "address": {
+        "line1": "8711 CEDAR BLVD",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      },
+      "npi": "2353028964"
+    },
+    "billing_provider": {
+      "name": "KANSAS CITY FAMILY MEDICINE PLLC",
+      "address": {
+        "line1": "8711 CEDAR BLVD",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      },
+      "phone": "(816) 555-0151",
+      "npi": "2353028964",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "telehealth_followup",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 75,
+    "rendering_provider": {
+      "name": "SANDRA NGUYEN DO",
+      "npi": "1901768105",
+      "taxonomy": "207Q00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99214": "Office visit, established, moderate complexity"
+      },
+      "icd10cm": {
+        "G43.909": "Migraine, unspecified, not intractable, without status migrainosus",
+        "E78.5": "Hyperlipidemia, unspecified",
+        "F41.1": "Generalized anxiety disorder"
+      }
+    },
+    "rng_key": "20261204:55:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "fields": {
+    "claim_id": "claim_0113",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "PORTLAND GENERAL HOSPITAL",
+      "address": {
+        "line1": "6754 JEFFERSON PL",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97229"
+      },
+      "phone": "(503) 555-0131",
+      "npi": "2574520450"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "295456417185",
+    "medical_record_number": "2935868",
+    "type_of_bill": "0111",
+    "federal_tax_id": "41-6873884",
+    "statement_period": {
+      "from": "2026-03-17",
+      "through": "2026-03-20"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "DEL ROSARIO",
+        "first": "RALPH",
+        "middle_initial": "W",
+        "suffix": "SR"
+      },
+      "address": {
+        "line1": "997 N RIDGE CT",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97214"
+      },
+      "date_of_birth": "1942-10-02",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-03-17",
+      "hour": "17",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "18",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "DEL ROSARIO",
+        "first": "RALPH",
+        "middle_initial": "W",
+        "suffix": "SR"
+      },
+      "address": {
+        "line1": "997 N RIDGE CT",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97214"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2167.0,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 6501.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3227.26,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 1480.5,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 400.59,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 443.4,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 640.6,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 24,
+        "total_charges": 2460.96,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 1127.79,
+        "non_covered_charges": null,
+        "line_number": 8
+      }
+    ],
+    "total_charges": 16822.1,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-01",
+    "payers": [
+      {
+        "name": "MEDICARE PART A - NORIDIAN HEALTHCARE SOLUTIONS",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "DEL ROSARIO",
+          "first": "RALPH",
+          "middle_initial": "W",
+          "suffix": "SR"
+        },
+        "relationship_code": "18",
+        "unique_id": "3P06AM3JF13",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "J44.1",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z87.891",
+        "poa": null
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "J44.1",
+    "patient_reason_diagnoses": [],
+    "pps_code": "192",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1902808900",
+      "last": "PETERSON",
+      "first": "EUGENE"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_copd_exacerbation",
+    "setting": "inpatient",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 83,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0410": "RESPIRATORY SVC",
+        "0324": "DX X-RAY/CHEST"
+      },
+      "icd10cm": {
+        "J44.1": "COPD with (acute) exacerbation",
+        "Z87.891": "Personal history of nicotine dependence",
+        "Z79.01": "Long term (current) use of anticoagulants",
+        "G47.33": "Obstructive sleep apnea (adult) (pediatric)"
+      }
+    },
+    "rng_key": "20261204:113:0",
+    "planted_issues": [
+      {
+        "type": "total_charge_mismatch",
+        "location": "FL47 line 23 (totals)",
+        "field_path": "total_charges",
+        "printed_value": 16822.1,
+        "expected_value": 16282.1,
+        "description": "Total charges do not equal the sum of the line charges in FL47."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

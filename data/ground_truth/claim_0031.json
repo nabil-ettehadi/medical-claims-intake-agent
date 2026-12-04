@@ -1,0 +1,310 @@
+{
+  "fields": {
+    "claim_id": "claim_0031",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
+      "address": {
+        "line1": "PO BOX 167171",
+        "line2": null,
+        "city": "SALT LAKE CITY",
+        "state": "UT",
+        "zip": "84130"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "367689898",
+      "name": {
+        "last": "AL-RASHID",
+        "first": "MALIK",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "address": {
+        "line1": "387 JACKSON WAY",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "phone": "(614) 555-0105",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1952-05-13",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "AARP MEDICARE ADVANTAGE HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "AL-RASHID",
+        "first": "MALIK",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "date_of_birth": "1952-05-13",
+      "sex": "M",
+      "address": {
+        "line1": "387 JACKSON WAY",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "phone": "(614) 555-0105",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT08786232"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-02-28"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "HIEU S WALKER NP",
+      "npi": "1415142144"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": "CORRECTED CLAIM",
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M75.101"
+    ],
+    "resubmission": {
+      "code": "7",
+      "original_ref_no": "5694985381470"
+    },
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-10",
+        "date_to": "2026-02-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 209.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1619223351",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-10",
+        "date_to": "2026-02-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 162.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1619223351",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-14",
+        "date_to": "2026-02-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 81.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1619223351",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-02-14",
+        "date_to": "2026-02-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 77.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1619223351",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-02-16",
+        "date_to": "2026-02-16",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 243.0,
+        "units": 3,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1619223351",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-02-16",
+        "date_to": "2026-02-16",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 77.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1619223351",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-02-18",
+        "date_to": "2026-02-18",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 243.0,
+        "units": 3,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1619223351",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-02-18",
+        "date_to": "2026-02-18",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 154.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1619223351",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "71-3868939",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1246.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "YESENIA K KIM PT, DPT",
+      "date": "2026-02-28"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "COLUMBUS SPORTS AND SPINE REHAB PA",
+      "address": {
+        "line1": "5243 PINE PL",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      },
+      "phone": "(614) 555-0136",
+      "npi": "2830913267",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "AARP MEDICARE ADVANTAGE HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 73,
+    "rendering_provider": {
+      "name": "YESENIA K KIM PT, DPT",
+      "npi": "1619223351",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "hard",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "97162": "PT evaluation, moderate complexity",
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes"
+      },
+      "icd10cm": {
+        "M75.101": "Unspecified rotator cuff tear, right shoulder, not traumatic"
+      }
+    },
+    "rng_key": "20261204:31:7",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

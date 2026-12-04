@@ -1,0 +1,210 @@
+{
+  "fields": {
+    "claim_id": "claim_0095",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+      "address": {
+        "line1": "PO BOX 331455",
+        "line2": null,
+        "city": "MADISON",
+        "state": "WI",
+        "zip": "53708"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "7JF0X52AN59",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "WRIGHT",
+        "first": "MICHELLE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1955-02-06",
+      "sex": "F",
+      "address": {
+        "line1": "7636 MARKET TRL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": "(404) 555-0106",
+      "relationship_to_insured": "self",
+      "account_number": "A254043375"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "I10",
+      "F17.210",
+      "E78.5",
+      "K21.9"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 166.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1193927583",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80048",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 49.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1193927583",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 18.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1193927583",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "75-4124658",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 233.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "DESHAWN LOPEZ DO",
+      "date": "2026-02-16"
+    },
+    "service_facility": {
+      "name": "NORTHGATE INTERNAL MEDICINE PC",
+      "address": {
+        "line1": "5408 MAGNOLIA TRL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "npi": "2300685676"
+    },
+    "billing_provider": {
+      "name": "NORTHGATE INTERNAL MEDICINE PC",
+      "address": {
+        "line1": "5408 MAGNOLIA TRL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": "(404) 555-0109",
+      "npi": "2300685676",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "pcp_hypertension",
+    "specialty": "Internal Medicine",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 71,
+    "rendering_provider": {
+      "name": "DESHAWN LOPEZ DO",
+      "npi": "1193927583",
+      "taxonomy": "207R00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99213": "Office visit, established, low complexity",
+        "80048": "Basic metabolic panel",
+        "36415": "Routine venipuncture"
+      },
+      "icd10cm": {
+        "I10": "Essential (primary) hypertension",
+        "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
+        "E78.5": "Hyperlipidemia, unspecified",
+        "K21.9": "Gastro-esophageal reflux disease without esophagitis"
+      }
+    },
+    "rng_key": "20261204:95:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

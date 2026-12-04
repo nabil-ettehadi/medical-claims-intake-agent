@@ -1,0 +1,238 @@
+{
+  "fields": {
+    "claim_id": "claim_0149",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "FLORIDA BLUE",
+      "address": {
+        "line1": "PO BOX 38556",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33602"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "DBV896719967",
+      "name": {
+        "last": "JAMES",
+        "first": "MATEO",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "9121 WILLOW RD",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33602"
+      },
+      "phone": "(813) 555-0146",
+      "policy_group_or_feca_number": "KS242836",
+      "date_of_birth": "1969-09-23",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "BCBS PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "JAMES",
+        "first": "AHMED",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1967-05-13",
+      "sex": "M",
+      "address": {
+        "line1": "9121 WILLOW RD",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33602"
+      },
+      "phone": "(813) 555-0146",
+      "relationship_to_insured": "spouse",
+      "account_number": "A41888306"
+    },
+    "other_insured": {
+      "insured_name": {
+        "last": "JAMES",
+        "first": "AHMED",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "policy_or_group_number": "218845",
+      "insurance_plan_name": "UHC CHOICE PLUS"
+    },
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-02-10"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M17.11",
+      "E66.9"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-03",
+        "date_to": "2026-02-03",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99213",
+        "modifiers": [
+          "25"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 164.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1605803893",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-03",
+        "date_to": "2026-02-03",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "20610",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 235.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1605803893",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-03",
+        "date_to": "2026-02-03",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "J3301",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 44.0,
+        "units": 4,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1605803893",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-02-03",
+        "date_to": "2026-02-03",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "73562",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 159.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1605803893",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "56-1540298",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": true,
+    "total_charge": 602.0,
+    "amount_paid": 50.0,
+    "physician_signature": {
+      "name": "NOAH P PHAM MD",
+      "date": "2026-02-10"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "TAMPA BONE AND JOINT PC",
+      "address": {
+        "line1": "220 SPRING CT",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33612"
+      },
+      "phone": "(813) 555-0167",
+      "npi": "2664713015",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "ortho_knee_injection",
+    "specialty": "Orthopedic Surgery",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS PPO",
+    "secondary_payer": "UNITEDHEALTHCARE",
+    "secondary_payer_category": "commercial",
+    "patient_age": 58,
+    "rendering_provider": {
+      "name": "NOAH P PHAM MD",
+      "npi": "1605803893",
+      "taxonomy": "207X00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99213": "Office visit, established, low complexity",
+        "20610": "Arthrocentesis/injection, major joint, without ultrasound",
+        "J3301": "Injection, triamcinolone acetonide, per 10 mg",
+        "73562": "Knee X-ray, 3 views"
+      },
+      "icd10cm": {
+        "M17.11": "Unilateral primary osteoarthritis, right knee",
+        "E66.9": "Obesity, unspecified"
+      }
+    },
+    "rng_key": "20261204:149:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

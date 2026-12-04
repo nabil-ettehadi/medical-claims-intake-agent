@@ -1,0 +1,258 @@
+{
+  "fields": {
+    "claim_id": "claim_0121",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "WESTSIDE REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "7762 HILL DR",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": "(404) 555-0122",
+      "npi": "2252344587"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "97800233994",
+    "medical_record_number": "M190718",
+    "type_of_bill": "0111",
+    "federal_tax_id": "38-9872307",
+    "statement_period": {
+      "from": "2026-08-07",
+      "through": "2026-08-10"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "DE LA CRUZ",
+        "first": "JESSICA",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3084 MILL TRL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
+      },
+      "date_of_birth": "1992-07-04",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-08-07",
+      "hour": "19",
+      "type": "2",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "12",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0122",
+        "description": "OB/2BED",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 3033.0,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 9099.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 48,
+        "total_charges": 2031.84,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 840.9,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 370.62,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0300",
+        "description": "LABORATORY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 2526.43,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0720",
+        "description": "LABOR ROOM/DELIVERY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 5730.7,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3025.2,
+        "non_covered_charges": null,
+        "line_number": 7
+      }
+    ],
+    "total_charges": 23624.69,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-08-20",
+    "payers": [
+      {
+        "name": "AMBETTER FROM CENTENE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "DE LA CRUZ",
+          "first": "THOMAS",
+          "middle_initial": "J",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "U743139440",
+        "group_name": "TRIDENT AEROSPACE CORP",
+        "group_number": "229820"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "TRIDENT AEROSPACE CORP"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "O80",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z37.0",
+        "poa": null
+      },
+      {
+        "code": "Z3A.39",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "O80",
+    "patient_reason_diagnoses": [],
+    "pps_code": "807",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "10E0XZZ",
+      "date": "2026-08-07"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1610798401",
+      "last": "HUSSAIN",
+      "first": "OMAR"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_vaginal_delivery",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "AMBETTER ESSENTIAL CARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 34,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0122": "OB/2BED",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0300": "LABORATORY",
+        "0720": "LABOR ROOM/DELIVERY",
+        "0370": "ANESTHESIA"
+      },
+      "icd10pcs": {
+        "10E0XZZ": "Delivery of products of conception, external approach"
+      },
+      "icd10cm": {
+        "O80": "Encounter for full-term uncomplicated delivery",
+        "Z37.0": "Single live birth",
+        "Z3A.39": "39 weeks gestation of pregnancy"
+      }
+    },
+    "rng_key": "20261204:121:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

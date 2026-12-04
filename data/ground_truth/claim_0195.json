@@ -1,0 +1,214 @@
+{
+  "fields": {
+    "claim_id": "claim_0195",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MHS HEALTH WISCONSIN",
+      "address": {
+        "line1": "PO BOX 533121",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "018710470901",
+      "name": {
+        "last": "KOWALSKI",
+        "first": "DEBORAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "3328 CEDAR DR",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "MHS HEALTH WISCONSIN MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "KOWALSKI",
+        "first": "DEBORAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1982-12-25",
+      "sex": "F",
+      "address": {
+        "line1": "3328 CEDAR DR",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      },
+      "phone": "(414) 555-0129",
+      "relationship_to_insured": "self",
+      "account_number": "8374024"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-11-05"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "L57.0"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-30",
+        "date_to": "2026-10-30",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99213",
+        "modifiers": [
+          "25"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 169.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1345026433",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-10-30",
+        "date_to": "2026-10-30",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "17000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 151.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1345026433",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-10-30",
+        "date_to": "2026-10-30",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "17003",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 120.0,
+        "units": 5,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1345026433",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "26-1312876",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 440.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "DEBORAH E WALKER MD",
+      "date": "2026-11-05"
+    },
+    "service_facility": {
+      "name": "SUMMIT DERMATOLOGY PA",
+      "address": {
+        "line1": "5398 MARKET AVE",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222"
+      },
+      "npi": "2561642226"
+    },
+    "billing_provider": {
+      "name": "SUMMIT DERMATOLOGY PA",
+      "address": {
+        "line1": "5398 MARKET AVE",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222"
+      },
+      "phone": "(414) 555-0188",
+      "npi": "2561642226",
+      "other_id": "ZZ207N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "dermatology_lesions",
+    "specialty": "Dermatology",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "MHS HEALTH WISCONSIN MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 43,
+    "rendering_provider": {
+      "name": "DEBORAH E WALKER MD",
+      "npi": "1345026433",
+      "taxonomy": "207N00000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99213": "Office visit, established, low complexity",
+        "17000": "Destruction of premalignant lesion, first lesion",
+        "17003": "Destruction of premalignant lesions, 2-14, each"
+      },
+      "icd10cm": {
+        "L57.0": "Actinic keratosis"
+      }
+    },
+    "rng_key": "20261204:195:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

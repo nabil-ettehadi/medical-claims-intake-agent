@@ -1,0 +1,196 @@
+{
+  "fields": {
+    "claim_id": "claim_0062",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "OSCAR HEALTH",
+      "address": {
+        "line1": "PO BOX 47379",
+        "line2": null,
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "zip": "78265"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "OSC71075104",
+      "name": {
+        "last": "YOUNG",
+        "first": "CHARLES",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6664 CHESTNUT DR",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": "516918",
+      "date_of_birth": "1981-09-20",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "OSCAR SILVER EPO"
+    },
+    "patient": {
+      "name": {
+        "last": "YOUNG",
+        "first": "CHARLES",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "date_of_birth": "1981-09-20",
+      "sex": "M",
+      "address": {
+        "line1": "6664 CHESTNUT DR",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "phone": "(614) 555-0146",
+      "relationship_to_insured": "self",
+      "account_number": "PT6105914"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.01",
+      "Z68.30"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-10",
+        "date_to": "2026-08-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99396",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 307.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1228957845",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-10",
+        "date_to": "2026-08-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 21.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1228957845",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "83-0241041",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 328.0,
+    "amount_paid": 20.0,
+    "physician_signature": {
+      "name": "AISHA PETERSON MD",
+      "date": "2026-08-15"
+    },
+    "service_facility": {
+      "name": "LEWIS FAMILY PRACTICE PLLC",
+      "address": {
+        "line1": "6706 FAIRVIEW BLVD",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      },
+      "npi": "2493169710"
+    },
+    "billing_provider": {
+      "name": "LEWIS FAMILY PRACTICE PLLC",
+      "address": {
+        "line1": "6706 FAIRVIEW BLVD",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      },
+      "phone": "(614) 555-0143",
+      "npi": "2493169710",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "preventive_adult",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "OSCAR SILVER EPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 44,
+    "rendering_provider": {
+      "name": "AISHA PETERSON MD",
+      "npi": "1228957845",
+      "taxonomy": "207Q00000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99396": "Preventive visit, established, age 40-64",
+        "36415": "Routine venipuncture"
+      },
+      "icd10cm": {
+        "Z00.01": "General adult medical exam with abnormal findings",
+        "Z68.30": "Body mass index [BMI] 30.0-30.9, adult"
+      }
+    },
+    "rng_key": "20261204:62:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

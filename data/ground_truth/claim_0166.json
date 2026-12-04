@@ -1,0 +1,192 @@
+{
+  "fields": {
+    "claim_id": "claim_0166",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "OSCAR HEALTH",
+      "address": {
+        "line1": "PO BOX 167952",
+        "line2": null,
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "zip": "78265"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "OSC91446870",
+      "name": {
+        "last": "WHITE",
+        "first": "JOHN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "4353 WILLOW RD",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35216"
+      },
+      "phone": "(205) 555-0144",
+      "policy_group_or_feca_number": "781968",
+      "date_of_birth": "1963-12-22",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "OSCAR BRONZE CLASSIC"
+    },
+    "patient": {
+      "name": {
+        "last": "WHITE",
+        "first": "JOHN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1963-12-22",
+      "sex": "M",
+      "address": {
+        "line1": "4353 WILLOW RD",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35216"
+      },
+      "phone": "(205) 555-0144",
+      "relationship_to_insured": "self",
+      "account_number": "PT323709372"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-06-21"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "H25.13"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-16",
+        "date_to": "2026-06-16",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "92004",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 305.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1819140959",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-06-16",
+        "date_to": "2026-06-16",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "92004",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 305.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1819140959",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "81-7219411",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 610.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "SARAH A THOMAS OD",
+      "date": "2026-06-21"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "GREENVALLEY EYE ASSOCIATES PC",
+      "address": {
+        "line1": "6798 WILLOW RD",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35216"
+      },
+      "phone": "(205) 555-0177",
+      "npi": "2791664388",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "ophthalmology_cataract",
+    "specialty": "Ophthalmology",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "OSCAR BRONZE CLASSIC",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 62,
+    "rendering_provider": {
+      "name": "SARAH A THOMAS OD",
+      "npi": "1819140959",
+      "taxonomy": "207W00000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "92004": "Eye exam, new patient, comprehensive"
+      },
+      "icd10cm": {
+        "H25.13": "Age-related nuclear cataract, bilateral"
+      }
+    },
+    "rng_key": "20261204:166:0",
+    "planted_issues": [
+      {
+        "type": "duplicate_service_line",
+        "location": "Box 24 line 2",
+        "field_path": "service_lines[1]",
+        "printed_value": "92004",
+        "expected_value": null,
+        "description": "Service line 2 duplicates line 1 (same code, date and units) - likely duplicate billing."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

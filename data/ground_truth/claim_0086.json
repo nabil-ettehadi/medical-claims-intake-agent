@@ -1,0 +1,223 @@
+{
+  "fields": {
+    "claim_id": "claim_0086",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "UPMC FOR YOU",
+      "address": {
+        "line1": "PO BOX 422641",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "604312317944",
+      "name": {
+        "last": "HALL",
+        "first": "RAJ",
+        "middle_initial": "E",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5910 S ORCHARD TRL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15213"
+      },
+      "phone": "(412) 555-0170",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "UPMC FOR YOU MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "HALL",
+        "first": "RAJ",
+        "middle_initial": "E",
+        "suffix": null
+      },
+      "date_of_birth": "1975-08-08",
+      "sex": "M",
+      "address": {
+        "line1": "5910 S ORCHARD TRL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15213"
+      },
+      "phone": "(412) 555-0170",
+      "relationship_to_insured": "self",
+      "account_number": "PT4389218"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "JOAN J ORTIZ NP",
+      "npi": "1346037660"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "E11.9",
+      "Z79.84"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-17",
+        "date_to": "2026-08-17",
+        "place_of_service": "81",
+        "emergency": null,
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 87.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-17",
+        "date_to": "2026-08-17",
+        "place_of_service": "81",
+        "emergency": null,
+        "procedure_code": "85025",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 52.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-08-17",
+        "date_to": "2026-08-17",
+        "place_of_service": "81",
+        "emergency": null,
+        "procedure_code": "83036",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 64.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-08-17",
+        "date_to": "2026-08-17",
+        "place_of_service": "81",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 23.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "86-8177680",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 226.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "SIGNATURE ON FILE",
+      "date": "2026-08-29"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "MAPLEWOOD DIAGNOSTIC LABORATORIES",
+      "address": {
+        "line1": "4345 HILL LN",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
+      },
+      "phone": "(412) 555-0188",
+      "npi": "2592045050",
+      "other_id": "ZZ291U00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "independent_lab",
+    "specialty": "Clinical Laboratory",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "UPMC FOR YOU MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 51,
+    "rendering_provider": null,
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "80053": "Comprehensive metabolic panel",
+        "85025": "Complete blood count with automated differential",
+        "83036": "Hemoglobin A1c",
+        "36415": "Routine venipuncture"
+      },
+      "icd10cm": {
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "Z79.84": "Long term (current) use of oral hypoglycemic drugs"
+      }
+    },
+    "rng_key": "20261204:86:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

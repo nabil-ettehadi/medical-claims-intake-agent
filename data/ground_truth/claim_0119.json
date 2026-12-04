@@ -1,0 +1,226 @@
+{
+  "fields": {
+    "claim_id": "claim_0119",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "ST GABRIEL HOSPITAL",
+      "address": {
+        "line1": "2794 HEALTH PKWY",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33606"
+      },
+      "phone": "(813) 555-0187",
+      "npi": "2167566969"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "37511376162",
+    "medical_record_number": "85520296",
+    "type_of_bill": "0131",
+    "federal_tax_id": "31-9705103",
+    "statement_period": {
+      "from": "2026-04-06",
+      "through": "2026-04-06"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "KING",
+        "first": "TAMIKA",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9390 WILLOW LN",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33612"
+      },
+      "date_of_birth": "1969-10-21",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": null,
+      "point_of_origin": null
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-06",
+        "units": 2,
+        "total_charges": 398.42,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0272",
+        "description": "STERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-06",
+        "units": 1,
+        "total_charges": 144.63,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-06",
+        "units": 1,
+        "total_charges": 3082.97,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-06",
+        "units": 1,
+        "total_charges": 2495.38,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0750",
+        "description": "GASTR-INTS SVS",
+        "hcpcs": "45378",
+        "modifiers": [
+          "33"
+        ],
+        "rate": null,
+        "service_date": "2026-04-06",
+        "units": 1,
+        "total_charges": 2857.7,
+        "non_covered_charges": null,
+        "line_number": 5
+      }
+    ],
+    "total_charges": 8979.1,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-20",
+    "payers": [
+      {
+        "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "KING",
+          "first": "TAMIKA",
+          "middle_initial": "A",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "50796613074",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "Z12.11",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "K57.30",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1614089088",
+      "last": "NGUYEN",
+      "first": "MICHAEL"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1534818293",
+        "last": "WRIGHT",
+        "first": "SARAH"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_colonoscopy",
+    "setting": "outpatient",
+    "payer_category": "tricare",
+    "payer_subtype": null,
+    "payer_plan": "TRICARE PRIME",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 56,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
+    "code_descriptions": {
+      "revenue": {
+        "0750": "GASTR-INTS SVS",
+        "0370": "ANESTHESIA",
+        "0710": "RECOVERY ROOM",
+        "0250": "PHARMACY",
+        "0272": "STERILE SUPPLY"
+      },
+      "cpt_hcpcs": {
+        "45378": "Colonoscopy, diagnostic"
+      },
+      "icd10cm": {
+        "Z12.11": "Encounter for screening for malignant neoplasm of colon",
+        "K57.30": "Diverticulosis of large intestine w/o perforation/abscess w/o bleeding"
+      }
+    },
+    "rng_key": "20261204:119:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

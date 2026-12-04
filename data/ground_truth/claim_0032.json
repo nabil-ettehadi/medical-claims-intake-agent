@@ -1,0 +1,197 @@
+{
+  "fields": {
+    "claim_id": "claim_0032",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MO HEALTHNET",
+      "address": {
+        "line1": "PO BOX 67740",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "939293443703",
+      "name": {
+        "last": "VAN DYKE",
+        "first": "JESSICA",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6151 HILL LN",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64131"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "MO HEALTHNET"
+    },
+    "patient": {
+      "name": {
+        "last": "VAN DYKE",
+        "first": "JESSICA",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "date_of_birth": "1962-01-13",
+      "sex": "F",
+      "address": {
+        "line1": "6151 HILL LN",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64131"
+      },
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "PT892976314"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-05-08"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "I48.91",
+      "Z79.01"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-05",
+        "date_to": "2026-05-05",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99204",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 464.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1404105276",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-05",
+        "date_to": "2026-05-05",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "93000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 105.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1404105276",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "38-6450243",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 569.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "DESHAWN E GONZALEZ DO",
+      "date": "2026-05-08"
+    },
+    "service_facility": {
+      "name": "WESTSIDE CARDIOLOGY ASSOCIATES PA",
+      "address": {
+        "line1": "9158 LINCOLN DR",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64131"
+      },
+      "npi": "2779221177"
+    },
+    "billing_provider": {
+      "name": "WESTSIDE CARDIOLOGY ASSOCIATES PA",
+      "address": {
+        "line1": "9158 LINCOLN DR",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64131"
+      },
+      "phone": "(816) 555-0112",
+      "npi": "2779221177",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "cardiology_afib",
+    "specialty": "Cardiology",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "MO HEALTHNET",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 64,
+    "rendering_provider": {
+      "name": "DESHAWN E GONZALEZ DO",
+      "npi": "1404105276",
+      "taxonomy": "207RC0000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99204": "Office visit, new patient, moderate complexity",
+        "93000": "ECG, routine 12-lead, with interpretation and report"
+      },
+      "icd10cm": {
+        "I48.91": "Unspecified atrial fibrillation",
+        "Z79.01": "Long term (current) use of anticoagulants"
+      }
+    },
+    "rng_key": "20261204:32:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

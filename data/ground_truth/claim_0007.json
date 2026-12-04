@@ -1,0 +1,190 @@
+{
+  "fields": {
+    "claim_id": "claim_0007",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "CEDAR HILLS MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "903 HOSPITAL DR",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": "(404) 555-0188",
+      "npi": "2954333441"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "87178554",
+    "medical_record_number": "648343",
+    "type_of_bill": "0131",
+    "federal_tax_id": "38-5347936",
+    "statement_period": {
+      "from": "2026-06-23",
+      "through": "2026-06-23"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "ABDULLAH",
+        "first": "ARTHUR",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "839 BROAD BLVD",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      },
+      "date_of_birth": "1977-05-10",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": null,
+      "point_of_origin": null
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0610",
+        "description": "MRI",
+        "hcpcs": "73721",
+        "modifiers": [
+          "LT"
+        ],
+        "rate": null,
+        "service_date": "2026-06-23",
+        "units": 1,
+        "total_charges": 2984.5,
+        "non_covered_charges": null,
+        "line_number": 1
+      }
+    ],
+    "total_charges": 2984.5,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-06-30",
+    "payers": [
+      {
+        "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "ABDULLAH",
+          "first": "ARTHUR",
+          "middle_initial": "C",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "YNZ743371782",
+        "group_name": "LAKESHORE RETAIL GROUP",
+        "group_number": "UK411086"
+      },
+      {
+        "name": {
+          "last": "ABDULLAH",
+          "first": "JOAN",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "W644349523",
+        "group_name": "ALDER & PINE ACCOUNTING",
+        "group_number": "1363809-056-54259"
+      }
+    ],
+    "treatment_authorization_codes": [
+      "PA622561415"
+    ],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "M25.562",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1885399273",
+      "last": "GONZALEZ",
+      "first": "SARAH"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1648998858",
+        "last": "FLORES",
+        "first": "AIDEN"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_mri_knee",
+    "setting": "outpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS BLUE CHOICE HMO",
+    "secondary_payer": "AETNA",
+    "secondary_payer_category": "commercial",
+    "patient_age": 49,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0610": "MRI"
+      },
+      "cpt_hcpcs": {
+        "73721": "MRI lower extremity joint without contrast"
+      },
+      "icd10cm": {
+        "M25.562": "Pain in left knee"
+      }
+    },
+    "rng_key": "20261204:7:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "fields": {
+    "claim_id": "claim_0057",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "HARBOR POINT REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "417 N ADAMS TRL",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "phone": "(614) 555-0136",
+      "npi": "2819830326"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "79860497",
+    "medical_record_number": "MR11167762",
+    "type_of_bill": "0131",
+    "federal_tax_id": "86-2766116",
+    "statement_period": {
+      "from": "2026-11-16",
+      "through": "2026-11-16"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "HARRIS",
+        "first": "MARK",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8442 LAKE CT",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "date_of_birth": "1981-07-03",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": null,
+      "point_of_origin": null
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "HARRIS",
+        "first": "MARK",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8442 LAKE CT",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": "J7030",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-16",
+        "units": 1,
+        "total_charges": 47.1,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": "96375",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-16",
+        "units": 1,
+        "total_charges": 181.52,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0335",
+        "description": "CHEMOTHERAPY/IV",
+        "hcpcs": "96413",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-16",
+        "units": 1,
+        "total_charges": 961.55,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0335",
+        "description": "CHEMOTHERAPY/IV",
+        "hcpcs": "96415",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-16",
+        "units": 1,
+        "total_charges": 206.05,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J9271",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-16",
+        "units": 200,
+        "total_charges": 21978.0,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J2405",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-16",
+        "units": 8,
+        "total_charges": 47.12,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J1100",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-16",
+        "units": 12,
+        "total_charges": 58.92,
+        "non_covered_charges": null,
+        "line_number": 7
+      }
+    ],
+    "total_charges": 23480.26,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-11-23",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "HARRIS",
+          "first": "MARK",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "378063182",
+        "group_name": "GREENFIELD UNIFIED SCHOOLS",
+        "group_number": "423357"
+      }
+    ],
+    "treatment_authorization_codes": [
+      "PA19670658166"
+    ],
+    "document_control_number": null,
+    "employer_names": [
+      "GREENFIELD UNIFIED SCHOOLS"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "Z51.11",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "C34.90",
+        "poa": null
+      },
+      {
+        "code": "F17.210",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1682017912",
+      "last": "PEREZ",
+      "first": "LUCAS"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_chemotherapy",
+    "setting": "outpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "UHC NAVIGATE HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 45,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
+    "code_descriptions": {
+      "revenue": {
+        "0335": "CHEMOTHERAPY/IV",
+        "0260": "IV THERAPY",
+        "0636": "DRUGS/DETAIL CODE",
+        "0258": "IV SOLUTIONS"
+      },
+      "cpt_hcpcs": {
+        "96413": "Chemotherapy IV infusion, up to 1 hour, single/initial drug",
+        "96415": "Chemotherapy IV infusion, each additional hour",
+        "96375": "IV push, each additional sequential new drug",
+        "J9271": "Injection, pembrolizumab, 1 mg",
+        "J2405": "Injection, ondansetron HCl, per 1 mg",
+        "J1100": "Injection, dexamethasone sodium phosphate, 1 mg",
+        "J7030": "Infusion, normal saline solution, 1000 cc"
+      },
+      "icd10cm": {
+        "Z51.11": "Encounter for antineoplastic chemotherapy",
+        "C34.90": "Malignant neoplasm of unsp part of unsp bronchus or lung",
+        "F17.210": "Nicotine dependence, cigarettes, uncomplicated"
+      }
+    },
+    "rng_key": "20261204:57:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

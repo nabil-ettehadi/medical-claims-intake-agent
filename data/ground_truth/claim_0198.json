@@ -1,0 +1,486 @@
+{
+  "fields": {
+    "claim_id": "claim_0198",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 2,
+    "billing_provider": {
+      "name": "SACRAMENTO GENERAL HOSPITAL",
+      "address": {
+        "line1": "858 WELLNESS WAY",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95814"
+      },
+      "phone": "(916) 555-0171",
+      "npi": "2475440402"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "2139363313",
+    "medical_record_number": "M7774857",
+    "type_of_bill": "0111",
+    "federal_tax_id": "91-5960793",
+    "statement_period": {
+      "from": "2026-02-23",
+      "through": "2026-02-28"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "VAN DYKE",
+        "first": "JOHN",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1895 GROVE BLVD",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95814"
+      },
+      "date_of_birth": "2000-12-31",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-02-23",
+      "hour": "04",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "10",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 5.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2713.0,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 13565.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2375.28,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 7,
+        "total_charges": 1019.13,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-24",
+        "units": 4,
+        "total_charges": 640.68,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-25",
+        "units": 6,
+        "total_charges": 1145.46,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-26",
+        "units": 5,
+        "total_charges": 869.15,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-27",
+        "units": 5,
+        "total_charges": 408.15,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 1,
+        "total_charges": 85.89,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-24",
+        "units": 1,
+        "total_charges": 105.05,
+        "non_covered_charges": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-25",
+        "units": 2,
+        "total_charges": 312.96,
+        "non_covered_charges": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-26",
+        "units": 2,
+        "total_charges": 131.86,
+        "non_covered_charges": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-27",
+        "units": 1,
+        "total_charges": 119.61,
+        "non_covered_charges": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 20,
+        "total_charges": 1159.6,
+        "non_covered_charges": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 1,
+        "total_charges": 158.09,
+        "non_covered_charges": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-24",
+        "units": 3,
+        "total_charges": 411.36,
+        "non_covered_charges": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-25",
+        "units": 4,
+        "total_charges": 918.12,
+        "non_covered_charges": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-26",
+        "units": 1,
+        "total_charges": 107.16,
+        "non_covered_charges": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-27",
+        "units": 4,
+        "total_charges": 393.52,
+        "non_covered_charges": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 1,
+        "total_charges": 99.6,
+        "non_covered_charges": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-24",
+        "units": 1,
+        "total_charges": 86.05,
+        "non_covered_charges": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-25",
+        "units": 1,
+        "total_charges": 130.2,
+        "non_covered_charges": null,
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-26",
+        "units": 2,
+        "total_charges": 201.64,
+        "non_covered_charges": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-27",
+        "units": 1,
+        "total_charges": 84.54,
+        "non_covered_charges": null,
+        "line_number": 23
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 370.0,
+        "non_covered_charges": null,
+        "line_number": 24
+      }
+    ],
+    "total_charges": 24898.1,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-03-11",
+    "payers": [
+      {
+        "name": "HEALTH NET",
+        "health_plan_id": "41363",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "VAN DYKE",
+          "first": "JOHN",
+          "middle_initial": "S",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "884936278",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "A08.4",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E86.0",
+        "poa": "Y"
+      },
+      {
+        "code": "E87.1",
+        "poa": "Y"
+      },
+      {
+        "code": "N18.30",
+        "poa": "Y"
+      },
+      {
+        "code": "M19.90",
+        "poa": "Y"
+      },
+      {
+        "code": "Z88.0",
+        "poa": null
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      },
+      {
+        "code": "I25.10",
+        "poa": "Y"
+      },
+      {
+        "code": "Z95.1",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "R10.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "392",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1063265015",
+      "last": "WATSON",
+      "first": "ROBERT"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_gastroenteritis",
+    "setting": "inpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "HEALTH NET MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 25,
+    "length_of_stay": 5,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "hard",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0730": "EKG/ECG"
+      },
+      "icd10cm": {
+        "A08.4": "Viral intestinal infection, unspecified",
+        "E86.0": "Dehydration",
+        "E87.1": "Hypo-osmolality and hyponatremia",
+        "N18.30": "Chronic kidney disease, stage 3 unspecified",
+        "M19.90": "Unspecified osteoarthritis, unspecified site",
+        "Z88.0": "Allergy status to penicillin",
+        "Z87.891": "Personal history of nicotine dependence",
+        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
+        "Z95.1": "Presence of aortocoronary bypass graft",
+        "R10.9": "Unspecified abdominal pain"
+      }
+    },
+    "rng_key": "20261204:198:1",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

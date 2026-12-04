@@ -1,0 +1,187 @@
+{
+  "fields": {
+    "claim_id": "claim_0016",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "GEORGIA MEDICAID",
+      "address": {
+        "line1": "PO BOX 181432",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "8127586451",
+      "name": {
+        "last": "BROWN",
+        "first": "PATRICIA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "7436 W OAK BLVD APT 310",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "GEORGIA MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "BROWN",
+        "first": "PATRICIA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1970-12-08",
+      "sex": "F",
+      "address": {
+        "line1": "7436 W OAK BLVD APT 310",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": "(404) 555-0144",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT6917591"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "I48.91",
+      "I10"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-09-11",
+        "date_to": "2026-09-11",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99204",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 423.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1350900225",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-09-11",
+        "date_to": "2026-09-11",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "93000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 96.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1350900225",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "26-4625890",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 519.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "DANIEL H TORRES DO",
+      "date": "2026-09-17"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "ATLANTA HEART AND VASCULAR",
+      "address": {
+        "line1": "2712 PINE TRL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": "(404) 555-0164",
+      "npi": "2479344931",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "cardiology_afib",
+    "specialty": "Cardiology",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "GEORGIA MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 55,
+    "rendering_provider": {
+      "name": "DANIEL H TORRES DO",
+      "npi": "1350900225",
+      "taxonomy": "207RC0000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99204": "Office visit, new patient, moderate complexity",
+        "93000": "ECG, routine 12-lead, with interpretation and report"
+      },
+      "icd10cm": {
+        "I48.91": "Unspecified atrial fibrillation",
+        "I10": "Essential (primary) hypertension"
+      }
+    },
+    "rng_key": "20261204:16:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

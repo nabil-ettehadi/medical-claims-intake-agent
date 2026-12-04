@@ -1,0 +1,347 @@
+{
+  "fields": {
+    "claim_id": "claim_0076",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "HOME STATE HEALTH",
+      "address": {
+        "line1": "PO BOX 01233",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "544433365",
+      "name": {
+        "last": "MACKENZIE",
+        "first": "DONALD",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3610 MEADOWBROOK RD",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64111"
+      },
+      "phone": "(816) 555-0125",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "HOME STATE HEALTH MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "MACKENZIE",
+        "first": "DONALD",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "date_of_birth": "1985-09-30",
+      "sex": "M",
+      "address": {
+        "line1": "3610 MEADOWBROOK RD",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64111"
+      },
+      "phone": "(816) 555-0125",
+      "relationship_to_insured": "self",
+      "account_number": "PT29225818"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "WILLIAM N GARCIA NP",
+      "npi": "1999562923"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M25.562"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-24",
+        "date_to": "2026-02-24",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 286.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1235207572",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-24",
+        "date_to": "2026-02-24",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 111.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1235207572",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-24",
+        "date_to": "2026-02-24",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 105.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1235207572",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-02-24",
+        "date_to": "2026-02-24",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 238.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1235207572",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-02-24",
+        "date_to": "2026-02-24",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 114.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1235207572",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-02-27",
+        "date_to": "2026-02-27",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 222.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1235207572",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-02-27",
+        "date_to": "2026-02-27",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 105.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1235207572",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-03-03",
+        "date_to": "2026-03-03",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 222.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1235207572",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-03-07",
+        "date_to": "2026-03-07",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 222.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1235207572",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-03-07",
+        "date_to": "2026-03-07",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 238.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1235207572",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "84-6046161",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1863.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "AVA L THOMAS PT, DPT",
+      "date": "2026-03-12"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "RIVERSIDE PHYSICAL THERAPY LLC",
+      "address": {
+        "line1": "4572 CEDAR WAY",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64111"
+      },
+      "phone": "(816) 555-0185",
+      "npi": "2687871691",
+      "other_id": "ZZ225100000X"
+    }
+  },
+  "metadata": {
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "HOME STATE HEALTH MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 40,
+    "rendering_provider": {
+      "name": "AVA L THOMAS PT, DPT",
+      "npi": "1235207572",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "hard",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "97162": "PT evaluation, moderate complexity",
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97530": "Therapeutic activities, each 15 minutes",
+        "97112": "Neuromuscular re-education, each 15 minutes"
+      },
+      "icd10cm": {
+        "M25.562": "Pain in left knee"
+      }
+    },
+    "rng_key": "20261204:76:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

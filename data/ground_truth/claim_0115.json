@@ -1,0 +1,181 @@
+{
+  "fields": {
+    "claim_id": "claim_0115",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "BLUECROSS BLUESHIELD OF TENNESSEE",
+      "address": {
+        "line1": "PO BOX 18038",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "HUV770729955",
+      "name": {
+        "last": "MARTIN",
+        "first": "JOSHUA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6148 COLLEGE PL APT 168",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": "UX769846",
+      "date_of_birth": "1976-04-24",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "BLUECROSS BLUESHIELD BLUE CHOICE HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "MARTIN",
+        "first": "KEVIN",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "date_of_birth": "1980-08-31",
+      "sex": "M",
+      "address": {
+        "line1": "6148 COLLEGE PL APT 168",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      },
+      "phone": null,
+      "relationship_to_insured": "spouse",
+      "account_number": "A0999603"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-04-13"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z12.11",
+      "K63.5"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-06",
+        "date_to": "2026-04-06",
+        "place_of_service": "22",
+        "emergency": null,
+        "procedure_code": "45380",
+        "modifiers": [
+          "33"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 1396.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1244963918",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "82-0471867",
+      "type": "EIN"
+    },
+    "accept_assignment": false,
+    "has_other_health_plan": false,
+    "total_charge": 1396.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "PATRICIA P RODRIGUEZ MD",
+      "date": "2026-04-13"
+    },
+    "service_facility": {
+      "name": "ST JUDE HOSPITAL",
+      "address": {
+        "line1": "3837 WELLNESS WAY",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37206"
+      },
+      "npi": "2509749323"
+    },
+    "billing_provider": {
+      "name": "NASHVILLE DIGESTIVE HEALTH PA",
+      "address": {
+        "line1": "8471 ELM PL",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      },
+      "phone": "(615) 555-0101",
+      "npi": "2725678231",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "colonoscopy",
+    "specialty": "Gastroenterology",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BLUECROSS BLUESHIELD BLUE CHOICE HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 45,
+    "rendering_provider": {
+      "name": "PATRICIA P RODRIGUEZ MD",
+      "npi": "1244963918",
+      "taxonomy": "207RG0100X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "45380": "Colonoscopy with biopsy, single or multiple"
+      },
+      "icd10cm": {
+        "Z12.11": "Encounter for screening for malignant neoplasm of colon",
+        "K63.5": "Polyp of colon"
+      }
+    },
+    "rng_key": "20261204:115:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

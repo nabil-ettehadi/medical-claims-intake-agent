@@ -1,0 +1,304 @@
+{
+  "fields": {
+    "claim_id": "claim_0187",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "NORTHGATE HEALTH SYSTEM",
+      "address": {
+        "line1": "2818 MARKET WAY",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      },
+      "phone": "(414) 555-0100",
+      "npi": "2847437128"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "336947388",
+    "medical_record_number": "M041906483",
+    "type_of_bill": "0111",
+    "federal_tax_id": "54-4935330",
+    "statement_period": {
+      "from": "2026-05-15",
+      "through": "2026-05-19"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "NELSON",
+        "first": "MATTHEW",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "address": {
+        "line1": "7070 WILLOW BLVD",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      },
+      "date_of_birth": "1964-01-16",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-05-15",
+      "hour": "04",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "13",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "NELSON",
+        "first": "MATTHEW",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "address": {
+        "line1": "7070 WILLOW BLVD",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 4.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 1870.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 3740.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0200",
+        "description": "ICU",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 4698.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 9396.0,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3382.85,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 56,
+        "total_charges": 3473.12,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 991.04,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 24,
+        "total_charges": 2842.08,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 14,
+        "total_charges": 1174.88,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 1070.8,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 309.62,
+        "non_covered_charges": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 617.04,
+        "non_covered_charges": null,
+        "line_number": 10
+      }
+    ],
+    "total_charges": 26997.43,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-05-21",
+    "payers": [
+      {
+        "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "NELSON",
+          "first": "MATTHEW",
+          "middle_initial": "J",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "ZFH532137727",
+        "group_name": "GREENFIELD UNIFIED SCHOOLS",
+        "group_number": "TG351521"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "A41.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "G93.41",
+        "poa": "Y"
+      },
+      {
+        "code": "I25.10",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R50.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "871",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1045043456",
+      "last": "SCOTT",
+      "first": "HANNAH"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_sepsis",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS EPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 62,
+    "length_of_stay": 4,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "easy",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0200": "ICU",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0306": "LAB/BACT-MICRO",
+        "0324": "DX X-RAY/CHEST"
+      },
+      "icd10cm": {
+        "A41.9": "Sepsis, unspecified organism",
+        "G93.41": "Metabolic encephalopathy",
+        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
+        "R50.9": "Fever, unspecified"
+      }
+    },
+    "rng_key": "20261204:187:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

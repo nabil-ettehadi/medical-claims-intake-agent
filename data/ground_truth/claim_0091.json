@@ -1,0 +1,368 @@
+{
+  "fields": {
+    "claim_id": "claim_0091",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "GREENVALLEY MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "3233 HOSPITAL DR",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "phone": "(410) 555-0103",
+      "npi": "2568649638"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "5298472790",
+    "medical_record_number": "M912564189",
+    "type_of_bill": "0131",
+    "federal_tax_id": "20-9291298",
+    "statement_period": {
+      "from": "2026-02-22",
+      "through": "2026-03-06"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "WATTS",
+        "first": "HAROLD",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8236 FAIRVIEW DR",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "date_of_birth": "1965-12-08",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": null,
+      "point_of_origin": null
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "WATTS",
+        "first": "HAROLD",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8236 FAIRVIEW DR",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-02-22",
+        "units": 3,
+        "total_charges": 476.67,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-02-22",
+        "units": 2,
+        "total_charges": 308.14,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-02-22",
+        "units": 1,
+        "total_charges": 168.52,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-02-24",
+        "units": 3,
+        "total_charges": 476.67,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-02-28",
+        "units": 1,
+        "total_charges": 158.89,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-02-28",
+        "units": 2,
+        "total_charges": 308.14,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-02-28",
+        "units": 1,
+        "total_charges": 168.52,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-02",
+        "units": 3,
+        "total_charges": 476.67,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-04",
+        "units": 1,
+        "total_charges": 158.89,
+        "non_covered_charges": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-04",
+        "units": 1,
+        "total_charges": 154.07,
+        "non_covered_charges": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-04",
+        "units": 1,
+        "total_charges": 168.52,
+        "non_covered_charges": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-06",
+        "units": 1,
+        "total_charges": 158.89,
+        "non_covered_charges": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-06",
+        "units": 1,
+        "total_charges": 154.07,
+        "non_covered_charges": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
+        "hcpcs": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-02-22",
+        "units": 1,
+        "total_charges": 365.92,
+        "non_covered_charges": null,
+        "line_number": 14
+      }
+    ],
+    "total_charges": 3702.58,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-03-21",
+    "payers": [
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WATTS",
+          "first": "HAROLD",
+          "middle_initial": "L",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "W115237554",
+        "group_name": null,
+        "group_number": "4363428-738-85699"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "M17.11",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1517515767",
+      "last": "MARTINEZ",
+      "first": "PATRICIA"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1983997572",
+        "last": "PEREZ",
+        "first": "PAUL"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_physical_therapy",
+    "setting": "outpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "AETNA CHOICE POS II",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 60,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0424": "PHYS THERP/EVAL",
+        "0420": "PHYSICAL THERP"
+      },
+      "cpt_hcpcs": {
+        "97162": "PT evaluation, moderate complexity",
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97530": "Therapeutic activities, each 15 minutes"
+      },
+      "icd10cm": {
+        "M17.11": "Unilateral primary osteoarthritis, right knee"
+      }
+    },
+    "rng_key": "20261204:91:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

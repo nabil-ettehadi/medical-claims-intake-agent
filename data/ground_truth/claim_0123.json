@@ -1,0 +1,276 @@
+{
+  "fields": {
+    "claim_id": "claim_0123",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "BRIDGEWATER COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "3036 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64131"
+      },
+      "phone": "(816) 555-0196",
+      "npi": "2555743667"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "379999305731",
+    "medical_record_number": "MR123135237",
+    "type_of_bill": "0111",
+    "federal_tax_id": "74-8983959",
+    "statement_period": {
+      "from": "2026-07-13",
+      "through": "2026-07-15"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "DE LA CRUZ",
+        "first": "KIMBERLY",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6003 FRANKLIN LN STE 227",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      },
+      "date_of_birth": "1980-12-12",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-07-13",
+      "hour": "17",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "15",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "DE LA CRUZ",
+        "first": "KIMBERLY",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6003 FRANKLIN LN STE 227",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2282.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4564.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3679.19,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 38,
+        "total_charges": 6073.54,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 858.41,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 428.34,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 16,
+        "total_charges": 3781.92,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 1255.44,
+        "non_covered_charges": null,
+        "line_number": 7
+      }
+    ],
+    "total_charges": 20640.84,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-07-25",
+    "payers": [
+      {
+        "name": "BLUE CROSS AND BLUE SHIELD OF KANSAS CITY",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "DE LA CRUZ",
+          "first": "KIMBERLY",
+          "middle_initial": "W",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "SWA237737359",
+        "group_name": "PIONEER FREIGHT SYSTEMS",
+        "group_number": "YC101165"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "PIONEER FREIGHT SYSTEMS"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "N17.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "D64.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E66.9",
+        "poa": "Y"
+      },
+      {
+        "code": "F32.A",
+        "poa": "Y"
+      },
+      {
+        "code": "K21.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "N17.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "684",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1632379461",
+      "last": "WANG",
+      "first": "KEVIN"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_acute_kidney_injury",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BLUE CROSS AND BLUE SHIELD PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 45,
+    "length_of_stay": 2,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY"
+      },
+      "icd10cm": {
+        "N17.9": "Acute kidney failure, unspecified",
+        "D64.9": "Anemia, unspecified",
+        "E66.9": "Obesity, unspecified",
+        "F32.A": "Depression, unspecified",
+        "K21.9": "Gastro-esophageal reflux disease without esophagitis"
+      }
+    },
+    "rng_key": "20261204:123:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

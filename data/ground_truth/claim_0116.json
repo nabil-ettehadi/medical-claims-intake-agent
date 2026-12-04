@@ -1,0 +1,240 @@
+{
+  "fields": {
+    "claim_id": "claim_0116",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "SILVER CREEK REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "1578 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120"
+      },
+      "phone": "(505) 555-0182",
+      "npi": "2585861521"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "5581809278",
+    "medical_record_number": "35403221",
+    "type_of_bill": "0141",
+    "federal_tax_id": "26-2085054",
+    "statement_period": {
+      "from": "2026-03-05",
+      "through": "2026-03-05"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "HUSSAIN",
+        "first": "LIAM",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3754 HILL PL STE 310",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102"
+      },
+      "date_of_birth": "2003-02-10",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": null,
+      "point_of_origin": null
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "HUSSAIN",
+        "first": "LIAM",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3754 HILL PL STE 310",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0300",
+        "description": "LABORATORY",
+        "hcpcs": "36415",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-05",
+        "units": 1,
+        "total_charges": 32.7,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-05",
+        "units": 1,
+        "total_charges": 196.21,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80061",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-05",
+        "units": 1,
+        "total_charges": 172.85,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "83036",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-05",
+        "units": 1,
+        "total_charges": 130.81,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-05",
+        "units": 1,
+        "total_charges": 112.12,
+        "non_covered_charges": null,
+        "line_number": 5
+      }
+    ],
+    "total_charges": 644.69,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-03-08",
+    "payers": [
+      {
+        "name": "NEW MEXICO TURQUOISE CARE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "HUSSAIN",
+          "first": "LIAM",
+          "middle_initial": "C",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "698220771423",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "E11.9",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1536425949",
+      "last": "JENSEN",
+      "first": "TERRELL"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1636771135",
+        "last": "FLORES",
+        "first": "PRIYA"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_reference_lab",
+    "setting": "outpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "NEW MEXICO TURQUOISE CARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 23,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0300": "LABORATORY"
+      },
+      "cpt_hcpcs": {
+        "80053": "Comprehensive metabolic panel",
+        "80061": "Lipid panel",
+        "85025": "Complete blood count with automated differential",
+        "83036": "Hemoglobin A1c",
+        "36415": "Routine venipuncture"
+      },
+      "icd10cm": {
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "I10": "Essential (primary) hypertension"
+      }
+    },
+    "rng_key": "20261204:116:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

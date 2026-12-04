@@ -1,0 +1,236 @@
+{
+  "fields": {
+    "claim_id": "claim_0041",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "BRIDGEWATER REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "8928 FRANKLIN AVE",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      },
+      "phone": "(615) 555-0118",
+      "npi": "2210324655"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "7884410040",
+    "medical_record_number": "M087174513",
+    "type_of_bill": "0131",
+    "federal_tax_id": "95-2934619",
+    "statement_period": {
+      "from": "2026-06-23",
+      "through": "2026-06-23"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "WILSON",
+        "first": "DOROTHY",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2090 FRANKLIN BLVD",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      },
+      "date_of_birth": "1980-08-15",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": null,
+      "point_of_origin": null
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "WILSON",
+        "first": "DOROTHY",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2090 FRANKLIN BLVD",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-23",
+        "units": 1,
+        "total_charges": 123.11,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0272",
+        "description": "STERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-23",
+        "units": 2,
+        "total_charges": 245.58,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-23",
+        "units": 1,
+        "total_charges": 2405.52,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-23",
+        "units": 1,
+        "total_charges": 2804.05,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0750",
+        "description": "GASTR-INTS SVS",
+        "hcpcs": "45378",
+        "modifiers": [
+          "33"
+        ],
+        "rate": null,
+        "service_date": "2026-06-23",
+        "units": 1,
+        "total_charges": 3905.05,
+        "non_covered_charges": null,
+        "line_number": 5
+      }
+    ],
+    "total_charges": 9483.31,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-07-06",
+    "payers": [
+      {
+        "name": "BLUECROSS BLUESHIELD OF TENNESSEE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WILSON",
+          "first": "DOROTHY",
+          "middle_initial": "W",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "REE202014711",
+        "group_name": "ALDER & PINE ACCOUNTING",
+        "group_number": "NX912563"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "ALDER & PINE ACCOUNTING"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "Z12.11",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1396250486",
+      "last": "THOMPSON",
+      "first": "NOAH"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1697844755",
+        "last": "JONES",
+        "first": "JOAN"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_colonoscopy",
+    "setting": "outpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BLUECROSS BLUESHIELD BLUE CHOICE HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 45,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
+    "code_descriptions": {
+      "revenue": {
+        "0750": "GASTR-INTS SVS",
+        "0370": "ANESTHESIA",
+        "0710": "RECOVERY ROOM",
+        "0250": "PHARMACY",
+        "0272": "STERILE SUPPLY"
+      },
+      "cpt_hcpcs": {
+        "45378": "Colonoscopy, diagnostic"
+      },
+      "icd10cm": {
+        "Z12.11": "Encounter for screening for malignant neoplasm of colon"
+      }
+    },
+    "rng_key": "20261204:41:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

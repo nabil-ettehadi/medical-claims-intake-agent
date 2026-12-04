@@ -1,0 +1,280 @@
+{
+  "fields": {
+    "claim_id": "claim_0165",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "RICHMOND GENERAL HOSPITAL",
+      "address": {
+        "line1": "1810 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23233"
+      },
+      "phone": "(804) 555-0139",
+      "npi": "2496723679"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "73491767962",
+    "medical_record_number": "3102286",
+    "type_of_bill": "0111",
+    "federal_tax_id": "47-3473301",
+    "statement_period": {
+      "from": "2026-07-27",
+      "through": "2026-07-30"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "GARCIA",
+        "first": "MIGUEL",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "address": {
+        "line1": "4581 LAKE BLVD",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      },
+      "date_of_birth": "1945-11-10",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-07-27",
+      "hour": "07",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "11",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-07-26"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2259.0,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 6777.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3170.94,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 1595.52,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 25,
+        "total_charges": 2834.0,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 13,
+        "total_charges": 2129.14,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 347.04,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 185.0,
+        "non_covered_charges": null,
+        "line_number": 7
+      }
+    ],
+    "total_charges": 17038.64,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-08-06",
+    "payers": [
+      {
+        "name": "MEDICARE PART A - PALMETTO GBA",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "CIGNA HEALTHCARE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "GARCIA",
+          "first": "MIGUEL",
+          "middle_initial": "B",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "4AV8W84GT50",
+        "group_name": null,
+        "group_number": null
+      },
+      {
+        "name": {
+          "last": "GARCIA",
+          "first": "MIGUEL",
+          "middle_initial": "B",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "411032572",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "N17.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "D64.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "N17.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "684",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1866386935",
+      "last": "ADAMS",
+      "first": "AMANDA"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_acute_kidney_injury",
+    "setting": "inpatient",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": "CIGNA HEALTHCARE",
+    "secondary_payer_category": "medigap",
+    "patient_age": 80,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0730": "EKG/ECG"
+      },
+      "icd10cm": {
+        "N17.9": "Acute kidney failure, unspecified",
+        "D64.9": "Anemia, unspecified",
+        "E78.5": "Hyperlipidemia, unspecified",
+        "E11.9": "Type 2 diabetes mellitus without complications"
+      }
+    },
+    "rng_key": "20261204:165:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "fields": {
+    "claim_id": "claim_0135",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "AETNA MEDICARE",
+      "address": {
+        "line1": "PO BOX 15055",
+        "line2": null,
+        "city": "LEXINGTON",
+        "state": "KY",
+        "zip": "40512"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W241833837",
+      "name": {
+        "last": "SMITH",
+        "first": "MASON",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1361 SPRING WAY",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220"
+      },
+      "phone": "(502) 555-0151",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1960-11-01",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "AETNA MEDICARE PREMIER PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "SMITH",
+        "first": "MASON",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "date_of_birth": "1960-11-01",
+      "sex": "M",
+      "address": {
+        "line1": "1361 SPRING WAY",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220"
+      },
+      "phone": "(502) 555-0151",
+      "relationship_to_insured": "self",
+      "account_number": "PT4237286"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "J30.9",
+      "J45.909"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-04",
+        "date_to": "2026-02-04",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99204",
+        "modifiers": [
+          "25"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 338.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1858034717",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-04",
+        "date_to": "2026-02-04",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "95004",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 539.0,
+        "units": 49,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1858034717",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "74-1870736",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 877.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "DEBORAH G LARSON DO",
+      "date": "2026-02-16"
+    },
+    "service_facility": {
+      "name": "LOUISVILLE ALLERGY CLINIC LLC",
+      "address": {
+        "line1": "3889 MONROE RD",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202"
+      },
+      "npi": "2482780402"
+    },
+    "billing_provider": {
+      "name": "LOUISVILLE ALLERGY CLINIC LLC",
+      "address": {
+        "line1": "3889 MONROE RD",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202"
+      },
+      "phone": "(502) 555-0177",
+      "npi": "2482780402",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "allergy_testing",
+    "specialty": "Allergy",
+    "setting": "professional",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "AETNA MEDICARE PREMIER PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 65,
+    "rendering_provider": {
+      "name": "DEBORAH G LARSON DO",
+      "npi": "1858034717",
+      "taxonomy": "207K00000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99204": "Office visit, new patient, moderate complexity",
+        "95004": "Percutaneous allergy skin tests, each allergen"
+      },
+      "icd10cm": {
+        "J30.9": "Allergic rhinitis, unspecified",
+        "J45.909": "Unspecified asthma, uncomplicated"
+      }
+    },
+    "rng_key": "20261204:135:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

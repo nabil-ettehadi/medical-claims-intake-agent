@@ -1,0 +1,490 @@
+{
+  "fields": {
+    "claim_id": "claim_0167",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 2,
+    "billing_provider": {
+      "name": "NORTHGATE MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "1039 HOSPITAL DR",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35209"
+      },
+      "phone": "(205) 555-0163",
+      "npi": "2841938626"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "009780218807",
+    "medical_record_number": "M0573542",
+    "type_of_bill": "0111",
+    "federal_tax_id": "20-5217596",
+    "statement_period": {
+      "from": "2026-03-16",
+      "through": "2026-03-20"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "GARCIA-LOPEZ",
+        "first": "TERRELL",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6319 PRAIRIE CT UNIT 424",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35203"
+      },
+      "date_of_birth": "1959-06-13",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-03-16",
+      "hour": "16",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "13",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 4.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2234.0,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 8936.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2677.37,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-16",
+        "units": 7,
+        "total_charges": 1440.74,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-17",
+        "units": 15,
+        "total_charges": 906.15,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-18",
+        "units": 4,
+        "total_charges": 457.68,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-19",
+        "units": 2,
+        "total_charges": 333.1,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-16",
+        "units": 1,
+        "total_charges": 113.96,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-17",
+        "units": 2,
+        "total_charges": 112.6,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-18",
+        "units": 1,
+        "total_charges": 47.77,
+        "non_covered_charges": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-19",
+        "units": 1,
+        "total_charges": 70.64,
+        "non_covered_charges": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 1472.12,
+        "non_covered_charges": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-16",
+        "units": 2,
+        "total_charges": 274.34,
+        "non_covered_charges": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-17",
+        "units": 1,
+        "total_charges": 108.38,
+        "non_covered_charges": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-18",
+        "units": 2,
+        "total_charges": 225.9,
+        "non_covered_charges": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-19",
+        "units": 2,
+        "total_charges": 311.96,
+        "non_covered_charges": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-16",
+        "units": 1,
+        "total_charges": 101.16,
+        "non_covered_charges": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-17",
+        "units": 1,
+        "total_charges": 58.68,
+        "non_covered_charges": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-18",
+        "units": 1,
+        "total_charges": 93.41,
+        "non_covered_charges": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-19",
+        "units": 2,
+        "total_charges": 166.32,
+        "non_covered_charges": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 12299.11,
+        "non_covered_charges": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2090.63,
+        "non_covered_charges": null,
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2034.89,
+        "non_covered_charges": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0272",
+        "description": "STERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 64.68,
+        "non_covered_charges": null,
+        "line_number": 23
+      },
+      {
+        "revenue_code": "0352",
+        "description": "CT SCAN/BODY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 4090.63,
+        "non_covered_charges": null,
+        "line_number": 24
+      }
+    ],
+    "total_charges": 38488.22,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-03-27",
+    "payers": [
+      {
+        "name": "MEDICARE PART A - PALMETTO GBA",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "GARCIA-LOPEZ",
+          "first": "TERRELL",
+          "middle_initial": "L",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "7MG4EP9FK05",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "K35.80",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E86.0",
+        "poa": "Y"
+      },
+      {
+        "code": "N18.30",
+        "poa": "Y"
+      },
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "Z86.73",
+        "poa": null
+      },
+      {
+        "code": "E55.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E03.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.31",
+    "patient_reason_diagnoses": [],
+    "pps_code": "343",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "0DTJ4ZZ",
+      "date": "2026-03-17"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1586158408",
+      "last": "THOMAS",
+      "first": "ISABELLA"
+    },
+    "operating_provider": {
+      "npi": "1586158408",
+      "last": "THOMAS",
+      "first": "ISABELLA"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_appendectomy",
+    "setting": "inpatient",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 66,
+    "length_of_stay": 4,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "hard",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0710": "RECOVERY ROOM",
+        "0272": "STERILE SUPPLY",
+        "0352": "CT SCAN/BODY"
+      },
+      "icd10pcs": {
+        "0DTJ4ZZ": "Resection of appendix, percutaneous endoscopic approach"
+      },
+      "icd10cm": {
+        "K35.80": "Unspecified acute appendicitis",
+        "E86.0": "Dehydration",
+        "N18.30": "Chronic kidney disease, stage 3 unspecified",
+        "E78.5": "Hyperlipidemia, unspecified",
+        "Z86.73": "Personal history of TIA and cerebral infarction w/o residual deficits",
+        "E55.9": "Vitamin D deficiency, unspecified",
+        "E03.9": "Hypothyroidism, unspecified",
+        "R10.31": "Right lower quadrant pain"
+      }
+    },
+    "rng_key": "20261204:167:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

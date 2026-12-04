@@ -1,0 +1,284 @@
+{
+  "fields": {
+    "claim_id": "claim_0044",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "PRAIRIE VIEW COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "2463 W MARKET PL",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702"
+      },
+      "phone": "(208) 555-0131",
+      "npi": "2452656020"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "58154442328",
+    "medical_record_number": "MR2765099",
+    "type_of_bill": "0111",
+    "federal_tax_id": "86-3161124",
+    "statement_period": {
+      "from": "2026-08-07",
+      "through": "2026-08-09"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "DE LA CRUZ",
+        "first": "HIEU",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6598 MARKET TRL",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702"
+      },
+      "date_of_birth": "1992-04-10",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-08-07",
+      "hour": "10",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "12",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2066.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4132.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2701.12,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 51,
+        "total_charges": 9189.18,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 979.44,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 14,
+        "total_charges": 914.06,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 20,
+        "total_charges": 1717.2,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 384.4,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 349.2,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 1668.96,
+        "non_covered_charges": null,
+        "line_number": 9
+      }
+    ],
+    "total_charges": 22035.56,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-08-12",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "DE LA CRUZ",
+          "first": "HIEU",
+          "middle_initial": "B",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "596588716",
+        "group_name": "NORTHFIELD LOGISTICS LLC",
+        "group_number": "131670"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "NORTHFIELD LOGISTICS LLC"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "J18.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z79.01",
+        "poa": null
+      },
+      {
+        "code": "D64.9",
+        "poa": "Y"
+      },
+      {
+        "code": "I25.10",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R05.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "195",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1041344155",
+      "last": "KHAN",
+      "first": "JOSE"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_pneumonia",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "UHC OPTIONS PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 34,
+    "length_of_stay": 2,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0410": "RESPIRATORY SVC"
+      },
+      "icd10cm": {
+        "J18.9": "Pneumonia, unspecified organism",
+        "Z79.01": "Long term (current) use of anticoagulants",
+        "D64.9": "Anemia, unspecified",
+        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
+        "R05.9": "Cough, unspecified"
+      }
+    },
+    "rng_key": "20261204:44:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

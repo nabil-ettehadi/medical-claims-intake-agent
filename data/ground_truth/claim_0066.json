@@ -1,0 +1,384 @@
+{
+  "fields": {
+    "claim_id": "claim_0066",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
+      "address": {
+        "line1": "PO BOX 094361",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "779275055",
+      "name": {
+        "last": "O'CONNOR",
+        "first": "EVELYN",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2416 MEADOWBROOK DR",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "phone": "(512) 555-0170",
+      "policy_group_or_feca_number": "318275",
+      "date_of_birth": "1981-10-08",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "UHC NAVIGATE HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "O'CONNOR",
+        "first": "EVELYN",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "date_of_birth": "1981-10-08",
+      "sex": "F",
+      "address": {
+        "line1": "2416 MEADOWBROOK DR",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "phone": "(512) 555-0170",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT05515883"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-11-21"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "FRANCES A RIVERA DO",
+      "npi": "1356441539"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M54.16"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-11-05",
+        "date_to": "2026-11-05",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 269.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-11-05",
+        "date_to": "2026-11-05",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 208.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-11-05",
+        "date_to": "2026-11-05",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 198.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-11-05",
+        "date_to": "2026-11-05",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 112.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-11-07",
+        "date_to": "2026-11-07",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 104.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-11-07",
+        "date_to": "2026-11-07",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 198.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-11-07",
+        "date_to": "2026-11-07",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 112.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-11-11",
+        "date_to": "2026-11-11",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 208.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-11-11",
+        "date_to": "2026-11-11",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 99.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-11-15",
+        "date_to": "2026-11-15",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 208.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 11,
+        "date_from": "2026-11-15",
+        "date_to": "2026-11-15",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 99.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 12,
+        "date_from": "2026-11-15",
+        "date_to": "2026-11-15",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 224.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1116532536",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "41-2722113",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 2039.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MARGARET NGUYEN PT, DPT",
+      "date": "2026-11-21"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "GREENVALLEY PHYSICAL THERAPY PA",
+      "address": {
+        "line1": "6718 CHURCH TRL",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "phone": "(512) 555-0156",
+      "npi": "2864117132",
+      "other_id": "ZZ225100000X"
+    }
+  },
+  "metadata": {
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "UHC NAVIGATE HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 45,
+    "rendering_provider": {
+      "name": "MARGARET NGUYEN PT, DPT",
+      "npi": "1116532536",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "97162": "PT evaluation, moderate complexity",
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97530": "Therapeutic activities, each 15 minutes"
+      },
+      "icd10cm": {
+        "M54.16": "Radiculopathy, lumbar region"
+      }
+    },
+    "rng_key": "20261204:66:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

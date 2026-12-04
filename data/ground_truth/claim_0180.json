@@ -1,0 +1,173 @@
+{
+  "fields": {
+    "claim_id": "claim_0180",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J8)",
+      "address": {
+        "line1": "PO BOX 11916",
+        "line2": null,
+        "city": "FARGO",
+        "state": "ND",
+        "zip": "58108"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "2QG5RQ9FE46",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "CHAVEZ",
+        "first": "JAMES",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "date_of_birth": "1954-08-23",
+      "sex": "M",
+      "address": {
+        "line1": "3841 FRANKLIN WAY",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48228"
+      },
+      "phone": "(313) 555-0147",
+      "relationship_to_insured": "self",
+      "account_number": "A7123034"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z23"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-02",
+        "date_to": "2026-10-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "G0008",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 39.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1448401848",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-10-02",
+        "date_to": "2026-10-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90656",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 49.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1448401848",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "62-8263492",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 88.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "SOFIA E FLORES DO",
+      "date": "2026-10-13"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "LOPEZ FAMILY PRACTICE PLLC",
+      "address": {
+        "line1": "9784 JEFFERSON AVE",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48228"
+      },
+      "phone": "(313) 555-0150",
+      "npi": "2204565016",
+      "other_id": "ZZ207Q00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "medicare_flu_shot",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 72,
+    "rendering_provider": {
+      "name": "SOFIA E FLORES DO",
+      "npi": "1448401848",
+      "taxonomy": "207Q00000X"
+    },
+    "difficulty": "hard",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "G0008": "Administration of influenza virus vaccine",
+        "90656": "Influenza vaccine, trivalent, preservative free, IM"
+      },
+      "icd10cm": {
+        "Z23": "Encounter for immunization"
+      }
+    },
+    "rng_key": "20261204:180:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

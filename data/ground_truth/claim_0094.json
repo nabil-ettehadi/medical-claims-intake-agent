@@ -1,0 +1,335 @@
+{
+  "fields": {
+    "claim_id": "claim_0094",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "ST DOMINIC HOSPITAL",
+      "address": {
+        "line1": "1675 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102"
+      },
+      "phone": "(505) 555-0101",
+      "npi": "2828798639"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "317037951325",
+    "medical_record_number": "MR67491525",
+    "type_of_bill": "0137",
+    "federal_tax_id": "81-2527579",
+    "statement_period": {
+      "from": "2026-02-26",
+      "through": "2026-03-10"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "MCDONALD",
+        "first": "MARIA",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9745 HILL TRL",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "date_of_birth": "1943-08-09",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": null,
+      "point_of_origin": null
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "MCDONALD",
+        "first": "MARIA",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9745 HILL TRL",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-02-26",
+        "units": 2,
+        "total_charges": 286.02,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-02-26",
+        "units": 2,
+        "total_charges": 277.34,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-02",
+        "units": 2,
+        "total_charges": 286.02,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-02",
+        "units": 2,
+        "total_charges": 277.34,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-04",
+        "units": 3,
+        "total_charges": 429.03,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-08",
+        "units": 1,
+        "total_charges": 143.01,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-08",
+        "units": 2,
+        "total_charges": 277.34,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-10",
+        "units": 2,
+        "total_charges": 286.02,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-10",
+        "units": 1,
+        "total_charges": 138.67,
+        "non_covered_charges": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-10",
+        "units": 1,
+        "total_charges": 151.68,
+        "non_covered_charges": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
+        "hcpcs": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-04-19",
+        "units": 1,
+        "total_charges": 329.35,
+        "non_covered_charges": null,
+        "line_number": 11
+      }
+    ],
+    "total_charges": 2881.82,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-03-25",
+    "payers": [
+      {
+        "name": "AETNA MEDICARE",
+        "health_plan_id": "60054",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "MCDONALD",
+          "first": "MARIA",
+          "middle_initial": "G",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "W865054900",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": "47415890512030",
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "M25.561",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1200700064",
+      "last": "ANDERSON",
+      "first": "KEVIN"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1705501173",
+        "last": "LOPEZ",
+        "first": "SARAH"
+      }
+    ],
+    "remarks": "CORRECTED CLAIM",
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_physical_therapy",
+    "setting": "outpatient",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "AETNA MEDICARE PREMIER PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 82,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0424": "PHYS THERP/EVAL",
+        "0420": "PHYSICAL THERP"
+      },
+      "cpt_hcpcs": {
+        "97162": "PT evaluation, moderate complexity",
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97530": "Therapeutic activities, each 15 minutes"
+      },
+      "icd10cm": {
+        "M25.561": "Pain in right knee"
+      }
+    },
+    "rng_key": "20261204:94:0",
+    "planted_issues": [
+      {
+        "type": "line_date_outside_statement_period",
+        "location": "FL45 line 11",
+        "field_path": "service_lines[10].service_date",
+        "printed_value": "2026-04-19",
+        "expected_value": "2026-02-26",
+        "description": "Line service date falls outside the statement covers period (FL6)."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

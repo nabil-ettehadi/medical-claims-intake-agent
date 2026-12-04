@@ -1,0 +1,194 @@
+{
+  "fields": {
+    "claim_id": "claim_0168",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J8)",
+      "address": {
+        "line1": "PO BOX 362971",
+        "line2": null,
+        "city": "MADISON",
+        "state": "WI",
+        "zip": "53708"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "4Y88UW3GW40",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "WATTS",
+        "first": "ROSA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1960-05-25",
+      "sex": "F",
+      "address": {
+        "line1": "4763 ORCHARD WAY",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46220"
+      },
+      "phone": "(317) 555-0179",
+      "relationship_to_insured": "self",
+      "account_number": "A94174424"
+    },
+    "other_insured": {
+      "insured_name": {
+        "last": "WATTS",
+        "first": "ROSA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "policy_or_group_number": "MEDIGAP 089538920",
+      "insurance_plan_name": "CIGNA MEDICARE SUPPLEMENT PLAN N"
+    },
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-04-19"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "J30.9"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-14",
+        "date_to": "2026-04-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99204",
+        "modifiers": [
+          "25"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 459.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1249233671",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-04-14",
+        "date_to": "2026-04-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "95004",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 570.0,
+        "units": 38,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1249233671",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "47-0176253",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": true,
+    "total_charge": 1029.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "JOSEPH C NGUYEN DO",
+      "date": "2026-04-19"
+    },
+    "service_facility": {
+      "name": "INDIANAPOLIS ALLERGY CLINIC PC",
+      "address": {
+        "line1": "350 PINE DR",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46227"
+      },
+      "npi": "2684845045"
+    },
+    "billing_provider": {
+      "name": "INDIANAPOLIS ALLERGY CLINIC PC",
+      "address": {
+        "line1": "350 PINE DR",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46227"
+      },
+      "phone": "(317) 555-0198",
+      "npi": "2684845045",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "allergy_testing",
+    "specialty": "Allergy",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": "CIGNA HEALTHCARE",
+    "secondary_payer_category": "medigap",
+    "patient_age": 65,
+    "rendering_provider": {
+      "name": "JOSEPH C NGUYEN DO",
+      "npi": "1249233671",
+      "taxonomy": "207K00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99204": "Office visit, new patient, moderate complexity",
+        "95004": "Percutaneous allergy skin tests, each allergen"
+      },
+      "icd10cm": {
+        "J30.9": "Allergic rhinitis, unspecified"
+      }
+    },
+    "rng_key": "20261204:168:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

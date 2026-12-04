@@ -1,0 +1,307 @@
+{
+  "fields": {
+    "claim_id": "claim_0199",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "TRICARE WEST REGION (TRIWEST)",
+      "address": {
+        "line1": "PO BOX 651198",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85072"
+      }
+    },
+    "insurance_type": "TRICARE",
+    "insured": {
+      "id": "72374434553",
+      "name": {
+        "last": "O'CONNOR",
+        "first": "FATIMA",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9231 COLLEGE ST",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120"
+      },
+      "phone": "(505) 555-0144",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1984-12-25",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "TRICARE SELECT"
+    },
+    "patient": {
+      "name": {
+        "last": "O'CONNOR",
+        "first": "SANDRA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "2024-04-30",
+      "sex": "F",
+      "address": {
+        "line1": "9231 COLLEGE ST",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120"
+      },
+      "phone": null,
+      "relationship_to_insured": "child",
+      "account_number": "A918683778"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-06-23"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": "CORRECTED CLAIM",
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.129",
+      "Z23"
+    ],
+    "resubmission": {
+      "code": "7",
+      "original_ref_no": "1644845289641"
+    },
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99392",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 246.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1785585393",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90707",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 132.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1785585393",
+        "supplemental_info": "N400006468100 UN1"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90744",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 55.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1785585393",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90700",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 71.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1785585393",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90716",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 223.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1785585393",
+        "supplemental_info": "N400006482700 UN1"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90713",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 73.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1785585393",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90460",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 240.0,
+        "units": 5,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1785585393",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90461",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 128.0,
+        "units": 4,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1785585393",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "91-4432335",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1168.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "LUCAS JAMES NP",
+      "date": "2026-06-23"
+    },
+    "service_facility": {
+      "name": "RIVERSIDE PEDIATRICS LLC",
+      "address": {
+        "line1": "1221 WOODLAND ST",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "npi": "2136786490"
+    },
+    "billing_provider": {
+      "name": "RIVERSIDE PEDIATRICS LLC",
+      "address": {
+        "line1": "1221 WOODLAND ST",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "phone": "(505) 555-0165",
+      "npi": "2136786490",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "well_child",
+    "specialty": "Pediatrics",
+    "setting": "professional",
+    "payer_category": "tricare",
+    "payer_subtype": null,
+    "payer_plan": "TRICARE SELECT",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 2,
+    "rendering_provider": {
+      "name": "LUCAS JAMES NP",
+      "npi": "1785585393",
+      "taxonomy": "208000000X"
+    },
+    "difficulty": "hard",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99392": "Preventive visit, established, age 1-4",
+        "90707": "MMR vaccine, live, subcutaneous",
+        "90744": "Hepatitis B vaccine, pediatric/adolescent, IM",
+        "90700": "DTaP vaccine, younger than 7 years, IM",
+        "90716": "Varicella vaccine, live, subcutaneous",
+        "90713": "Poliovirus vaccine, inactivated (IPV)",
+        "90460": "Immunization admin through age 18 w/ counseling, first component",
+        "90461": "Immunization admin through age 18 w/ counseling, each addl component"
+      },
+      "icd10cm": {
+        "Z00.129": "Routine child health exam without abnormal findings",
+        "Z23": "Encounter for immunization"
+      }
+    },
+    "rng_key": "20261204:199:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

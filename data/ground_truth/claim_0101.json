@@ -1,0 +1,265 @@
+{
+  "fields": {
+    "claim_id": "claim_0101",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "ST DOMINIC HOSPITAL",
+      "address": {
+        "line1": "1370 WELLNESS WAY",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78745"
+      },
+      "phone": "(512) 555-0168",
+      "npi": "2263926943"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "205032857883",
+    "medical_record_number": "M163134891",
+    "type_of_bill": "0117",
+    "federal_tax_id": "82-5984874",
+    "statement_period": {
+      "from": "2026-08-11",
+      "through": "2026-08-12"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "O'BRIEN",
+        "first": "OLIVIA",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6657 ADAMS CT",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "date_of_birth": "1999-03-13",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-08-11",
+      "hour": "21",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "10",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "O'BRIEN",
+        "first": "OLIVIA",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6657 ADAMS CT",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 1.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 1950.0,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1950.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2943.31,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 42,
+        "total_charges": 2177.28,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 607.56,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 18,
+        "total_charges": 1415.88,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 624.45,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 1201.28,
+        "non_covered_charges": null,
+        "line_number": 7
+      }
+    ],
+    "total_charges": 10919.76,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-08-27",
+    "payers": [
+      {
+        "name": "WELLPOINT TEXAS",
+        "health_plan_id": "59735",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "O'BRIEN",
+          "first": "OLIVIA",
+          "middle_initial": "R",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "093917188",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": "03780722704560",
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "A08.4",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E86.0",
+        "poa": "N"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "392",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1709885473",
+      "last": "HERNANDEZ",
+      "first": "KIMBERLY"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": "CORRECTED CLAIM",
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_gastroenteritis",
+    "setting": "inpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "WELLPOINT TEXAS MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 27,
+    "length_of_stay": 1,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY"
+      },
+      "icd10cm": {
+        "A08.4": "Viral intestinal infection, unspecified",
+        "E86.0": "Dehydration",
+        "I10": "Essential (primary) hypertension",
+        "R10.9": "Unspecified abdominal pain"
+      }
+    },
+    "rng_key": "20261204:101:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

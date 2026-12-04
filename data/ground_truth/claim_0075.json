@@ -1,0 +1,205 @@
+{
+  "fields": {
+    "claim_id": "claim_0075",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "AETNA",
+      "address": {
+        "line1": "PO BOX 40602",
+        "line2": null,
+        "city": "EL PASO",
+        "state": "TX",
+        "zip": "79998"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W391324274",
+      "name": {
+        "last": "AL-RASHID",
+        "first": "ROSA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6425 ADAMS LN",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
+      },
+      "phone": "(410) 555-0161",
+      "policy_group_or_feca_number": "0963640-841-25946",
+      "date_of_birth": "1961-12-15",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "AETNA OPEN ACCESS MANAGED CHOICE"
+    },
+    "patient": {
+      "name": {
+        "last": "AL-RASHID",
+        "first": "ROSA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1961-12-15",
+      "sex": "F",
+      "address": {
+        "line1": "6425 ADAMS LN",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
+      },
+      "phone": "(410) 555-0161",
+      "relationship_to_insured": "self",
+      "account_number": "PT56714927"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-08-12"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "E11.9",
+      "Z79.4"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-04",
+        "date_to": "2026-08-04",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 231.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1715262824",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-04",
+        "date_to": "2026-08-04",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "83036",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 47.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1715262824",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-08-04",
+        "date_to": "2026-08-04",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 17.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1715262824",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "47-7073215",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 295.0,
+    "amount_paid": 25.0,
+    "physician_signature": {
+      "name": "AISHA K JAMES NP",
+      "date": "2026-08-12"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "BALTIMORE FAMILY MEDICINE PA",
+      "address": {
+        "line1": "4057 VALLEY DR",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21218"
+      },
+      "phone": "(410) 555-0172",
+      "npi": "2634141743",
+      "other_id": "ZZ207Q00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "pcp_diabetes_followup",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "AETNA OPEN ACCESS MANAGED CHOICE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 64,
+    "rendering_provider": {
+      "name": "AISHA K JAMES NP",
+      "npi": "1715262824",
+      "taxonomy": "207Q00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99214": "Office visit, established, moderate complexity",
+        "83036": "Hemoglobin A1c",
+        "36415": "Routine venipuncture"
+      },
+      "icd10cm": {
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "Z79.4": "Long term (current) use of insulin"
+      }
+    },
+    "rng_key": "20261204:75:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

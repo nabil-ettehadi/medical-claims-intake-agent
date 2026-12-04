@@ -1,0 +1,365 @@
+{
+  "fields": {
+    "claim_id": "claim_0013",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "BLUE CROSS AND BLUE SHIELD OF TEXAS",
+      "address": {
+        "line1": "PO BOX 00731",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78701"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "TFS407852293",
+      "name": {
+        "last": "ADAMS",
+        "first": "SHIRLEY",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "6893 BIRCH ST",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78745"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": "MX597955",
+      "date_of_birth": "1961-08-11",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "BLUE CROSS AND BLUE SHIELD PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "ADAMS",
+        "first": "DONNA",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "date_of_birth": "1962-01-28",
+      "sex": "F",
+      "address": {
+        "line1": "6893 BIRCH ST",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78745"
+      },
+      "phone": "(512) 555-0107",
+      "relationship_to_insured": "spouse",
+      "account_number": "1711611"
+    },
+    "other_insured": {
+      "insured_name": {
+        "last": "ADAMS",
+        "first": "DONNA",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "policy_or_group_number": "800321",
+      "insurance_plan_name": "UHC CHOICE PLUS"
+    },
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "NOAH S FLORES PA-C",
+      "npi": "1048223576"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M54.16"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-12",
+        "date_to": "2026-08-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 281.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1703050066",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-12",
+        "date_to": "2026-08-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 218.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1703050066",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-08-12",
+        "date_to": "2026-08-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 103.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1703050066",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-08-14",
+        "date_to": "2026-08-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 327.0,
+        "units": 3,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1703050066",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-08-14",
+        "date_to": "2026-08-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 206.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1703050066",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-08-17",
+        "date_to": "2026-08-17",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 218.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1703050066",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-08-17",
+        "date_to": "2026-08-17",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 234.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1703050066",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-08-19",
+        "date_to": "2026-08-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 109.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1703050066",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-08-19",
+        "date_to": "2026-08-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 103.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1703050066",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-08-19",
+        "date_to": "2026-08-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 234.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1703050066",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "71-6599576",
+      "type": "EIN"
+    },
+    "accept_assignment": false,
+    "has_other_health_plan": true,
+    "total_charge": 2033.0,
+    "amount_paid": 30.0,
+    "physician_signature": {
+      "name": "ARTHUR SMITH PT, DPT",
+      "date": "2026-08-25"
+    },
+    "service_facility": {
+      "name": "AUSTIN SPORTS AND SPINE REHAB PA",
+      "address": {
+        "line1": "3416 CHESTNUT LN",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "npi": "2771559806"
+    },
+    "billing_provider": {
+      "name": "AUSTIN SPORTS AND SPINE REHAB PA",
+      "address": {
+        "line1": "3416 CHESTNUT LN",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "phone": "(512) 555-0172",
+      "npi": "2771559806",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BLUE CROSS AND BLUE SHIELD PPO",
+    "secondary_payer": "UNITEDHEALTHCARE",
+    "secondary_payer_category": "commercial",
+    "patient_age": 64,
+    "rendering_provider": {
+      "name": "ARTHUR SMITH PT, DPT",
+      "npi": "1703050066",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "hard",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "97162": "PT evaluation, moderate complexity",
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97530": "Therapeutic activities, each 15 minutes"
+      },
+      "icd10cm": {
+        "M54.16": "Radiculopathy, lumbar region"
+      }
+    },
+    "rng_key": "20261204:13:5",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

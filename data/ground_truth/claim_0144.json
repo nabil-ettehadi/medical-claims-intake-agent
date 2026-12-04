@@ -1,0 +1,258 @@
+{
+  "fields": {
+    "claim_id": "claim_0144",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
+      "address": {
+        "line1": "PO BOX 92219",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "256544280",
+      "name": {
+        "last": "SAINT-JOHN",
+        "first": "JOSE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "5551 PRAIRIE RD APT 13",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55407"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": "381151",
+      "date_of_birth": "1972-01-01",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "UHC CHOICE PLUS"
+    },
+    "patient": {
+      "name": {
+        "last": "SAINT-JOHN",
+        "first": "JOSE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1972-01-01",
+      "sex": "M",
+      "address": {
+        "line1": "5551 PRAIRIE RD APT 13",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55407"
+      },
+      "phone": "(612) 555-0181",
+      "relationship_to_insured": "self",
+      "account_number": "A587251"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-09-19"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.01",
+      "Z23"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99396",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 342.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1131204665",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90471",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 45.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1131204665",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90656",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 57.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1131204665",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80061",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 82.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1131204665",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 88.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1131204665",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 24.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1131204665",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "41-3806035",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 638.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MEI P WRIGHT MD",
+      "date": "2026-09-19"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PRAIRIE VIEW PRIMARY CARE PC",
+      "address": {
+        "line1": "2312 HIGH BLVD",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419"
+      },
+      "phone": "(612) 555-0158",
+      "npi": "2135362400",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "preventive_adult",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "UHC CHOICE PLUS",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 54,
+    "rendering_provider": {
+      "name": "MEI P WRIGHT MD",
+      "npi": "1131204665",
+      "taxonomy": "207Q00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99396": "Preventive visit, established, age 40-64",
+        "90471": "Immunization administration, first vaccine",
+        "90656": "Influenza vaccine, trivalent, preservative free, IM",
+        "80061": "Lipid panel",
+        "80053": "Comprehensive metabolic panel",
+        "36415": "Routine venipuncture"
+      },
+      "icd10cm": {
+        "Z00.01": "General adult medical exam with abnormal findings",
+        "Z23": "Encounter for immunization"
+      }
+    },
+    "rng_key": "20261204:144:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "fields": {
+    "claim_id": "claim_0034",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "MAPLEWOOD REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "3509 VALLEY AVE",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709"
+      },
+      "phone": "(208) 555-0116",
+      "npi": "2315066865"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "37052666",
+    "medical_record_number": "811995",
+    "type_of_bill": "0111",
+    "federal_tax_id": "88-7534885",
+    "statement_period": {
+      "from": "2026-09-08",
+      "through": "2026-09-09"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "O'CONNOR",
+        "first": "RUTH",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1674 ELM DR",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702"
+      },
+      "date_of_birth": "1983-02-26",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-09-08",
+      "hour": "03",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "12",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "O'CONNOR",
+        "first": "RUTH",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1674 ELM DR",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 1.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2573.0,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2573.0,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3334.06,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 26,
+        "total_charges": 1833.0,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 1267.6,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 13,
+        "total_charges": 992.68,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 874.4,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 185.0,
+        "non_covered_charges": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 6860.19,
+        "non_covered_charges": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3450.42,
+        "non_covered_charges": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2301.47,
+        "non_covered_charges": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0272",
+        "description": "STERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 696.54,
+        "non_covered_charges": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 735.0,
+        "non_covered_charges": null,
+        "line_number": 12
+      }
+    ],
+    "total_charges": 25103.36,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-09-13",
+    "payers": [
+      {
+        "name": "IDAHO MEDICAID",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "O'CONNOR",
+          "first": "RUTH",
+          "middle_initial": "P",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "239536389",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "K80.10",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "E66.9",
+        "poa": "Y"
+      },
+      {
+        "code": "M19.90",
+        "poa": "Y"
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      },
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "419",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "0FT44ZZ",
+      "date": "2026-09-08"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1338577434",
+      "last": "THOMPSON",
+      "first": "KAREN"
+    },
+    "operating_provider": {
+      "npi": "1338577434",
+      "last": "THOMPSON",
+      "first": "KAREN"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_lap_chole",
+    "setting": "inpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "IDAHO MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 43,
+    "length_of_stay": 1,
+    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0450": "EMERG ROOM",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0730": "EKG/ECG",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0710": "RECOVERY ROOM",
+        "0272": "STERILE SUPPLY",
+        "0402": "ULTRASOUND"
+      },
+      "icd10pcs": {
+        "0FT44ZZ": "Resection of gallbladder, percutaneous endoscopic approach"
+      },
+      "icd10cm": {
+        "K80.10": "Calculus of gallbladder with chronic cholecystitis w/o obstruction",
+        "I10": "Essential (primary) hypertension",
+        "E66.9": "Obesity, unspecified",
+        "M19.90": "Unspecified osteoarthritis, unspecified site",
+        "Z87.891": "Personal history of nicotine dependence",
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "R10.9": "Unspecified abdominal pain"
+      }
+    },
+    "rng_key": "20261204:34:0",
+    "planted_issues": [
+      {
+        "type": "invalid_npi_check_digit",
+        "location": "FL56",
+        "field_path": "billing_provider.npi",
+        "printed_value": "2315066865",
+        "expected_value": "2315066862",
+        "description": "Billing provider NPI fails the NPI Luhn check-digit validation."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

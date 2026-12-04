@@ -1,0 +1,240 @@
+{
+  "fields": {
+    "claim_id": "claim_0079",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "OHIO MEDICAID",
+      "address": {
+        "line1": "PO BOX 53933",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "2523203981",
+      "name": {
+        "last": "OLSON",
+        "first": "TIMOTHY",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9588 GROVE LN",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "phone": "(614) 555-0136",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "OHIO MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "OLSON",
+        "first": "TIMOTHY",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "2020-06-19",
+      "sex": "M",
+      "address": {
+        "line1": "9588 GROVE LN",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "phone": "(614) 555-0136",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT038389010"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.129",
+      "Z23"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-08",
+        "date_to": "2026-01-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99393",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 210.0,
+        "units": 1,
+        "epsdt_family_plan": "Y",
+        "rendering_provider_npi": "1939755397",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-01-08",
+        "date_to": "2026-01-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90656",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 46.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1939755397",
+        "supplemental_info": "N449281012488 ML0.5"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-01-08",
+        "date_to": "2026-01-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90707",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 110.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1939755397",
+        "supplemental_info": "N400006468100 UN1"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-01-08",
+        "date_to": "2026-01-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90460",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 80.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1939755397",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-01-08",
+        "date_to": "2026-01-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90461",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 54.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1939755397",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "62-3082788",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 500.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "ZOE K WILSON NP",
+      "date": "2026-01-20"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "COLUMBUS CHILDRENS CLINIC PA",
+      "address": {
+        "line1": "6056 HICKORY ST",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      },
+      "phone": "(614) 555-0137",
+      "npi": "2565123157",
+      "other_id": "ZZ208000000X"
+    }
+  },
+  "metadata": {
+    "scenario": "well_child",
+    "specialty": "Pediatrics",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "OHIO MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 5,
+    "rendering_provider": {
+      "name": "ZOE K WILSON NP",
+      "npi": "1939755397",
+      "taxonomy": "208000000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99393": "Preventive visit, established, age 5-11",
+        "90656": "Influenza vaccine, trivalent, preservative free, IM",
+        "90707": "MMR vaccine, live, subcutaneous",
+        "90460": "Immunization admin through age 18 w/ counseling, first component",
+        "90461": "Immunization admin through age 18 w/ counseling, each addl component"
+      },
+      "icd10cm": {
+        "Z00.129": "Routine child health exam without abnormal findings",
+        "Z23": "Encounter for immunization"
+      }
+    },
+    "rng_key": "20261204:79:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

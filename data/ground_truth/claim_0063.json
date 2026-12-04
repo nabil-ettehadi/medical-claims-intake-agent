@@ -1,0 +1,204 @@
+{
+  "fields": {
+    "claim_id": "claim_0063",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "NC MEDICAID",
+      "address": {
+        "line1": "PO BOX 78516",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28202"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "8211838652",
+      "name": {
+        "last": "KOWALSKI",
+        "first": "ROBERT",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9807 WOODLAND BLVD",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "NC MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "KOWALSKI",
+        "first": "ROBERT",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1984-03-15",
+      "sex": "M",
+      "address": {
+        "line1": "9807 WOODLAND BLVD",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "phone": "(704) 555-0135",
+      "relationship_to_insured": "self",
+      "account_number": "A47754370"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.00",
+      "E78.5"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-01",
+        "date_to": "2026-06-01",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99396",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 300.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1041198346",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-06-01",
+        "date_to": "2026-06-01",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80061",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 73.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1041198346",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-06-01",
+        "date_to": "2026-06-01",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 78.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1041198346",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "83-9244218",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 451.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "ROSA RIVERA NP",
+      "date": "2026-06-04"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "STONEBRIDGE PRIMARY CARE",
+      "address": {
+        "line1": "7282 LAUREL RD",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "phone": "(704) 555-0158",
+      "npi": "2337281259",
+      "other_id": "ZZ207Q00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "preventive_adult",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "NC MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 42,
+    "rendering_provider": {
+      "name": "ROSA RIVERA NP",
+      "npi": "1041198346",
+      "taxonomy": "207Q00000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99396": "Preventive visit, established, age 40-64",
+        "80061": "Lipid panel",
+        "80053": "Comprehensive metabolic panel"
+      },
+      "icd10cm": {
+        "Z00.00": "General adult medical exam without abnormal findings",
+        "E78.5": "Hyperlipidemia, unspecified"
+      }
+    },
+    "rng_key": "20261204:63:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "fields": {
+    "claim_id": "claim_0005",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MOLINA HEALTHCARE OF NEBRASKA",
+      "address": {
+        "line1": "PO BOX 567348",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "387233786243",
+      "name": {
+        "last": "AL-RASHID",
+        "first": "STEPHANIE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8607 FOREST AVE STE 399",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "MOLINA HEALTHCARE OF NEBRASKA MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "AL-RASHID",
+        "first": "STEPHANIE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1971-08-15",
+      "sex": "F",
+      "address": {
+        "line1": "8607 FOREST AVE STE 399",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
+      },
+      "phone": "(402) 555-0120",
+      "relationship_to_insured": "self",
+      "account_number": "193080"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-11-13"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": {
+      "from": "2026-11-03",
+      "to": "2026-11-06"
+    },
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "A41.9",
+      "I10"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-11-03",
+        "date_to": "2026-11-03",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99223",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 548.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1599611229",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-11-04",
+        "date_to": "2026-11-04",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99233",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 307.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1599611229",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-11-05",
+        "date_to": "2026-11-05",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99231",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 132.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1599611229",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-11-06",
+        "date_to": "2026-11-06",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99238",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 199.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1599611229",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "74-3678223",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1186.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "DONALD DAVIS DO",
+      "date": "2026-11-13"
+    },
+    "service_facility": {
+      "name": "ST BRENDAN HOSPITAL",
+      "address": {
+        "line1": "3098 HOSPITAL DR",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102"
+      },
+      "npi": "2893526592"
+    },
+    "billing_provider": {
+      "name": "HARBOR POINT HOSPITALIST GROUP PA",
+      "address": {
+        "line1": "2594 PINE BLVD",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68114"
+      },
+      "phone": "(402) 555-0124",
+      "npi": "2551190772",
+      "other_id": "ZZ208M00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "hospitalist_admission",
+    "specialty": "Hospitalist",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "MOLINA HEALTHCARE OF NEBRASKA MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 55,
+    "rendering_provider": {
+      "name": "DONALD DAVIS DO",
+      "npi": "1599611229",
+      "taxonomy": "208M00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99223": "Initial hospital care, high complexity",
+        "99233": "Subsequent hospital care, high",
+        "99231": "Subsequent hospital care, straightforward/low",
+        "99238": "Hospital discharge day management, 30 min or less"
+      },
+      "icd10cm": {
+        "A41.9": "Sepsis, unspecified organism",
+        "I10": "Essential (primary) hypertension"
+      }
+    },
+    "rng_key": "20261204:5:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "fields": {
+    "claim_id": "claim_0139",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
+      "address": {
+        "line1": "PO BOX 41787",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "316380126",
+      "name": {
+        "last": "WHITE",
+        "first": "CARLOS",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "address": {
+        "line1": "777 SPRING ST",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "phone": "(410) 555-0164",
+      "policy_group_or_feca_number": "822798",
+      "date_of_birth": "1996-03-31",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "UHC NAVIGATE HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "WHITE",
+        "first": "CARLOS",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "date_of_birth": "1996-03-31",
+      "sex": "M",
+      "address": {
+        "line1": "777 SPRING ST",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "phone": "(410) 555-0164",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT66653247"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-10-20"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "ANDREW GARCIA DO",
+      "npi": "1020527929"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "J18.9",
+      "R50.9"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-19",
+        "date_to": "2026-10-19",
+        "place_of_service": "22",
+        "emergency": null,
+        "procedure_code": "71046",
+        "modifiers": [
+          "26"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 239.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1341471443",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "58-0053614",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 239.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "SARAH P ABDULLAH MD",
+      "date": "2026-10-20"
+    },
+    "service_facility": {
+      "name": "ST MATTHIAS HOSPITAL",
+      "address": {
+        "line1": "4934 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21218"
+      },
+      "npi": "2385291549"
+    },
+    "billing_provider": {
+      "name": "BALTIMORE IMAGING PHYSICIANS LLC",
+      "address": {
+        "line1": "4999 JEFFERSON TRL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21218"
+      },
+      "phone": "(410) 555-0149",
+      "npi": "2883695399",
+      "other_id": "ZZ2085R0202X"
+    }
+  },
+  "metadata": {
+    "scenario": "radiology_chest_read",
+    "specialty": "Radiology",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "UHC NAVIGATE HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 30,
+    "rendering_provider": {
+      "name": "SARAH P ABDULLAH MD",
+      "npi": "1341471443",
+      "taxonomy": "2085R0202X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "71046": "Chest X-ray, 2 views"
+      },
+      "icd10cm": {
+        "J18.9": "Pneumonia, unspecified organism",
+        "R50.9": "Fever, unspecified"
+      }
+    },
+    "rng_key": "20261204:139:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

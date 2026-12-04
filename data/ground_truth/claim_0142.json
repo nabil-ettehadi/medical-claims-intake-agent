@@ -1,0 +1,175 @@
+{
+  "fields": {
+    "claim_id": "claim_0142",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - CGS ADMINISTRATORS (J15)",
+      "address": {
+        "line1": "PO BOX 37953",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46206"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "6JK3C50RR86",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "CAMPBELL",
+        "first": "CHARLES",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1958-09-12",
+      "sex": "M",
+      "address": {
+        "line1": "5174 OAK CT",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40205"
+      },
+      "phone": "(502) 555-0110",
+      "relationship_to_insured": "self",
+      "account_number": "A80787477"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "LINDA CHEN MD",
+      "npi": "1058279187"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "E11.9",
+      "Z79.84"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-13",
+        "date_to": "2026-04-13",
+        "place_of_service": "81",
+        "emergency": null,
+        "procedure_code": "83036",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 56.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-04-13",
+        "date_to": "2026-04-13",
+        "place_of_service": "81",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 20.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "39-4917763",
+      "type": "EIN"
+    },
+    "accept_assignment": false,
+    "has_other_health_plan": false,
+    "total_charge": 76.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "SIGNATURE ON FILE",
+      "date": "2026-04-19"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "CEDAR HILLS DIAGNOSTIC LABORATORIES PLLC",
+      "address": {
+        "line1": "497 E ADAMS BLVD",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220"
+      },
+      "phone": "(502) 555-0139",
+      "npi": "2670495979",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "independent_lab",
+    "specialty": "Clinical Laboratory",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 67,
+    "rendering_provider": null,
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "83036": "Hemoglobin A1c",
+        "36415": "Routine venipuncture"
+      },
+      "icd10cm": {
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "Z79.84": "Long term (current) use of oral hypoglycemic drugs"
+      }
+    },
+    "rng_key": "20261204:142:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

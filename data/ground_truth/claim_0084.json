@@ -1,0 +1,176 @@
+{
+  "fields": {
+    "claim_id": "claim_0084",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+      "address": {
+        "line1": "PO BOX 439316",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40201"
+      }
+    },
+    "insurance_type": "TRICARE",
+    "insured": {
+      "id": "04518875157",
+      "name": {
+        "last": "SULLIVAN",
+        "first": "MINH",
+        "middle_initial": "K",
+        "suffix": null
+      },
+      "address": {
+        "line1": "7046 CHESTNUT BLVD",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1971-07-07",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "TRICARE PRIME"
+    },
+    "patient": {
+      "name": {
+        "last": "SULLIVAN",
+        "first": "MINH",
+        "middle_initial": "K",
+        "suffix": null
+      },
+      "date_of_birth": "1971-07-07",
+      "sex": "M",
+      "address": {
+        "line1": "7046 CHESTNUT BLVD",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220"
+      },
+      "phone": "(502) 555-0146",
+      "relationship_to_insured": "self",
+      "account_number": "PT893429408"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "F43.23"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-25",
+        "date_to": "2026-03-25",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90791",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 400.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "41-9465480",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 400.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "AIDEN N KOWALSKI PHD",
+      "date": "2026-03-27"
+    },
+    "service_facility": {
+      "name": "AIDEN KOWALSKI PHD",
+      "address": {
+        "line1": "4125 ORCHARD WAY",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220"
+      },
+      "npi": "1042312847"
+    },
+    "billing_provider": {
+      "name": "AIDEN KOWALSKI PHD",
+      "address": {
+        "line1": "4125 ORCHARD WAY",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220"
+      },
+      "phone": "(502) 555-0171",
+      "npi": "1042312847",
+      "other_id": "ZZ103T00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "psych_diagnostic_eval",
+    "specialty": "Psychology",
+    "setting": "professional",
+    "payer_category": "tricare",
+    "payer_subtype": null,
+    "payer_plan": "TRICARE PRIME",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 54,
+    "rendering_provider": {
+      "name": "AIDEN N KOWALSKI PHD",
+      "npi": "1042312847",
+      "taxonomy": "103T00000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "90791": "Psychiatric diagnostic evaluation"
+      },
+      "icd10cm": {
+        "F43.23": "Adjustment disorder with mixed anxiety and depressed mood"
+      }
+    },
+    "rng_key": "20261204:84:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

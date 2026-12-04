@@ -1,0 +1,236 @@
+{
+  "fields": {
+    "claim_id": "claim_0122",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "TEXAS MEDICAID",
+      "address": {
+        "line1": "PO BOX 66938",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78701"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "120289712",
+      "name": {
+        "last": "SMITH-JONES",
+        "first": "LUCAS",
+        "middle_initial": "E",
+        "suffix": "II"
+      },
+      "address": {
+        "line1": "9255 MAIN PL",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78701"
+      },
+      "phone": "(512) 555-0119",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "TEXAS MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "SMITH-JONES",
+        "first": "LUCAS",
+        "middle_initial": "E",
+        "suffix": "II"
+      },
+      "date_of_birth": "1970-11-27",
+      "sex": "M",
+      "address": {
+        "line1": "9255 MAIN PL",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78701"
+      },
+      "phone": "(512) 555-0119",
+      "relationship_to_insured": "self",
+      "account_number": "0905907"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M17.11"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-21",
+        "date_to": "2026-07-21",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99214",
+        "modifiers": [
+          "25"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 241.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1222280152",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-07-21",
+        "date_to": "2026-07-21",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "20610",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 236.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1222280152",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-07-21",
+        "date_to": "2026-07-21",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "J3301",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 44.0,
+        "units": 4,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1222280152",
+        "supplemental_info": "N400003029305 ML4"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-07-21",
+        "date_to": "2026-07-21",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "73562",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 160.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1222280152",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "74-6882466",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 681.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "HANNAH L YOUNG DO",
+      "date": "2026-07-23"
+    },
+    "service_facility": {
+      "name": "AUSTIN BONE AND JOINT PA",
+      "address": {
+        "line1": "7795 RIDGE CT",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "npi": "2520561731"
+    },
+    "billing_provider": {
+      "name": "AUSTIN BONE AND JOINT PA",
+      "address": {
+        "line1": "7795 RIDGE CT",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "phone": "(512) 555-0110",
+      "npi": "2520561731",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "ortho_knee_injection",
+    "specialty": "Orthopedic Surgery",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "TEXAS MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 55,
+    "rendering_provider": {
+      "name": "HANNAH L YOUNG DO",
+      "npi": "1222280152",
+      "taxonomy": "207X00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99214": "Office visit, established, moderate complexity",
+        "20610": "Arthrocentesis/injection, major joint, without ultrasound",
+        "J3301": "Injection, triamcinolone acetonide, per 10 mg",
+        "73562": "Knee X-ray, 3 views"
+      },
+      "icd10cm": {
+        "M17.11": "Unilateral primary osteoarthritis, right knee"
+      }
+    },
+    "rng_key": "20261204:122:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

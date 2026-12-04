@@ -1,0 +1,258 @@
+{
+  "fields": {
+    "claim_id": "claim_0004",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "CIGNA HEALTHCARE",
+      "address": {
+        "line1": "PO BOX 59783",
+        "line2": null,
+        "city": "CHATTANOOGA",
+        "state": "TN",
+        "zip": "37422"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "U7609702401",
+      "name": {
+        "last": "O'CONNOR",
+        "first": "DOROTHY",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3823 MAGNOLIA LN",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95823"
+      },
+      "phone": "(916) 555-0150",
+      "policy_group_or_feca_number": "3670110",
+      "date_of_birth": "1975-01-24",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "CIGNA OPEN ACCESS PLUS"
+    },
+    "patient": {
+      "name": {
+        "last": "O'CONNOR",
+        "first": "MELISSA",
+        "middle_initial": "K",
+        "suffix": null
+      },
+      "date_of_birth": "2014-12-31",
+      "sex": "F",
+      "address": {
+        "line1": "3823 MAGNOLIA LN",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95823"
+      },
+      "phone": null,
+      "relationship_to_insured": "child",
+      "account_number": "ACCT205234781"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.129",
+      "Z23"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99393",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 193.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1866106101",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90744",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 42.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1866106101",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90656",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 42.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1866106101",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90715",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 69.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1866106101",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90460",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 111.0,
+        "units": 3,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1866106101",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90461",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 50.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1866106101",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "61-8892247",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 507.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "THOMAS B KING NP",
+      "date": "2026-03-06"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "LAKEVIEW PEDIATRICS INC",
+      "address": {
+        "line1": "3917 ELM DR",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95816"
+      },
+      "phone": "(916) 555-0171",
+      "npi": "2190361941",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "well_child",
+    "specialty": "Pediatrics",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "CIGNA OPEN ACCESS PLUS",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 11,
+    "rendering_provider": {
+      "name": "THOMAS B KING NP",
+      "npi": "1866106101",
+      "taxonomy": "208000000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99393": "Preventive visit, established, age 5-11",
+        "90744": "Hepatitis B vaccine, pediatric/adolescent, IM",
+        "90656": "Influenza vaccine, trivalent, preservative free, IM",
+        "90715": "Tdap vaccine, 7 years or older, IM",
+        "90460": "Immunization admin through age 18 w/ counseling, first component",
+        "90461": "Immunization admin through age 18 w/ counseling, each addl component"
+      },
+      "icd10cm": {
+        "Z00.129": "Routine child health exam without abnormal findings",
+        "Z23": "Encounter for immunization"
+      }
+    },
+    "rng_key": "20261204:4:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

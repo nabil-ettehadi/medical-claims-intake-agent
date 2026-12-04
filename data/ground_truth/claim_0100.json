@@ -1,0 +1,263 @@
+{
+  "fields": {
+    "claim_id": "claim_0100",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "STONEBRIDGE MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "1128 HEALTH PKWY",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      },
+      "phone": "(404) 555-0140",
+      "npi": "2934877699"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "27639332",
+    "medical_record_number": "M70915385",
+    "type_of_bill": "0131",
+    "federal_tax_id": "46-2387148",
+    "statement_period": {
+      "from": "2026-02-09",
+      "through": "2026-02-09"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "O'BRIEN",
+        "first": "TERRELL",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5161 VALLEY ST",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "date_of_birth": "1971-02-26",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-02-09",
+      "hour": "19",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "O'BRIEN",
+        "first": "TERRELL",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5161 VALLEY ST",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-09",
+        "units": 6,
+        "total_charges": 288.42,
+        "non_covered_charges": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-09",
+        "units": 1,
+        "total_charges": 214.42,
+        "non_covered_charges": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "84484",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-09",
+        "units": 2,
+        "total_charges": 582.0,
+        "non_covered_charges": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-09",
+        "units": 1,
+        "total_charges": 122.53,
+        "non_covered_charges": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99285",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-09",
+        "units": 1,
+        "total_charges": 3931.09,
+        "non_covered_charges": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": "93005",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-09",
+        "units": 1,
+        "total_charges": 188.9,
+        "non_covered_charges": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0762",
+        "description": "OBSERVATION ROOM",
+        "hcpcs": "G0378",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-09",
+        "units": 19,
+        "total_charges": 1202.89,
+        "non_covered_charges": null,
+        "line_number": 7
+      }
+    ],
+    "total_charges": 6530.25,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-02-22",
+    "payers": [
+      {
+        "name": "PEACH STATE HEALTH PLAN",
+        "health_plan_id": "86830",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "O'BRIEN",
+          "first": "TERRELL",
+          "middle_initial": "G",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "5364583301",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "R07.89",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "E11.9",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "R07.89"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1238690717",
+      "last": "THOMPSON",
+      "first": "AIDEN"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_observation",
+    "setting": "outpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "PEACH STATE HEALTH PLAN MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 54,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "revenue": {
+        "0450": "EMERG ROOM",
+        "0762": "OBSERVATION ROOM",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0730": "EKG/ECG",
+        "0250": "PHARMACY"
+      },
+      "cpt_hcpcs": {
+        "99285": "ED visit, high complexity",
+        "G0378": "Hospital observation service, per hour",
+        "80053": "Comprehensive metabolic panel",
+        "84484": "Troponin, quantitative",
+        "85025": "Complete blood count with automated differential",
+        "93005": "ECG, routine 12-lead, tracing only"
+      },
+      "icd10cm": {
+        "R07.89": "Other chest pain",
+        "E11.9": "Type 2 diabetes mellitus without complications"
+      }
+    },
+    "rng_key": "20261204:100:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "fields": {
+    "claim_id": "claim_0028",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "address": {
+        "line1": "PO BOX 051251",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "HAU818332261",
+      "name": {
+        "last": "HILL",
+        "first": "DEBORAH",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3453 MEADOWBROOK BLVD UNIT 97",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222"
+      },
+      "phone": "(414) 555-0169",
+      "policy_group_or_feca_number": "SA979466",
+      "date_of_birth": "1970-07-15",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "BCBS BLUECARD PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "HILL",
+        "first": "DEBORAH",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "date_of_birth": "1970-07-15",
+      "sex": "F",
+      "address": {
+        "line1": "3453 MEADOWBROOK BLVD UNIT 97",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222"
+      },
+      "phone": "(414) 555-0169",
+      "relationship_to_insured": "self",
+      "account_number": "7056304"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": {
+      "from": "2026-06-08",
+      "to": "2026-06-10"
+    },
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M17.11"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": "PA13620868718",
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-08",
+        "date_to": "2026-06-08",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "27447",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 6698.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1131380549",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "71-6597998",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 6698.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "SARAH J MENSAH MD",
+      "date": "2026-06-14"
+    },
+    "service_facility": {
+      "name": "FAIRMONT HEALTH SYSTEM",
+      "address": {
+        "line1": "522 MEADOW CT",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      },
+      "npi": "2576395802"
+    },
+    "billing_provider": {
+      "name": "MILWAUKEE BONE AND JOINT INC",
+      "address": {
+        "line1": "5473 S VALLEY DR",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222"
+      },
+      "phone": "(414) 555-0180",
+      "npi": "2979069525",
+      "other_id": "ZZ207X00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "surgeon_total_knee",
+    "specialty": "Orthopedic Surgery",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS BLUECARD PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 55,
+    "rendering_provider": {
+      "name": "SARAH J MENSAH MD",
+      "npi": "1131380549",
+      "taxonomy": "207X00000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "27447": "Total knee arthroplasty"
+      },
+      "icd10cm": {
+        "M17.11": "Unilateral primary osteoarthritis, right knee"
+      }
+    },
+    "rng_key": "20261204:28:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

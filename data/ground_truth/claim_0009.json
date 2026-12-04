@@ -1,0 +1,250 @@
+{
+  "fields": {
+    "claim_id": "claim_0009",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5)",
+      "address": {
+        "line1": "PO BOX 14505",
+        "line2": null,
+        "city": "MADISON",
+        "state": "WI",
+        "zip": "53708"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "3DF5KV6DG27",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "MURPHY",
+        "first": "FRANK",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1945-07-19",
+      "sex": "M",
+      "address": {
+        "line1": "7834 BIRCH WAY",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
+      },
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "A277200"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-10-14"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "NOAH R OLSON MD",
+      "npi": "1703557060"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M75.101"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-09-29",
+        "date_to": "2026-09-29",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 305.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1133825269",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-09-29",
+        "date_to": "2026-09-29",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 118.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1133825269",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-09-29",
+        "date_to": "2026-09-29",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 254.0,
+        "units": 2,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1133825269",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-10-03",
+        "date_to": "2026-10-03",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 118.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1133825269",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-10-03",
+        "date_to": "2026-10-03",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 122.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1133825269",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "52-0717018",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 917.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MICHAEL PARK PT, DPT",
+      "date": "2026-10-14"
+    },
+    "service_facility": {
+      "name": "OMAHA SPORTS AND SPINE REHAB PA",
+      "address": {
+        "line1": "1753 MEADOWBROOK PL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68114"
+      },
+      "npi": "2087690808"
+    },
+    "billing_provider": {
+      "name": "OMAHA SPORTS AND SPINE REHAB PA",
+      "address": {
+        "line1": "1753 MEADOWBROOK PL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68114"
+      },
+      "phone": "(402) 555-0172",
+      "npi": "2087690808",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 81,
+    "rendering_provider": {
+      "name": "MICHAEL PARK PT, DPT",
+      "npi": "1133825269",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "97162": "PT evaluation, moderate complexity",
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97530": "Therapeutic activities, each 15 minutes",
+        "97112": "Neuromuscular re-education, each 15 minutes"
+      },
+      "icd10cm": {
+        "M75.101": "Unspecified rotator cuff tear, right shoulder, not traumatic"
+      }
+    },
+    "rng_key": "20261204:9:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}

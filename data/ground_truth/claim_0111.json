@@ -1,0 +1,215 @@
+{
+  "fields": {
+    "claim_id": "claim_0111",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "AETNA MEDICARE",
+      "address": {
+        "line1": "PO BOX 13299",
+        "line2": null,
+        "city": "LEXINGTON",
+        "state": "KY",
+        "zip": "40512"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W321143748",
+      "name": {
+        "last": "WANG",
+        "first": "RUTH",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8438 PRAIRIE RD",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
+      },
+      "phone": "(402) 555-0190",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1940-06-22",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "AETNA MEDICARE PREMIER PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "WANG",
+        "first": "RUTH",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "date_of_birth": "1940-06-22",
+      "sex": "F",
+      "address": {
+        "line1": "8438 PRAIRIE RD",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
+      },
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "ACCT629255"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-07-31"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "I48.91",
+      "I25.10"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-29",
+        "date_to": "2026-07-29",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99215",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 378.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1975157532",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-07-29",
+        "date_to": "2026-07-29",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "93000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 85.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1975157532",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-07-29",
+        "date_to": "2026-07-29",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "93306",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 1444.0,
+        "units": 1,
+        "epsdt_family_plan": null,
+        "rendering_provider_npi": "1975157532",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "88-4252953",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1907.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "AIDEN J THOMPSON DO",
+      "date": "2026-07-31"
+    },
+    "service_facility": {
+      "name": "OMAHA HEART AND VASCULAR PC",
+      "address": {
+        "line1": "7946 SPRING WAY",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102"
+      },
+      "npi": "2961308394"
+    },
+    "billing_provider": {
+      "name": "OMAHA HEART AND VASCULAR PC",
+      "address": {
+        "line1": "7946 SPRING WAY",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102"
+      },
+      "phone": "(402) 555-0108",
+      "npi": "2961308394",
+      "other_id": "ZZ207RC0000X"
+    }
+  },
+  "metadata": {
+    "scenario": "cardiology_afib",
+    "specialty": "Cardiology",
+    "setting": "professional",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "AETNA MEDICARE PREMIER PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 86,
+    "rendering_provider": {
+      "name": "AIDEN J THOMPSON DO",
+      "npi": "1975157532",
+      "taxonomy": "207RC0000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "cpt_hcpcs": {
+        "99215": "Office visit, established, high complexity",
+        "93000": "ECG, routine 12-lead, with interpretation and report",
+        "93306": "Echocardiography, transthoracic, complete with Doppler"
+      },
+      "icd10cm": {
+        "I48.91": "Unspecified atrial fibrillation",
+        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina"
+      }
+    },
+    "rng_key": "20261204:111:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.0.0",
+    "schema_version": "1.0",
+    "synthetic": true
+  }
+}
