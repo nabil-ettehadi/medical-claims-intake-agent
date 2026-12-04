@@ -83,7 +83,7 @@ def build_dataset(cfg, config_path="config.toml", verbose=True):
         pdf_path, gt_path = pdf_dir / f"{cid}.pdf", gt_dir / f"{cid}.json"
         (render_cms1500 if doc["form_type"] == "CMS-1500" else render_ub04)(fields, pdf_path)
         gt_path.write_text(json.dumps({"fields": fields, "metadata": meta}, indent=2) + "\n",
-                           encoding="utf-8")
+                           encoding="utf-8", newline="\n")  # LF on every OS -> identical bytes
         is_cms = doc["form_type"] == "CMS-1500"
         n_dx = len(fields["diagnosis_codes"]) if is_cms else 1 + len(fields["other_diagnoses"])
         records.append({

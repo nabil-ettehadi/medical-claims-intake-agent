@@ -61,7 +61,7 @@ def write_split(data_dir, records):
     (data_dir / "splits").mkdir(parents=True, exist_ok=True)
     for name in ("dev", "eval"):
         ids = sorted(r["claim_id"] for r in records if r["split"] == name)
-        (data_dir / "splits" / f"{name}.txt").write_text("\n".join(ids) + "\n", encoding="utf-8")
+        (data_dir / "splits" / f"{name}.txt").write_text("\n".join(ids) + "\n", encoding="utf-8", newline="\n")
     write_manifest(data_dir / "manifest.csv", records)
 
 
@@ -73,7 +73,7 @@ MANIFEST_COLUMNS = ["claim_id", "split", "form_type", "setting", "scenario", "pa
 
 def write_manifest(path, records):
     with open(path, "w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=MANIFEST_COLUMNS)
+        w = csv.DictWriter(fh, fieldnames=MANIFEST_COLUMNS, lineterminator="\n")
         w.writeheader()
         for r in sorted(records, key=lambda r: r["claim_id"]):
             w.writerow({k: r.get(k) for k in MANIFEST_COLUMNS})
