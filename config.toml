@@ -1,0 +1,52 @@
+# =============================================================================
+# Synthetic medical claims dataset - generator configuration
+# =============================================================================
+# Every number that shapes the dataset lives here. Change a value and re-run:
+#
+#     python -m generator build          # regenerate documents + split
+#     python -m generator split          # re-split only (documents untouched)
+#
+# Determinism: everything is driven by the seeds below. Re-running with the
+# same config produces byte-identical files. Changing counts or mixes re-plans
+# the dataset (documents may change), so commit the data you evaluate on.
+
+[dataset]
+seed = 20261204
+output_dir = "data"
+n_cms1500 = 120          # professional claims (physicians, clinics, labs)
+n_ub04 = 80              # institutional claims (hospitals, facilities)
+
+# Dates of service are drawn from this window (ISO dates).
+service_date_start = "2026-01-05"
+service_date_end = "2026-11-20"
+# Claims are never "signed"/created after this date.
+latest_claim_date = "2026-12-03"
+
+[split]
+seed = 7
+n_dev = 60               # the remaining documents go to "eval"
+# The split is stratified on these attributes so that dev and eval have the
+# same mix. Order matters: earlier keys are balanced most strictly.
+stratify_on = ["form_type", "payer_category", "difficulty", "has_planted_issues"]
+
+[difficulty]
+# Share of documents at each difficulty level (applied per form type).
+#   easy     - single page, few lines, one payer, clean data
+#   moderate - more diagnoses / modifiers, sometimes secondary insurance,
+#              dependents, prior authorizations, resubmissions
+#   hard     - multi-page claims, secondary insurance, many lines/diagnoses
+easy = 0.40
+moderate = 0.45
+hard = 0.15
+
+# Share of documents that contain planted billing problems (wrong totals,
+# invalid codes, bad NPI check digit, missing IDs, ...). Applied per form type.
+planted_issue_rate = 0.10
+
+[payer_mix]
+# Relative weights per payer category (applied per form type).
+medicare = 0.24              # Original Medicare (Part A / Part B via a MAC)
+medicare_advantage = 0.14    # Medicare Advantage plans run by private insurers
+medicaid = 0.20              # State Medicaid fee-for-service and managed care
+commercial = 0.38            # Aetna, UnitedHealthcare, Cigna, BCBS, Humana ...
+tricare = 0.04               # Military health plan

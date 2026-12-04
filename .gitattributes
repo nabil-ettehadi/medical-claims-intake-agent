@@ -1,0 +1,8 @@
+# Source files: normalize to LF in the repository
+* text=auto eol=lf
+
+# Generated dataset: store byte-for-byte (no line-ending conversion), so the
+# reproducibility test can compare a fresh build against the committed files.
+data/** -text
+*.pdf binary
+*.png binary

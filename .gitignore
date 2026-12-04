@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local previews / scratch (regenerate with tools/render_previews.py)
+previews/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
