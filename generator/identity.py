@@ -93,9 +93,21 @@ def phone(rng, area_code, kind="person") -> str:
     return f"({area_code}) 555-01{rng.randint(lo, lo + 49):02d}"
 
 
-def make_clia(rng) -> str:
-    """CLIA certificate number: 2 digits, the letter D, 7 digits."""
-    return f"{rng.randint(1, 99):02d}D{rng.randint(0, 9999999):07d}"
+# CMS (SSA) state codes - the first two digits of CLIA and CMS certification numbers
+CMS_STATE_CODES = {
+    "AL": "01", "AK": "02", "AZ": "03", "AR": "04", "CA": "05", "CO": "06", "CT": "07", "DE": "08",
+    "DC": "09", "FL": "10", "GA": "11", "HI": "12", "ID": "13", "IL": "14", "IN": "15", "IA": "16",
+    "KS": "17", "KY": "18", "LA": "19", "ME": "20", "MD": "21", "MA": "22", "MI": "23", "MN": "24",
+    "MS": "25", "MO": "26", "MT": "27", "NE": "28", "NV": "29", "NH": "30", "NJ": "31", "NM": "32",
+    "NY": "33", "NC": "34", "ND": "35", "OH": "36", "OK": "37", "OR": "38", "PA": "39", "RI": "41",
+    "SC": "42", "SD": "43", "TN": "44", "TX": "45", "UT": "46", "VT": "47", "VA": "49", "WA": "50",
+    "WV": "51", "WI": "52", "WY": "53",
+}
+
+
+def make_clia(rng, state) -> str:
+    """CLIA certificate number (10 characters): CMS state code, the letter D, 7 digits."""
+    return f"{CMS_STATE_CODES[state]}D{rng.randint(0, 9999999):07d}"
 
 
 def entity_rng(key, *parts):
@@ -195,6 +207,11 @@ SAINTS = ["ANNE", "BRENDAN", "CLARE", "DOMINIC", "ELIAS", "GABRIEL", "HELENA", "
 HOSPITAL_TAXONOMY = "282N00000X"   # General acute care hospital
 RENAL_TAXONOMY = "261QE0700X"      # End-stage renal disease treatment clinic
 ASC_TAXONOMY = "261QA1903X"        # Ambulatory surgical clinic/center
+# NUCC taxonomy of individual clinicians whose credential is not a physician's
+CREDENTIAL_TAXONOMY = {"NP": "363L00000X", "PA-C": "363A00000X", "LCSW": "1041C0700X",
+                       "LPC": "101YP2500X", "OD": "152W00000X"}
+# physicians working in a specialty whose SPECIALTIES taxonomy describes a facility
+CLINICIAN_TAXONOMY = {"Urgent Care": "207Q00000X"}
 
 
 def clinician(rng, specialty, city_info, key):
@@ -204,13 +221,16 @@ def clinician(rng, specialty, city_info, key):
     name = person_name(rng, sex)
     name["suffix"] = None
     e = entity_rng(key, "clinician", city_info[0], specialty, name["first"], name["middle_initial"], name["last"])
-    return {"name": name, "credential": e.choice(creds) if creds else None,
+    credential = e.choice(creds) if creds else None
+    # the taxonomy describes the individual: NPs, PAs, social workers ... have their own codes
+    taxonomy = CREDENTIAL_TAXONOMY.get(credential, CLINICIAN_TAXONOMY.get(specialty, taxonomy))
+    return {"name": name, "credential": credential,
             "npi": make_npi(e, 1), "taxonomy": taxonomy, "specialty": specialty}
 
 
 def _org_identity(e, city_info, taxonomy):
     return {"address": address_in(e, city_info, allow_unit=False), "phone": phone(e, city_info[3], "org"),
-            "npi": make_npi(e, 2), "ein": make_ein(e), "taxonomy": taxonomy, "clia": make_clia(e)}
+            "npi": make_npi(e, 2), "ein": make_ein(e), "taxonomy": taxonomy, "clia": make_clia(e, city_info[1])}
 
 
 def provider_org(rng, specialty, city_info, key):

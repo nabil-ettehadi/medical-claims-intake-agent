@@ -58,7 +58,13 @@ DROP_IF_PRESENT = {
     "N18.4": {"N18.6"},
     "Z86.73": {"I63.9"},                            # history of stroke vs current stroke
     "I10": {"I11.0", "I12.0", "I12.9", "I13.0"},    # hypertension is part of the combination code
+    "M19.90": {"M16.11", "M16.12", "M17.11", "M17.12"},  # unspecified-site vs site-specific arthritis
 }
+# chronic conditions / status codes that are implausible below a minimum age
+MIN_AGE = {"I25.10": 40, "Z95.1": 50, "Z86.73": 40, "N18.30": 40, "M19.90": 40, "I48.91": 40,
+           "Z79.01": 30, "E78.5": 25, "G47.33": 25, "Z96.651": 40}
+# stays where a "hard" document must not mean a longer, complicated stay
+NO_LOS_BUMP = {"ip_vaginal_delivery", "ip_total_knee", "ip_total_hip"}
 # sign/symptom -> definitive diagnoses it is routinely part of (guideline I.B.5)
 INTEGRAL_SYMPTOMS = {
     "R30.0": {"N39.0"},
@@ -168,7 +174,7 @@ def add_comorbidities(ctx, principal, secondary, scenario_key):
     k = {"easy": (0, 1), "moderate": (1, 3), "hard": (3, 6)}[ctx.difficulty]
     want = ctx.rng.randint(*k)
     present = {principal, *secondary}
-    pool = [c for c in COMORBIDITY_POOL if c not in present]
+    pool = [c for c in COMORBIDITY_POOL if c not in present and ctx.age >= MIN_AGE.get(c, 0)]
     ctx.rng.shuffle(pool)
     for code in pool:
         if want <= 0:
@@ -340,6 +346,7 @@ class Ctx:
         self.window_end = dt.date.fromisoformat(cfg["dataset"]["service_date_end"])
         self.latest_claim = dt.date.fromisoformat(cfg["dataset"]["latest_claim_date"])
         self.dx_map = {}     # diagnosis code -> code that replaced it (coding rules)
+        self.age = 0         # patient age, set once the patient exists
 
 
 def make_patient(ctx, sc, first_dos):
@@ -348,6 +355,7 @@ def make_patient(ctx, sc, first_dos):
     age = rng.randint(lo, hi)
     sex = sc["sex"] or rng.choice("MF")
     dob = pick_dob(rng, age, first_dos)
+    ctx.age = age
     name = ident.person_name(rng, sex, tricky_rate=ctx.tricky_rate)
     if age < 18:
         name["suffix"] = None
@@ -517,7 +525,8 @@ def sample_optional(ctx, opt_dx, opt_k, side, exclude=()):
         lo = min(hi, lo + 1)
         hi = hi + 1
     k = rng.randint(lo, hi) if hi >= lo else 0
-    pool = [apply_side(c, side) for c in opt_dx if apply_side(c, side) not in exclude]
+    pool = [apply_side(c, side) for c in opt_dx
+            if apply_side(c, side) not in exclude and ctx.age >= MIN_AGE.get(apply_side(c, side), 0)]
     rng.shuffle(pool)
     return pool[:k]
 
@@ -669,6 +678,9 @@ def build_professional_lines(ctx, sc, dx, slot_codes, dates, patient, payer_cat,
                 c = rng.choice(code) if isinstance(code, tuple) else code
                 add(c, ptrs(spec["ptr"]), d, mods=mods, units=rng.randint(*spec["units"]))
 
+    # a venipuncture is only billed when a laboratory test is billed
+    if not any(C.is_lab_test(l["code"]) for l in lines):
+        lines[:] = [l for l in lines if l["code"] != "36415"]
     # Z23 listed for vaccines that were not given (e.g. no vaccine due) -> remove
     if dx and dx[-1] == "Z23" and not any(l["code"] in C.VACCINE_PRODUCTS for l in lines):
         dx.pop()
@@ -679,6 +691,10 @@ def build_professional_lines(ctx, sc, dx, slot_codes, dates, patient, payer_cat,
         # Medicare: CLIA-waived office tests carry modifier QW
         if medicare_like and pos in ("11", "20") and ln["code"] in C.CLIA_WAIVED:
             ln["mods"].append("QW")
+        # Original Medicare: single-dose container fully used -> JZ (a whole Kenalog vial here)
+        if payer_cat == "medicare" and ln["code"] in C.SINGLE_DOSE_UNITS \
+                and ln["units"] % C.SINGLE_DOSE_UNITS[ln["code"]] == 0:
+            ln["mods"].append("JZ")
     return lines
 
 
@@ -767,8 +783,9 @@ def build_cms1500(ctx, sc):
     end_ref = last_dos
     if sc["hospitalization"] or pos == "21":
         hospitalist = sc["key"].startswith("hospitalist")
-        h_from = dates[0] - dt.timedelta(days=0 if hospitalist else rng.randint(0, 1))
-        h_to = dates[-1] + dt.timedelta(days=0 if hospitalist else rng.randint(1, 3))
+        # elective surgery: admitted the morning of surgery; urgent surgery: up to a day before
+        h_from = dates[0] - dt.timedelta(days=0 if (hospitalist or scheduled) else rng.randint(0, 1))
+        h_to = dates[-1] + dt.timedelta(days=0 if hospitalist else rng.randint(1, 2 if scheduled else 3))
         hosp = {"from": iso(h_from), "to": iso(h_to)}
         end_ref = max(end_ref, h_to)
     claim_date = min(end_ref + dt.timedelta(days=rng.randint(1, 12)), ctx.latest_claim)
@@ -838,7 +855,8 @@ def build_cms1500(ctx, sc):
         prior_auth = rng.choice(["PA", "AUTH", ""]) + "".join(rng.choice("0123456789") for _ in range(rng.randint(8, 11)))
 
     copay = None
-    if cat == "commercial" and pos in ("11", "20", "10", "02") and rng.random() < 0.35:
+    preventive_only = sc["key"] in ("preventive_adult", "well_child", "adult_vaccines")   # ACA sec. 2713
+    if cat == "commercial" and pos in ("11", "20", "10", "02") and not preventive_only and rng.random() < 0.35:
         copay = money(rng.choice([20, 25, 30, 40, 50, 75]))
 
     # Box 27: assignment is mandatory for Medicaid, Medicare labs and non-physician
@@ -951,7 +969,7 @@ def build_ub04(ctx, sc):
     adm_type = rng.choice(sc["adm_type"]) if inpatient else None
     if inpatient:
         los = rng.randint(*sc["los"])
-        if ctx.difficulty == "hard":
+        if ctx.difficulty == "hard" and key not in NO_LOS_BUMP:
             los = sc["los"][1] + rng.randint(0, 2)
         admit = pick_first_date(ctx, los + 2, scheduled=(adm_type == "3"))
         discharge = admit + dt.timedelta(days=los)
@@ -1090,6 +1108,20 @@ def build_ub04(ctx, sc):
             for ln in lines:      # echo done the next morning
                 if ln["hcpcs"] == "93306":
                     ln["service_date"] = iso(dates[0] + dt.timedelta(days=1))
+    # Original Medicare: drugs from single-dose containers carry JZ (nothing discarded) or
+    # are followed by a JW line with the discarded amount (CMS JW/JZ policy)
+    if cat == "medicare":
+        for ln in list(lines):
+            per = C.SINGLE_DOSE_UNITS.get(ln["hcpcs"])
+            if not per:
+                continue
+            waste = -ln["units"] % per
+            if waste == 0:
+                ln["modifiers"].append("JZ")
+            else:
+                jw = dict(ln, modifiers=[m for m in ln["modifiers"] if m in ("JA", "JB")] + ["JW"], units=waste,
+                          total_charges=money(ln["total_charges"] / ln["units"] * waste))
+                lines.insert(lines.index(ln) + 1, jw)
     # Medicaid requires the NDC for physician-administered drugs (FL43)
     if cat == "medicaid":
         for ln in lines:
@@ -1180,6 +1212,8 @@ def build_ub04(ctx, sc):
         status = rng.choice(sc["status"])
         if patient["age"] < 60 and status in ("03", "62"):
             status = "01"
+        if status == "03" and los < 3:     # SNF needs a 3-day qualifying stay (42 CFR 409.30)
+            status = "06"
     elif sc.get("ed"):
         admission = {"date": iso(dates[0]), "hour": f"{arrival_hour:02d}", "type": "1", "point_of_origin": "1"}
         discharge_hour, status = None, "01"
@@ -1221,6 +1255,11 @@ def build_ub04(ctx, sc):
         employers.append(cov["primary_sub"]["employer"])
 
     other_dx = [{"code": c, "poa": assign_poa(ctx, c) if inpatient else None} for c in secondary]
+    # severe sepsis is present on admission exactly when one of its organ dysfunctions is
+    sev = next((x for x in other_dx if x["code"] == "R65.20"), None)
+    if sev and inpatient:
+        od = [x["poa"] for x in other_dx if x["code"] in ORGAN_DYSFUNCTION]
+        sev["poa"] = "Y" if "Y" in od else od[0]
     drg = drg_for(sc, secondary) if inpatient else None
     admitting = ADMITTING_DX.get(principal, principal) if inpatient else None
 

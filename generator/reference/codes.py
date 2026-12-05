@@ -345,6 +345,10 @@ NDC_FOR_HCPCS = {
     "J9045": ("00703424801", "ML", 5),       # carboplatin 10 mg/mL 45 mL vial (Teva); 50 mg = 5 mL
     "Q4081": ("55513014410", "ML", 0.01),    # Epogen 10,000 U/mL vials; 100 U = 0.01 mL
 }
+# Separately payable drugs supplied in single-dose containers (billing units per
+# container). Medicare requires JZ (nothing discarded) or a separate JW line for the
+# discarded amount on these (CMS JW/JZ policy; ESRD facilities since 1/1/2025).
+SINGLE_DOSE_UNITS = {"Q4081": 100, "J9271": 100, "J9305": 50, "J3301": 4}
 # Seasonal influenza vaccine (CPT 90656, Fluzone trivalent 0.5 mL syringes, carton
 # of 10): the NDC changes every season (July-June). Key = first year of the season.
 FLU_90656_NDC = {2025: "49281042550", 2026: "49281042650"}
@@ -465,6 +469,8 @@ MODIFIERS = {
     "V5": "Vascular access: any vascular catheter",
     "V6": "Vascular access: arteriovenous graft",
     "V7": "Vascular access: arteriovenous fistula",
+    "JW": "Drug amount discarded/not administered to any patient",
+    "JZ": "Zero drug amount discarded/not administered to any patient",
 }
 
 # UB-04 code sets (subset)

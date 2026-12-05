@@ -102,7 +102,8 @@ PROFESSIONAL = [
       lines=[L(("99214", "99215", "99204")), L("93000", [0]), L("93306", [0], p=0.35)], weight=3),
     P("ed_physician", "Emergency Medicine", ["23"], (18, 92), facility="hospital",
       dx=[("R07.9", "R07.89", "R10.9", "R55", "R51.9")], opt_dx=["I10", "E86.0"], opt_k=(0, 2),
-      lines=[L(("99284", "99285", "99283")), L("93010", [0], p=0.5)], weight=4),
+      lines=[L(("99284", "99285", "99283")), L("93010", ["R07.9", "R07.89", "R55"], requires=True, p=0.7)],
+      weight=4),
     P("hospitalist_admission", "Hospitalist", ["21"], (40, 95), facility="hospital",
       dx=[("J18.9", "I50.23", "J44.1", "A41.9")], opt_dx=["J96.01", "E87.1", "N17.9", "I10", "E11.9"],
       opt_k=(1, 3), lines=[L("HOSPITAL_COURSE")], visits=(3, 6), visit_gap=(1, 1),
@@ -179,7 +180,7 @@ COMMON_ADMIT = [A("0250"), A("0258", p=0.8), A("0270", p=0.8), A("0301"), A("030
 # Additional services seen on longer / more complex stays (one summary line per
 # revenue code; added to moderate and hard inpatient claims)
 EXTRA_ANCILLARIES = ["0251", "0252", "0260", "0271", "0302", "0306", "0307", "0402", "0412",
-                     "0430", "0434", "0440", "0444", "0460", "0636", "0731", "0921", "0942"]
+                     "0430", "0434", "0440", "0444", "0460", "0731", "0921", "0942"]
 ED_ADMIT = [A("0450")]
 SURGICAL = [A("0360"), A("0370"), A("0710"), A("0272", p=0.7)]
 
@@ -222,12 +223,12 @@ INPATIENT = [
     I("ip_total_knee", ("M17.1{k}",), ("470", "470", "469"), (1, 3),
       COMMON_ADMIT + SURGICAL + [A("0278", units=(1, 1), unit_charge=(9000, 18000)), A("0424"), A("0420"), A("0320")],
       (55, 85), opt_dx=["E66.9", "I10", "E78.5", "Z68.30"], opt_k=(0, 2), procedures=["0SR{K}0J9"],
-      side=True, adm_type=("3",), origin=("2",), status=("01", "06", "62"), prior_auth_p=0.8,
+      side=True, adm_type=("3",), origin=("2",), status=("01", "06", "03"), prior_auth_p=0.8,
       operating=True, attending="Orthopedic Surgery", weight=2.5),
     I("ip_total_hip", ("M16.1{k}",), ("470", "470", "469"), (1, 3),
       COMMON_ADMIT + SURGICAL + [A("0278", units=(1, 1), unit_charge=(9000, 18000)), A("0424"), A("0420"), A("0320")],
       (55, 85), opt_dx=["E66.9", "I10", "E78.5"], opt_k=(0, 2), procedures=["0SR{H}0J9"],
-      side=True, adm_type=("3",), origin=("2",), status=("01", "06", "62"), prior_auth_p=0.8,
+      side=True, adm_type=("3",), origin=("2",), status=("01", "06", "03"), prior_auth_p=0.8,
       operating=True, attending="Orthopedic Surgery", weight=1.5),
     I("ip_lap_chole", ("K80.00", "K80.12"), ("419", "418", "417"), (1, 3),
       ED_ADMIT + COMMON_ADMIT + SURGICAL + [A("0402")], (25, 80), opt_dx=["E66.9", "I10", "E87.1"],
@@ -236,7 +237,7 @@ INPATIENT = [
     I("ip_appendectomy", ("K35.80",), ("399", "398", "397"), (1, 3),
       ED_ADMIT + COMMON_ADMIT + SURGICAL + [A("0352")], (8, 70), opt_dx=["E86.0"], opt_k=(0, 1),
       procedures=["0DTJ4ZZ"], operating=True, attending="General Surgery", weight=1.5),
-    I("ip_vaginal_delivery", ("O80",), ("807", "807", "807"), (1, 3),
+    I("ip_vaginal_delivery", ("O80",), ("807", "807", "807"), (1, 2),
       [A("0250"), A("0258", p=0.8), A("0270"), A("0300"), A("0720"), A("0370", p=0.7)],
       (18, 42), sex="F", req_dx=["Z37.0", "Z3A.39"], procedures=["10E0XZZ"],
       payers={"medicaid", "commercial", "tricare"}, adm_type=("2",), room="0122", operating=True,

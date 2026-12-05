@@ -28,7 +28,7 @@ from pypdf import PdfReader
 from generator.builder import (UNSCHEDULED_PROF, apply_coding_rules, federal_holidays, is_business_day,
                                pick_dob, age_on)
 from generator.dataset import build_dataset, load_config
-from generator.identity import is_valid_npi
+from generator.identity import CMS_STATE_CODES, CREDENTIAL_TAXONOMY, is_valid_npi
 from generator.issues import ISSUE_TYPES, resolve_path
 from generator.reference import codes as C
 from generator.reference.scenarios import SCENARIOS
@@ -452,6 +452,7 @@ def test_cms1500_payer_conventions(fields, meta):
     has_lab = any(C.is_lab_test(l["procedure_code"]) for l in fields["service_lines"])
     if fields["clia_number"]:
         assert has_lab and re.fullmatch(r"\d{2}D\d{7}", fields["clia_number"])
+        assert fields["clia_number"][:2] == CMS_STATE_CODES[fields["billing_provider"]["address"]["state"]]
         assert fields["prior_authorization_number"] is None
     if has_lab and cat in ("medicare", "medicare_advantage"):
         assert fields["clia_number"]
@@ -462,6 +463,17 @@ def test_cms1500_payer_conventions(fields, meta):
         assert sf["npi"] != fields["billing_provider"]["npi"]
     if cat in ("medicare", "medicare_advantage"):
         assert sf is not None
+    if meta["scenario"] in ("preventive_adult", "well_child", "adult_vaccines"):
+        assert fields["amount_paid"] is None               # no cost sharing on preventive care
+    if meta["scenario"] == "independent_lab":
+        assert any(C.is_lab_test(l["procedure_code"]) and l["procedure_code"] != "36415"
+                   for l in fields["service_lines"])
+    rp = meta["rendering_provider"]
+    if rp and rp["name"].split()[-1] in CREDENTIAL_TAXONOMY:
+        assert rp["taxonomy"] == CREDENTIAL_TAXONOMY[rp["name"].split()[-1]]
+    oid = fields["billing_provider"]["other_id"]
+    if oid and fields["billing_provider"]["name"].split()[-1] in CREDENTIAL_TAXONOMY:
+        assert oid == "ZZ" + CREDENTIAL_TAXONOMY[fields["billing_provider"]["name"].split()[-1]]
 
 
 @pytest.mark.parametrize("fields,meta", CLAIMS, ids=ids(CLAIMS))
@@ -556,6 +568,32 @@ def test_ub04_billing_conventions(fields, meta):
                     if not planted(meta, "line_date_outside_statement_period")}) == 1
     occ = {o["code"] for o in fields["occurrence_codes"]}
     assert not ({"05", "11"} <= occ)
+    # Original Medicare: single-dose drugs carry JZ or are followed by a JW (discarded) line
+    lines = fields["service_lines"]
+    for i, l in enumerate(lines):
+        per = C.SINGLE_DOSE_UNITS.get(l["hcpcs"])
+        if not per or "JW" in l["modifiers"] or planted(meta, "duplicate_service_line"):
+            continue
+        if meta["payer_category"] != "medicare":
+            assert not {"JW", "JZ"} & set(l["modifiers"])
+        elif "JZ" in l["modifiers"]:
+            assert l["units"] % per == 0
+        else:
+            nxt = lines[i + 1]
+            assert nxt["hcpcs"] == l["hcpcs"] and "JW" in nxt["modifiers"]
+            assert nxt["service_date"] == l["service_date"] and (l["units"] + nxt["units"]) % per == 0
+    if meta["setting"] == "inpatient":
+        status, los = fields["patient_discharge_status"], meta["length_of_stay"]
+        if status == "03":
+            assert los >= 3                               # SNF 3-day qualifying stay
+        if meta["scenario"] in ("ip_total_knee", "ip_total_hip"):
+            assert status != "62"                         # unilateral joint: no IRF
+        if meta["scenario"] == "ip_vaginal_delivery":
+            assert los <= 2                               # O80 = uncomplicated delivery
+        sev = [x for x in fields["other_diagnoses"] if x["code"] == "R65.20"]
+        if sev:
+            od = [x["poa"] for x in fields["other_diagnoses"] if x["code"] in ("J96.01", "N17.9", "G93.41")]
+            assert sev[0]["poa"] == ("Y" if "Y" in od else od[0])
     if meta["payer_category"] == "medicare":
         assert fields["payers"][0]["name"] == ("MEDICARE PART A" if meta["setting"] == "inpatient" else "MEDICARE")
 
@@ -592,3 +630,21 @@ def test_pick_dob(service, age):
     for _ in range(50):
         dob = pick_dob(rng, age, service)
         assert age_on(dob, service) == age and dob < service
+
+
+def test_medicare_single_dose_drug_modifiers():
+    """Original Medicare: JZ when a single-dose vial is fully used, otherwise a JW line for the waste."""
+    from generator.builder import build_claim
+    f, _, _ = build_claim(9001, "CMS-1500", "easy", "medicare", CFG, scenario_key="ortho_knee_injection")
+    kenalog = [l for l in f["service_lines"] if l["procedure_code"] == "J3301"]
+    assert kenalog and all("JZ" in l["modifiers"] for l in kenalog)
+    f, _, _ = build_claim(9002, "UB-04", "moderate", "medicare", CFG, scenario_key="op_chemotherapy")
+    lines = f["service_lines"]
+    keytruda = [l for l in lines if l["hcpcs"] == "J9271"]
+    assert keytruda and all("JZ" in l["modifiers"] for l in keytruda)          # 200 mg = 2 full vials
+    for i, l in enumerate(lines):
+        if l["hcpcs"] == "J9305" and "JW" not in l["modifiers"]:               # 500 mg vials
+            if l["units"] % 50:
+                assert "JW" in lines[i + 1]["modifiers"] and (l["units"] + lines[i + 1]["units"]) % 50 == 0
+            else:
+                assert "JZ" in l["modifiers"]
