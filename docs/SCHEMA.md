@@ -1,4 +1,4 @@
-# Answer-key schema (v1.0)
+# Answer-key schema (v1.1)
 
 Every document `data/pdfs/claim_XXXX.pdf` has an answer key
 `data/ground_truth/claim_XXXX.json` with two top-level objects:
@@ -21,6 +21,8 @@ Converting the printed text into these formats is part of the extraction task, j
 | ICD-10 codes without the decimal point (per NUCC/NUBC instructions) | Standard dotted code | `E1165` → `"E11.65"` |
 | Money in separate dollar / cents columns | Number | `1234 56` → `1234.56` |
 | Names `LAST SUFFIX, FIRST, MI` | `{last, first, middle_initial, suffix}` | `SMITH JR, JOHN, A` |
+| Phone numbers (CMS-1500 prints `(614) 5550123`) | `"(614) 555-0123"` | |
+| Referring provider (box 17) and signature (box 31) | the printed string `FIRST MI LAST CREDENTIAL` | `"JUAN YOUNG MD"` |
 | UB-04 FL44 `HCPCS+modifiers` run together (`73721RT`) | `hcpcs` + `modifiers` list | `"73721"`, `["RT"]` |
 | Diagnosis pointers `ABC` | List of letters | `["A","B","C"]` |
 | Check boxes | Booleans or the selected value | `"insurance_type": "MEDICARE"` |
@@ -46,11 +48,11 @@ The X12 837P column gives the matching location in the electronic claim, for ori
 | `patient.address`, `patient.phone` | 5 | N3/N4 |
 | `patient.relationship_to_insured` | 6 | SBR02 / PAT01 |
 | `insured.address`, `insured.phone` | 7 | 2010BA N3/N4 |
-| `other_insured.insured_name` | 9 | 2330A NM1 |
-| `other_insured.policy_or_group_number` | 9a | 2320 SBR03 |
-| `other_insured.insurance_plan_name` | 9d | 2320 SBR04 |
+| `other_insured.insured_name` | 9 (a name, or the string `"SAME"` for a Medigap policy held by the patient) | 2330A NM1 |
+| `other_insured.policy_or_group_number` | 9a (`MEDIGAP` + policy number for Medigap) | 2320 SBR03 |
+| `other_insured.insurance_plan_name` | 9d (the 5-digit Medigap COBA ID for Medigap) | 2320 SBR04 |
 | `condition_related_to.*` | 10a–10c | CLM11 |
-| `claim_codes` | 10d | K3 |
+| `claim_codes` | 10d (`MCD` + Medicaid ID for Medicare + Medicaid dual eligibles) | K3 |
 | `insured.policy_group_or_feca_number` | 11 (`NONE` for Original Medicare) | SBR03 |
 | `insured.date_of_birth`, `insured.sex` | 11a | 2010BA DMG |
 | `insured.other_claim_id` | 11b | |
@@ -67,6 +69,7 @@ The X12 837P column gives the matching location in the electronic claim, for ori
 | `diagnosis_codes` (A–L, in order) | 21 | HI\*ABK / ABF |
 | `resubmission` `{code, original_ref_no}` | 22 | CLM05-3, REF\*F8 |
 | `prior_authorization_number` | 23 | REF\*G1 |
+| `clia_number` | 23 (CLIA certificate number when lab tests are billed; then no prior authorization) | REF\*X4 |
 | `service_lines[]` | 24 | 2400 |
 | └ `date_from`, `date_to` | 24A | DTP\*472 |
 | └ `place_of_service` | 24B | SV105 |
@@ -75,7 +78,8 @@ The X12 837P column gives the matching location in the electronic claim, for ori
 | └ `diagnosis_pointers` | 24E | SV107 |
 | └ `charges` | 24F | SV102 |
 | └ `units` | 24G | SV104 |
-| └ `epsdt_family_plan` | 24H | SV111/SV112 |
+| └ `epsdt` | 24H shaded area (`Y` on Medicaid EPSDT well-child visits) | SV111 |
+| └ `family_planning` | 24H unshaded area | SV112 |
 | └ `rendering_provider_npi` | 24J | 2420A NM1\*82 |
 | └ `supplemental_info` (e.g. NDC `N4…`) | 24 shaded area | 2410 LIN/CTP |
 | `federal_tax_id` `{number, type}` | 25 | 2010AA REF\*EI |
@@ -88,11 +92,16 @@ The X12 837P column gives the matching location in the electronic claim, for ori
 | `billing_provider` `{name, address, phone, npi, other_id}` | 33, 33a, 33b | 2010AA, PRV |
 | `page_count` | number of pages | |
 
+`service_lines[].line_number` counts across pages (lines 7–12 are rows 1–6 of page 2).
+Payer conventions: when Original Medicare is primary, boxes 4, 6, 7, 11 (except `NONE`), 11a–d, 14
+qualifier and 24C are blank (`null`); Medicaid claims print `Y` in 24H for EPSDT visits and VFC
+vaccines at `$0.00` with modifier `SL`.
+
 ## UB-04 (`form_type: "UB-04"`)
 
 | JSON path | Form locator | 837I |
 |---|---|---|
-| `billing_provider` `{name, address, phone, npi}` | FL1, FL56 | 2010AA |
+| `billing_provider` `{name, address, phone, npi}` | FL1, FL56 (NPI in the FL50 header row) | 2010AA |
 | `pay_to_provider` | FL2 | 2010AB |
 | `patient_control_number` | FL3a | CLM01 |
 | `medical_record_number` | FL3b | REF\*EA |
@@ -103,15 +112,16 @@ The X12 837P column gives the matching location in the electronic claim, for ori
 | `admission` `{date, hour, type, point_of_origin}` | FL12–FL15 | DTP\*435, CL101, CL102 |
 | `discharge_hour` | FL16 | DTP\*096 |
 | `patient_discharge_status` | FL17 | CL103 |
-| `condition_codes` | FL18–FL28 | HI\*BG |
+| `condition_codes` | FL18–FL28 (e.g. `71` dialysis full care in unit; `D1`/`D2`/`D9` claim-change reason on corrected claims) | HI\*BG |
 | `accident_state` | FL29 | |
-| `occurrence_codes` `[{code, date}]` | FL31–FL34 | HI\*BH |
+| `occurrence_codes` `[{code, date}]` | FL31–FL34 (`05` accident, `11` onset, `35` PT start, `51` last Kt/V) | HI\*BH |
 | `occurrence_spans` | FL35–FL36 | HI\*BI |
 | `responsible_party` | FL38 | |
-| `value_codes` `[{code, amount}]` (e.g. `80` covered days, `A8` weight kg, `A9` height cm) | FL39–FL41 | HI\*BE |
+| `value_codes` `[{code, amount}]` (`80` covered days; dialysis: `48` hemoglobin, `A8` weight kg, `A9` height cm, `D5` Kt/V) | FL39–FL41 (filled row by row: a39, a40, a41, b39 …) | HI\*BE |
 | `service_lines[]` | FL42–FL48 (22 lines per page) | 2400 SV2 |
 | └ `revenue_code` | FL42 | SV201 |
 | └ `description` | FL43 | |
+| └ `supplemental_info` | FL43, before the description (Medicaid drug NDC `N4… ML2`) | LIN/CTP |
 | └ `hcpcs`, `modifiers`, `rate` | FL44 (HCPCS or room rate) | SV202, SV206 |
 | └ `service_date` | FL45 (outpatient) | DTP\*472 |
 | └ `units` | FL46 | SV205 |
@@ -156,13 +166,17 @@ Exempt codes have `"poa": null` (blank on the form).
 | `patient_age` | Age on the first date of service |
 | `length_of_stay`, `drg_note` | Inpatient only |
 | `rendering_provider` | CMS-1500: name/NPI/taxonomy of the clinician (name is not printed in box 24) |
-| `code_descriptions` | Short descriptions of every code on the claim (ICD-10-CM, ICD-10-PCS, CPT/HCPCS, revenue codes) |
+| `code_descriptions` | Short descriptions of every code printed on the claim (ICD-10-CM, ICD-10-PCS, CPT/HCPCS, revenue codes); a planted invalid code is described as `INVALID CODE - …` |
 | `planted_issues` | List of deliberately planted problems (below) |
 | `has_planted_issues`, `generator_version`, `schema_version`, `synthetic`, `rng_key` | Bookkeeping |
 
 ## Planted issues
 
-About 10% of documents (per form type) contain one or two deliberate billing problems, the kind a claims-review team catches:
+About 10% of documents (per form type) contain one or two deliberate billing problems, the kind a
+claims-review team catches. Every type appears at least once. `field_path` points into `fields`
+and always resolves to `printed_value`; list items are addressed by index (`service_lines[3].units`,
+0-based) or, for value codes, by code (`value_codes[code=80].amount`). Two problems on one claim
+never touch the same service line.
 
 ```json
 {
@@ -181,8 +195,8 @@ About 10% of documents (per form type) contain one or two deliberate billing pro
 | `invalid_diagnosis_code` | both | Deleted or non-billable ICD-10-CM code (e.g. `M54.5`, `E11.6`, `R05`) |
 | `invalid_npi_check_digit` | both | Billing NPI fails the Luhn check digit |
 | `missing_insured_id` | both | Insured / member ID is blank |
-| `duplicate_service_line` | both | Same service billed twice |
-| `laterality_mismatch` | both | `RT`/`LT` modifier contradicts the diagnosis laterality |
+| `duplicate_service_line` | both (UB-04 outpatient) | Same service billed twice (`expected_value` is `null`: the line should not exist) |
+| `laterality_mismatch` | both (UB-04 outpatient) | `RT`/`LT` modifier contradicts the diagnosis laterality |
 | `diagnosis_pointer_out_of_range` | CMS-1500 | 24E points at a letter with no diagnosis in box 21 |
 | `signature_date_before_service` | CMS-1500 | Claim signed before the services were rendered |
 | `preventive_code_age_mismatch` | CMS-1500 | Preventive E/M code for the wrong age band |
