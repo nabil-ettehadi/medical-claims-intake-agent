@@ -17,9 +17,9 @@
       "npi": "2933569677"
     },
     "pay_to_provider": null,
-    "patient_control_number": "323304425682",
-    "medical_record_number": "2122097",
-    "type_of_bill": "0111",
+    "patient_control_number": "97409414",
+    "medical_record_number": "MR446366",
+    "type_of_bill": "0117",
     "federal_tax_id": "88-8873026",
     "statement_period": {
       "from": "2026-10-05",
@@ -45,15 +45,22 @@
     },
     "admission": {
       "date": "2026-10-05",
-      "hour": "03",
+      "hour": "12",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "09",
-    "patient_discharge_status": "06",
-    "condition_codes": [],
+    "discharge_hour": "18",
+    "patient_discharge_status": "01",
+    "condition_codes": [
+      "D2"
+    ],
     "accident_state": null,
-    "occurrence_codes": [],
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-10-03"
+      }
+    ],
     "occurrence_spans": [],
     "responsible_party": {
       "name": {
@@ -195,22 +202,22 @@
         "line_number": 9
       },
       {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
+        "revenue_code": "0731",
+        "description": "TELEMETRY",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 13,
-        "total_charges": 4613.31,
+        "units": 1,
+        "total_charges": 262.27,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 10
       }
     ],
-    "total_charges": 24316.1,
+    "total_charges": 19965.06,
     "total_non_covered_charges": null,
-    "creation_date": "2026-10-11",
+    "creation_date": "2026-10-16",
     "payers": [
       {
         "name": "MINNESOTA MEDICAL ASSISTANCE",
@@ -236,7 +243,7 @@
       }
     ],
     "treatment_authorization_codes": [],
-    "document_control_number": null,
+    "document_control_number": "50535688323304",
     "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
@@ -272,13 +279,13 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1749200824",
-      "last": "GONZALEZ",
-      "first": "ROSA"
+      "npi": "1314893045",
+      "last": "WANG",
+      "first": "RICHARD"
     },
     "operating_provider": null,
     "other_providers": [],
-    "remarks": null,
+    "remarks": "CORRECTED CLAIM - REVISED HCPCS/REV CODES",
     "code_code": {
       "qualifier": "B3",
       "code": "282N00000X"
@@ -318,7 +325,7 @@
         "0305": "LAB/HEMATOLOGY",
         "0306": "LAB/BACT-MICRO",
         "0450": "EMERG ROOM",
-        "0636": "DRUGS/DETAIL CODE"
+        "0731": "TELEMETRY"
       }
     },
     "rng_key": "20261204:118:0",

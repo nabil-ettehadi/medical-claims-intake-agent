@@ -87,7 +87,7 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
-    "clia_number": "62D3166387",
+    "clia_number": "13D8009619",
     "service_lines": [
       {
         "line_number": 1,
@@ -195,7 +195,7 @@
     "rendering_provider": {
       "name": "LUIS ROBINSON NP",
       "npi": "1788290488",
-      "taxonomy": "207Q00000X"
+      "taxonomy": "363L00000X"
     },
     "difficulty": "easy",
     "code_descriptions": {

@@ -82,7 +82,8 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "Z00.00"
+      "Z00.01",
+      "E66.9"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
@@ -112,12 +113,12 @@
         "date_to": "2026-04-07",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "85025",
+        "procedure_code": "80061",
         "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 50.0,
+        "charges": 77.0,
         "units": 1,
         "epsdt": null,
         "family_planning": null,
@@ -126,6 +127,24 @@
       },
       {
         "line_number": 3,
+        "date_from": "2026-04-07",
+        "date_to": "2026-04-07",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 83.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1158215842",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
         "date_from": "2026-04-07",
         "date_to": "2026-04-07",
         "place_of_service": "11",
@@ -144,12 +163,12 @@
       }
     ],
     "federal_tax_id": {
-      "number": "399733678",
+      "number": "205303824",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 359.0,
+    "total_charge": 469.0,
     "amount_paid": null,
     "physician_signature": {
       "name": "GEORGE R LEE DO",
@@ -157,16 +176,16 @@
     },
     "service_facility": null,
     "billing_provider": {
-      "name": "JONES FAMILY PRACTICE PC",
+      "name": "BIRMINGHAM FAMILY MEDICINE LLC",
       "address": {
-        "line1": "2419 SPRING LN",
+        "line1": "2962 HIGH BLVD",
         "line2": null,
         "city": "BIRMINGHAM",
         "state": "AL",
-        "zip": "35209"
+        "zip": "35216"
       },
-      "phone": "(205) 555-0108",
-      "npi": "2637781198",
+      "phone": "(205) 555-0134",
+      "npi": "2999240650",
       "other_id": "ZZ207Q00000X"
     }
   },
@@ -188,11 +207,13 @@
     "difficulty": "easy",
     "code_descriptions": {
       "icd10cm": {
-        "Z00.00": "General adult medical exam without abnormal findings"
+        "E66.9": "Obesity, unspecified",
+        "Z00.01": "General adult medical exam with abnormal findings"
       },
       "cpt_hcpcs": {
         "36415": "Routine venipuncture",
-        "85025": "Complete blood count with automated differential",
+        "80053": "Comprehensive metabolic panel",
+        "80061": "Lipid panel",
         "99395": "Preventive visit, established, age 18-39"
       }
     },

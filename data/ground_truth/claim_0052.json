@@ -55,7 +55,7 @@
       },
       "phone": "(512) 555-0151",
       "relationship_to_insured": "self",
-      "account_number": "ACCT364249693"
+      "account_number": "PT95377364"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,13 +67,10 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-07-10"
+      "date": "2026-07-07"
     },
     "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": {
-      "date": "2026-07-04",
-      "qualifier": "431"
-    },
+    "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
     "referring_provider": null,
@@ -104,66 +101,48 @@
           "A",
           "B"
         ],
-        "charges": 787.0,
+        "charges": 767.0,
         "units": 1,
         "epsdt": null,
         "family_planning": null,
-        "rendering_provider_npi": "1680943259",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-07-06",
-        "date_to": "2026-07-06",
-        "place_of_service": "23",
-        "emergency": true,
-        "procedure_code": "93010",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 36.0,
-        "units": 1,
-        "epsdt": null,
-        "family_planning": null,
-        "rendering_provider_npi": "1680943259",
+        "rendering_provider_npi": "1119136566",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "390104243",
+      "number": "839579761",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 823.0,
+    "total_charge": 767.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "WEI W SCOTT DO",
-      "date": "2026-07-10"
+      "name": "NORA J KOWALSKI DO",
+      "date": "2026-07-07"
     },
     "service_facility": {
-      "name": "SUMMIT REGIONAL MEDICAL CENTER",
+      "name": "AUSTIN GENERAL HOSPITAL",
       "address": {
-        "line1": "3410 WELLNESS WAY",
+        "line1": "7887 MEADOWBROOK RD",
         "line2": null,
         "city": "AUSTIN",
         "state": "TX",
         "zip": "78745"
       },
-      "npi": "2613297581"
+      "npi": "2804804534"
     },
     "billing_provider": {
-      "name": "AUSTIN EMERGENCY MEDICINE GROUP PC",
+      "name": "STONEBRIDGE EMERGENCY PHYSICIANS PA",
       "address": {
-        "line1": "5129 MAIN TRL",
+        "line1": "978 WILLOW WAY",
         "line2": null,
         "city": "AUSTIN",
         "state": "TX",
         "zip": "78704"
       },
-      "phone": "(512) 555-0127",
-      "npi": "2020866739",
+      "phone": "(512) 555-0129",
+      "npi": "2870049980",
       "other_id": null
     }
   },
@@ -178,8 +157,8 @@
     "secondary_payer_category": null,
     "patient_age": 68,
     "rendering_provider": {
-      "name": "WEI W SCOTT DO",
-      "npi": "1680943259",
+      "name": "NORA J KOWALSKI DO",
+      "npi": "1119136566",
       "taxonomy": "207P00000X"
     },
     "difficulty": "easy",
@@ -189,7 +168,6 @@
         "R51.9": "Headache, unspecified"
       },
       "cpt_hcpcs": {
-        "93010": "ECG, routine 12-lead, interpretation and report only",
         "99285": "ED visit, high medical decision making"
       }
     },

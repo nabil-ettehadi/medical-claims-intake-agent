@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "ST JUDE HOSPITAL",
       "address": {
-        "line1": "2872 HOSPITAL DR",
+        "line1": "8408 WASHINGTON ST",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
@@ -96,8 +96,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 14,
-        "total_charges": 427.14,
+        "units": 11,
+        "total_charges": 258.5,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 3
@@ -109,8 +109,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 4,
-        "total_charges": 944.36,
+        "units": 2,
+        "total_charges": 548.98,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 4
@@ -135,8 +135,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 6,
-        "total_charges": 271.26,
+        "units": 3,
+        "total_charges": 125.52,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 6
@@ -213,8 +213,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 1,
-        "total_charges": 68.36,
+        "units": 2,
+        "total_charges": 210.62,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 12
@@ -265,8 +265,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 705.81,
+        "units": 6,
+        "total_charges": 502.68,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 16
@@ -279,7 +279,7 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 336.15,
+        "total_charges": 342.46,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 17
@@ -291,8 +291,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 1,
-        "total_charges": 247.85,
+        "units": 3,
+        "total_charges": 783.84,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 18
@@ -305,7 +305,7 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 370.26,
+        "total_charges": 381.0,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 19
@@ -324,19 +324,6 @@
         "line_number": 20
       },
       {
-        "revenue_code": "0460",
-        "description": "PULMONARY FUNC",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 382.0,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 21
-      },
-      {
         "revenue_code": "0710",
         "description": "RECOVERY ROOM",
         "hcpcs": null,
@@ -347,7 +334,7 @@
         "total_charges": 1596.63,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 22
+        "line_number": 21
       },
       {
         "revenue_code": "0731",
@@ -356,8 +343,21 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 3,
-        "total_charges": 784.14,
+        "units": 2,
+        "total_charges": 519.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0921",
+        "description": "PERI VASCUL LAB",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 738.81,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 23
@@ -376,7 +376,7 @@
         "line_number": 24
       }
     ],
-    "total_charges": 37151.27,
+    "total_charges": 37025.35,
     "total_non_covered_charges": null,
     "creation_date": "2026-02-05",
     "payers": [
@@ -546,9 +546,9 @@
         "0440": "SPEECH PATHOLOGY",
         "0444": "SPEECH PATH/EVAL",
         "0450": "EMERG ROOM",
-        "0460": "PULMONARY FUNC",
         "0710": "RECOVERY ROOM",
         "0731": "TELEMETRY",
+        "0921": "PERI VASCUL LAB",
         "0942": "EDUC/TRAINING"
       }
     },

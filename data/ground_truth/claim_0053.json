@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "MAPLEWOOD COMMUNITY HOSPITAL",
       "address": {
-        "line1": "3646 HEALTH PKWY",
+        "line1": "1154 JEFFERSON PL",
         "line2": null,
         "city": "MINNEAPOLIS",
         "state": "MN",
@@ -17,8 +17,8 @@
       "npi": "2467235737"
     },
     "pay_to_provider": null,
-    "patient_control_number": "52908177439",
-    "medical_record_number": "M031447",
+    "patient_control_number": "92219217",
+    "medical_record_number": "M191480765",
     "type_of_bill": "0111",
     "federal_tax_id": "87-1502714",
     "statement_period": {
@@ -45,36 +45,17 @@
     },
     "admission": {
       "date": "2026-02-13",
-      "hour": "12",
+      "hour": "02",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "10",
+    "discharge_hour": "15",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
-    "occurrence_codes": [
-      {
-        "code": "11",
-        "date": "2026-02-10"
-      }
-    ],
+    "occurrence_codes": [],
     "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "O'NEILL",
-        "first": "JOSHUA",
-        "middle_initial": "B",
-        "suffix": null
-      },
-      "address": {
-        "line1": "6774 W MONROE BLVD",
-        "line2": null,
-        "city": "MINNEAPOLIS",
-        "state": "MN",
-        "zip": "55401"
-      }
-    },
+    "responsible_party": null,
     "value_codes": [
       {
         "code": "80",
@@ -102,24 +83,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 59,
-        "total_charges": 10630.62,
+        "units": 44,
+        "total_charges": 2615.36,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 2
-      },
-      {
-        "revenue_code": "0251",
-        "description": "DRUGS/GENERIC",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 13,
-        "total_charges": 585.65,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 3
       },
       {
         "revenue_code": "0258",
@@ -128,37 +96,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 12,
-        "total_charges": 1711.56,
+        "units": 3,
+        "total_charges": 412.08,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0260",
-        "description": "IV THERAPY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 204.55,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 18,
-        "total_charges": 1373.94,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 6
+        "line_number": 3
       },
       {
         "revenue_code": "0272",
@@ -168,10 +110,10 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 129.75,
+        "total_charges": 83.4,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 7
+        "line_number": 4
       },
       {
         "revenue_code": "0301",
@@ -180,11 +122,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 15,
-        "total_charges": 2459.7,
+        "units": 19,
+        "total_charges": 1499.86,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 8
+        "line_number": 5
       },
       {
         "revenue_code": "0305",
@@ -194,23 +136,10 @@
         "rate": null,
         "service_date": null,
         "units": 9,
-        "total_charges": 653.31,
+        "total_charges": 639.9,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 9
-      },
-      {
-        "revenue_code": "0307",
-        "description": "LAB/UROLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 98.79,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 10
+        "line_number": 6
       },
       {
         "revenue_code": "0360",
@@ -220,10 +149,10 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 13751.59,
+        "total_charges": 8172.85,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 11
+        "line_number": 7
       },
       {
         "revenue_code": "0370",
@@ -233,10 +162,10 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 2797.27,
+        "total_charges": 4369.57,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 12
+        "line_number": 8
       },
       {
         "revenue_code": "0402",
@@ -246,10 +175,10 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 771.9,
+        "total_charges": 757.83,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 13
+        "line_number": 9
       },
       {
         "revenue_code": "0450",
@@ -259,10 +188,10 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 3691.85,
+        "total_charges": 2799.85,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 14
+        "line_number": 10
       },
       {
         "revenue_code": "0710",
@@ -272,28 +201,15 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 1530.87,
+        "total_charges": 2362.81,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 15
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 370.0,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 16
+        "line_number": 11
       }
     ],
-    "total_charges": 45085.35,
+    "total_charges": 28037.51,
     "total_non_covered_charges": null,
-    "creation_date": "2026-02-22",
+    "creation_date": "2026-02-19",
     "payers": [
       {
         "name": "AMBETTER FROM CENTENE",
@@ -320,9 +236,7 @@
     ],
     "treatment_authorization_codes": [],
     "document_control_number": null,
-    "employer_names": [
-      "COPPERLEAF HOSPITALITY"
-    ],
+    "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
       "code": "K80.00",
@@ -330,11 +244,11 @@
     },
     "other_diagnoses": [
       {
-        "code": "I25.10",
+        "code": "E78.5",
         "poa": "Y"
       },
       {
-        "code": "E66.9",
+        "code": "E03.9",
         "poa": "Y"
       }
     ],
@@ -348,14 +262,14 @@
     },
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1232449854",
-      "last": "JONES",
-      "first": "LIAM"
+      "npi": "1232792279",
+      "last": "RODRIGUEZ",
+      "first": "NGOC"
     },
     "operating_provider": {
-      "npi": "1232449854",
-      "last": "JONES",
-      "first": "LIAM"
+      "npi": "1232792279",
+      "last": "RODRIGUEZ",
+      "first": "NGOC"
     },
     "other_providers": [],
     "remarks": null,
@@ -378,8 +292,8 @@
     "difficulty": "moderate",
     "code_descriptions": {
       "icd10cm": {
-        "E66.9": "Obesity, unspecified",
-        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
+        "E03.9": "Hypothyroidism, unspecified",
+        "E78.5": "Hyperlipidemia, unspecified",
         "K80.00": "Calculus of gallbladder with acute cholecystitis w/o obstruction",
         "R10.11": "Right upper quadrant pain"
       },
@@ -390,20 +304,15 @@
       "revenue": {
         "0120": "ROOM-BOARD/SEMI",
         "0250": "PHARMACY",
-        "0251": "DRUGS/GENERIC",
         "0258": "IV SOLUTIONS",
-        "0260": "IV THERAPY",
-        "0270": "MED-SUR SUPPLIES",
         "0272": "STERILE SUPPLY",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
-        "0307": "LAB/UROLOGY",
         "0360": "OR SERVICES",
         "0370": "ANESTHESIA",
         "0402": "ULTRASOUND",
         "0450": "EMERG ROOM",
-        "0710": "RECOVERY ROOM",
-        "0730": "EKG/ECG"
+        "0710": "RECOVERY ROOM"
       }
     },
     "rng_key": "20261204:53:0",

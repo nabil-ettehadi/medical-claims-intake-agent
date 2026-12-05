@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "ST ELIAS HOSPITAL",
       "address": {
-        "line1": "3439 HEALTH PKWY",
+        "line1": "8485 W PINE PL",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
@@ -188,8 +188,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 4,
-        "total_charges": 1178.0,
+        "units": 2,
+        "total_charges": 468.78,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 9
@@ -234,30 +234,17 @@
         "line_number": 12
       },
       {
-        "revenue_code": "0402",
-        "description": "ULTRASOUND",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 717.78,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 13
-      },
-      {
         "revenue_code": "0412",
         "description": "INHALATION SVC",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 10,
-        "total_charges": 1733.2,
+        "units": 9,
+        "total_charges": 1215.45,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 14
+        "line_number": 13
       },
       {
         "revenue_code": "0420",
@@ -270,7 +257,7 @@
         "total_charges": 719.55,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 15
+        "line_number": 14
       },
       {
         "revenue_code": "0424",
@@ -281,6 +268,19 @@
         "service_date": null,
         "units": 1,
         "total_charges": 382.91,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0444",
+        "description": "SPEECH PATH/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 403.74,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 16
@@ -299,9 +299,9 @@
         "line_number": 17
       }
     ],
-    "total_charges": 41640.71,
+    "total_charges": 40099.7,
     "total_non_covered_charges": null,
-    "creation_date": "2026-06-07",
+    "creation_date": "2026-06-02",
     "payers": [
       {
         "name": "CIGNA HEALTHCARE",
@@ -344,10 +344,6 @@
       {
         "code": "D64.9",
         "poa": "Y"
-      },
-      {
-        "code": "M19.90",
-        "poa": "Y"
       }
     ],
     "admitting_diagnosis": "M16.12",
@@ -360,14 +356,14 @@
     },
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1538558853",
-      "last": "THOMAS",
-      "first": "ROSA"
+      "npi": "1663901977",
+      "last": "CARTER",
+      "first": "CARLOS"
     },
     "operating_provider": {
-      "npi": "1538558853",
-      "last": "THOMAS",
-      "first": "ROSA"
+      "npi": "1663901977",
+      "last": "CARTER",
+      "first": "CARLOS"
     },
     "other_providers": [],
     "remarks": null,
@@ -392,8 +388,7 @@
       "icd10cm": {
         "D64.9": "Anemia, unspecified",
         "E78.5": "Hyperlipidemia, unspecified",
-        "M16.12": "Unilateral primary osteoarthritis, left hip",
-        "M19.90": "Unspecified osteoarthritis, unspecified site"
+        "M16.12": "Unilateral primary osteoarthritis, left hip"
       },
       "cpt_hcpcs": {},
       "icd10pcs": {
@@ -412,10 +407,10 @@
         "0320": "DX X-RAY",
         "0360": "OR SERVICES",
         "0370": "ANESTHESIA",
-        "0402": "ULTRASOUND",
         "0412": "INHALATION SVC",
         "0420": "PHYSICAL THERP",
         "0424": "PHYS THERP/EVAL",
+        "0444": "SPEECH PATH/EVAL",
         "0710": "RECOVERY ROOM"
       }
     },

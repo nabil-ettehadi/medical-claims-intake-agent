@@ -130,6 +130,19 @@
         "line_number": 4
       },
       {
+        "revenue_code": "0271",
+        "description": "NONSTERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 527.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
         "revenue_code": "0301",
         "description": "LAB/CHEMISTRY",
         "hcpcs": null,
@@ -140,7 +153,7 @@
         "total_charges": 847.36,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 5
+        "line_number": 6
       },
       {
         "revenue_code": "0305",
@@ -153,7 +166,7 @@
         "total_charges": 870.3,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 6
+        "line_number": 7
       },
       {
         "revenue_code": "0306",
@@ -166,7 +179,7 @@
         "total_charges": 266.92,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 7
+        "line_number": 8
       },
       {
         "revenue_code": "0307",
@@ -179,7 +192,7 @@
         "total_charges": 196.68,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 8
+        "line_number": 9
       },
       {
         "revenue_code": "0324",
@@ -190,19 +203,6 @@
         "service_date": null,
         "units": 1,
         "total_charges": 390.69,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 9
-      },
-      {
-        "revenue_code": "0412",
-        "description": "INHALATION SVC",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 7,
-        "total_charges": 1132.53,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 10
@@ -234,7 +234,7 @@
         "line_number": 12
       }
     ],
-    "total_charges": 28398.98,
+    "total_charges": 27794.11,
     "total_non_covered_charges": null,
     "creation_date": "2026-03-20",
     "payers": [
@@ -272,7 +272,7 @@
     "other_diagnoses": [
       {
         "code": "R65.20",
-        "poa": "N"
+        "poa": "Y"
       },
       {
         "code": "J96.01",
@@ -334,12 +334,12 @@
         "0250": "PHARMACY",
         "0258": "IV SOLUTIONS",
         "0270": "MED-SUR SUPPLIES",
+        "0271": "NONSTERILE SUPPLY",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
         "0306": "LAB/BACT-MICRO",
         "0307": "LAB/UROLOGY",
         "0324": "DX X-RAY/CHEST",
-        "0412": "INHALATION SVC",
         "0444": "SPEECH PATH/EVAL",
         "0450": "EMERG ROOM"
       }

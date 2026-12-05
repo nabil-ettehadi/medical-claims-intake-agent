@@ -77,7 +77,7 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
-    "clia_number": "87D5011525",
+    "clia_number": "44D5011525",
     "service_lines": [
       {
         "line_number": 1,
@@ -204,7 +204,7 @@
     "rendering_provider": {
       "name": "JOAN RODRIGUEZ PA-C",
       "npi": "1991902374",
-      "taxonomy": "207Q00000X"
+      "taxonomy": "363A00000X"
     },
     "difficulty": "easy",
     "code_descriptions": {

@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "NORTHGATE HEALTH SYSTEM",
       "address": {
-        "line1": "200 HEALTH PKWY",
+        "line1": "2927 BROAD WAY",
         "line2": null,
         "city": "PHOENIX",
         "state": "AZ",
@@ -17,8 +17,8 @@
       "npi": "2234993527"
     },
     "pay_to_provider": null,
-    "patient_control_number": "091550281",
-    "medical_record_number": "M70875833",
+    "patient_control_number": "55028155",
+    "medical_record_number": "087583381",
     "type_of_bill": "0111",
     "federal_tax_id": "56-9215004",
     "statement_period": {
@@ -45,18 +45,18 @@
     },
     "admission": {
       "date": "2026-01-16",
-      "hour": "10",
+      "hour": "22",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "15",
+    "discharge_hour": "16",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
     "occurrence_codes": [
       {
         "code": "11",
-        "date": "2026-01-14"
+        "date": "2026-01-13"
       }
     ],
     "occurrence_spans": [],
@@ -102,24 +102,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 56,
-        "total_charges": 11357.92,
+        "units": 57,
+        "total_charges": 10392.24,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 2
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 25,
-        "total_charges": 2987.0,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 3
       },
       {
         "revenue_code": "0301",
@@ -128,8 +115,21 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
+        "units": 18,
+        "total_charges": 4080.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0302",
+        "description": "LAB/IMMUNOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
         "units": 3,
-        "total_charges": 521.07,
+        "total_charges": 293.16,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 4
@@ -141,11 +141,37 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 8,
-        "total_charges": 444.32,
+        "units": 2,
+        "total_charges": 238.38,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 5
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 520.14,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0430",
+        "description": "OCCUPATION THER",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 212.86,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
       },
       {
         "revenue_code": "0450",
@@ -155,28 +181,15 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 3508.02,
+        "total_charges": 2963.88,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 370.0,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 7
+        "line_number": 8
       }
     ],
-    "total_charges": 25740.33,
+    "total_charges": 25253.26,
     "total_non_covered_charges": null,
-    "creation_date": "2026-01-30",
+    "creation_date": "2026-01-29",
     "payers": [
       {
         "name": "MERCY CARE",
@@ -216,10 +229,10 @@
       },
       {
         "code": "E87.1",
-        "poa": "Y"
+        "poa": "N"
       },
       {
-        "code": "N18.30",
+        "code": "I25.10",
         "poa": "Y"
       }
     ],
@@ -230,9 +243,9 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1372363550",
-      "last": "LEE",
-      "first": "ARJUN"
+      "npi": "1988077123",
+      "last": "ABDULLAH",
+      "first": "OMAR"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -259,7 +272,7 @@
         "A08.4": "Viral intestinal infection, unspecified",
         "E86.0": "Dehydration",
         "E87.1": "Hypo-osmolality and hyponatremia",
-        "N18.30": "Chronic kidney disease, stage 3 unspecified",
+        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
         "R10.9": "Unspecified abdominal pain"
       },
       "cpt_hcpcs": {},
@@ -267,11 +280,12 @@
       "revenue": {
         "0120": "ROOM-BOARD/SEMI",
         "0250": "PHARMACY",
-        "0270": "MED-SUR SUPPLIES",
         "0301": "LAB/CHEMISTRY",
+        "0302": "LAB/IMMUNOLOGY",
         "0305": "LAB/HEMATOLOGY",
-        "0450": "EMERG ROOM",
-        "0730": "EKG/ECG"
+        "0306": "LAB/BACT-MICRO",
+        "0430": "OCCUPATION THER",
+        "0450": "EMERG ROOM"
       }
     },
     "rng_key": "20261204:105:0",

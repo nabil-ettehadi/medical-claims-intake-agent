@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "ST LUCIA HOSPITAL",
       "address": {
-        "line1": "899 FRANKLIN AVE",
+        "line1": "4199 HEALTH PKWY",
         "line2": null,
         "city": "PORTLAND",
         "state": "OR",
@@ -89,7 +89,7 @@
         "rate": null,
         "service_date": null,
         "units": 47,
-        "total_charges": 7670.4,
+        "total_charges": 7611.18,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 2
@@ -101,11 +101,24 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 5,
-        "total_charges": 262.25,
+        "units": 8,
+        "total_charges": 727.92,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 1020.84,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
       },
       {
         "revenue_code": "0301",
@@ -114,11 +127,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 1016.12,
+        "units": 5,
+        "total_charges": 428.1,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 4
+        "line_number": 5
       },
       {
         "revenue_code": "0305",
@@ -127,11 +140,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 728.07,
+        "units": 4,
+        "total_charges": 406.56,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 5
+        "line_number": 6
       },
       {
         "revenue_code": "0360",
@@ -144,7 +157,7 @@
         "total_charges": 7493.12,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 6
+        "line_number": 7
       },
       {
         "revenue_code": "0370",
@@ -157,7 +170,7 @@
         "total_charges": 2552.14,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 7
+        "line_number": 8
       },
       {
         "revenue_code": "0402",
@@ -170,7 +183,7 @@
         "total_charges": 878.49,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 8
+        "line_number": 9
       },
       {
         "revenue_code": "0450",
@@ -180,10 +193,10 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 2949.91,
+        "total_charges": 3666.45,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 9
+        "line_number": 10
       },
       {
         "revenue_code": "0710",
@@ -196,10 +209,23 @@
         "total_charges": 3027.93,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 10
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 370.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
       }
     ],
-    "total_charges": 28418.43,
+    "total_charges": 30022.73,
     "total_non_covered_charges": null,
     "creation_date": "2026-09-29",
     "payers": [
@@ -240,7 +266,7 @@
         "poa": "Y"
       },
       {
-        "code": "E55.9",
+        "code": "F41.1",
         "poa": "Y"
       }
     ],
@@ -284,8 +310,8 @@
     "difficulty": "easy",
     "code_descriptions": {
       "icd10cm": {
-        "E55.9": "Vitamin D deficiency, unspecified",
         "E66.9": "Obesity, unspecified",
+        "F41.1": "Generalized anxiety disorder",
         "K80.12": "Calculus of gallbladder w/ acute and chronic cholecystitis w/o obstruction",
         "R10.11": "Right upper quadrant pain"
       },
@@ -297,13 +323,15 @@
         "0120": "ROOM-BOARD/SEMI",
         "0250": "PHARMACY",
         "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
         "0360": "OR SERVICES",
         "0370": "ANESTHESIA",
         "0402": "ULTRASOUND",
         "0450": "EMERG ROOM",
-        "0710": "RECOVERY ROOM"
+        "0710": "RECOVERY ROOM",
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:134:0",

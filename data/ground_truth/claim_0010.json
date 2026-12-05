@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "HARBOR POINT MEMORIAL HOSPITAL",
       "address": {
-        "line1": "2802 HEALTH PKWY",
+        "line1": "6390 MADISON CT",
         "line2": null,
         "city": "AUSTIN",
         "state": "TX",
@@ -50,7 +50,7 @@
       "point_of_origin": "2"
     },
     "discharge_hour": "12",
-    "patient_discharge_status": "62",
+    "patient_discharge_status": "06",
     "condition_codes": [],
     "accident_state": null,
     "occurrence_codes": [],
@@ -302,10 +302,6 @@
       {
         "code": "K21.9",
         "poa": "Y"
-      },
-      {
-        "code": "M19.90",
-        "poa": "Y"
       }
     ],
     "admitting_diagnosis": "M16.11",
@@ -349,8 +345,7 @@
     "code_descriptions": {
       "icd10cm": {
         "K21.9": "Gastro-esophageal reflux disease without esophagitis",
-        "M16.11": "Unilateral primary osteoarthritis, right hip",
-        "M19.90": "Unspecified osteoarthritis, unspecified site"
+        "M16.11": "Unilateral primary osteoarthritis, right hip"
       },
       "cpt_hcpcs": {},
       "icd10pcs": {

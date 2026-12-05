@@ -50,7 +50,7 @@
       "point_of_origin": "1"
     },
     "discharge_hour": "15",
-    "patient_discharge_status": "03",
+    "patient_discharge_status": "06",
     "condition_codes": [],
     "accident_state": null,
     "occurrence_codes": [],

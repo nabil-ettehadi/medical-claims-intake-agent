@@ -17,8 +17,8 @@
       "npi": "2098244918"
     },
     "pay_to_provider": null,
-    "patient_control_number": "60201798604",
-    "medical_record_number": "051116776",
+    "patient_control_number": "02017986049",
+    "medical_record_number": "M511167",
     "type_of_bill": "0111",
     "federal_tax_id": "82-4593115",
     "statement_period": {
@@ -45,22 +45,31 @@
     },
     "admission": {
       "date": "2026-04-10",
-      "hour": "14",
+      "hour": "12",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "15",
-    "patient_discharge_status": "06",
+    "discharge_hour": "17",
+    "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
-    "occurrence_codes": [
-      {
-        "code": "11",
-        "date": "2026-04-07"
-      }
-    ],
+    "occurrence_codes": [],
     "occurrence_spans": [],
-    "responsible_party": null,
+    "responsible_party": {
+      "name": {
+        "last": "GRAY",
+        "first": "MARGARET",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3008 WASHINGTON TRL STE 244",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      }
+    },
     "value_codes": [
       {
         "code": "80",
@@ -88,8 +97,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 28,
-        "total_charges": 2094.12,
+        "units": 45,
+        "total_charges": 5665.95,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 2
@@ -101,8 +110,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 5,
-        "total_charges": 445.55,
+        "units": 7,
+        "total_charges": 488.11,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 3
@@ -114,11 +123,24 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 9,
-        "total_charges": 1129.5,
+        "units": 10,
+        "total_charges": 660.3,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 4
+      },
+      {
+        "revenue_code": "0271",
+        "description": "NONSTERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 566.46,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
       },
       {
         "revenue_code": "0301",
@@ -127,11 +149,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 8,
-        "total_charges": 483.2,
+        "units": 14,
+        "total_charges": 2741.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 5
+        "line_number": 6
       },
       {
         "revenue_code": "0305",
@@ -140,11 +162,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 855.47,
+        "units": 5,
+        "total_charges": 727.5,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 6
+        "line_number": 7
       },
       {
         "revenue_code": "0324",
@@ -153,11 +175,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 2,
-        "total_charges": 846.84,
+        "units": 3,
+        "total_charges": 1126.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 7
+        "line_number": 8
       },
       {
         "revenue_code": "0410",
@@ -166,11 +188,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 8,
-        "total_charges": 1862.64,
+        "units": 23,
+        "total_charges": 3256.57,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 8
+        "line_number": 9
       },
       {
         "revenue_code": "0450",
@@ -180,15 +202,28 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 2536.37,
+        "total_charges": 3205.86,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 9
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 370.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
       }
     ],
-    "total_charges": 15830.69,
+    "total_charges": 24385.48,
     "total_non_covered_charges": null,
-    "creation_date": "2026-04-26",
+    "creation_date": "2026-04-25",
     "payers": [
       {
         "name": "CIGNA HEALTHCARE",
@@ -231,8 +266,8 @@
         "poa": "Y"
       },
       {
-        "code": "Z79.01",
-        "poa": null
+        "code": "K21.9",
+        "poa": "Y"
       }
     ],
     "admitting_diagnosis": "R05.9",
@@ -242,9 +277,9 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1289049904",
-      "last": "WASHINGTON",
-      "first": "AVA"
+      "npi": "1390209207",
+      "last": "HERNANDEZ",
+      "first": "TAMIKA"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -271,8 +306,8 @@
         "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
         "I10": "Essential (primary) hypertension",
         "J18.9": "Pneumonia, unspecified organism",
-        "R05.9": "Cough, unspecified",
-        "Z79.01": "Long term (current) use of anticoagulants"
+        "K21.9": "Gastro-esophageal reflux disease without esophagitis",
+        "R05.9": "Cough, unspecified"
       },
       "cpt_hcpcs": {},
       "icd10pcs": {},
@@ -281,11 +316,13 @@
         "0250": "PHARMACY",
         "0258": "IV SOLUTIONS",
         "0270": "MED-SUR SUPPLIES",
+        "0271": "NONSTERILE SUPPLY",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
         "0324": "DX X-RAY/CHEST",
         "0410": "RESPIRATORY SVC",
-        "0450": "EMERG ROOM"
+        "0450": "EMERG ROOM",
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:57:0",

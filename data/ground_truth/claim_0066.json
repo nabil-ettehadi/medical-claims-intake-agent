@@ -161,19 +161,6 @@
         "line_number": 6
       },
       {
-        "revenue_code": "0402",
-        "description": "ULTRASOUND",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 1041.91,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 7
-      },
-      {
         "revenue_code": "0412",
         "description": "INHALATION SVC",
         "hcpcs": null,
@@ -184,7 +171,7 @@
         "total_charges": 336.09,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 8
+        "line_number": 7
       },
       {
         "revenue_code": "0450",
@@ -197,7 +184,7 @@
         "total_charges": 3768.17,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 9
+        "line_number": 8
       },
       {
         "revenue_code": "0730",
@@ -210,10 +197,23 @@
         "total_charges": 185.0,
         "non_covered_charges": null,
         "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0942",
+        "description": "EDUC/TRAINING",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 334.5,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 10
       }
     ],
-    "total_charges": 25549.57,
+    "total_charges": 24842.16,
     "total_non_covered_charges": null,
     "creation_date": "2026-09-23",
     "payers": [
@@ -319,10 +319,10 @@
         "0271": "NONSTERILE SUPPLY",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
-        "0402": "ULTRASOUND",
         "0412": "INHALATION SVC",
         "0450": "EMERG ROOM",
-        "0730": "EKG/ECG"
+        "0730": "EKG/ECG",
+        "0942": "EDUC/TRAINING"
       }
     },
     "rng_key": "20261204:66:0",

@@ -105,24 +105,6 @@
         "family_planning": null,
         "rendering_provider_npi": "1709866374",
         "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-06-03",
-        "date_to": "2026-06-03",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "36415",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 21.0,
-        "units": 1,
-        "epsdt": null,
-        "family_planning": null,
-        "rendering_provider_npi": "1709866374",
-        "supplemental_info": null
       }
     ],
     "federal_tax_id": {
@@ -131,7 +113,7 @@
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 213.0,
+    "total_charge": 192.0,
     "amount_paid": null,
     "physician_signature": {
       "name": "DONALD C HALL MD",
@@ -173,7 +155,6 @@
         "I10": "Essential (primary) hypertension"
       },
       "cpt_hcpcs": {
-        "36415": "Routine venipuncture",
         "99213": "Office visit, established, low complexity"
       }
     },

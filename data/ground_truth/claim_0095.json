@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "EASTWOOD REGIONAL MEDICAL CENTER",
       "address": {
-        "line1": "3328 HEALTH PKWY",
+        "line1": "2019 E SUNSET WAY",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
@@ -181,20 +181,20 @@
         "line_number": 9
       },
       {
-        "revenue_code": "0731",
-        "description": "TELEMETRY",
+        "revenue_code": "0921",
+        "description": "PERI VASCUL LAB",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 3,
-        "total_charges": 1352.61,
+        "units": 1,
+        "total_charges": 1064.21,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 10
       }
     ],
-    "total_charges": 23119.16,
+    "total_charges": 22830.76,
     "total_non_covered_charges": null,
     "creation_date": "2026-04-30",
     "payers": [
@@ -308,7 +308,7 @@
         "0402": "ULTRASOUND",
         "0450": "EMERG ROOM",
         "0480": "CARDIOLOGY",
-        "0731": "TELEMETRY"
+        "0921": "PERI VASCUL LAB"
       }
     },
     "rng_key": "20261204:95:0",

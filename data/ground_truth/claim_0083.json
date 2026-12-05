@@ -5,57 +5,57 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "HEALTH FIRST COLORADO",
+      "name": "PEACH STATE HEALTH PLAN",
       "address": {
-        "line1": "PO BOX 25632",
+        "line1": "PO BOX 787272",
         "line2": null,
-        "city": "DENVER",
-        "state": "CO",
-        "zip": "80202"
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
       }
     },
     "insurance_type": "MEDICAID",
     "insured": {
-      "id": "466926887612",
+      "id": "1892936584",
       "name": {
-        "last": "THOMPSON",
-        "first": "EMILY",
-        "middle_initial": "G",
+        "last": "WHITE",
+        "first": "ANDREW",
+        "middle_initial": null,
         "suffix": null
       },
       "address": {
-        "line1": "3662 JACKSON CT",
+        "line1": "8389 LAKE DR",
         "line2": null,
-        "city": "DENVER",
-        "state": "CO",
-        "zip": "80202"
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
       },
-      "phone": "(303) 555-0180",
+      "phone": "(404) 555-0187",
       "policy_group_or_feca_number": null,
       "date_of_birth": null,
       "sex": null,
       "other_claim_id": null,
-      "insurance_plan_name": "HEALTH FIRST COLORADO"
+      "insurance_plan_name": "PEACH STATE HEALTH PLAN MEDICAID"
     },
     "patient": {
       "name": {
-        "last": "THOMPSON",
-        "first": "EMILY",
-        "middle_initial": "G",
+        "last": "WHITE",
+        "first": "ANDREW",
+        "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1982-06-03",
-      "sex": "F",
+      "date_of_birth": "1961-04-14",
+      "sex": "M",
       "address": {
-        "line1": "3662 JACKSON CT",
+        "line1": "8389 LAKE DR",
         "line2": null,
-        "city": "DENVER",
-        "state": "CO",
-        "zip": "80202"
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
       },
-      "phone": "(303) 555-0180",
+      "phone": "(404) 555-0187",
       "relationship_to_insured": "self",
-      "account_number": "8837441"
+      "account_number": "PT42875844"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -75,8 +75,8 @@
     "unable_to_work": null,
     "referring_provider": {
       "qualifier": "DK",
-      "name": "SOFIA M WATTS DO",
-      "npi": "1586982757"
+      "name": "JOSHUA W HUSSAIN MD",
+      "npi": "1542655232"
     },
     "hospitalization_dates": null,
     "additional_claim_information": null,
@@ -94,8 +94,44 @@
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-05-07",
-        "date_to": "2026-05-07",
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "81",
+        "emergency": null,
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 73.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "81",
+        "emergency": null,
+        "procedure_code": "80061",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 68.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
         "place_of_service": "81",
         "emergency": null,
         "procedure_code": "36415",
@@ -103,7 +139,7 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 20.0,
+        "charges": 19.0,
         "units": 1,
         "epsdt": null,
         "family_planning": null,
@@ -112,40 +148,40 @@
       }
     ],
     "federal_tax_id": {
-      "number": "360086251",
+      "number": "627148641",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 20.0,
+    "total_charge": 160.0,
     "amount_paid": null,
     "physician_signature": {
       "name": "SIGNATURE ON FILE",
-      "date": "2026-05-09"
+      "date": "2026-02-02"
     },
     "service_facility": {
-      "name": "SUMMIT DIAGNOSTIC LABORATORIES LLC",
+      "name": "SILVER CREEK DIAGNOSTIC LABORATORIES PC",
       "address": {
-        "line1": "1413 E LAUREL BLVD",
+        "line1": "4047 FRANKLIN LN",
         "line2": null,
-        "city": "DENVER",
-        "state": "CO",
-        "zip": "80205"
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
       },
       "npi": null
     },
     "billing_provider": {
-      "name": "SUMMIT DIAGNOSTIC LABORATORIES LLC",
+      "name": "SILVER CREEK DIAGNOSTIC LABORATORIES PC",
       "address": {
-        "line1": "1413 E LAUREL BLVD",
+        "line1": "4047 FRANKLIN LN",
         "line2": null,
-        "city": "DENVER",
-        "state": "CO",
-        "zip": "80205"
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
       },
-      "phone": "(303) 555-0112",
-      "npi": "2657255354",
-      "other_id": "ZZ291U00000X"
+      "phone": "(404) 555-0102",
+      "npi": "2280975089",
+      "other_id": null
     }
   },
   "metadata": {
@@ -153,11 +189,11 @@
     "specialty": "Clinical Laboratory",
     "setting": "professional",
     "payer_category": "medicaid",
-    "payer_subtype": "medicaid_ffs",
-    "payer_plan": "HEALTH FIRST COLORADO",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "PEACH STATE HEALTH PLAN MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 43,
+    "patient_age": 64,
     "rendering_provider": null,
     "difficulty": "easy",
     "code_descriptions": {
@@ -165,10 +201,12 @@
         "I10": "Essential (primary) hypertension"
       },
       "cpt_hcpcs": {
-        "36415": "Routine venipuncture"
+        "36415": "Routine venipuncture",
+        "80053": "Comprehensive metabolic panel",
+        "80061": "Lipid panel"
       }
     },
-    "rng_key": "20261204:83:0",
+    "rng_key": "20261204:83:1",
     "planted_issues": [],
     "has_planted_issues": false,
     "generator_version": "1.1.0",

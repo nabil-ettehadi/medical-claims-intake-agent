@@ -17,7 +17,7 @@
       "npi": "2738832874"
     },
     "pay_to_provider": null,
-    "patient_control_number": "90728772",
+    "patient_control_number": "00907287729",
     "medical_record_number": "45943404",
     "type_of_bill": "0111",
     "federal_tax_id": "41-9941176",
@@ -45,11 +45,11 @@
     },
     "admission": {
       "date": "2026-10-04",
-      "hour": "05",
+      "hour": "12",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "14",
+    "discharge_hour": "19",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
@@ -97,8 +97,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 18,
-        "total_charges": 2521.08,
+        "units": 17,
+        "total_charges": 1535.78,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 2
@@ -110,8 +110,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 6,
-        "total_charges": 322.5,
+        "units": 4,
+        "total_charges": 397.72,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 3
@@ -123,8 +123,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 18,
-        "total_charges": 1126.44,
+        "units": 23,
+        "total_charges": 1190.71,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 4
@@ -136,8 +136,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 6,
-        "total_charges": 950.34,
+        "units": 12,
+        "total_charges": 717.96,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 5
@@ -149,8 +149,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 282.87,
+        "units": 8,
+        "total_charges": 772.56,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 6
@@ -163,15 +163,28 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 3059.94,
+        "total_charges": 2700.95,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 7
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
       }
     ],
-    "total_charges": 12441.17,
+    "total_charges": 12048.68,
     "total_non_covered_charges": null,
-    "creation_date": "2026-10-19",
+    "creation_date": "2026-10-21",
     "payers": [
       {
         "name": "HIGHMARK BLUE CROSS BLUE SHIELD",
@@ -209,11 +222,11 @@
     "other_diagnoses": [
       {
         "code": "E86.0",
-        "poa": "Y"
+        "poa": "N"
       },
       {
         "code": "E87.1",
-        "poa": "N"
+        "poa": "Y"
       }
     ],
     "admitting_diagnosis": "R10.9",
@@ -223,9 +236,9 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1575564095",
-      "last": "TAYLOR",
-      "first": "MICHAEL"
+      "npi": "1588849806",
+      "last": "ROBINSON",
+      "first": "RALPH"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -263,7 +276,8 @@
         "0270": "MED-SUR SUPPLIES",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
-        "0450": "EMERG ROOM"
+        "0450": "EMERG ROOM",
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:114:0",

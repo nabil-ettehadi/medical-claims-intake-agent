@@ -134,6 +134,19 @@
         "line_number": 5
       },
       {
+        "revenue_code": "0271",
+        "description": "NONSTERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 424.68,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
         "revenue_code": "0301",
         "description": "LAB/CHEMISTRY",
         "hcpcs": null,
@@ -144,7 +157,7 @@
         "total_charges": 3549.6,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 6
+        "line_number": 7
       },
       {
         "revenue_code": "0305",
@@ -157,7 +170,7 @@
         "total_charges": 996.73,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 7
+        "line_number": 8
       },
       {
         "revenue_code": "0307",
@@ -170,7 +183,7 @@
         "total_charges": 82.58,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 8
+        "line_number": 9
       },
       {
         "revenue_code": "0324",
@@ -181,19 +194,6 @@
         "service_date": null,
         "units": 3,
         "total_charges": 1458.6,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 9
-      },
-      {
-        "revenue_code": "0402",
-        "description": "ULTRASOUND",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 709.29,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 10
@@ -225,9 +225,9 @@
         "line_number": 12
       }
     ],
-    "total_charges": 35520.94,
+    "total_charges": 35236.33,
     "total_non_covered_charges": null,
-    "creation_date": "2026-02-09",
+    "creation_date": "2026-01-31",
     "payers": [
       {
         "name": "UNITEDHEALTHCARE MEDICARE",
@@ -330,11 +330,11 @@
         "0251": "DRUGS/GENERIC",
         "0258": "IV SOLUTIONS",
         "0270": "MED-SUR SUPPLIES",
+        "0271": "NONSTERILE SUPPLY",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
         "0307": "LAB/UROLOGY",
         "0324": "DX X-RAY/CHEST",
-        "0402": "ULTRASOUND",
         "0450": "EMERG ROOM",
         "0480": "CARDIOLOGY"
       }

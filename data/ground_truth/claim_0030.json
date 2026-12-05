@@ -90,7 +90,7 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
-    "clia_number": "55D9644961",
+    "clia_number": "32D7193353",
     "service_lines": [
       {
         "line_number": 1,
@@ -188,7 +188,7 @@
     "rendering_provider": {
       "name": "MIA T KING MD",
       "npi": "1320690906",
-      "taxonomy": "261QU0200X"
+      "taxonomy": "207Q00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {

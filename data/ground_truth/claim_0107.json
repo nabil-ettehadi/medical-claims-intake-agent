@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "LAKEVIEW MEMORIAL HOSPITAL",
       "address": {
-        "line1": "3657 HOSPITAL DR",
+        "line1": "552 CEDAR AVE",
         "line2": null,
         "city": "OMAHA",
         "state": "NE",
@@ -50,7 +50,7 @@
       "point_of_origin": "2"
     },
     "discharge_hour": "15",
-    "patient_discharge_status": "62",
+    "patient_discharge_status": "03",
     "condition_codes": [],
     "accident_state": null,
     "occurrence_codes": [],
@@ -284,12 +284,7 @@
       "code": "M16.12",
       "poa": "Y"
     },
-    "other_diagnoses": [
-      {
-        "code": "M19.90",
-        "poa": "Y"
-      }
-    ],
+    "other_diagnoses": [],
     "admitting_diagnosis": "M16.12",
     "patient_reason_diagnoses": [],
     "pps_code": "470",
@@ -330,8 +325,7 @@
     "difficulty": "moderate",
     "code_descriptions": {
       "icd10cm": {
-        "M16.12": "Unilateral primary osteoarthritis, left hip",
-        "M19.90": "Unspecified osteoarthritis, unspecified site"
+        "M16.12": "Unilateral primary osteoarthritis, left hip"
       },
       "cpt_hcpcs": {},
       "icd10pcs": {

@@ -76,7 +76,7 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
-    "clia_number": "31D1393925",
+    "clia_number": "34D3939082",
     "service_lines": [
       {
         "line_number": 1,
@@ -184,7 +184,7 @@
     "rendering_provider": {
       "name": "MICHAEL KHAN NP",
       "npi": "1707023473",
-      "taxonomy": "207Q00000X"
+      "taxonomy": "363L00000X"
     },
     "difficulty": "easy",
     "code_descriptions": {

@@ -88,7 +88,7 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
-    "clia_number": "87D2653317",
+    "clia_number": "10D2653317",
     "service_lines": [
       {
         "line_number": 1,
@@ -187,7 +187,7 @@
     "rendering_provider": {
       "name": "HANNAH P BENNETT PA-C",
       "npi": "1732240514",
-      "taxonomy": "207Q00000X"
+      "taxonomy": "363A00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {

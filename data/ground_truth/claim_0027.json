@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "ST TERESA HOSPITAL",
       "address": {
-        "line1": "3932 MEDICAL CENTER DR",
+        "line1": "1289 WELLNESS WAY",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
@@ -17,8 +17,8 @@
       "npi": "2351946456"
     },
     "pay_to_provider": null,
-    "patient_control_number": "749073280893",
-    "medical_record_number": "M0492171",
+    "patient_control_number": "543449749073",
+    "medical_record_number": "MR893720",
     "type_of_bill": "0111",
     "federal_tax_id": "95-1784521",
     "statement_period": {
@@ -45,11 +45,11 @@
     },
     "admission": {
       "date": "2026-09-25",
-      "hour": "13",
+      "hour": "09",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "13",
+    "discharge_hour": "11",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
@@ -96,8 +96,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 4,
-        "total_charges": 249.8,
+        "units": 13,
+        "total_charges": 292.89,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 3
@@ -135,8 +135,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 2,
-        "total_charges": 505.24,
+        "units": 4,
+        "total_charges": 875.24,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 6
@@ -161,8 +161,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 2,
-        "total_charges": 75.62,
+        "units": 4,
+        "total_charges": 302.28,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 8
@@ -200,8 +200,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 4,
-        "total_charges": 648.16,
+        "units": 2,
+        "total_charges": 460.66,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 11
@@ -240,7 +240,7 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 863.99,
+        "total_charges": 833.8,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 14
@@ -252,8 +252,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 1226.4,
+        "units": 2,
+        "total_charges": 215.58,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 15
@@ -292,7 +292,7 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 333.5,
+        "total_charges": 409.84,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 18
@@ -304,8 +304,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 1,
-        "total_charges": 250.85,
+        "units": 3,
+        "total_charges": 684.27,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 19
@@ -324,19 +324,6 @@
         "line_number": 20
       },
       {
-        "revenue_code": "0460",
-        "description": "PULMONARY FUNC",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 495.61,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 21
-      },
-      {
         "revenue_code": "0610",
         "description": "MRI",
         "hcpcs": null,
@@ -347,20 +334,7 @@
         "total_charges": 4185.76,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 22
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 4,
-        "total_charges": 626.12,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 23
+        "line_number": 21
       },
       {
         "revenue_code": "0730",
@@ -373,7 +347,20 @@
         "total_charges": 555.0,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 24
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0731",
+        "description": "TELEMETRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 421.09,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 23
       },
       {
         "revenue_code": "0921",
@@ -383,15 +370,28 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 823.02,
+        "total_charges": 816.42,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 24
+      },
+      {
+        "revenue_code": "0942",
+        "description": "EDUC/TRAINING",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 334.46,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 25
       }
     ],
-    "total_charges": 42115.1,
+    "total_charges": 41663.32,
     "total_non_covered_charges": null,
-    "creation_date": "2026-10-11",
+    "creation_date": "2026-10-08",
     "payers": [
       {
         "name": "CARESOURCE GEORGIA",
@@ -435,7 +435,7 @@
       },
       {
         "code": "N17.9",
-        "poa": "Y"
+        "poa": "N"
       },
       {
         "code": "I25.10",
@@ -457,9 +457,9 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1218610859",
-      "last": "WILLIAMS",
-      "first": "SAMUEL"
+      "npi": "1756321026",
+      "last": "BROOKS",
+      "first": "ISABELLA"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -514,11 +514,11 @@
         "0434": "OCCUP THERP/EVAL",
         "0440": "SPEECH PATHOLOGY",
         "0450": "EMERG ROOM",
-        "0460": "PULMONARY FUNC",
         "0610": "MRI",
-        "0636": "DRUGS/DETAIL CODE",
         "0730": "EKG/ECG",
-        "0921": "PERI VASCUL LAB"
+        "0731": "TELEMETRY",
+        "0921": "PERI VASCUL LAB",
+        "0942": "EDUC/TRAINING"
       }
     },
     "rng_key": "20261204:27:2",

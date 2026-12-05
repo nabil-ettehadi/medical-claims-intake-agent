@@ -55,7 +55,7 @@
       },
       "phone": "(410) 555-0196",
       "relationship_to_insured": "self",
-      "account_number": "929350"
+      "account_number": "ACCT75386366"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-04-13"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -75,7 +75,7 @@
     "unable_to_work": null,
     "referring_provider": null,
     "hospitalization_dates": {
-      "from": "2026-04-08",
+      "from": "2026-04-09",
       "to": "2026-04-11"
     },
     "additional_claim_information": null,
@@ -88,7 +88,7 @@
       "K80.10"
     ],
     "resubmission": null,
-    "prior_authorization_number": null,
+    "prior_authorization_number": "AUTH01929350185",
     "clia_number": null,
     "service_lines": [
       {
@@ -120,12 +120,12 @@
     "amount_paid": null,
     "physician_signature": {
       "name": "SARAH F OKAFOR DO",
-      "date": "2026-04-13"
+      "date": "2026-04-18"
     },
     "service_facility": {
       "name": "RIVERSIDE MEMORIAL HOSPITAL",
       "address": {
-        "line1": "462 HEALTH PKWY",
+        "line1": "6452 CHURCH TRL",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
@@ -144,7 +144,7 @@
       },
       "phone": "(410) 555-0126",
       "npi": "2858381165",
-      "other_id": "ZZ208600000X"
+      "other_id": null
     }
   },
   "metadata": {

@@ -55,7 +55,7 @@
       },
       "phone": null,
       "relationship_to_insured": "self",
-      "account_number": "ACCT598640986"
+      "account_number": "A759864098"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -159,7 +159,7 @@
       },
       "phone": "(505) 555-0149",
       "npi": "2658047347",
-      "other_id": "ZZ207Q00000X"
+      "other_id": null
     }
   },
   "metadata": {
@@ -175,7 +175,7 @@
     "rendering_provider": {
       "name": "SAMUEL J THOMAS NP",
       "npi": "1876206776",
-      "taxonomy": "207Q00000X"
+      "taxonomy": "363L00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {

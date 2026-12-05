@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "GREENVALLEY MEMORIAL HOSPITAL",
       "address": {
-        "line1": "2437 WELLNESS WAY",
+        "line1": "9583 HIGH PL",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
@@ -110,8 +110,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 23,
-        "total_charges": 1635.53,
+        "units": 6,
+        "total_charges": 430.32,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 3
@@ -123,8 +123,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 4,
-        "total_charges": 1077.68,
+        "units": 2,
+        "total_charges": 799.0,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 4
@@ -175,11 +175,24 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 1,
-        "total_charges": 151.87,
+        "units": 2,
+        "total_charges": 327.78,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 8
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1040.48,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
       },
       {
         "revenue_code": "0412",
@@ -188,11 +201,24 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 4,
-        "total_charges": 324.2,
+        "units": 8,
+        "total_charges": 888.4,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 9
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0430",
+        "description": "OCCUPATION THER",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 477.78,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
       },
       {
         "revenue_code": "0434",
@@ -202,10 +228,10 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 405.48,
+        "total_charges": 393.5,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 10
+        "line_number": 12
       },
       {
         "revenue_code": "0440",
@@ -215,23 +241,10 @@
         "rate": null,
         "service_date": null,
         "units": 2,
-        "total_charges": 395.24,
+        "total_charges": 409.42,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 11
-      },
-      {
-        "revenue_code": "0444",
-        "description": "SPEECH PATH/EVAL",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 433.89,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 12
+        "line_number": 13
       },
       {
         "revenue_code": "0450",
@@ -244,7 +257,20 @@
         "total_charges": 3621.0,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 13
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0460",
+        "description": "PULMONARY FUNC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 284.98,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
       },
       {
         "revenue_code": "0730",
@@ -257,32 +283,6 @@
         "total_charges": 555.0,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 14
-      },
-      {
-        "revenue_code": "0731",
-        "description": "TELEMETRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 932.54,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 15
-      },
-      {
-        "revenue_code": "0921",
-        "description": "PERI VASCUL LAB",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 661.41,
-        "non_covered_charges": null,
-        "supplemental_info": null,
         "line_number": 16
       },
       {
@@ -293,13 +293,13 @@
         "rate": null,
         "service_date": null,
         "units": 2,
-        "total_charges": 312.3,
+        "total_charges": 203.74,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 17
       }
     ],
-    "total_charges": 35360.32,
+    "total_charges": 34285.58,
     "total_non_covered_charges": null,
     "creation_date": "2026-09-06",
     "payers": [
@@ -442,14 +442,14 @@
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
         "0307": "LAB/UROLOGY",
+        "0402": "ULTRASOUND",
         "0412": "INHALATION SVC",
+        "0430": "OCCUPATION THER",
         "0434": "OCCUP THERP/EVAL",
         "0440": "SPEECH PATHOLOGY",
-        "0444": "SPEECH PATH/EVAL",
         "0450": "EMERG ROOM",
+        "0460": "PULMONARY FUNC",
         "0730": "EKG/ECG",
-        "0731": "TELEMETRY",
-        "0921": "PERI VASCUL LAB",
         "0942": "EDUC/TRAINING"
       }
     },

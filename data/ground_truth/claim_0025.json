@@ -44,7 +44,7 @@
       },
       "phone": "(916) 555-0186",
       "relationship_to_insured": null,
-      "account_number": "ACCT276487"
+      "account_number": "027648725"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -64,7 +64,7 @@
     "unable_to_work": null,
     "referring_provider": null,
     "hospitalization_dates": {
-      "from": "2026-01-13",
+      "from": "2026-01-14",
       "to": "2026-01-16"
     },
     "additional_claim_information": null,
@@ -111,12 +111,12 @@
     "amount_paid": null,
     "physician_signature": {
       "name": "NOAH BROOKS MD",
-      "date": "2026-01-17"
+      "date": "2026-01-22"
     },
     "service_facility": {
       "name": "SUMMIT COMMUNITY HOSPITAL",
       "address": {
-        "line1": "370 HOSPITAL DR",
+        "line1": "4454 RIVER DR",
         "line2": null,
         "city": "SACRAMENTO",
         "state": "CA",

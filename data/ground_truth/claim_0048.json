@@ -142,6 +142,22 @@
         "description": "EPO/<10,000 UNITS",
         "hcpcs": "Q4081",
         "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-02",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
           "JA"
         ],
         "rate": null,
@@ -150,7 +166,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 4
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-04",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
       },
       {
         "revenue_code": "0634",
@@ -165,7 +197,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 5
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-07",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
       },
       {
         "revenue_code": "0634",
@@ -180,7 +228,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 6
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-09",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
       },
       {
         "revenue_code": "0634",
@@ -195,7 +259,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 7
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-11",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
       },
       {
         "revenue_code": "0634",
@@ -210,7 +290,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 8
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-14",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
       },
       {
         "revenue_code": "0634",
@@ -225,7 +321,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 9
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-16",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
       },
       {
         "revenue_code": "0634",
@@ -240,7 +352,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 10
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-18",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
       },
       {
         "revenue_code": "0634",
@@ -255,7 +383,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 11
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-21",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
       },
       {
         "revenue_code": "0634",
@@ -270,7 +414,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 12
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-23",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 22
       },
       {
         "revenue_code": "0634",
@@ -285,7 +445,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 13
+        "line_number": 23
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-25",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 24
       },
       {
         "revenue_code": "0634",
@@ -300,7 +476,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 14
+        "line_number": 25
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-28",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 26
       },
       {
         "revenue_code": "0634",
@@ -315,7 +507,23 @@
         "total_charges": 661.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 15
+        "line_number": 27
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-30",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 28
       },
       {
         "revenue_code": "0821",
@@ -330,7 +538,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 16
+        "line_number": 29
       },
       {
         "revenue_code": "0821",
@@ -345,7 +553,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 17
+        "line_number": 30
       },
       {
         "revenue_code": "0821",
@@ -360,7 +568,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 18
+        "line_number": 31
       },
       {
         "revenue_code": "0821",
@@ -375,7 +583,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 19
+        "line_number": 32
       },
       {
         "revenue_code": "0821",
@@ -390,7 +598,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 20
+        "line_number": 33
       },
       {
         "revenue_code": "0821",
@@ -405,7 +613,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 21
+        "line_number": 34
       },
       {
         "revenue_code": "0821",
@@ -420,7 +628,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 22
+        "line_number": 35
       },
       {
         "revenue_code": "0821",
@@ -435,7 +643,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 23
+        "line_number": 36
       },
       {
         "revenue_code": "0821",
@@ -450,7 +658,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 24
+        "line_number": 37
       },
       {
         "revenue_code": "0821",
@@ -465,7 +673,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 25
+        "line_number": 38
       },
       {
         "revenue_code": "0821",
@@ -480,7 +688,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 26
+        "line_number": 39
       },
       {
         "revenue_code": "0821",
@@ -495,7 +703,7 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 27
+        "line_number": 40
       },
       {
         "revenue_code": "0821",
@@ -511,10 +719,10 @@
         "total_charges": 404.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 28
+        "line_number": 41
       }
     ],
-    "total_charges": 14141.57,
+    "total_charges": 27034.97,
     "total_non_covered_charges": null,
     "creation_date": "2026-08-04",
     "payers": [

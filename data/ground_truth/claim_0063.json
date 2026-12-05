@@ -17,8 +17,8 @@
       "npi": "2177702331"
     },
     "pay_to_provider": null,
-    "patient_control_number": "374498864",
-    "medical_record_number": "M567459",
+    "patient_control_number": "42337449",
+    "medical_record_number": "460567459",
     "type_of_bill": "0111",
     "federal_tax_id": "75-5752026",
     "statement_period": {
@@ -45,15 +45,20 @@
     },
     "admission": {
       "date": "2026-07-23",
-      "hour": "08",
+      "hour": "13",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "13",
+    "discharge_hour": "17",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
-    "occurrence_codes": [],
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-07-20"
+      }
+    ],
     "occurrence_spans": [],
     "responsible_party": null,
     "value_codes": [
@@ -149,7 +154,7 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 92.57,
+        "total_charges": 129.25,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 7
@@ -187,11 +192,24 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 2,
-        "total_charges": 324.62,
+        "units": 9,
+        "total_charges": 738.9,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 10
+      },
+      {
+        "revenue_code": "0440",
+        "description": "SPEECH PATHOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 382.12,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
       },
       {
         "revenue_code": "0450",
@@ -204,25 +222,12 @@
         "total_charges": 2371.72,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 11
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 12,
-        "total_charges": 3159.72,
-        "non_covered_charges": null,
-        "supplemental_info": null,
         "line_number": 12
       }
     ],
-    "total_charges": 23687.86,
+    "total_charges": 21361.22,
     "total_non_covered_charges": null,
-    "creation_date": "2026-08-05",
+    "creation_date": "2026-08-08",
     "payers": [
       {
         "name": "MEDICARE PART A",
@@ -278,7 +283,7 @@
     "other_diagnoses": [
       {
         "code": "J96.01",
-        "poa": "Y"
+        "poa": "N"
       },
       {
         "code": "Z87.891",
@@ -300,9 +305,9 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1507835332",
-      "last": "ALLEN",
-      "first": "ROSA"
+      "npi": "1042666598",
+      "last": "NOWAK",
+      "first": "YESENIA"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -345,8 +350,8 @@
         "0324": "DX X-RAY/CHEST",
         "0410": "RESPIRATORY SVC",
         "0412": "INHALATION SVC",
-        "0450": "EMERG ROOM",
-        "0636": "DRUGS/DETAIL CODE"
+        "0440": "SPEECH PATHOLOGY",
+        "0450": "EMERG ROOM"
       }
     },
     "rng_key": "20261204:63:0",

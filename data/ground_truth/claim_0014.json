@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "BIRMINGHAM GENERAL HOSPITAL",
       "address": {
-        "line1": "3933 MEDICAL CENTER DR",
+        "line1": "4602 WELLNESS WAY",
         "line2": null,
         "city": "BIRMINGHAM",
         "state": "AL",
@@ -226,7 +226,7 @@
         "poa": "Y"
       },
       {
-        "code": "F41.1",
+        "code": "E55.9",
         "poa": "Y"
       }
     ],
@@ -263,8 +263,8 @@
     "difficulty": "moderate",
     "code_descriptions": {
       "icd10cm": {
+        "E55.9": "Vitamin D deficiency, unspecified",
         "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
-        "F41.1": "Generalized anxiety disorder",
         "I10": "Essential (primary) hypertension",
         "J44.1": "COPD with (acute) exacerbation"
       },

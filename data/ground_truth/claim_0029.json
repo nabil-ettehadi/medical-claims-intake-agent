@@ -241,7 +241,7 @@
         "poa": "N"
       },
       {
-        "code": "I25.10",
+        "code": "E03.9",
         "poa": "Y"
       }
     ],
@@ -278,8 +278,8 @@
     "difficulty": "easy",
     "code_descriptions": {
       "icd10cm": {
+        "E03.9": "Hypothyroidism, unspecified",
         "E87.1": "Hypo-osmolality and hyponatremia",
-        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
         "J44.1": "COPD with (acute) exacerbation"
       },
       "cpt_hcpcs": {},

@@ -142,19 +142,6 @@
         "line_number": 6
       },
       {
-        "revenue_code": "0302",
-        "description": "LAB/IMMUNOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 157.86,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 7
-      },
-      {
         "revenue_code": "0305",
         "description": "LAB/HEMATOLOGY",
         "hcpcs": null,
@@ -165,7 +152,7 @@
         "total_charges": 366.68,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 8
+        "line_number": 7
       },
       {
         "revenue_code": "0306",
@@ -178,7 +165,7 @@
         "total_charges": 682.71,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 9
+        "line_number": 8
       },
       {
         "revenue_code": "0324",
@@ -191,7 +178,7 @@
         "total_charges": 505.99,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 10
+        "line_number": 9
       },
       {
         "revenue_code": "0430",
@@ -200,11 +187,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 4,
-        "total_charges": 724.2,
+        "units": 2,
+        "total_charges": 399.7,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 11
+        "line_number": 10
       },
       {
         "revenue_code": "0450",
@@ -217,7 +204,7 @@
         "total_charges": 2442.78,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 12
+        "line_number": 11
       },
       {
         "revenue_code": "0730",
@@ -230,10 +217,23 @@
         "total_charges": 185.0,
         "non_covered_charges": null,
         "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0731",
+        "description": "TELEMETRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 703.54,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 13
       }
     ],
-    "total_charges": 26321.16,
+    "total_charges": 26542.34,
     "total_non_covered_charges": null,
     "creation_date": "2026-10-20",
     "payers": [
@@ -350,13 +350,13 @@
         "0258": "IV SOLUTIONS",
         "0270": "MED-SUR SUPPLIES",
         "0301": "LAB/CHEMISTRY",
-        "0302": "LAB/IMMUNOLOGY",
         "0305": "LAB/HEMATOLOGY",
         "0306": "LAB/BACT-MICRO",
         "0324": "DX X-RAY/CHEST",
         "0430": "OCCUPATION THER",
         "0450": "EMERG ROOM",
-        "0730": "EKG/ECG"
+        "0730": "EKG/ECG",
+        "0731": "TELEMETRY"
       }
     },
     "rng_key": "20261204:60:0",

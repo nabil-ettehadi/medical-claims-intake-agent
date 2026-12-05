@@ -55,7 +55,7 @@
       },
       "phone": "(916) 555-0197",
       "relationship_to_insured": "child",
-      "account_number": "A4190186"
+      "account_number": "ACCT2419018"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-07-30"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -114,7 +114,7 @@
     "accept_assignment": true,
     "has_other_health_plan": false,
     "total_charge": 211.0,
-    "amount_paid": 75.0,
+    "amount_paid": null,
     "physician_signature": {
       "name": "LUCAS K WALKER MD",
       "date": "2026-07-30"

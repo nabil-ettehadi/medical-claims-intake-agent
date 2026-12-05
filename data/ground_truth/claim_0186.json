@@ -88,7 +88,7 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
-    "clia_number": "46D4346481",
+    "clia_number": "03D5952970",
     "service_lines": [
       {
         "line_number": 1,
@@ -197,7 +197,7 @@
     "rendering_provider": {
       "name": "LIN T BROWN PA-C",
       "npi": "1285192005",
-      "taxonomy": "207Q00000X"
+      "taxonomy": "363A00000X"
     },
     "difficulty": "easy",
     "code_descriptions": {

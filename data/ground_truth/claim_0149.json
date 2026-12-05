@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "ST TERESA HOSPITAL",
       "address": {
-        "line1": "9020 OAK PL",
+        "line1": "994 HOSPITAL DR",
         "line2": null,
         "city": "OMAHA",
         "state": "NE",
@@ -101,8 +101,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 4,
-        "total_charges": 352.56,
+        "units": 13,
+        "total_charges": 469.95,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 3
@@ -114,8 +114,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 5,
-        "total_charges": 1142.6,
+        "units": 6,
+        "total_charges": 1582.14,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 4
@@ -141,7 +141,7 @@
         "rate": null,
         "service_date": null,
         "units": 3,
-        "total_charges": 855.45,
+        "total_charges": 1036.68,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 6
@@ -192,8 +192,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 2,
-        "total_charges": 258.06,
+        "units": 3,
+        "total_charges": 725.13,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 10
@@ -258,7 +258,7 @@
         "rate": null,
         "service_date": null,
         "units": 7,
-        "total_charges": 766.01,
+        "total_charges": 877.73,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 15
@@ -270,8 +270,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 1,
-        "total_charges": 210.59,
+        "units": 3,
+        "total_charges": 548.79,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 16
@@ -283,8 +283,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 2,
-        "total_charges": 394.3,
+        "units": 1,
+        "total_charges": 161.52,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 17
@@ -297,7 +297,7 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 418.3,
+        "total_charges": 334.17,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 18
@@ -323,23 +323,10 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 283.04,
+        "total_charges": 514.28,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 20
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 6,
-        "total_charges": 1702.2,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 21
       },
       {
         "revenue_code": "0730",
@@ -352,7 +339,7 @@
         "total_charges": 185.0,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 22
+        "line_number": 21
       },
       {
         "revenue_code": "0921",
@@ -365,12 +352,25 @@
         "total_charges": 875.48,
         "non_covered_charges": null,
         "supplemental_info": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0942",
+        "description": "EDUC/TRAINING",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 139.57,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 23
       }
     ],
-    "total_charges": 37968.96,
+    "total_charges": 37975.81,
     "total_non_covered_charges": null,
-    "creation_date": "2026-04-13",
+    "creation_date": "2026-04-16",
     "payers": [
       {
         "name": "MOLINA HEALTHCARE OF NEBRASKA",
@@ -421,15 +421,15 @@
         "poa": "Y"
       },
       {
-        "code": "Z88.0",
-        "poa": null
+        "code": "E55.9",
+        "poa": "Y"
       },
       {
         "code": "N18.30",
         "poa": "Y"
       },
       {
-        "code": "E55.9",
+        "code": "K21.9",
         "poa": "Y"
       }
     ],
@@ -440,9 +440,9 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1444341311",
-      "last": "WILLIAMS",
-      "first": "ARJUN"
+      "npi": "1354391074",
+      "last": "SMITH",
+      "first": "TIMOTHY"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -472,8 +472,8 @@
         "I12.9": "Hypertensive CKD with stage 1-4 or unspecified CKD",
         "J44.1": "COPD with (acute) exacerbation",
         "J96.01": "Acute respiratory failure with hypoxia",
-        "N18.30": "Chronic kidney disease, stage 3 unspecified",
-        "Z88.0": "Allergy status to penicillin"
+        "K21.9": "Gastro-esophageal reflux disease without esophagitis",
+        "N18.30": "Chronic kidney disease, stage 3 unspecified"
       },
       "cpt_hcpcs": {},
       "icd10pcs": {},
@@ -498,9 +498,9 @@
         "0444": "SPEECH PATH/EVAL",
         "0450": "EMERG ROOM",
         "0460": "PULMONARY FUNC",
-        "0636": "DRUGS/DETAIL CODE",
         "0730": "EKG/ECG",
-        "0921": "PERI VASCUL LAB"
+        "0921": "PERI VASCUL LAB",
+        "0942": "EDUC/TRAINING"
       }
     },
     "rng_key": "20261204:149:5",

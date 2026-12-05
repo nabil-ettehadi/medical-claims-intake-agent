@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "OMAHA GENERAL HOSPITAL",
       "address": {
-        "line1": "4439 MARKET TRL",
+        "line1": "3197 MEDICAL CENTER DR",
         "line2": null,
         "city": "OMAHA",
         "state": "NE",
@@ -17,8 +17,8 @@
       "npi": "2540015411"
     },
     "pay_to_provider": null,
-    "patient_control_number": "66049253410",
-    "medical_record_number": "610660114",
+    "patient_control_number": "9703703785",
+    "medical_record_number": "M401152",
     "type_of_bill": "0111",
     "federal_tax_id": "52-8688178",
     "statement_period": {
@@ -45,31 +45,22 @@
     },
     "admission": {
       "date": "2026-07-26",
-      "hour": "09",
+      "hour": "11",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "10",
+    "discharge_hour": "13",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "JAMES",
-        "first": "JOSEPH",
-        "middle_initial": "R",
-        "suffix": null
-      },
-      "address": {
-        "line1": "5503 MAIN PL",
-        "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68114"
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-07-25"
       }
-    },
+    ],
+    "occurrence_spans": [],
+    "responsible_party": null,
     "value_codes": [
       {
         "code": "80",
@@ -97,8 +88,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 31,
-        "total_charges": 1452.35,
+        "units": 28,
+        "total_charges": 5896.8,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 2
@@ -110,24 +101,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 5,
-        "total_charges": 444.25,
+        "units": 4,
+        "total_charges": 455.92,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 3
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 8,
-        "total_charges": 256.0,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 4
       },
       {
         "revenue_code": "0301",
@@ -136,11 +114,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 18,
-        "total_charges": 3576.42,
+        "units": 19,
+        "total_charges": 1968.02,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 5
+        "line_number": 4
       },
       {
         "revenue_code": "0305",
@@ -149,24 +127,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 8,
-        "total_charges": 1002.24,
+        "units": 9,
+        "total_charges": 754.56,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0306",
-        "description": "LAB/BACT-MICRO",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 3,
-        "total_charges": 1117.89,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 7
+        "line_number": 5
       },
       {
         "revenue_code": "0440",
@@ -175,11 +140,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 1,
-        "total_charges": 204.57,
+        "units": 3,
+        "total_charges": 538.17,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 8
+        "line_number": 6
       },
       {
         "revenue_code": "0450",
@@ -189,28 +154,28 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 3256.25,
+        "total_charges": 3260.32,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 9
+        "line_number": 7
       },
       {
-        "revenue_code": "0921",
-        "description": "PERI VASCUL LAB",
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 1,
-        "total_charges": 822.07,
+        "units": 2,
+        "total_charges": 370.0,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 10
+        "line_number": 8
       }
     ],
-    "total_charges": 17702.04,
+    "total_charges": 18813.79,
     "total_non_covered_charges": null,
-    "creation_date": "2026-08-06",
+    "creation_date": "2026-08-12",
     "payers": [
       {
         "name": "OSCAR HEALTH",
@@ -248,14 +213,14 @@
     "other_diagnoses": [
       {
         "code": "E86.0",
-        "poa": "Y"
+        "poa": "W"
       },
       {
         "code": "I10",
         "poa": "Y"
       },
       {
-        "code": "E66.9",
+        "code": "F32.A",
         "poa": "Y"
       }
     ],
@@ -266,9 +231,9 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1457517542",
-      "last": "DAVIS",
-      "first": "FRANK"
+      "npi": "1815494459",
+      "last": "BENNETT",
+      "first": "EVELYN"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -293,8 +258,8 @@
     "code_descriptions": {
       "icd10cm": {
         "A08.4": "Viral intestinal infection, unspecified",
-        "E66.9": "Obesity, unspecified",
         "E86.0": "Dehydration",
+        "F32.A": "Depression, unspecified",
         "I10": "Essential (primary) hypertension",
         "R10.9": "Unspecified abdominal pain"
       },
@@ -304,13 +269,11 @@
         "0120": "ROOM-BOARD/SEMI",
         "0250": "PHARMACY",
         "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
-        "0306": "LAB/BACT-MICRO",
         "0440": "SPEECH PATHOLOGY",
         "0450": "EMERG ROOM",
-        "0921": "PERI VASCUL LAB"
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:111:0",

@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "WESTSIDE HEALTH SYSTEM",
       "address": {
-        "line1": "1931 MEADOW PL",
+        "line1": "3336 MEDICAL CENTER DR",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
@@ -174,6 +174,19 @@
         "line_number": 7
       },
       {
+        "revenue_code": "0271",
+        "description": "NONSTERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 442.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
         "revenue_code": "0278",
         "description": "SUPPLY/IMPLANTS",
         "hcpcs": null,
@@ -184,7 +197,7 @@
         "total_charges": 7118.08,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 8
+        "line_number": 9
       },
       {
         "revenue_code": "0301",
@@ -197,7 +210,7 @@
         "total_charges": 1028.16,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 9
+        "line_number": 10
       },
       {
         "revenue_code": "0302",
@@ -207,10 +220,10 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 157.15,
+        "total_charges": 130.2,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 10
+        "line_number": 11
       },
       {
         "revenue_code": "0305",
@@ -223,7 +236,7 @@
         "total_charges": 817.68,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 11
+        "line_number": 12
       },
       {
         "revenue_code": "0306",
@@ -236,7 +249,7 @@
         "total_charges": 952.04,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 12
+        "line_number": 13
       },
       {
         "revenue_code": "0307",
@@ -249,7 +262,7 @@
         "total_charges": 148.22,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 13
+        "line_number": 14
       },
       {
         "revenue_code": "0402",
@@ -262,7 +275,7 @@
         "total_charges": 830.96,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 14
+        "line_number": 15
       },
       {
         "revenue_code": "0412",
@@ -275,20 +288,20 @@
         "total_charges": 540.48,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 15
+        "line_number": 16
       },
       {
-        "revenue_code": "0434",
-        "description": "OCCUP THERP/EVAL",
+        "revenue_code": "0444",
+        "description": "SPEECH PATH/EVAL",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 411.8,
+        "total_charges": 367.64,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 16
+        "line_number": 17
       },
       {
         "revenue_code": "0450",
@@ -301,7 +314,7 @@
         "total_charges": 3235.05,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 17
+        "line_number": 18
       },
       {
         "revenue_code": "0460",
@@ -314,7 +327,7 @@
         "total_charges": 507.45,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 18
+        "line_number": 19
       },
       {
         "revenue_code": "0481",
@@ -327,36 +340,23 @@
         "total_charges": 22192.83,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 19
-      },
-      {
-        "revenue_code": "0731",
-        "description": "TELEMETRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 306.21,
-        "non_covered_charges": null,
-        "supplemental_info": null,
         "line_number": 20
       },
       {
-        "revenue_code": "0942",
-        "description": "EDUC/TRAINING",
+        "revenue_code": "0921",
+        "description": "PERI VASCUL LAB",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 118.23,
+        "total_charges": 867.26,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 21
       }
     ],
-    "total_charges": 59593.89,
+    "total_charges": 60407.8,
     "total_non_covered_charges": null,
     "creation_date": "2026-01-23",
     "payers": [
@@ -431,8 +431,8 @@
         "poa": "Y"
       },
       {
-        "code": "M19.90",
-        "poa": "Y"
+        "code": "Z88.0",
+        "poa": null
       },
       {
         "code": "E11.22",
@@ -443,8 +443,8 @@
         "poa": "Y"
       },
       {
-        "code": "Z79.01",
-        "poa": null
+        "code": "F41.1",
+        "poa": "Y"
       }
     ],
     "admitting_diagnosis": "R07.9",
@@ -494,14 +494,14 @@
       "icd10cm": {
         "E11.22": "Type 2 diabetes mellitus with diabetic chronic kidney disease",
         "F32.A": "Depression, unspecified",
+        "F41.1": "Generalized anxiety disorder",
         "G47.33": "Obstructive sleep apnea (adult) (pediatric)",
         "I12.9": "Hypertensive CKD with stage 1-4 or unspecified CKD",
         "I21.4": "Non-ST elevation (NSTEMI) myocardial infarction",
-        "M19.90": "Unspecified osteoarthritis, unspecified site",
         "N17.9": "Acute kidney failure, unspecified",
         "N18.30": "Chronic kidney disease, stage 3 unspecified",
         "R07.9": "Chest pain, unspecified",
-        "Z79.01": "Long term (current) use of anticoagulants"
+        "Z88.0": "Allergy status to penicillin"
       },
       "cpt_hcpcs": {},
       "icd10pcs": {
@@ -516,6 +516,7 @@
         "0258": "IV SOLUTIONS",
         "0260": "IV THERAPY",
         "0270": "MED-SUR SUPPLIES",
+        "0271": "NONSTERILE SUPPLY",
         "0278": "SUPPLY/IMPLANTS",
         "0301": "LAB/CHEMISTRY",
         "0302": "LAB/IMMUNOLOGY",
@@ -524,12 +525,11 @@
         "0307": "LAB/UROLOGY",
         "0402": "ULTRASOUND",
         "0412": "INHALATION SVC",
-        "0434": "OCCUP THERP/EVAL",
+        "0444": "SPEECH PATH/EVAL",
         "0450": "EMERG ROOM",
         "0460": "PULMONARY FUNC",
         "0481": "CARDIAC CATH LAB",
-        "0731": "TELEMETRY",
-        "0942": "EDUC/TRAINING"
+        "0921": "PERI VASCUL LAB"
       }
     },
     "rng_key": "20261204:78:0",

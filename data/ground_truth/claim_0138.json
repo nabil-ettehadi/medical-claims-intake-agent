@@ -55,7 +55,7 @@
       },
       "phone": "(512) 555-0168",
       "relationship_to_insured": "self",
-      "account_number": "0155361"
+      "account_number": "A912015536"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -87,7 +87,7 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
-    "clia_number": "86D3702482",
+    "clia_number": "45D3702482",
     "service_lines": [
       {
         "line_number": 1,
@@ -133,7 +133,7 @@
     "accept_assignment": true,
     "has_other_health_plan": false,
     "total_charge": 360.0,
-    "amount_paid": 25.0,
+    "amount_paid": null,
     "physician_signature": {
       "name": "HIEU B BROOKS PA-C",
       "date": "2026-04-28"
@@ -176,7 +176,7 @@
     "rendering_provider": {
       "name": "HIEU B BROOKS PA-C",
       "npi": "1703265755",
-      "taxonomy": "207Q00000X"
+      "taxonomy": "363A00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {

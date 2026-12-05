@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "DETROIT GENERAL HOSPITAL",
       "address": {
-        "line1": "3020 HIGHLAND ST",
+        "line1": "1591 HEALTH PKWY",
         "line2": null,
         "city": "DETROIT",
         "state": "MI",
@@ -208,19 +208,6 @@
         "line_number": 10
       },
       {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 7,
-        "total_charges": 1239.77,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 11
-      },
-      {
         "revenue_code": "0730",
         "description": "EKG/ECG",
         "hcpcs": null,
@@ -231,10 +218,23 @@
         "total_charges": 370.0,
         "non_covered_charges": null,
         "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0731",
+        "description": "TELEMETRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 1060.71,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 12
       }
     ],
-    "total_charges": 26521.37,
+    "total_charges": 26342.31,
     "total_non_covered_charges": null,
     "creation_date": "2026-10-28",
     "payers": [
@@ -345,8 +345,8 @@
         "0410": "RESPIRATORY SVC",
         "0430": "OCCUPATION THER",
         "0450": "EMERG ROOM",
-        "0636": "DRUGS/DETAIL CODE",
-        "0730": "EKG/ECG"
+        "0730": "EKG/ECG",
+        "0731": "TELEMETRY"
       }
     },
     "rng_key": "20261204:148:0",

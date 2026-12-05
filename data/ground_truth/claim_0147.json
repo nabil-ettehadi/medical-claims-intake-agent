@@ -7,7 +7,7 @@
     "billing_provider": {
       "name": "RIVERSIDE MEMORIAL HOSPITAL",
       "address": {
-        "line1": "4766 MEDICAL CENTER DR",
+        "line1": "4587 MEDICAL CENTER DR",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
@@ -17,8 +17,8 @@
       "npi": "2413637945"
     },
     "pay_to_provider": null,
-    "patient_control_number": "51115822879",
-    "medical_record_number": "M3943307",
+    "patient_control_number": "202153675111",
+    "medical_record_number": "82287942",
     "type_of_bill": "0111",
     "federal_tax_id": "35-8642228",
     "statement_period": {
@@ -45,11 +45,11 @@
     },
     "admission": {
       "date": "2026-05-30",
-      "hour": "04",
+      "hour": "22",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "16",
+    "discharge_hour": "14",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
@@ -97,8 +97,8 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 45,
-        "total_charges": 8603.55,
+        "units": 54,
+        "total_charges": 10144.44,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 2
@@ -110,24 +110,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 3,
-        "total_charges": 186.3,
+        "units": 9,
+        "total_charges": 1117.08,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 3
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 7,
-        "total_charges": 352.59,
-        "non_covered_charges": null,
-        "supplemental_info": null,
-        "line_number": 4
       },
       {
         "revenue_code": "0272",
@@ -136,11 +123,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 2,
-        "total_charges": 138.96,
+        "units": 3,
+        "total_charges": 211.53,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 5
+        "line_number": 4
       },
       {
         "revenue_code": "0301",
@@ -150,10 +137,10 @@
         "rate": null,
         "service_date": null,
         "units": 10,
-        "total_charges": 1163.9,
+        "total_charges": 594.1,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 6
+        "line_number": 5
       },
       {
         "revenue_code": "0305",
@@ -162,11 +149,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 9,
-        "total_charges": 1384.11,
+        "units": 4,
+        "total_charges": 514.44,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 7
+        "line_number": 6
       },
       {
         "revenue_code": "0352",
@@ -176,10 +163,10 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 3947.51,
+        "total_charges": 3797.1,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 8
+        "line_number": 7
       },
       {
         "revenue_code": "0360",
@@ -189,10 +176,10 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 11201.36,
+        "total_charges": 13585.7,
         "non_covered_charges": null,
         "supplemental_info": null,
-        "line_number": 9
+        "line_number": 8
       },
       {
         "revenue_code": "0370",
@@ -202,7 +189,20 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 2388.37,
+        "total_charges": 3914.52,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 755.62,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 10
@@ -215,7 +215,7 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 3615.64,
+        "total_charges": 2522.5,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 11
@@ -228,7 +228,7 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 1857.01,
+        "total_charges": 3024.8,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 12
@@ -240,16 +240,16 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 3,
-        "total_charges": 555.0,
+        "units": 1,
+        "total_charges": 185.0,
         "non_covered_charges": null,
         "supplemental_info": null,
         "line_number": 13
       }
     ],
-    "total_charges": 37985.3,
+    "total_charges": 42957.83,
     "total_non_covered_charges": null,
-    "creation_date": "2026-06-10",
+    "creation_date": "2026-06-11",
     "payers": [
       {
         "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
@@ -276,9 +276,7 @@
     ],
     "treatment_authorization_codes": [],
     "document_control_number": null,
-    "employer_names": [
-      "HARBORVIEW SCHOOL DISTRICT"
-    ],
+    "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
       "code": "K35.80",
@@ -287,10 +285,10 @@
     "other_diagnoses": [
       {
         "code": "E86.0",
-        "poa": "Y"
+        "poa": "U"
       },
       {
-        "code": "D64.9",
+        "code": "E66.9",
         "poa": "Y"
       }
     ],
@@ -304,14 +302,14 @@
     },
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1220439354",
-      "last": "MENSAH",
-      "first": "DEBORAH"
+      "npi": "1735228565",
+      "last": "KOWALSKI",
+      "first": "JAMES"
     },
     "operating_provider": {
-      "npi": "1220439354",
-      "last": "MENSAH",
-      "first": "DEBORAH"
+      "npi": "1735228565",
+      "last": "KOWALSKI",
+      "first": "JAMES"
     },
     "other_providers": [],
     "remarks": null,
@@ -334,7 +332,7 @@
     "difficulty": "moderate",
     "code_descriptions": {
       "icd10cm": {
-        "D64.9": "Anemia, unspecified",
+        "E66.9": "Obesity, unspecified",
         "E86.0": "Dehydration",
         "K35.80": "Unspecified acute appendicitis",
         "R10.31": "Right lower quadrant pain"
@@ -347,13 +345,13 @@
         "0120": "ROOM-BOARD/SEMI",
         "0250": "PHARMACY",
         "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
         "0272": "STERILE SUPPLY",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
         "0352": "CT SCAN/BODY",
         "0360": "OR SERVICES",
         "0370": "ANESTHESIA",
+        "0402": "ULTRASOUND",
         "0450": "EMERG ROOM",
         "0710": "RECOVERY ROOM",
         "0730": "EKG/ECG"
