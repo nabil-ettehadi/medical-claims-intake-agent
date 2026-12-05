@@ -7,73 +7,64 @@
     "billing_provider": {
       "name": "COLUMBUS GENERAL HOSPITAL",
       "address": {
-        "line1": "8691 LINCOLN CT",
+        "line1": "1851 MARKET DR",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
-        "zip": "43201"
+        "zip": "43215"
       },
-      "phone": "(614) 555-0175",
-      "npi": "2274261579"
+      "phone": "(614) 555-0134",
+      "npi": "2451064572"
     },
     "pay_to_provider": null,
-    "patient_control_number": "04516165",
-    "medical_record_number": "M8343673",
+    "patient_control_number": "20237493",
+    "medical_record_number": "MR113513874",
     "type_of_bill": "0111",
-    "federal_tax_id": "56-7777424",
+    "federal_tax_id": "20-1198277",
     "statement_period": {
-      "from": "2026-05-27",
-      "through": "2026-06-03"
+      "from": "2026-06-18",
+      "through": "2026-06-21"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "DE LA CRUZ",
-        "first": "KAREN",
-        "middle_initial": null,
+        "last": "REYES",
+        "first": "DONALD",
+        "middle_initial": "T",
         "suffix": null
       },
       "address": {
-        "line1": "9642 FAIRVIEW PL STE 132",
+        "line1": "806 MONROE LN",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
         "zip": "43215"
       },
-      "date_of_birth": "1986-03-09",
-      "sex": "F"
+      "date_of_birth": "1968-09-08",
+      "sex": "M"
     },
     "admission": {
-      "date": "2026-05-27",
-      "hour": "10",
+      "date": "2026-06-18",
+      "hour": "18",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "17",
+    "discharge_hour": "10",
     "patient_discharge_status": "06",
     "condition_codes": [],
     "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "DE LA CRUZ",
-        "first": "KAREN",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "address": {
-        "line1": "9642 FAIRVIEW PL STE 132",
-        "line2": null,
-        "city": "COLUMBUS",
-        "state": "OH",
-        "zip": "43215"
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-06-18"
       }
-    },
+    ],
+    "occurrence_spans": [],
+    "responsible_party": null,
     "value_codes": [
       {
         "code": "80",
-        "amount": 7.0
+        "amount": 3.0
       }
     ],
     "service_lines": [
@@ -82,23 +73,25 @@
         "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 1924.0,
+        "rate": 2681.0,
         "service_date": null,
-        "units": 7,
-        "total_charges": 13468.0,
+        "units": 2,
+        "total_charges": 5362.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
+        "revenue_code": "0200",
+        "description": "ICU",
         "hcpcs": null,
         "modifiers": [],
-        "rate": null,
+        "rate": 6734.0,
         "service_date": null,
         "units": 1,
-        "total_charges": 2672.89,
+        "total_charges": 6734.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 2
       },
       {
@@ -108,34 +101,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 26,
-        "total_charges": 4435.34,
+        "units": 37,
+        "total_charges": 5668.4,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 3
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 9,
-        "total_charges": 491.85,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 6,
-        "total_charges": 674.28,
-        "non_covered_charges": null,
-        "line_number": 5
       },
       {
         "revenue_code": "0301",
@@ -144,10 +114,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 20,
-        "total_charges": 2664.6,
+        "units": 12,
+        "total_charges": 833.88,
         "non_covered_charges": null,
-        "line_number": 6
+        "supplemental_info": null,
+        "line_number": 4
       },
       {
         "revenue_code": "0305",
@@ -157,21 +128,10 @@
         "rate": null,
         "service_date": null,
         "units": 6,
-        "total_charges": 270.78,
+        "total_charges": 311.76,
         "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 3,
-        "total_charges": 555.0,
-        "non_covered_charges": null,
-        "line_number": 8
+        "supplemental_info": null,
+        "line_number": 5
       },
       {
         "revenue_code": "0306",
@@ -180,31 +140,46 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 1,
-        "total_charges": 189.25,
+        "units": 3,
+        "total_charges": 421.8,
         "non_covered_charges": null,
-        "line_number": 9
+        "supplemental_info": null,
+        "line_number": 6
       },
       {
-        "revenue_code": "0324",
-        "description": "DX X-RAY/CHEST",
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 3,
-        "total_charges": 1478.82,
+        "units": 1,
+        "total_charges": 1013.58,
         "non_covered_charges": null,
-        "line_number": 10
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3302.15,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
       }
     ],
-    "total_charges": 26900.81,
+    "total_charges": 23647.57,
     "total_non_covered_charges": null,
-    "creation_date": "2026-06-13",
+    "creation_date": "2026-06-24",
     "payers": [
       {
-        "name": "AETNA",
-        "health_plan_id": "60054",
+        "name": "BUCKEYE HEALTH PLAN",
+        "health_plan_id": "83142",
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -214,22 +189,20 @@
     "insureds": [
       {
         "name": {
-          "last": "DE LA CRUZ",
-          "first": "KAREN",
-          "middle_initial": null,
+          "last": "REYES",
+          "first": "DONALD",
+          "middle_initial": "T",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "W667767222",
-        "group_name": "OAKHURST UNIVERSITY",
-        "group_number": "9613296-421-11664"
+        "unique_id": "2229613296",
+        "group_name": null,
+        "group_number": null
       }
     ],
     "treatment_authorization_codes": [],
     "document_control_number": null,
-    "employer_names": [
-      "OAKHURST UNIVERSITY"
-    ],
+    "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
       "code": "A41.9",
@@ -237,28 +210,32 @@
     },
     "other_diagnoses": [
       {
-        "code": "G93.41",
+        "code": "R65.20",
         "poa": "Y"
       },
       {
-        "code": "Z79.01",
+        "code": "N17.9",
+        "poa": "Y"
+      },
+      {
+        "code": "F32.A",
+        "poa": "Y"
+      },
+      {
+        "code": "Z88.0",
         "poa": null
-      },
-      {
-        "code": "F41.1",
-        "poa": "Y"
       }
     ],
     "admitting_diagnosis": "R50.9",
     "patient_reason_diagnoses": [],
-    "pps_code": "871",
+    "pps_code": "872",
     "external_cause_codes": [],
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1764765776",
-      "last": "HUSSAIN",
-      "first": "GUADALUPE"
+      "npi": "1854923905",
+      "last": "CHEN",
+      "first": "SUSAN"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -271,41 +248,42 @@
   "metadata": {
     "scenario": "ip_sepsis",
     "setting": "inpatient",
-    "payer_category": "commercial",
-    "payer_subtype": null,
-    "payer_plan": "AETNA CHOICE POS II",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "BUCKEYE HEALTH PLAN MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 40,
-    "length_of_stay": 7,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "patient_age": 57,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
     "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG",
-        "0306": "LAB/BACT-MICRO",
-        "0324": "DX X-RAY/CHEST"
-      },
       "icd10cm": {
         "A41.9": "Sepsis, unspecified organism",
-        "G93.41": "Metabolic encephalopathy",
-        "Z79.01": "Long term (current) use of anticoagulants",
-        "F41.1": "Generalized anxiety disorder",
-        "R50.9": "Fever, unspecified"
+        "F32.A": "Depression, unspecified",
+        "N17.9": "Acute kidney failure, unspecified",
+        "R50.9": "Fever, unspecified",
+        "R65.20": "Severe sepsis without septic shock",
+        "Z88.0": "Allergy status to penicillin"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0200": "ICU",
+        "0250": "PHARMACY",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0306": "LAB/BACT-MICRO",
+        "0402": "ULTRASOUND",
+        "0450": "EMERG ROOM"
       }
     },
     "rng_key": "20261204:90:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -1,254 +1,185 @@
 {
   "fields": {
     "claim_id": "claim_0171",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "PRAIRIE VIEW HEALTH SYSTEM",
+    "payer": {
+      "name": "UNITEDHEALTHCARE COMMUNITY PLAN",
       "address": {
-        "line1": "2400 WELLNESS WAY",
+        "line1": "PO BOX 75799",
         "line2": null,
         "city": "NASHVILLE",
         "state": "TN",
-        "zip": "37206"
-      },
-      "phone": "(615) 555-0181",
-      "npi": "2222080360"
+        "zip": "37203"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "89031524846",
-    "medical_record_number": "43452164",
-    "type_of_bill": "0137",
-    "federal_tax_id": "52-1855035",
-    "statement_period": {
-      "from": "2026-09-20",
-      "through": "2026-09-20"
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "729697143553",
+      "name": {
+        "last": "MARTIN",
+        "first": "LISA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5053 CEDAR AVE",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      },
+      "phone": "(615) 555-0196",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "UNITEDHEALTHCARE COMMUNITY PLAN MEDICAID"
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "GARCIA-LOPEZ",
-        "first": "LUCAS",
-        "middle_initial": null,
+        "last": "MARTIN",
+        "first": "LISA",
+        "middle_initial": "N",
         "suffix": null
       },
+      "date_of_birth": "1975-11-21",
+      "sex": "F",
       "address": {
-        "line1": "5050 CHESTNUT LN",
+        "line1": "5053 CEDAR AVE",
         "line2": null,
         "city": "NASHVILLE",
         "state": "TN",
         "zip": "37203"
       },
-      "date_of_birth": "1968-03-16",
-      "sex": "M"
+      "phone": "(615) 555-0196",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT196945775"
     },
-    "admission": {
-      "date": null,
-      "hour": null,
-      "type": null,
-      "point_of_origin": null
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
     },
-    "discharge_hour": null,
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "GARCIA-LOPEZ",
-        "first": "LUCAS",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "address": {
-        "line1": "5050 CHESTNUT LN",
-        "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37203"
-      }
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
     },
-    "value_codes": [],
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z12.11",
+      "K63.5",
+      "K57.30"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": "J7030",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-09-20",
+        "line_number": 1,
+        "date_from": "2026-07-01",
+        "date_to": "2026-07-01",
+        "place_of_service": "24",
+        "emergency": null,
+        "procedure_code": "45380",
+        "modifiers": [
+          "33"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 1196.0,
         "units": 1,
-        "total_charges": 55.21,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0260",
-        "description": "IV THERAPY",
-        "hcpcs": "96375",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-09-20",
-        "units": 1,
-        "total_charges": 212.8,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0335",
-        "description": "CHEMOTHERAPY/IV",
-        "hcpcs": "96413",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-09-20",
-        "units": 1,
-        "total_charges": 1127.26,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "J9271",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-09-20",
-        "units": 200,
-        "total_charges": 25766.0,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "J2405",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-09-20",
-        "units": 8,
-        "total_charges": 55.2,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "J1100",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-09-20",
-        "units": 12,
-        "total_charges": 69.0,
-        "non_covered_charges": null,
-        "line_number": 6
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1040674826",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 27285.47,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-10-01",
-    "payers": [
-      {
-        "name": "TRICARE EAST REGION (HUMANA MILITARY)",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "GARCIA-LOPEZ",
-          "first": "LUCAS",
-          "middle_initial": null,
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "48757991872",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [
-      "PA034073237"
-    ],
-    "document_control_number": "19907577633348",
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "Z51.11",
-      "poa": null
+    "federal_tax_id": {
+      "number": "270720202",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "C34.90",
-        "poa": null
-      },
-      {
-        "code": "D64.9",
-        "poa": null
-      }
-    ],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [],
-    "pps_code": null,
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1302212539",
-      "last": "KIM",
-      "first": "RAJ"
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1196.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MINH D YOUNG MD",
+      "date": "2026-07-07"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": "CORRECTED CLAIM",
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": {
+      "name": "HARBOR POINT ENDOSCOPY CENTER",
+      "address": {
+        "line1": "6957 WOODLAND DR",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      },
+      "npi": "2827918568"
+    },
+    "billing_provider": {
+      "name": "WESTSIDE GASTROENTEROLOGY PA",
+      "address": {
+        "line1": "3284 FOREST PL",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      },
+      "phone": "(615) 555-0127",
+      "npi": "2643289244",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "op_chemotherapy",
-    "setting": "outpatient",
-    "payer_category": "tricare",
-    "payer_subtype": null,
-    "payer_plan": "TRICARE PRIME",
+    "scenario": "colonoscopy",
+    "specialty": "Gastroenterology",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "UNITEDHEALTHCARE COMMUNITY PLAN MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 58,
-    "length_of_stay": null,
-    "drg_note": null,
+    "patient_age": 50,
+    "rendering_provider": {
+      "name": "MINH D YOUNG MD",
+      "npi": "1040674826",
+      "taxonomy": "207RG0100X"
+    },
     "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0335": "CHEMOTHERAPY/IV",
-        "0260": "IV THERAPY",
-        "0636": "DRUGS/DETAIL CODE",
-        "0258": "IV SOLUTIONS"
+      "icd10cm": {
+        "K57.30": "Diverticulosis of large intestine w/o perforation/abscess w/o bleeding",
+        "K63.5": "Polyp of colon",
+        "Z12.11": "Encounter for screening for malignant neoplasm of colon"
       },
       "cpt_hcpcs": {
-        "96413": "Chemotherapy IV infusion, up to 1 hour, single/initial drug",
-        "96375": "IV push, each additional sequential new drug",
-        "J9271": "Injection, pembrolizumab, 1 mg",
-        "J2405": "Injection, ondansetron HCl, per 1 mg",
-        "J1100": "Injection, dexamethasone sodium phosphate, 1 mg",
-        "J7030": "Infusion, normal saline solution, 1000 cc"
-      },
-      "icd10cm": {
-        "Z51.11": "Encounter for antineoplastic chemotherapy",
-        "C34.90": "Malignant neoplasm of unsp part of unsp bronchus or lung",
-        "D64.9": "Anemia, unspecified"
+        "45380": "Colonoscopy with biopsy, single or multiple"
       }
     },
     "rng_key": "20261204:171:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

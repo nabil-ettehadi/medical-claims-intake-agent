@@ -5,57 +5,71 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "MAPLEWOOD REGIONAL MEDICAL CENTER",
+      "name": "FAIRMONT COMMUNITY HOSPITAL",
       "address": {
-        "line1": "608 PARK LN",
+        "line1": "4256 WELLNESS WAY",
         "line2": null,
         "city": "NASHVILLE",
         "state": "TN",
-        "zip": "37206"
+        "zip": "37211"
       },
-      "phone": "(615) 555-0188",
-      "npi": "2844663684"
+      "phone": "(615) 555-0136",
+      "npi": "2574943314"
     },
     "pay_to_provider": null,
-    "patient_control_number": "9211866051",
-    "medical_record_number": "MR3427963",
+    "patient_control_number": "513614521113",
+    "medical_record_number": "M72167759",
     "type_of_bill": "0111",
-    "federal_tax_id": "71-6052647",
+    "federal_tax_id": "84-7354693",
     "statement_period": {
-      "from": "2026-11-07",
-      "through": "2026-11-12"
+      "from": "2026-02-24",
+      "through": "2026-03-01"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "THOMPSON",
-        "first": "JAMES",
-        "middle_initial": "A",
+        "last": "BROWN",
+        "first": "DONALD",
+        "middle_initial": "L",
         "suffix": null
       },
       "address": {
-        "line1": "1708 RIDGE WAY",
+        "line1": "128 PINE RD",
         "line2": null,
         "city": "NASHVILLE",
         "state": "TN",
-        "zip": "37206"
+        "zip": "37203"
       },
-      "date_of_birth": "1951-10-09",
+      "date_of_birth": "1979-07-16",
       "sex": "M"
     },
     "admission": {
-      "date": "2026-11-07",
-      "hour": "09",
+      "date": "2026-02-24",
+      "hour": "06",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "11",
-    "patient_discharge_status": "01",
+    "discharge_hour": "19",
+    "patient_discharge_status": "06",
     "condition_codes": [],
     "accident_state": null,
     "occurrence_codes": [],
     "occurrence_spans": [],
-    "responsible_party": null,
+    "responsible_party": {
+      "name": {
+        "last": "BROWN",
+        "first": "DONALD",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "address": {
+        "line1": "128 PINE RD",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      }
+    },
     "value_codes": [
       {
         "code": "80",
@@ -68,23 +82,25 @@
         "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 2065.0,
+        "rate": 2705.0,
         "service_date": null,
-        "units": 5,
-        "total_charges": 10325.0,
+        "units": 4,
+        "total_charges": 10820.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
+        "revenue_code": "0200",
+        "description": "ICU",
         "hcpcs": null,
         "modifiers": [],
-        "rate": null,
+        "rate": 6794.0,
         "service_date": null,
         "units": 1,
-        "total_charges": 3493.12,
+        "total_charges": 6794.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 2
       },
       {
@@ -94,9 +110,10 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 33,
-        "total_charges": 6648.51,
+        "units": 55,
+        "total_charges": 2990.9,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 3
       },
       {
@@ -106,22 +123,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 615.93,
+        "units": 8,
+        "total_charges": 1091.36,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 4
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 15,
-        "total_charges": 482.55,
-        "non_covered_charges": null,
-        "line_number": 5
       },
       {
         "revenue_code": "0301",
@@ -130,10 +136,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 5,
-        "total_charges": 426.2,
+        "units": 8,
+        "total_charges": 509.12,
         "non_covered_charges": null,
-        "line_number": 6
+        "supplemental_info": null,
+        "line_number": 5
       },
       {
         "revenue_code": "0305",
@@ -142,22 +149,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 9,
-        "total_charges": 1302.93,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
         "units": 3,
-        "total_charges": 555.0,
+        "total_charges": 146.97,
         "non_covered_charges": null,
-        "line_number": 8
+        "supplemental_info": null,
+        "line_number": 6
       },
       {
         "revenue_code": "0306",
@@ -166,10 +162,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 3,
-        "total_charges": 779.88,
+        "units": 4,
+        "total_charges": 1415.84,
         "non_covered_charges": null,
-        "line_number": 9
+        "supplemental_info": null,
+        "line_number": 7
       },
       {
         "revenue_code": "0324",
@@ -178,19 +175,33 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 1,
-        "total_charges": 519.3,
+        "units": 2,
+        "total_charges": 764.48,
         "non_covered_charges": null,
-        "line_number": 10
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2989.1,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
       }
     ],
-    "total_charges": 25148.42,
+    "total_charges": 27521.77,
     "total_non_covered_charges": null,
-    "creation_date": "2026-11-18",
+    "creation_date": "2026-03-06",
     "payers": [
       {
-        "name": "HUMANA",
-        "health_plan_id": "61101",
+        "name": "BLUECROSS BLUESHIELD OF TENNESSEE",
+        "health_plan_id": null,
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -200,15 +211,15 @@
     "insureds": [
       {
         "name": {
-          "last": "THOMPSON",
-          "first": "JAMES",
-          "middle_initial": "A",
+          "last": "BROWN",
+          "first": "DONALD",
+          "middle_initial": "L",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "H99310460",
+        "unique_id": "WKE779931046",
         "group_name": null,
-        "group_number": null
+        "group_number": "XB030241"
       }
     ],
     "treatment_authorization_codes": [],
@@ -221,44 +232,24 @@
     },
     "other_diagnoses": [
       {
-        "code": "E11.9",
-        "poa": "Y"
-      },
-      {
-        "code": "E87.1",
+        "code": "N39.0",
         "poa": "Y"
       },
       {
         "code": "I10",
         "poa": "Y"
-      },
-      {
-        "code": "G93.41",
-        "poa": "Y"
-      },
-      {
-        "code": "F32.A",
-        "poa": "Y"
-      },
-      {
-        "code": "Z79.01",
-        "poa": null
-      },
-      {
-        "code": "D64.9",
-        "poa": "Y"
       }
     ],
     "admitting_diagnosis": "R50.9",
     "patient_reason_diagnoses": [],
-    "pps_code": "871",
+    "pps_code": "872",
     "external_cause_codes": [],
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1136145210",
-      "last": "ORTIZ",
-      "first": "OLIVIA"
+      "npi": "1471811236",
+      "last": "COHEN",
+      "first": "ANTHONY"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -271,45 +262,41 @@
   "metadata": {
     "scenario": "ip_sepsis",
     "setting": "inpatient",
-    "payer_category": "medicare_advantage",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "HUMANA CHOICE PPO",
+    "payer_plan": "BLUECROSS BLUESHIELD EPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 75,
+    "patient_age": 46,
     "length_of_stay": 5,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "moderate",
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG",
-        "0306": "LAB/BACT-MICRO",
-        "0324": "DX X-RAY/CHEST"
-      },
       "icd10cm": {
         "A41.9": "Sepsis, unspecified organism",
-        "E11.9": "Type 2 diabetes mellitus without complications",
-        "E87.1": "Hypo-osmolality and hyponatremia",
         "I10": "Essential (primary) hypertension",
-        "G93.41": "Metabolic encephalopathy",
-        "F32.A": "Depression, unspecified",
-        "Z79.01": "Long term (current) use of anticoagulants",
-        "D64.9": "Anemia, unspecified",
+        "N39.0": "Urinary tract infection, site not specified",
         "R50.9": "Fever, unspecified"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0200": "ICU",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0306": "LAB/BACT-MICRO",
+        "0324": "DX X-RAY/CHEST",
+        "0450": "EMERG ROOM"
       }
     },
     "rng_key": "20261204:150:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

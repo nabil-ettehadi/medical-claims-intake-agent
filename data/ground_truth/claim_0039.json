@@ -1,367 +1,168 @@
 {
   "fields": {
     "claim_id": "claim_0039",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "WESTSIDE COMMUNITY HOSPITAL",
+    "payer": {
+      "name": "HEALTH SHARE OF OREGON",
       "address": {
-        "line1": "4171 HEALTH PKWY",
+        "line1": "PO BOX 772193",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97204"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "2053739232",
+      "name": {
+        "last": "MORALES",
+        "first": "DEBORAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "5016 COLLEGE RD",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97204"
+      },
+      "phone": "(503) 555-0185",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "HEALTH SHARE OF OREGON MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "MORALES",
+        "first": "DEBORAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "2017-05-03",
+      "sex": "F",
+      "address": {
+        "line1": "5016 COLLEGE RD",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97204"
+      },
+      "phone": "(503) 555-0185",
+      "relationship_to_insured": "self",
+      "account_number": "PT931136290"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-07-10"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.129"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-09",
+        "date_to": "2026-07-09",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99393",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 267.0,
+        "units": 1,
+        "epsdt": "Y",
+        "family_planning": null,
+        "rendering_provider_npi": "1576408730",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "413476776",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 267.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MATEO B ORTIZ DO",
+      "date": "2026-07-10"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PORTLAND CHILDRENS CLINIC PC",
+      "address": {
+        "line1": "1763 PINE DR",
         "line2": null,
         "city": "PORTLAND",
         "state": "OR",
         "zip": "97229"
       },
-      "phone": "(503) 555-0130",
-      "npi": "2259505305"
-    },
-    "pay_to_provider": null,
-    "patient_control_number": "906788483519",
-    "medical_record_number": "094199",
-    "type_of_bill": "0111",
-    "federal_tax_id": "46-5694793",
-    "statement_period": {
-      "from": "2026-03-03",
-      "through": "2026-03-06"
-    },
-    "patient": {
-      "id": null,
-      "name": {
-        "last": "LEE",
-        "first": "DEBORAH",
-        "middle_initial": "E",
-        "suffix": null
-      },
-      "address": {
-        "line1": "5016 COLLEGE RD",
-        "line2": null,
-        "city": "PORTLAND",
-        "state": "OR",
-        "zip": "97204"
-      },
-      "date_of_birth": "1949-12-26",
-      "sex": "F"
-    },
-    "admission": {
-      "date": "2026-03-03",
-      "hour": "06",
-      "type": "3",
-      "point_of_origin": "2"
-    },
-    "discharge_hour": "10",
-    "patient_discharge_status": "06",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "LEE",
-        "first": "DEBORAH",
-        "middle_initial": "E",
-        "suffix": null
-      },
-      "address": {
-        "line1": "5016 COLLEGE RD",
-        "line2": null,
-        "city": "PORTLAND",
-        "state": "OR",
-        "zip": "97204"
-      }
-    },
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 3.0
-      }
-    ],
-    "service_lines": [
-      {
-        "revenue_code": "0120",
-        "description": "ROOM-BOARD/SEMI",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": 1937.0,
-        "service_date": null,
-        "units": 3,
-        "total_charges": 5811.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 58,
-        "total_charges": 5983.28,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 5,
-        "total_charges": 749.45,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 9,
-        "total_charges": 450.54,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 12,
-        "total_charges": 772.2,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 8,
-        "total_charges": 984.64,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 185.0,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0360",
-        "description": "OR SERVICES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 12265.75,
-        "non_covered_charges": null,
-        "line_number": 8
-      },
-      {
-        "revenue_code": "0370",
-        "description": "ANESTHESIA",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 3254.89,
-        "non_covered_charges": null,
-        "line_number": 9
-      },
-      {
-        "revenue_code": "0710",
-        "description": "RECOVERY ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 2935.79,
-        "non_covered_charges": null,
-        "line_number": 10
-      },
-      {
-        "revenue_code": "0272",
-        "description": "STERILE SUPPLY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 3,
-        "total_charges": 243.48,
-        "non_covered_charges": null,
-        "line_number": 11
-      },
-      {
-        "revenue_code": "0278",
-        "description": "SUPPLY/IMPLANTS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 14536.91,
-        "non_covered_charges": null,
-        "line_number": 12
-      },
-      {
-        "revenue_code": "0424",
-        "description": "PHYS THERP/EVAL",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 413.9,
-        "non_covered_charges": null,
-        "line_number": 13
-      },
-      {
-        "revenue_code": "0420",
-        "description": "PHYSICAL THERP",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 372.66,
-        "non_covered_charges": null,
-        "line_number": 14
-      },
-      {
-        "revenue_code": "0320",
-        "description": "DX X-RAY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 772.58,
-        "non_covered_charges": null,
-        "line_number": 15
-      }
-    ],
-    "total_charges": 49732.07,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-03-10",
-    "payers": [
-      {
-        "name": "MEDICARE PART A - NORIDIAN HEALTHCARE SOLUTIONS",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "LEE",
-          "first": "DEBORAH",
-          "middle_initial": "E",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "3DY3XU2AN37",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "M17.11",
-      "poa": "Y"
-    },
-    "other_diagnoses": [],
-    "admitting_diagnosis": "M17.11",
-    "patient_reason_diagnoses": [],
-    "pps_code": "470",
-    "external_cause_codes": [],
-    "principal_procedure": {
-      "code": "0SRC0J9",
-      "date": "2026-03-03"
-    },
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1150006223",
-      "last": "REYES",
-      "first": "ARJUN"
-    },
-    "operating_provider": {
-      "npi": "1150006223",
-      "last": "REYES",
-      "first": "ARJUN"
-    },
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+      "phone": "(503) 555-0134",
+      "npi": "2104893948",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "ip_total_knee",
-    "setting": "inpatient",
-    "payer_category": "medicare",
-    "payer_subtype": null,
-    "payer_plan": "MEDICARE",
+    "scenario": "well_child",
+    "specialty": "Pediatrics",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "HEALTH SHARE OF OREGON MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 76,
-    "length_of_stay": 3,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "easy",
+    "patient_age": 9,
+    "rendering_provider": {
+      "name": "MATEO B ORTIZ DO",
+      "npi": "1576408730",
+      "taxonomy": "208000000X"
+    },
+    "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG",
-        "0360": "OR SERVICES",
-        "0370": "ANESTHESIA",
-        "0710": "RECOVERY ROOM",
-        "0272": "STERILE SUPPLY",
-        "0278": "SUPPLY/IMPLANTS",
-        "0424": "PHYS THERP/EVAL",
-        "0420": "PHYSICAL THERP",
-        "0320": "DX X-RAY"
-      },
-      "icd10pcs": {
-        "0SRC0J9": "Replacement of right knee joint with synthetic substitute, cemented, open"
-      },
       "icd10cm": {
-        "M17.11": "Unilateral primary osteoarthritis, right knee"
+        "Z00.129": "Routine child health exam without abnormal findings"
+      },
+      "cpt_hcpcs": {
+        "99393": "Preventive visit, established, age 5-11"
       }
     },
     "rng_key": "20261204:39:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

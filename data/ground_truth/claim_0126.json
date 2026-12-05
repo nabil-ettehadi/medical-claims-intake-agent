@@ -5,18 +5,18 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "name": "ROCKY MOUNTAIN HEALTH PLANS",
       "address": {
-        "line1": "PO BOX 155729",
+        "line1": "PO BOX 97855",
         "line2": null,
         "city": "DENVER",
         "state": "CO",
         "zip": "80202"
       }
     },
-    "insurance_type": "GROUP HEALTH PLAN",
+    "insurance_type": "MEDICAID",
     "insured": {
-      "id": "TLM966073416",
+      "id": "0734162720",
       "name": {
         "last": "REYES",
         "first": "MEI",
@@ -30,12 +30,12 @@
         "state": "CO",
         "zip": "80205"
       },
-      "phone": "(303) 555-0163",
-      "policy_group_or_feca_number": "ES206242",
-      "date_of_birth": "1998-06-29",
-      "sex": "F",
+      "phone": "(303) 555-0181",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
       "other_claim_id": null,
-      "insurance_plan_name": "BCBS BLUECARD PPO"
+      "insurance_plan_name": "ROCKY MOUNTAIN HEALTH PLANS MEDICAID"
     },
     "patient": {
       "name": {
@@ -44,7 +44,7 @@
         "middle_initial": "N",
         "suffix": null
       },
-      "date_of_birth": "1998-06-29",
+      "date_of_birth": "1968-05-28",
       "sex": "F",
       "address": {
         "line1": "2707 HIGH RD",
@@ -53,9 +53,9 @@
         "state": "CO",
         "zip": "80205"
       },
-      "phone": "(303) 555-0163",
+      "phone": "(303) 555-0181",
       "relationship_to_insured": "self",
-      "account_number": "333149201"
+      "account_number": "16551097"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -70,7 +70,10 @@
       "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
+    "date_of_current_illness": {
+      "date": "2026-03-21",
+      "qualifier": "431"
+    },
     "other_date": null,
     "unable_to_work": null,
     "referring_provider": null,
@@ -82,119 +85,97 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "R10.9",
-      "I10",
-      "E86.0"
+      "R55"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-04-22",
-        "date_to": "2026-04-22",
+        "date_from": "2026-03-21",
+        "date_to": "2026-03-21",
         "place_of_service": "23",
         "emergency": true,
-        "procedure_code": "99283",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B",
-          "C"
-        ],
-        "charges": 347.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1273835946",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-04-22",
-        "date_to": "2026-04-22",
-        "place_of_service": "23",
-        "emergency": true,
-        "procedure_code": "93010",
+        "procedure_code": "99284",
         "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 39.0,
+        "charges": 468.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1273835946",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1228833269",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "93-8472681",
+      "number": "454358399",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 386.0,
+    "total_charge": 468.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "ARJUN W WRIGHT MD",
-      "date": "2026-05-02"
+      "name": "ISABELLA S DAVIS MD",
+      "date": "2026-03-26"
     },
     "service_facility": {
-      "name": "WESTSIDE REGIONAL MEDICAL CENTER",
+      "name": "ST GABRIEL HOSPITAL",
       "address": {
-        "line1": "4078 WELLNESS WAY",
-        "line2": null,
-        "city": "DENVER",
-        "state": "CO",
-        "zip": "80220"
-      },
-      "npi": "2486638739"
-    },
-    "billing_provider": {
-      "name": "DENVER EMERGENCY MEDICINE GROUP PC",
-      "address": {
-        "line1": "6539 E PINE TRL",
+        "line1": "1406 WELLNESS WAY",
         "line2": null,
         "city": "DENVER",
         "state": "CO",
         "zip": "80202"
       },
-      "phone": "(303) 555-0184",
-      "npi": "2516551092",
-      "other_id": "ZZ207P00000X"
+      "npi": "2837509852"
+    },
+    "billing_provider": {
+      "name": "DENVER EMERGENCY MEDICINE GROUP INC",
+      "address": {
+        "line1": "4629 ELM RD",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205"
+      },
+      "phone": "(303) 555-0146",
+      "npi": "2928184698",
+      "other_id": null
     }
   },
   "metadata": {
     "scenario": "ed_physician",
     "specialty": "Emergency Medicine",
     "setting": "professional",
-    "payer_category": "commercial",
-    "payer_subtype": null,
-    "payer_plan": "BCBS BLUECARD PPO",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "ROCKY MOUNTAIN HEALTH PLANS MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 27,
+    "patient_age": 57,
     "rendering_provider": {
-      "name": "ARJUN W WRIGHT MD",
-      "npi": "1273835946",
+      "name": "ISABELLA S DAVIS MD",
+      "npi": "1228833269",
       "taxonomy": "207P00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99283": "ED visit, moderate complexity",
-        "93010": "ECG, routine 12-lead, interpretation and report only"
-      },
       "icd10cm": {
-        "R10.9": "Unspecified abdominal pain",
-        "I10": "Essential (primary) hypertension",
-        "E86.0": "Dehydration"
+        "R55": "Syncope and collapse"
+      },
+      "cpt_hcpcs": {
+        "99284": "ED visit, moderate medical decision making"
       }
     },
     "rng_key": "20261204:126:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -1,240 +1,286 @@
 {
   "fields": {
     "claim_id": "claim_0188",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "UNITEDHEALTHCARE COMMUNITY PLAN",
-      "address": {
-        "line1": "PO BOX 160746",
-        "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37203"
-      }
-    },
-    "insurance_type": "MEDICAID",
-    "insured": {
-      "id": "089381079",
-      "name": {
-        "last": "ROBERTS",
-        "first": "EMMA",
-        "middle_initial": "D",
-        "suffix": null
-      },
-      "address": {
-        "line1": "2417 HILL RD",
-        "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37211"
-      },
-      "phone": "(615) 555-0105",
-      "policy_group_or_feca_number": null,
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": "UNITEDHEALTHCARE COMMUNITY PLAN MEDICAID"
-    },
-    "patient": {
-      "name": {
-        "last": "ROBERTS",
-        "first": "EMMA",
-        "middle_initial": "D",
-        "suffix": null
-      },
-      "date_of_birth": "2024-08-04",
-      "sex": "F",
-      "address": {
-        "line1": "2417 HILL RD",
-        "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37211"
-      },
-      "phone": "(615) 555-0105",
-      "relationship_to_insured": "self",
-      "account_number": "PT199564789"
-    },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
-    },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-02-22"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "Z00.129",
-      "Z23"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
-      {
-        "line_number": 1,
-        "date_from": "2026-02-19",
-        "date_to": "2026-02-19",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99392",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 206.0,
-        "units": 1,
-        "epsdt_family_plan": "Y",
-        "rendering_provider_npi": "1705048068",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-02-19",
-        "date_to": "2026-02-19",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "90713",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "B"
-        ],
-        "charges": 61.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1705048068",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-02-19",
-        "date_to": "2026-02-19",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "90700",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "B"
-        ],
-        "charges": 59.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1705048068",
-        "supplemental_info": "N449281028610 ML0.5"
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-02-19",
-        "date_to": "2026-02-19",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "90460",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "B"
-        ],
-        "charges": 80.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1705048068",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 5,
-        "date_from": "2026-02-19",
-        "date_to": "2026-02-19",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "90461",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "B"
-        ],
-        "charges": 54.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1705048068",
-        "supplemental_info": null
-      }
-    ],
-    "federal_tax_id": {
-      "number": "95-2143112",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 460.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "AMANDA JONES NP",
-      "date": "2026-02-22"
-    },
-    "service_facility": null,
     "billing_provider": {
-      "name": "WESTSIDE PEDIATRICS PA",
+      "name": "SILVER CREEK REGIONAL MEDICAL CENTER",
       "address": {
-        "line1": "9880 CHURCH AVE",
+        "line1": "3445 HEALTH PKWY",
         "line2": null,
         "city": "NASHVILLE",
         "state": "TN",
         "zip": "37206"
       },
-      "phone": "(615) 555-0103",
-      "npi": "2069354076",
-      "other_id": "ZZ208000000X"
+      "phone": "(615) 555-0141",
+      "npi": "2792749469"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "4077214311",
+    "medical_record_number": "MR508705048",
+    "type_of_bill": "0131",
+    "federal_tax_id": "84-7490893",
+    "statement_period": {
+      "from": "2026-06-02",
+      "through": "2026-06-03"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "CHAVEZ",
+        "first": "THOMAS",
+        "middle_initial": null,
+        "suffix": "III"
+      },
+      "address": {
+        "line1": "5421 GROVE BLVD",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      },
+      "date_of_birth": "1950-04-03",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-06-02",
+      "hour": "08",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "CHAVEZ",
+        "first": "THOMAS",
+        "middle_initial": null,
+        "suffix": "III"
+      },
+      "address": {
+        "line1": "5421 GROVE BLVD",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-02",
+        "units": 4,
+        "total_charges": 706.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-02",
+        "units": 1,
+        "total_charges": 218.96,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "84484",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-02",
+        "units": 2,
+        "total_charges": 594.32,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-02",
+        "units": 1,
+        "total_charges": 125.12,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99285",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-02",
+        "units": 1,
+        "total_charges": 4014.31,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0483",
+        "description": "ECHOCARDIOLOGY",
+        "hcpcs": "93306",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-03",
+        "units": 1,
+        "total_charges": 3023.77,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": "93005",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-02",
+        "units": 1,
+        "total_charges": 192.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0762",
+        "description": "OBSERVATION ROOM",
+        "hcpcs": "G0378",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-02",
+        "units": 18,
+        "total_charges": 1163.7,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      }
+    ],
+    "total_charges": 10039.88,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-06-15",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE MEDICARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "CHAVEZ",
+          "first": "THOMAS",
+          "middle_initial": null,
+          "suffix": "III"
+        },
+        "relationship_code": "18",
+        "unique_id": "784837516",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "R55",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "E78.5",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "R55"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1261306553",
+      "last": "COHEN",
+      "first": "JOSEPH"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "well_child",
-    "specialty": "Pediatrics",
-    "setting": "professional",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_managed_care",
-    "payer_plan": "UNITEDHEALTHCARE COMMUNITY PLAN MEDICAID",
+    "scenario": "op_observation",
+    "setting": "outpatient",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "AARP MEDICARE ADVANTAGE CHOICE PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 1,
-    "rendering_provider": {
-      "name": "AMANDA JONES NP",
-      "npi": "1705048068",
-      "taxonomy": "208000000X"
-    },
+    "patient_age": 76,
+    "length_of_stay": null,
+    "drg_note": null,
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99392": "Preventive visit, established, age 1-4",
-        "90713": "Poliovirus vaccine, inactivated (IPV)",
-        "90700": "DTaP vaccine, younger than 7 years, IM",
-        "90460": "Immunization admin through age 18 w/ counseling, first component",
-        "90461": "Immunization admin through age 18 w/ counseling, each addl component"
-      },
       "icd10cm": {
-        "Z00.129": "Routine child health exam without abnormal findings",
-        "Z23": "Encounter for immunization"
+        "E78.5": "Hyperlipidemia, unspecified",
+        "R55": "Syncope and collapse"
+      },
+      "cpt_hcpcs": {
+        "80053": "Comprehensive metabolic panel",
+        "84484": "Troponin, quantitative",
+        "85025": "Complete blood count with automated differential",
+        "93005": "ECG, routine 12-lead, tracing only",
+        "93306": "Echocardiography, transthoracic, complete with Doppler",
+        "99285": "ED visit, high medical decision making",
+        "G0378": "Hospital observation service, per hour"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0250": "PHARMACY",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0450": "EMERG ROOM",
+        "0483": "ECHOCARDIOLOGY",
+        "0730": "EKG/ECG",
+        "0762": "OBSERVATION ROOM"
       }
     },
     "rng_key": "20261204:188:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

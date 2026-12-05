@@ -1,284 +1,212 @@
 {
   "fields": {
     "claim_id": "claim_0044",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "PRAIRIE VIEW COMMUNITY HOSPITAL",
+    "payer": {
+      "name": "IDAHO MEDICAID",
       "address": {
-        "line1": "2463 W MARKET PL",
+        "line1": "PO BOX 579981",
         "line2": null,
         "city": "BOISE",
         "state": "ID",
         "zip": "83702"
-      },
-      "phone": "(208) 555-0131",
-      "npi": "2452656020"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "58154442328",
-    "medical_record_number": "MR2765099",
-    "type_of_bill": "0111",
-    "federal_tax_id": "86-3161124",
-    "statement_period": {
-      "from": "2026-08-07",
-      "through": "2026-08-09"
-    },
-    "patient": {
-      "id": null,
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "2125596588",
       "name": {
-        "last": "DE LA CRUZ",
-        "first": "HIEU",
+        "last": "YOUNG",
+        "first": "AISHA",
         "middle_initial": "B",
         "suffix": null
       },
       "address": {
-        "line1": "6598 MARKET TRL",
+        "line1": "9002 JACKSON WAY",
         "line2": null,
         "city": "BOISE",
         "state": "ID",
         "zip": "83702"
       },
-      "date_of_birth": "1992-04-10",
-      "sex": "M"
+      "phone": "(208) 555-0162",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "IDAHO MEDICAID"
     },
-    "admission": {
-      "date": "2026-08-07",
-      "hour": "10",
-      "type": "1",
-      "point_of_origin": "1"
+    "patient": {
+      "name": {
+        "last": "YOUNG",
+        "first": "AISHA",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1981-11-21",
+      "sex": "F",
+      "address": {
+        "line1": "9002 JACKSON WAY",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702"
+      },
+      "phone": "(208) 555-0162",
+      "relationship_to_insured": "self",
+      "account_number": "PT026316112"
     },
-    "discharge_hour": "12",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": null,
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 2.0
-      }
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-02-14"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "E11.9",
+      "E66.9",
+      "Z68.30"
     ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": "09D2133958",
     "service_lines": [
       {
-        "revenue_code": "0120",
-        "description": "ROOM-BOARD/SEMI",
-        "hcpcs": null,
+        "line_number": 1,
+        "date_from": "2026-02-10",
+        "date_to": "2026-02-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99213",
         "modifiers": [],
-        "rate": 2066.0,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 4132.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "charges": 217.0,
         "units": 1,
-        "total_charges": 2701.12,
-        "non_covered_charges": null,
-        "line_number": 2
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323862478",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
+        "line_number": 2,
+        "date_from": "2026-02-10",
+        "date_to": "2026-02-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "83036",
         "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 51,
-        "total_charges": 9189.18,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 11,
-        "total_charges": 979.44,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 14,
-        "total_charges": 914.06,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 20,
-        "total_charges": 1717.2,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 5,
-        "total_charges": 384.4,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0324",
-        "description": "DX X-RAY/CHEST",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 65.0,
         "units": 1,
-        "total_charges": 349.2,
-        "non_covered_charges": null,
-        "line_number": 8
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323862478",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0410",
-        "description": "RESPIRATORY SVC",
-        "hcpcs": null,
+        "line_number": 3,
+        "date_from": "2026-02-10",
+        "date_to": "2026-02-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
         "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 19,
-        "total_charges": 1668.96,
-        "non_covered_charges": null,
-        "line_number": 9
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 24.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323862478",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 22035.56,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-08-12",
-    "payers": [
-      {
-        "name": "UNITEDHEALTHCARE",
-        "health_plan_id": "87726",
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "DE LA CRUZ",
-          "first": "HIEU",
-          "middle_initial": "B",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "596588716",
-        "group_name": "NORTHFIELD LOGISTICS LLC",
-        "group_number": "131670"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [
-      "NORTHFIELD LOGISTICS LLC"
-    ],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "J18.9",
-      "poa": "Y"
+    "federal_tax_id": {
+      "number": "205767711",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "Z79.01",
-        "poa": null
-      },
-      {
-        "code": "D64.9",
-        "poa": "Y"
-      },
-      {
-        "code": "I25.10",
-        "poa": "Y"
-      }
-    ],
-    "admitting_diagnosis": "R05.9",
-    "patient_reason_diagnoses": [],
-    "pps_code": "195",
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1041344155",
-      "last": "KHAN",
-      "first": "JOSE"
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 306.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "DOROTHY S MILLER DO",
+      "date": "2026-02-14"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": null,
+    "billing_provider": {
+      "name": "MAPLEWOOD PRIMARY CARE INC",
+      "address": {
+        "line1": "9073 FOREST LN",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702"
+      },
+      "phone": "(208) 555-0120",
+      "npi": "2200638320",
+      "other_id": "ZZ207Q00000X"
     }
   },
   "metadata": {
-    "scenario": "ip_pneumonia",
-    "setting": "inpatient",
-    "payer_category": "commercial",
-    "payer_subtype": null,
-    "payer_plan": "UHC OPTIONS PPO",
+    "scenario": "pcp_diabetes_followup",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "IDAHO MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 34,
-    "length_of_stay": 2,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "moderate",
+    "patient_age": 44,
+    "rendering_provider": {
+      "name": "DOROTHY S MILLER DO",
+      "npi": "1323862478",
+      "taxonomy": "207Q00000X"
+    },
+    "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0324": "DX X-RAY/CHEST",
-        "0410": "RESPIRATORY SVC"
-      },
       "icd10cm": {
-        "J18.9": "Pneumonia, unspecified organism",
-        "Z79.01": "Long term (current) use of anticoagulants",
-        "D64.9": "Anemia, unspecified",
-        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
-        "R05.9": "Cough, unspecified"
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "E66.9": "Obesity, unspecified",
+        "Z68.30": "Body mass index [BMI] 30.0-30.9, adult"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "83036": "Hemoglobin A1c",
+        "99213": "Office visit, established, low complexity"
       }
     },
     "rng_key": "20261204:44:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

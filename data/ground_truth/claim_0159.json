@@ -5,7 +5,7 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "HUMANA",
+      "name": "HUMANA MEDICARE",
       "address": {
         "line1": "PO BOX 322955",
         "line2": null,
@@ -19,7 +19,7 @@
       "id": "H44005995",
       "name": {
         "last": "KIM",
-        "first": "NANCY",
+        "first": "STEPHANIE",
         "middle_initial": null,
         "suffix": null
       },
@@ -32,7 +32,7 @@
       },
       "phone": null,
       "policy_group_or_feca_number": null,
-      "date_of_birth": "1954-02-18",
+      "date_of_birth": "1937-05-27",
       "sex": "F",
       "other_claim_id": null,
       "insurance_plan_name": "HUMANA GOLD PLUS HMO"
@@ -40,11 +40,11 @@
     "patient": {
       "name": {
         "last": "KIM",
-        "first": "NANCY",
+        "first": "STEPHANIE",
         "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1954-02-18",
+      "date_of_birth": "1937-05-27",
       "sex": "F",
       "address": {
         "line1": "3220 FAIRVIEW TRL",
@@ -53,9 +53,9 @@
         "state": "TX",
         "zip": "78745"
       },
-      "phone": "(512) 555-0144",
+      "phone": null,
       "relationship_to_insured": "self",
-      "account_number": "A497801439"
+      "account_number": "A206132651"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-02-02"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -82,34 +82,38 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "M17.12"
+      "M17.12",
+      "I10"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-06-28",
-        "date_to": "2026-06-28",
+        "date_from": "2026-01-29",
+        "date_to": "2026-01-29",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "99214",
+        "procedure_code": "99213",
         "modifiers": [
           "25"
         ],
         "diagnosis_pointers": [
-          "A"
+          "A",
+          "B"
         ],
-        "charges": 259.0,
+        "charges": 168.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1330094222",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1363864509",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-06-28",
-        "date_to": "2026-06-28",
+        "date_from": "2026-01-29",
+        "date_to": "2026-01-29",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "20610",
@@ -119,16 +123,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 254.0,
+        "charges": 241.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1330094222",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1363864509",
         "supplemental_info": null
       },
       {
         "line_number": 3,
-        "date_from": "2026-06-28",
-        "date_to": "2026-06-28",
+        "date_from": "2026-01-29",
+        "date_to": "2026-01-29",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "J3301",
@@ -136,57 +141,49 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 48.0,
+        "charges": 44.0,
         "units": 4,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1330094222",
-        "supplemental_info": "N400003029305 ML4"
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-06-28",
-        "date_to": "2026-06-28",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "73562",
-        "modifiers": [
-          "LT"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 173.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1330094222",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1363864509",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "83-5131733",
+      "number": "411105373",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 734.0,
+    "total_charge": 453.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "AMANDA C FLORES DO",
-      "date": "2026-07-08"
+      "name": "MICHELLE MARTIN DO",
+      "date": "2026-02-02"
     },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "AUSTIN BONE AND JOINT INC",
+    "service_facility": {
+      "name": "GREENVALLEY ORTHOPEDIC GROUP PLLC",
       "address": {
-        "line1": "2573 FOREST DR",
+        "line1": "3677 WALNUT RD",
         "line2": null,
         "city": "AUSTIN",
         "state": "TX",
         "zip": "78704"
       },
-      "phone": "(512) 555-0198",
-      "npi": "2362061329",
-      "other_id": "ZZ207X00000X"
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "GREENVALLEY ORTHOPEDIC GROUP PLLC",
+      "address": {
+        "line1": "3677 WALNUT RD",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "phone": "(512) 555-0136",
+      "npi": "2524971423",
+      "other_id": null
     }
   },
   "metadata": {
@@ -198,29 +195,29 @@
     "payer_plan": "HUMANA GOLD PLUS HMO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 72,
+    "patient_age": 88,
     "rendering_provider": {
-      "name": "AMANDA C FLORES DO",
-      "npi": "1330094222",
+      "name": "MICHELLE MARTIN DO",
+      "npi": "1363864509",
       "taxonomy": "207X00000X"
     },
-    "difficulty": "easy",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99214": "Office visit, established, moderate complexity",
-        "20610": "Arthrocentesis/injection, major joint, without ultrasound",
-        "J3301": "Injection, triamcinolone acetonide, per 10 mg",
-        "73562": "Knee X-ray, 3 views"
-      },
       "icd10cm": {
+        "I10": "Essential (primary) hypertension",
         "M17.12": "Unilateral primary osteoarthritis, left knee"
+      },
+      "cpt_hcpcs": {
+        "20610": "Arthrocentesis/injection, major joint, without ultrasound",
+        "99213": "Office visit, established, low complexity",
+        "J3301": "Injection, triamcinolone acetonide, per 10 mg"
       }
     },
     "rng_key": "20261204:159:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

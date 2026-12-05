@@ -1,40 +1,38 @@
 {
   "fields": {
     "claim_id": "claim_0114",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JL)",
+    "billing_provider": {
+      "name": "ST ELIAS HOSPITAL",
       "address": {
-        "line1": "PO BOX 90742",
+        "line1": "1327 HEALTH PKWY",
         "line2": null,
-        "city": "FARGO",
-        "state": "ND",
-        "zip": "58108"
-      }
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237"
+      },
+      "phone": "(412) 555-0149",
+      "npi": "2738832874"
     },
-    "insurance_type": "MEDICARE",
-    "insured": {
-      "id": "5TA0H72CF46",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
+    "pay_to_provider": null,
+    "patient_control_number": "90728772",
+    "medical_record_number": "45943404",
+    "type_of_bill": "0111",
+    "federal_tax_id": "41-9941176",
+    "statement_period": {
+      "from": "2026-10-04",
+      "through": "2026-10-06"
     },
     "patient": {
+      "id": null,
       "name": {
         "last": "KOWALSKI",
         "first": "EUGENE",
         "middle_initial": "L",
         "suffix": null
       },
-      "date_of_birth": "1951-01-07",
-      "sex": "M",
       "address": {
         "line1": "2090 PRAIRIE TRL",
         "line2": null,
@@ -42,124 +40,246 @@
         "state": "PA",
         "zip": "15222"
       },
-      "phone": "(412) 555-0103",
-      "relationship_to_insured": "self",
-      "account_number": "ACCT45312266"
+      "date_of_birth": "1988-04-23",
+      "sex": "M"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-10-04",
+      "hour": "05",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": null
+    "discharge_hour": "14",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "KOWALSKI",
+        "first": "EUGENE",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2090 PRAIRIE TRL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
+      }
     },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "Z12.11"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "value_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-06-19",
-        "date_to": "2026-06-19",
-        "place_of_service": "22",
-        "emergency": null,
-        "procedure_code": "G0121",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 1062.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1693373247",
-        "supplemental_info": null
+        "code": "80",
+        "amount": 2.0
       }
     ],
-    "federal_tax_id": {
-      "number": "95-8086265",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 1062.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "DEBORAH BROOKS MD",
-      "date": "2026-06-23"
-    },
-    "service_facility": {
-      "name": "WESTSIDE HEALTH SYSTEM",
-      "address": {
-        "line1": "2489 MEDICAL CENTER DR",
-        "line2": null,
-        "city": "PITTSBURGH",
-        "state": "PA",
-        "zip": "15237"
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2089.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4178.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "npi": "2675719597"
-    },
-    "billing_provider": {
-      "name": "EASTWOOD GASTROENTEROLOGY PA",
-      "address": {
-        "line1": "5242 UNION PL",
-        "line2": null,
-        "city": "PITTSBURGH",
-        "state": "PA",
-        "zip": "15237"
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 18,
+        "total_charges": 2521.08,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
       },
-      "phone": "(412) 555-0151",
-      "npi": "2604404766",
-      "other_id": null
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 322.5,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 18,
+        "total_charges": 1126.44,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 950.34,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 282.87,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3059.94,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      }
+    ],
+    "total_charges": 12441.17,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-10-19",
+    "payers": [
+      {
+        "name": "HIGHMARK BLUE CROSS BLUE SHIELD",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "KOWALSKI",
+          "first": "EUGENE",
+          "middle_initial": "L",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "AAG202462208",
+        "group_name": "CITY OF RIVERTON",
+        "group_number": "RF386588"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "CITY OF RIVERTON"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "A08.4",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E86.0",
+        "poa": "Y"
+      },
+      {
+        "code": "E87.1",
+        "poa": "N"
+      }
+    ],
+    "admitting_diagnosis": "R10.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1575564095",
+      "last": "TAYLOR",
+      "first": "MICHAEL"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "colonoscopy",
-    "specialty": "Gastroenterology",
-    "setting": "professional",
-    "payer_category": "medicare",
+    "scenario": "ip_gastroenteritis",
+    "setting": "inpatient",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "MEDICARE",
+    "payer_plan": "BCBS PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 75,
-    "rendering_provider": {
-      "name": "DEBORAH BROOKS MD",
-      "npi": "1693373247",
-      "taxonomy": "207RG0100X"
-    },
-    "difficulty": "moderate",
+    "patient_age": 38,
+    "length_of_stay": 2,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "G0121": "Colorectal cancer screening; colonoscopy, not high risk"
-      },
       "icd10cm": {
-        "Z12.11": "Encounter for screening for malignant neoplasm of colon"
+        "A08.4": "Viral intestinal infection, unspecified",
+        "E86.0": "Dehydration",
+        "E87.1": "Hypo-osmolality and hyponatremia",
+        "R10.9": "Unspecified abdominal pain"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0450": "EMERG ROOM"
       }
     },
     "rng_key": "20261204:114:0",
-    "planted_issues": [],
-    "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [
+      {
+        "type": "missing_drg",
+        "location": "FL71",
+        "field_path": "pps_code",
+        "printed_value": null,
+        "expected_value": "392",
+        "description": "Inpatient claim is missing the MS-DRG (PPS code)."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

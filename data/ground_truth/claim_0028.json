@@ -5,57 +5,57 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "name": "HUMANA MEDICARE",
       "address": {
-        "line1": "PO BOX 051251",
+        "line1": "PO BOX 51930",
         "line2": null,
-        "city": "MILWAUKEE",
-        "state": "WI",
-        "zip": "53202"
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40512"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "HAU818332261",
+      "id": "H18332261",
       "name": {
-        "last": "HILL",
-        "first": "DEBORAH",
-        "middle_initial": "F",
+        "last": "KHAN",
+        "first": "LIAM",
+        "middle_initial": "E",
         "suffix": null
       },
       "address": {
-        "line1": "3453 MEADOWBROOK BLVD UNIT 97",
+        "line1": "3202 FOREST PL",
         "line2": null,
         "city": "MILWAUKEE",
         "state": "WI",
         "zip": "53222"
       },
-      "phone": "(414) 555-0169",
-      "policy_group_or_feca_number": "SA979466",
-      "date_of_birth": "1970-07-15",
-      "sex": "F",
+      "phone": "(414) 555-0184",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1951-09-21",
+      "sex": "M",
       "other_claim_id": null,
-      "insurance_plan_name": "BCBS BLUECARD PPO"
+      "insurance_plan_name": "HUMANA CHOICE PPO"
     },
     "patient": {
       "name": {
-        "last": "HILL",
-        "first": "DEBORAH",
-        "middle_initial": "F",
+        "last": "KHAN",
+        "first": "LIAM",
+        "middle_initial": "E",
         "suffix": null
       },
-      "date_of_birth": "1970-07-15",
-      "sex": "F",
+      "date_of_birth": "1951-09-21",
+      "sex": "M",
       "address": {
-        "line1": "3453 MEADOWBROOK BLVD UNIT 97",
+        "line1": "3202 FOREST PL",
         "line2": null,
         "city": "MILWAUKEE",
         "state": "WI",
         "zip": "53222"
       },
-      "phone": "(414) 555-0169",
+      "phone": "(414) 555-0184",
       "relationship_to_insured": "self",
-      "account_number": "7056304"
+      "account_number": "ACCT24659799"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -76,7 +76,7 @@
     "referring_provider": null,
     "hospitalization_dates": {
       "from": "2026-06-08",
-      "to": "2026-06-10"
+      "to": "2026-06-13"
     },
     "additional_claim_information": null,
     "outside_lab": {
@@ -85,10 +85,14 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "M17.11"
+      "A41.9",
+      "R65.20",
+      "J96.01",
+      "E87.1"
     ],
     "resubmission": null,
-    "prior_authorization_number": "PA13620868718",
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
@@ -96,86 +100,200 @@
         "date_to": "2026-06-08",
         "place_of_service": "21",
         "emergency": null,
-        "procedure_code": "27447",
-        "modifiers": [
-          "RT"
-        ],
+        "procedure_code": "99222",
+        "modifiers": [],
         "diagnosis_pointers": [
-          "A"
+          "A",
+          "B",
+          "C",
+          "D"
         ],
-        "charges": 6698.0,
+        "charges": 308.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1131380549",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1445949930",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-06-09",
+        "date_to": "2026-06-09",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99231",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 103.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1445949930",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-06-10",
+        "date_to": "2026-06-10",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99233",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 238.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1445949930",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-06-11",
+        "date_to": "2026-06-11",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99232",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 163.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1445949930",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-06-12",
+        "date_to": "2026-06-12",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99231",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 103.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1445949930",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-06-13",
+        "date_to": "2026-06-13",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99238",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 154.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1445949930",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "71-6597998",
+      "number": "390311789",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 6698.0,
+    "total_charge": 1069.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "SARAH J MENSAH MD",
-      "date": "2026-06-14"
+      "name": "MELISSA E ADAMS MD",
+      "date": "2026-06-24"
     },
     "service_facility": {
-      "name": "FAIRMONT HEALTH SYSTEM",
+      "name": "WESTSIDE MEMORIAL HOSPITAL",
       "address": {
-        "line1": "522 MEADOW CT",
+        "line1": "4464 HOSPITAL DR",
         "line2": null,
         "city": "MILWAUKEE",
         "state": "WI",
-        "zip": "53202"
+        "zip": "53215"
       },
-      "npi": "2576395802"
+      "npi": "2221898309"
     },
     "billing_provider": {
-      "name": "MILWAUKEE BONE AND JOINT INC",
+      "name": "OAK PARK HOSPITALIST GROUP PC",
       "address": {
-        "line1": "5473 S VALLEY DR",
+        "line1": "4424 HIGHLAND PL",
         "line2": null,
         "city": "MILWAUKEE",
         "state": "WI",
         "zip": "53222"
       },
-      "phone": "(414) 555-0180",
-      "npi": "2979069525",
-      "other_id": "ZZ207X00000X"
+      "phone": "(414) 555-0122",
+      "npi": "2401207156",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "surgeon_total_knee",
-    "specialty": "Orthopedic Surgery",
+    "scenario": "hospitalist_admission",
+    "specialty": "Hospitalist",
     "setting": "professional",
-    "payer_category": "commercial",
+    "payer_category": "medicare_advantage",
     "payer_subtype": null,
-    "payer_plan": "BCBS BLUECARD PPO",
+    "payer_plan": "HUMANA CHOICE PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 55,
+    "patient_age": 74,
     "rendering_provider": {
-      "name": "SARAH J MENSAH MD",
-      "npi": "1131380549",
-      "taxonomy": "207X00000X"
+      "name": "MELISSA E ADAMS MD",
+      "npi": "1445949930",
+      "taxonomy": "208M00000X"
     },
-    "difficulty": "easy",
+    "difficulty": "hard",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "27447": "Total knee arthroplasty"
-      },
       "icd10cm": {
-        "M17.11": "Unilateral primary osteoarthritis, right knee"
+        "A41.9": "Sepsis, unspecified organism",
+        "E87.1": "Hypo-osmolality and hyponatremia",
+        "J96.01": "Acute respiratory failure with hypoxia",
+        "R65.20": "Severe sepsis without septic shock"
+      },
+      "cpt_hcpcs": {
+        "99222": "Initial hospital care, moderate complexity",
+        "99231": "Subsequent hospital care, straightforward/low",
+        "99232": "Subsequent hospital care, moderate",
+        "99233": "Subsequent hospital care, high",
+        "99238": "Hospital discharge day management, 30 min or less"
       }
     },
     "rng_key": "20261204:28:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

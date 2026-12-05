@@ -1,213 +1,682 @@
 {
   "fields": {
     "claim_id": "claim_0183",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
-    "page_count": 1,
-    "payer": {
-      "name": "BLUECROSS BLUESHIELD OF TENNESSEE",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 2,
+    "billing_provider": {
+      "name": "SILVER CREEK DIALYSIS CENTER",
       "address": {
-        "line1": "PO BOX 67697",
+        "line1": "4950 PINE DR",
         "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37203"
-      }
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97204"
+      },
+      "phone": "(503) 555-0124",
+      "npi": "2599032765"
     },
-    "insurance_type": "GROUP HEALTH PLAN",
-    "insured": {
-      "id": "YYJ802446958",
-      "name": {
-        "last": "SMITH-JONES",
-        "first": "MICHELLE",
-        "middle_initial": "P",
-        "suffix": null
-      },
-      "address": {
-        "line1": "1408 MEADOW TRL UNIT 285",
-        "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37211"
-      },
-      "phone": "(615) 555-0112",
-      "policy_group_or_feca_number": "YW280101",
-      "date_of_birth": "1981-07-26",
-      "sex": "F",
-      "other_claim_id": null,
-      "insurance_plan_name": "BLUECROSS BLUESHIELD BLUECARD PPO"
+    "pay_to_provider": null,
+    "patient_control_number": "44642663",
+    "medical_record_number": "20569560",
+    "type_of_bill": "0721",
+    "federal_tax_id": "61-5062667",
+    "statement_period": {
+      "from": "2026-09-01",
+      "through": "2026-09-29"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "SMITH-JONES",
-        "first": "MICHELLE",
-        "middle_initial": "P",
+        "last": "DE LEON",
+        "first": "SUSAN",
+        "middle_initial": "T",
         "suffix": null
       },
-      "date_of_birth": "1981-07-26",
-      "sex": "F",
       "address": {
-        "line1": "1408 MEADOW TRL UNIT 285",
+        "line1": "1657 COLLEGE RD STE 11",
         "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37211"
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97214"
       },
-      "phone": "(615) 555-0112",
-      "relationship_to_insured": "self",
-      "account_number": "055420"
+      "date_of_birth": "1964-12-14",
+      "sex": "F"
     },
-    "other_insured": {
-      "insured_name": {
-        "last": "ORTIZ",
-        "first": "ZOE",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "policy_or_group_number": "7417367-806-43014",
-      "insurance_plan_name": "AETNA OPEN ACCESS MANAGED CHOICE"
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
     },
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
-    },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-11-23"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "Z00.00",
-      "Z68.30"
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [
+      "71"
     ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "accident_state": null,
+    "occurrence_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-11-13",
-        "date_to": "2026-11-13",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99396",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 269.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1360498798",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-11-13",
-        "date_to": "2026-11-13",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "80053",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 69.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1360498798",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-11-13",
-        "date_to": "2026-11-13",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "36415",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 19.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1360498798",
-        "supplemental_info": null
+        "code": "51",
+        "date": "2026-09-10"
       }
     ],
-    "federal_tax_id": {
-      "number": "51-7622142",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": true,
-    "total_charge": 357.0,
-    "amount_paid": 40.0,
-    "physician_signature": {
-      "name": "RUTH R PATEL PA-C",
-      "date": "2026-11-23"
-    },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "BRIDGEWATER PRIMARY CARE",
-      "address": {
-        "line1": "1769 OAK RD",
-        "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37206"
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "DE LEON",
+        "first": "SUSAN",
+        "middle_initial": "T",
+        "suffix": null
       },
-      "phone": "(615) 555-0172",
-      "npi": "2385238904",
-      "other_id": null
+      "address": {
+        "line1": "1657 COLLEGE RD STE 11",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97214"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "48",
+        "amount": 11.6
+      },
+      {
+        "code": "A8",
+        "amount": 73.47
+      },
+      {
+        "code": "A9",
+        "amount": 162.0
+      },
+      {
+        "code": "D5",
+        "amount": 1.33
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-09-01",
+        "units": 1,
+        "total_charges": 252.3,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-09-01",
+        "units": 1,
+        "total_charges": 144.17,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-01",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-03",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-05",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-08",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-10",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-12",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-15",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-17",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-17",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-19",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-22",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-24",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-26",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-29",
+        "units": 60,
+        "total_charges": 1369.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-01",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-03",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-05",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-08",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-10",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-12",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-15",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 23
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-17",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 24
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-19",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 25
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-22",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 26
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-24",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 27
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-26",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 28
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5",
+          "V6"
+        ],
+        "rate": null,
+        "service_date": "2026-09-29",
+        "units": 1,
+        "total_charges": 558.66,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 29
+      }
+    ],
+    "total_charges": 26836.25,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-10-07",
+    "payers": [
+      {
+        "name": "REGENCE BLUECROSS BLUESHIELD OF OREGON",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "UNITEDHEALTHCARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "DE LEON",
+          "first": "SUSAN",
+          "middle_initial": "T",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "RXV887677933",
+        "group_name": null,
+        "group_number": "HD654047"
+      },
+      {
+        "name": {
+          "last": "DE LEON",
+          "first": "WALTER",
+          "middle_initial": "K",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "649087525",
+        "group_name": "IRONWOOD CONSTRUCTION CO",
+        "group_number": "765377"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "I12.0",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "N18.6",
+        "poa": null
+      },
+      {
+        "code": "D63.1",
+        "poa": null
+      },
+      {
+        "code": "Z99.2",
+        "poa": null
+      },
+      {
+        "code": "E11.22",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1897649103",
+      "last": "JACKSON",
+      "first": "DESHAWN"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "261QE0700X"
     }
   },
   "metadata": {
-    "scenario": "preventive_adult",
-    "specialty": "Family Medicine",
-    "setting": "professional",
+    "scenario": "op_dialysis_month",
+    "setting": "outpatient",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "BLUECROSS BLUESHIELD BLUECARD PPO",
-    "secondary_payer": "AETNA",
+    "payer_plan": "REGENCE BLUECROSS BLUESHIELD EPO",
+    "secondary_payer": "UNITEDHEALTHCARE",
     "secondary_payer_category": "commercial",
-    "patient_age": 45,
-    "rendering_provider": {
-      "name": "RUTH R PATEL PA-C",
-      "npi": "1360498798",
-      "taxonomy": "207Q00000X"
-    },
-    "difficulty": "moderate",
+    "patient_age": 61,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "hard",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99396": "Preventive visit, established, age 40-64",
-        "80053": "Comprehensive metabolic panel",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "Z00.00": "General adult medical exam without abnormal findings",
-        "Z68.30": "Body mass index [BMI] 30.0-30.9, adult"
+        "D63.1": "Anemia in chronic kidney disease",
+        "E11.22": "Type 2 diabetes mellitus with diabetic chronic kidney disease",
+        "I12.0": "Hypertensive CKD with stage 5 CKD or end stage renal disease",
+        "N18.6": "End stage renal disease",
+        "Z99.2": "Dependence on renal dialysis"
+      },
+      "cpt_hcpcs": {
+        "80053": "Comprehensive metabolic panel",
+        "85025": "Complete blood count with automated differential",
+        "90999": "Unlisted dialysis procedure, inpatient or outpatient",
+        "Q4081": "Injection, epoetin alfa, 100 units (ESRD on dialysis)"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0634": "EPO/<10,000 UNITS",
+        "0821": "HEMO/COMPOSITE"
       }
     },
-    "rng_key": "20261204:183:0",
-    "planted_issues": [],
-    "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "rng_key": "20261204:183:5",
+    "planted_issues": [
+      {
+        "type": "duplicate_service_line",
+        "location": "FL42-47 line 11",
+        "field_path": "service_lines[10].hcpcs",
+        "printed_value": "Q4081",
+        "expected_value": null,
+        "description": "Service line 11 duplicates line 10 - likely duplicate billing."
+      },
+      {
+        "type": "invalid_npi_check_digit",
+        "location": "FL56",
+        "field_path": "billing_provider.npi",
+        "printed_value": "2599032765",
+        "expected_value": "2599032762",
+        "description": "Billing provider NPI fails the NPI Luhn check-digit validation."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

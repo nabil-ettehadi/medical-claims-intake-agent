@@ -16,46 +16,46 @@
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "004771375",
+      "id": "047713757",
       "name": {
-        "last": "YOUNG",
-        "first": "LUCAS",
-        "middle_initial": null,
-        "suffix": "JR"
+        "last": "WATTS",
+        "first": "SHIRLEY",
+        "middle_initial": "B",
+        "suffix": null
       },
       "address": {
-        "line1": "5478 MEADOWBROOK DR",
+        "line1": "639 JEFFERSON DR",
         "line2": null,
         "city": "TAMPA",
         "state": "FL",
         "zip": "33602"
       },
-      "phone": null,
-      "policy_group_or_feca_number": "702226",
-      "date_of_birth": "1977-04-29",
-      "sex": "M",
+      "phone": "(813) 555-0199",
+      "policy_group_or_feca_number": "022261",
+      "date_of_birth": "1967-01-07",
+      "sex": "F",
       "other_claim_id": null,
       "insurance_plan_name": "UHC CHOICE PLUS"
     },
     "patient": {
       "name": {
-        "last": "YOUNG",
-        "first": "LUCAS",
-        "middle_initial": null,
-        "suffix": "JR"
+        "last": "WATTS",
+        "first": "SHIRLEY",
+        "middle_initial": "B",
+        "suffix": null
       },
-      "date_of_birth": "1977-04-29",
-      "sex": "M",
+      "date_of_birth": "1967-01-07",
+      "sex": "F",
       "address": {
-        "line1": "5478 MEADOWBROOK DR",
+        "line1": "639 JEFFERSON DR",
         "line2": null,
         "city": "TAMPA",
         "state": "FL",
         "zip": "33602"
       },
-      "phone": null,
+      "phone": "(813) 555-0199",
       "relationship_to_insured": "self",
-      "account_number": "PT92165333"
+      "account_number": "ACCT72213101"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-08-30"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -82,34 +82,38 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "E11.40",
-      "Z79.84"
+      "E11.65",
+      "Z79.84",
+      "I10"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": "87D2653317",
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-08-24",
-        "date_to": "2026-08-24",
+        "date_from": "2026-01-06",
+        "date_to": "2026-01-06",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "99214",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
-          "B"
+          "B",
+          "C"
         ],
-        "charges": 335.0,
+        "charges": 312.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1131017232",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1732240514",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-08-24",
-        "date_to": "2026-08-24",
+        "date_from": "2026-01-06",
+        "date_to": "2026-01-06",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "83036",
@@ -117,16 +121,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 68.0,
+        "charges": 64.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1131017232",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1732240514",
         "supplemental_info": null
       },
       {
         "line_number": 3,
-        "date_from": "2026-08-24",
-        "date_to": "2026-08-24",
+        "date_from": "2026-01-06",
+        "date_to": "2026-01-06",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "36415",
@@ -134,48 +139,39 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 25.0,
+        "charges": 23.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1131017232",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1732240514",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "93-6344917",
+      "number": "937727378",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 428.0,
-    "amount_paid": 40.0,
+    "total_charge": 399.0,
+    "amount_paid": 50.0,
     "physician_signature": {
-      "name": "DONNA ABDULLAH DO",
-      "date": "2026-08-30"
+      "name": "HANNAH P BENNETT PA-C",
+      "date": "2026-01-15"
     },
-    "service_facility": {
-      "name": "HARRIS FAMILY PRACTICE PA",
-      "address": {
-        "line1": "9312 MEADOWBROOK CT",
-        "line2": null,
-        "city": "TAMPA",
-        "state": "FL",
-        "zip": "33612"
-      },
-      "npi": "2469587838"
-    },
+    "service_facility": null,
     "billing_provider": {
-      "name": "HARRIS FAMILY PRACTICE PA",
+      "name": "HIGHLAND PARK PRIMARY CARE PC",
       "address": {
-        "line1": "9312 MEADOWBROOK CT",
+        "line1": "5027 WASHINGTON BLVD",
         "line2": null,
         "city": "TAMPA",
         "state": "FL",
-        "zip": "33612"
+        "zip": "33606"
       },
-      "phone": "(813) 555-0167",
-      "npi": "2469587838",
-      "other_id": "ZZ207Q00000X"
+      "phone": "(813) 555-0132",
+      "npi": "2559979374",
+      "other_id": null
     }
   },
   "metadata": {
@@ -187,29 +183,30 @@
     "payer_plan": "UHC CHOICE PLUS",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 49,
+    "patient_age": 58,
     "rendering_provider": {
-      "name": "DONNA ABDULLAH DO",
-      "npi": "1131017232",
+      "name": "HANNAH P BENNETT PA-C",
+      "npi": "1732240514",
       "taxonomy": "207Q00000X"
     },
-    "difficulty": "easy",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99214": "Office visit, established, moderate complexity",
-        "83036": "Hemoglobin A1c",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "E11.40": "Type 2 diabetes mellitus with diabetic neuropathy, unspecified",
+        "E11.65": "Type 2 diabetes mellitus with hyperglycemia",
+        "I10": "Essential (primary) hypertension",
         "Z79.84": "Long term (current) use of oral hypoglycemic drugs"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "83036": "Hemoglobin A1c",
+        "99214": "Office visit, established, moderate complexity"
       }
     },
     "rng_key": "20261204:106:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

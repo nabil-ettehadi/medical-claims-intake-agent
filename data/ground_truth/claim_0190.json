@@ -1,189 +1,174 @@
 {
   "fields": {
     "claim_id": "claim_0190",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "GREENVALLEY HEALTH SYSTEM",
+    "payer": {
+      "name": "MEDICARE PART B - FIRST COAST SERVICE OPTIONS (JN)",
       "address": {
-        "line1": "8755 MEADOW TRL",
+        "line1": "PO BOX 71166",
         "line2": null,
-        "city": "TAMPA",
+        "city": "JACKSONVILLE",
         "state": "FL",
-        "zip": "33612"
-      },
-      "phone": "(813) 555-0117",
-      "npi": "2607862812"
+        "zip": "32231"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "14424196157",
-    "medical_record_number": "M9534435",
-    "type_of_bill": "0131",
-    "federal_tax_id": "82-9875563",
-    "statement_period": {
-      "from": "2026-06-22",
-      "through": "2026-06-22"
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "6K64C84RM95",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "KIM",
-        "first": "MEI",
-        "middle_initial": "N",
+        "last": "SHAH",
+        "first": "AHMED",
+        "middle_initial": "P",
         "suffix": null
       },
+      "date_of_birth": "1950-08-13",
+      "sex": "M",
       "address": {
-        "line1": "1978 HILL BLVD",
+        "line1": "5329 WOODLAND BLVD APT 442",
         "line2": null,
         "city": "TAMPA",
         "state": "FL",
         "zip": "33612"
       },
-      "date_of_birth": "2003-07-16",
-      "sex": "F"
+      "phone": "(813) 555-0167",
+      "relationship_to_insured": null,
+      "account_number": "PT6128059"
     },
-    "admission": {
-      "date": "2026-06-22",
-      "hour": "21",
-      "type": "1",
-      "point_of_origin": "1"
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
     },
-    "discharge_hour": null,
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": null,
-    "value_codes": [],
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": {
+      "from": "2026-07-19",
+      "to": "2026-07-22"
+    },
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M17.11",
+      "I10"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0300",
-        "description": "LABORATORY",
-        "hcpcs": "81003",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-22",
+        "line_number": 1,
+        "date_from": "2026-07-20",
+        "date_to": "2026-07-20",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "27447",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 7563.0,
         "units": 1,
-        "total_charges": 60.89,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0306",
-        "description": "LAB/BACT-MICRO",
-        "hcpcs": "87086",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-22",
-        "units": 1,
-        "total_charges": 182.67,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": "99283",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-22",
-        "units": 1,
-        "total_charges": 1605.3,
-        "non_covered_charges": null,
-        "line_number": 3
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1304643111",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 1848.86,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-06-29",
-    "payers": [
-      {
-        "name": "FLORIDA MEDICAID",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "KIM",
-          "first": "MEI",
-          "middle_initial": "N",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "665440464",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "N39.0",
-      "poa": null
+    "federal_tax_id": {
+      "number": "365582021",
+      "type": "EIN"
     },
-    "other_diagnoses": [],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [
-      "N39.0"
-    ],
-    "pps_code": null,
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1820945321",
-      "last": "MURPHY",
-      "first": "DESHAWN"
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 7563.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "KAREN W BENNETT MD",
+      "date": "2026-07-26"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": {
+      "name": "TAMPA GENERAL HOSPITAL",
+      "address": {
+        "line1": "2298 HEALTH PKWY",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33602"
+      },
+      "npi": "2070531662"
+    },
+    "billing_provider": {
+      "name": "TAMPA BONE AND JOINT PLLC",
+      "address": {
+        "line1": "4497 N RIDGE DR",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33606"
+      },
+      "phone": "(813) 555-0109",
+      "npi": "2453589634",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "op_ed_uti",
-    "setting": "outpatient",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_ffs",
-    "payer_plan": "FLORIDA MEDICAID",
+    "scenario": "surgeon_total_knee",
+    "specialty": "Orthopedic Surgery",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 22,
-    "length_of_stay": null,
-    "drg_note": null,
-    "difficulty": "easy",
+    "patient_age": 75,
+    "rendering_provider": {
+      "name": "KAREN W BENNETT MD",
+      "npi": "1304643111",
+      "taxonomy": "207X00000X"
+    },
+    "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0450": "EMERG ROOM",
-        "0300": "LABORATORY",
-        "0306": "LAB/BACT-MICRO"
+      "icd10cm": {
+        "I10": "Essential (primary) hypertension",
+        "M17.11": "Unilateral primary osteoarthritis, right knee"
       },
       "cpt_hcpcs": {
-        "99283": "ED visit, moderate complexity",
-        "81003": "Urinalysis, automated, without microscopy",
-        "87086": "Urine culture, quantitative colony count"
-      },
-      "icd10cm": {
-        "N39.0": "Urinary tract infection, site not specified"
+        "27447": "Total knee arthroplasty"
       }
     },
     "rng_key": "20261204:190:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -1,51 +1,38 @@
 {
   "fields": {
     "claim_id": "claim_0075",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "AETNA",
+    "billing_provider": {
+      "name": "CEDAR HILLS COMMUNITY HOSPITAL",
       "address": {
-        "line1": "PO BOX 40602",
-        "line2": null,
-        "city": "EL PASO",
-        "state": "TX",
-        "zip": "79998"
-      }
-    },
-    "insurance_type": "GROUP HEALTH PLAN",
-    "insured": {
-      "id": "W391324274",
-      "name": {
-        "last": "AL-RASHID",
-        "first": "ROSA",
-        "middle_initial": "N",
-        "suffix": null
-      },
-      "address": {
-        "line1": "6425 ADAMS LN",
+        "line1": "4797 MEDICAL CENTER DR",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
-        "zip": "21201"
+        "zip": "21224"
       },
-      "phone": "(410) 555-0161",
-      "policy_group_or_feca_number": "0963640-841-25946",
-      "date_of_birth": "1961-12-15",
-      "sex": "F",
-      "other_claim_id": null,
-      "insurance_plan_name": "AETNA OPEN ACCESS MANAGED CHOICE"
+      "phone": "(410) 555-0124",
+      "npi": "2506210212"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "276342634",
+    "medical_record_number": "MR696341417",
+    "type_of_bill": "0131",
+    "federal_tax_id": "51-7594766",
+    "statement_period": {
+      "from": "2026-08-04",
+      "through": "2026-08-04"
     },
     "patient": {
+      "id": null,
       "name": {
         "last": "AL-RASHID",
         "first": "ROSA",
         "middle_initial": "N",
         "suffix": null
       },
-      "date_of_birth": "1961-12-15",
-      "sex": "F",
       "address": {
         "line1": "6425 ADAMS LN",
         "line2": null,
@@ -53,153 +40,232 @@
         "state": "MD",
         "zip": "21201"
       },
-      "phone": "(410) 555-0161",
-      "relationship_to_insured": "self",
-      "account_number": "PT56714927"
+      "date_of_birth": "1936-12-15",
+      "sex": "F"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-08-04",
+      "hour": "12",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-08-12"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "E11.9",
-      "Z79.4"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-08-04",
-        "date_to": "2026-08-04",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99214",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 231.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1715262824",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-08-04",
-        "date_to": "2026-08-04",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "83036",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 47.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1715262824",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-08-04",
-        "date_to": "2026-08-04",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "36415",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 17.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1715262824",
-        "supplemental_info": null
+        "code": "11",
+        "date": "2026-08-03"
       }
     ],
-    "federal_tax_id": {
-      "number": "47-7073215",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 295.0,
-    "amount_paid": 25.0,
-    "physician_signature": {
-      "name": "AISHA K JAMES NP",
-      "date": "2026-08-12"
-    },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "BALTIMORE FAMILY MEDICINE PA",
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "AL-RASHID",
+        "first": "ROSA",
+        "middle_initial": "N",
+        "suffix": null
+      },
       "address": {
-        "line1": "4057 VALLEY DR",
+        "line1": "6425 ADAMS LN",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
-        "zip": "21218"
+        "zip": "21201"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-04",
+        "units": 1,
+        "total_charges": 224.28,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "phone": "(410) 555-0172",
-      "npi": "2634141743",
-      "other_id": "ZZ207Q00000X"
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "84484",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-04",
+        "units": 1,
+        "total_charges": 304.39,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-04",
+        "units": 1,
+        "total_charges": 128.16,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": "71046",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-04",
+        "units": 1,
+        "total_charges": 448.57,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99285",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-04",
+        "units": 1,
+        "total_charges": 4111.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": "93005",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-07-29",
+        "units": 1,
+        "total_charges": 197.58,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      }
+    ],
+    "total_charges": 5414.87,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-08-11",
+    "payers": [
+      {
+        "name": "MEDICARE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "AL-RASHID",
+          "first": "ROSA",
+          "middle_initial": "N",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "7A32DT2HX13",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "R07.9",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "R00.2",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "R07.9"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1266086473",
+      "last": "PARK",
+      "first": "JUAN"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "pcp_diabetes_followup",
-    "specialty": "Family Medicine",
-    "setting": "professional",
-    "payer_category": "commercial",
+    "scenario": "op_ed_chest_pain",
+    "setting": "outpatient",
+    "payer_category": "medicare",
     "payer_subtype": null,
-    "payer_plan": "AETNA OPEN ACCESS MANAGED CHOICE",
+    "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 64,
-    "rendering_provider": {
-      "name": "AISHA K JAMES NP",
-      "npi": "1715262824",
-      "taxonomy": "207Q00000X"
-    },
-    "difficulty": "moderate",
+    "patient_age": 89,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99214": "Office visit, established, moderate complexity",
-        "83036": "Hemoglobin A1c",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "E11.9": "Type 2 diabetes mellitus without complications",
-        "Z79.4": "Long term (current) use of insulin"
+        "R00.2": "Palpitations",
+        "R07.9": "Chest pain, unspecified"
+      },
+      "cpt_hcpcs": {
+        "71046": "Chest X-ray, 2 views",
+        "80053": "Comprehensive metabolic panel",
+        "84484": "Troponin, quantitative",
+        "85025": "Complete blood count with automated differential",
+        "93005": "ECG, routine 12-lead, tracing only",
+        "99285": "ED visit, high medical decision making"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0450": "EMERG ROOM",
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:75:0",
-    "planted_issues": [],
-    "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [
+      {
+        "type": "line_date_outside_statement_period",
+        "location": "FL45 line 6",
+        "field_path": "service_lines[5].service_date",
+        "printed_value": "2026-07-29",
+        "expected_value": "2026-08-04",
+        "description": "Line service date falls outside the statement covers period (FL6)."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -5,57 +5,57 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "UPMC FOR YOU",
+      "name": "TRICARE EAST REGION (HUMANA MILITARY)",
       "address": {
-        "line1": "PO BOX 422641",
+        "line1": "PO BOX 990481",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40201"
+      }
+    },
+    "insurance_type": "TRICARE",
+    "insured": {
+      "id": "01779042264",
+      "name": {
+        "last": "ABDULLAH",
+        "first": "NANCY",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "5814 CHESTNUT RD",
         "line2": null,
         "city": "PITTSBURGH",
         "state": "PA",
         "zip": "15222"
-      }
-    },
-    "insurance_type": "MEDICAID",
-    "insured": {
-      "id": "604312317944",
-      "name": {
-        "last": "HALL",
-        "first": "RAJ",
-        "middle_initial": "E",
-        "suffix": null
       },
-      "address": {
-        "line1": "5910 S ORCHARD TRL",
-        "line2": null,
-        "city": "PITTSBURGH",
-        "state": "PA",
-        "zip": "15213"
-      },
-      "phone": "(412) 555-0170",
+      "phone": "(412) 555-0192",
       "policy_group_or_feca_number": null,
-      "date_of_birth": null,
-      "sex": null,
+      "date_of_birth": "1975-08-16",
+      "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "UPMC FOR YOU MEDICAID"
+      "insurance_plan_name": "TRICARE PRIME"
     },
     "patient": {
       "name": {
-        "last": "HALL",
-        "first": "RAJ",
-        "middle_initial": "E",
+        "last": "ABDULLAH",
+        "first": "NANCY",
+        "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1975-08-08",
-      "sex": "M",
+      "date_of_birth": "1975-08-16",
+      "sex": "F",
       "address": {
-        "line1": "5910 S ORCHARD TRL",
+        "line1": "5814 CHESTNUT RD",
         "line2": null,
         "city": "PITTSBURGH",
         "state": "PA",
-        "zip": "15213"
+        "zip": "15222"
       },
-      "phone": "(412) 555-0170",
+      "phone": "(412) 555-0192",
       "relationship_to_insured": "self",
-      "account_number": "PT4389218"
+      "account_number": "PT3514340"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -70,14 +70,13 @@
       "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
+    "date_of_current_illness": {
+      "date": "2026-08-17",
+      "qualifier": "431"
+    },
     "other_date": null,
     "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DK",
-      "name": "JOAN J ORTIZ NP",
-      "npi": "1346037660"
-    },
+    "referring_provider": null,
     "hospitalization_dates": null,
     "additional_claim_information": null,
     "outside_lab": {
@@ -86,138 +85,138 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "E11.9",
-      "Z79.84"
+      "N39.0",
+      "Z87.440"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
         "date_from": "2026-08-17",
         "date_to": "2026-08-17",
-        "place_of_service": "81",
+        "place_of_service": "20",
         "emergency": null,
-        "procedure_code": "80053",
+        "procedure_code": "99213",
         "modifiers": [],
         "diagnosis_pointers": [
-          "A"
+          "A",
+          "B"
         ],
-        "charges": 87.0,
+        "charges": 199.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": null,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1927061584",
         "supplemental_info": null
       },
       {
         "line_number": 2,
         "date_from": "2026-08-17",
         "date_to": "2026-08-17",
-        "place_of_service": "81",
+        "place_of_service": "20",
         "emergency": null,
-        "procedure_code": "85025",
+        "procedure_code": "81003",
         "modifiers": [],
         "diagnosis_pointers": [
-          "A",
-          "B"
+          "A"
         ],
-        "charges": 52.0,
+        "charges": 19.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": null,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1927061584",
         "supplemental_info": null
       },
       {
         "line_number": 3,
         "date_from": "2026-08-17",
         "date_to": "2026-08-17",
-        "place_of_service": "81",
+        "place_of_service": "20",
         "emergency": null,
-        "procedure_code": "83036",
+        "procedure_code": "87086",
         "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 64.0,
+        "charges": 65.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": null,
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-08-17",
-        "date_to": "2026-08-17",
-        "place_of_service": "81",
-        "emergency": null,
-        "procedure_code": "36415",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 23.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": null,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1927061584",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "86-8177680",
+      "number": "414776662",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 226.0,
+    "total_charge": 283.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "SIGNATURE ON FILE",
-      "date": "2026-08-29"
+      "name": "KIMBERLY WRIGHT DO",
+      "date": "2026-08-20"
     },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "MAPLEWOOD DIAGNOSTIC LABORATORIES",
+    "service_facility": {
+      "name": "PITTSBURGH WALK-IN CLINIC PC",
       "address": {
-        "line1": "4345 HILL LN",
+        "line1": "9382 WOODLAND ST",
         "line2": null,
         "city": "PITTSBURGH",
         "state": "PA",
         "zip": "15222"
       },
-      "phone": "(412) 555-0188",
-      "npi": "2592045050",
-      "other_id": "ZZ291U00000X"
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "PITTSBURGH WALK-IN CLINIC PC",
+      "address": {
+        "line1": "9382 WOODLAND ST",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
+      },
+      "phone": "(412) 555-0128",
+      "npi": "2276198563",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "independent_lab",
-    "specialty": "Clinical Laboratory",
+    "scenario": "urgent_care_uti",
+    "specialty": "Urgent Care",
     "setting": "professional",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_managed_care",
-    "payer_plan": "UPMC FOR YOU MEDICAID",
+    "payer_category": "tricare",
+    "payer_subtype": null,
+    "payer_plan": "TRICARE PRIME",
     "secondary_payer": null,
     "secondary_payer_category": null,
     "patient_age": 51,
-    "rendering_provider": null,
-    "difficulty": "moderate",
+    "rendering_provider": {
+      "name": "KIMBERLY WRIGHT DO",
+      "npi": "1927061584",
+      "taxonomy": "261QU0200X"
+    },
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "80053": "Comprehensive metabolic panel",
-        "85025": "Complete blood count with automated differential",
-        "83036": "Hemoglobin A1c",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "E11.9": "Type 2 diabetes mellitus without complications",
-        "Z79.84": "Long term (current) use of oral hypoglycemic drugs"
+        "N39.0": "Urinary tract infection, site not specified",
+        "Z87.440": "Personal history of urinary (tract) infections"
+      },
+      "cpt_hcpcs": {
+        "81003": "Urinalysis, automated, without microscopy",
+        "87086": "Urine culture, quantitative colony count",
+        "99213": "Office visit, established, low complexity"
       }
     },
     "rng_key": "20261204:86:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

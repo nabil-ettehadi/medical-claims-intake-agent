@@ -7,16 +7,16 @@
     "payer": {
       "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
       "address": {
-        "line1": "PO BOX 92727",
+        "line1": "PO BOX 499272",
         "line2": null,
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "zip": "46206"
+        "city": "COLUMBIA",
+        "state": "SC",
+        "zip": "29202"
       }
     },
     "insurance_type": "MEDICARE",
     "insured": {
-      "id": "1NF9F18MC40",
+      "id": "4A45FX2VM04",
       "name": null,
       "address": null,
       "phone": null,
@@ -33,7 +33,7 @@
         "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1937-06-29",
+      "date_of_birth": "1958-09-12",
       "sex": "F",
       "address": {
         "line1": "2910 COLLEGE WAY",
@@ -42,9 +42,9 @@
         "state": "GA",
         "zip": "30318"
       },
-      "phone": "(404) 555-0187",
-      "relationship_to_insured": "self",
-      "account_number": "ACCT160702"
+      "phone": "(404) 555-0193",
+      "relationship_to_insured": null,
+      "account_number": "A0942338"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -64,8 +64,8 @@
     "unable_to_work": null,
     "referring_provider": null,
     "hospitalization_dates": {
-      "from": "2026-05-27",
-      "to": "2026-05-31"
+      "from": "2026-08-10",
+      "to": "2026-08-14"
     },
     "additional_claim_information": null,
     "outside_lab": {
@@ -75,148 +75,161 @@
     "icd_indicator": "0",
     "diagnosis_codes": [
       "J18.9",
-      "I10",
-      "N17.9",
-      "J96.0"
+      "I10"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-05-27",
-        "date_to": "2026-05-27",
+        "date_from": "2026-08-10",
+        "date_to": "2026-08-10",
         "place_of_service": "21",
         "emergency": null,
         "procedure_code": "99223",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
-          "B",
-          "C",
-          "D"
+          "B"
         ],
-        "charges": 431.0,
+        "charges": 423.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1488337217",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1926742168",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-05-28",
-        "date_to": "2026-05-28",
+        "date_from": "2026-08-11",
+        "date_to": "2026-08-11",
         "place_of_service": "21",
         "emergency": null,
         "procedure_code": "99233",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
-          "B",
-          "C",
-          "D"
+          "B"
         ],
-        "charges": 241.0,
+        "charges": 237.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1488337217",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1926742168",
         "supplemental_info": null
       },
       {
         "line_number": 3,
-        "date_from": "2026-05-29",
-        "date_to": "2026-05-29",
+        "date_from": "2026-08-12",
+        "date_to": "2026-08-12",
         "place_of_service": "21",
         "emergency": null,
         "procedure_code": "99231",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
-          "B",
-          "C",
-          "D"
+          "B"
         ],
-        "charges": 104.0,
+        "charges": 102.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1488337217",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1926742168",
         "supplemental_info": null
       },
       {
         "line_number": 4,
-        "date_from": "2026-05-30",
-        "date_to": "2026-05-30",
+        "date_from": "2026-08-13",
+        "date_to": "2026-08-13",
         "place_of_service": "21",
         "emergency": null,
         "procedure_code": "99233",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
-          "B",
-          "C",
-          "D"
+          "B"
         ],
-        "charges": 241.0,
+        "charges": 237.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1488337217",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1926742168",
         "supplemental_info": null
       },
       {
         "line_number": 5,
-        "date_from": "2026-05-31",
-        "date_to": "2026-05-31",
+        "date_from": "2026-08-14",
+        "date_to": "2026-08-14",
         "place_of_service": "21",
         "emergency": null,
         "procedure_code": "99239",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
-          "B",
-          "C",
-          "D"
+          "B"
         ],
-        "charges": 222.0,
+        "charges": 219.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1488337217",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1926742168",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-08-14",
+        "date_to": "2026-08-14",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99239",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 219.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1926742168",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "56-3094233",
+      "number": "810293613",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 1239.0,
+    "has_other_health_plan": null,
+    "total_charge": 1437.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "MARK K ABDULLAH DO",
-      "date": "2026-06-03"
+      "name": "ZOE L HILL MD",
+      "date": "2026-08-17"
     },
     "service_facility": {
-      "name": "STONEBRIDGE COMMUNITY HOSPITAL",
+      "name": "ATLANTA GENERAL HOSPITAL",
       "address": {
-        "line1": "1464 ORCHARD AVE",
+        "line1": "7173 CEDAR BLVD",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
         "zip": "30318"
       },
-      "npi": "2594909337"
+      "npi": "2000971871"
     },
     "billing_provider": {
-      "name": "SILVER CREEK HOSPITALIST GROUP PC",
+      "name": "SILVER CREEK HOSPITALIST GROUP PA",
       "address": {
-        "line1": "6897 MAPLE LN",
+        "line1": "1521 BROAD PL",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
-        "zip": "30309"
+        "zip": "30303"
       },
-      "phone": "(404) 555-0141",
-      "npi": "2813825389",
+      "phone": "(404) 555-0134",
+      "npi": "2374408849",
       "other_id": null
     }
   },
@@ -229,41 +242,39 @@
     "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 88,
+    "patient_age": 67,
     "rendering_provider": {
-      "name": "MARK K ABDULLAH DO",
-      "npi": "1488337217",
+      "name": "ZOE L HILL MD",
+      "npi": "1926742168",
       "taxonomy": "208M00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
+      "icd10cm": {
+        "I10": "Essential (primary) hypertension",
+        "J18.9": "Pneumonia, unspecified organism"
+      },
       "cpt_hcpcs": {
         "99223": "Initial hospital care, high complexity",
-        "99233": "Subsequent hospital care, high",
         "99231": "Subsequent hospital care, straightforward/low",
+        "99233": "Subsequent hospital care, high",
         "99239": "Hospital discharge day management, more than 30 min"
-      },
-      "icd10cm": {
-        "J18.9": "Pneumonia, unspecified organism",
-        "I10": "Essential (primary) hypertension",
-        "N17.9": "Acute kidney failure, unspecified",
-        "J96.01": "Acute respiratory failure with hypoxia"
       }
     },
     "rng_key": "20261204:112:0",
     "planted_issues": [
       {
-        "type": "invalid_diagnosis_code",
-        "location": "Box 21D",
-        "field_path": "diagnosis_codes[3]",
-        "printed_value": "J96.0",
-        "expected_value": "J96.01",
-        "description": "Invalid ICD-10-CM code: Non-billable / truncated code (not coded to the highest specificity)."
+        "type": "duplicate_service_line",
+        "location": "Box 24 line 6",
+        "field_path": "service_lines[5].procedure_code",
+        "printed_value": "99239",
+        "expected_value": null,
+        "description": "Service line 6 duplicates line 5 (same code, date and units) - likely duplicate billing."
       }
     ],
     "has_planted_issues": true,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -5,166 +5,419 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "LAKEVIEW HEALTH SYSTEM",
+      "name": "FAIRMONT HEALTH SYSTEM",
       "address": {
-        "line1": "438 HEALTH PKWY",
+        "line1": "4068 CHURCH AVE",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
-        "zip": "30309"
+        "zip": "30318"
       },
-      "phone": "(404) 555-0177",
-      "npi": "2122057690"
+      "phone": "(404) 555-0149",
+      "npi": "2215522238"
     },
     "pay_to_provider": null,
-    "patient_control_number": "137704214751",
-    "medical_record_number": "MR178425",
-    "type_of_bill": "0111",
-    "federal_tax_id": "35-9700061",
+    "patient_control_number": "83675787",
+    "medical_record_number": "07793111",
+    "type_of_bill": "0137",
+    "federal_tax_id": "56-2046702",
     "statement_period": {
-      "from": "2026-02-28",
-      "through": "2026-03-02"
+      "from": "2026-03-03",
+      "through": "2026-03-30"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "AL-RASHID",
-        "first": "JESSICA",
-        "middle_initial": "G",
+        "last": "PHAM",
+        "first": "JENNIFER",
+        "middle_initial": "E",
         "suffix": null
       },
       "address": {
-        "line1": "7718 VALLEY TRL",
+        "line1": "905 PRAIRIE LN",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
-        "zip": "30309"
+        "zip": "30318"
       },
-      "date_of_birth": "1983-07-03",
+      "date_of_birth": "1993-01-03",
       "sex": "F"
     },
     "admission": {
-      "date": "2026-02-28",
-      "hour": "00",
-      "type": "2",
-      "point_of_origin": "1"
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
     },
-    "discharge_hour": "11",
+    "discharge_hour": null,
     "patient_discharge_status": "01",
-    "condition_codes": [],
+    "condition_codes": [
+      "D2"
+    ],
     "accident_state": null,
-    "occurrence_codes": [],
+    "occurrence_codes": [
+      {
+        "code": "35",
+        "date": "2026-03-03"
+      }
+    ],
     "occurrence_spans": [],
     "responsible_party": {
       "name": {
-        "last": "AL-RASHID",
-        "first": "JESSICA",
-        "middle_initial": "G",
+        "last": "PHAM",
+        "first": "JENNIFER",
+        "middle_initial": "E",
         "suffix": null
       },
       "address": {
-        "line1": "7718 VALLEY TRL",
+        "line1": "905 PRAIRIE LN",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
-        "zip": "30309"
+        "zip": "30318"
       }
     },
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 2.0
-      }
-    ],
+    "value_codes": [],
     "service_lines": [
       {
-        "revenue_code": "0122",
-        "description": "OB/2BED",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": 2301.0,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 4602.0,
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-03",
+        "units": 3,
+        "total_charges": 605.07,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
         "rate": null,
-        "service_date": null,
-        "units": 27,
-        "total_charges": 1188.54,
+        "service_date": "2026-03-03",
+        "units": 2,
+        "total_charges": 391.16,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 2
       },
       {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
         "rate": null,
-        "service_date": null,
-        "units": 11,
-        "total_charges": 1656.93,
+        "service_date": "2026-03-06",
+        "units": 1,
+        "total_charges": 201.69,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 3
       },
       {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
         "rate": null,
-        "service_date": null,
-        "units": 19,
-        "total_charges": 584.82,
+        "service_date": "2026-03-06",
+        "units": 1,
+        "total_charges": 195.58,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 4
       },
       {
-        "revenue_code": "0300",
-        "description": "LABORATORY",
-        "hcpcs": null,
-        "modifiers": [],
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
         "rate": null,
-        "service_date": null,
-        "units": 9,
-        "total_charges": 1050.93,
+        "service_date": "2026-03-06",
+        "units": 1,
+        "total_charges": 213.91,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 5
       },
       {
-        "revenue_code": "0720",
-        "description": "LABOR ROOM/DELIVERY",
-        "hcpcs": null,
-        "modifiers": [],
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
         "rate": null,
-        "service_date": null,
+        "service_date": "2026-03-09",
         "units": 1,
-        "total_charges": 3676.78,
+        "total_charges": 201.69,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 6
       },
       {
-        "revenue_code": "0370",
-        "description": "ANESTHESIA",
-        "hcpcs": null,
-        "modifiers": [],
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
         "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 4102.14,
+        "service_date": "2026-03-09",
+        "units": 2,
+        "total_charges": 391.16,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 7
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-09",
+        "units": 1,
+        "total_charges": 213.91,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-12",
+        "units": 1,
+        "total_charges": 201.69,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-12",
+        "units": 2,
+        "total_charges": 391.16,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-12",
+        "units": 1,
+        "total_charges": 213.91,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-16",
+        "units": 3,
+        "total_charges": 605.07,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-16",
+        "units": 1,
+        "total_charges": 195.58,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-20",
+        "units": 3,
+        "total_charges": 605.07,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-20",
+        "units": 2,
+        "total_charges": 391.16,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-24",
+        "units": 3,
+        "total_charges": 605.07,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-24",
+        "units": 2,
+        "total_charges": 391.16,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-24",
+        "units": 1,
+        "total_charges": 213.91,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-30",
+        "units": 2,
+        "total_charges": 403.38,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-30",
+        "units": 1,
+        "total_charges": 195.58,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-30",
+        "units": 1,
+        "total_charges": 213.91,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
+        "hcpcs": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-03",
+        "units": 1,
+        "total_charges": 464.5,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 22
       }
     ],
-    "total_charges": 16862.14,
+    "total_charges": 7505.32,
     "total_non_covered_charges": null,
-    "creation_date": "2026-03-16",
+    "creation_date": "2026-04-08",
     "payers": [
       {
         "name": "AETNA",
@@ -178,93 +431,85 @@
     "insureds": [
       {
         "name": {
-          "last": "AL-RASHID",
-          "first": "JESSICA",
-          "middle_initial": "G",
+          "last": "PHAM",
+          "first": "JENNIFER",
+          "middle_initial": "E",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "W782886602",
-        "group_name": "ALDER & PINE ACCOUNTING",
-        "group_number": "8809329-806-21763"
+        "unique_id": "W002263562",
+        "group_name": null,
+        "group_number": "171291743175292"
       }
     ],
     "treatment_authorization_codes": [],
-    "document_control_number": null,
+    "document_control_number": "33381165221341",
     "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "O80",
-      "poa": "Y"
+      "code": "M17.12",
+      "poa": null
     },
-    "other_diagnoses": [
-      {
-        "code": "Z37.0",
-        "poa": null
-      },
-      {
-        "code": "Z3A.39",
-        "poa": null
-      }
-    ],
-    "admitting_diagnosis": "O80",
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
     "patient_reason_diagnoses": [],
-    "pps_code": "807",
+    "pps_code": null,
     "external_cause_codes": [],
-    "principal_procedure": {
-      "code": "10E0XZZ",
-      "date": "2026-03-01"
-    },
+    "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1129174318",
-      "last": "CAMPBELL",
-      "first": "ARTHUR"
+      "npi": "1204949352",
+      "last": "MURPHY",
+      "first": "ROBERT"
     },
     "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1255816260",
+        "last": "RUIZ",
+        "first": "STEPHANIE"
+      }
+    ],
+    "remarks": "CORRECTED CLAIM - REVISED HCPCS/REV CODES",
     "code_code": {
       "qualifier": "B3",
       "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "ip_vaginal_delivery",
-    "setting": "inpatient",
+    "scenario": "op_physical_therapy",
+    "setting": "outpatient",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "AETNA HMO",
+    "payer_plan": "AETNA CHOICE POS II",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 42,
-    "length_of_stay": 2,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "moderate",
+    "patient_age": 33,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "hard",
     "code_descriptions": {
-      "revenue": {
-        "0122": "OB/2BED",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0300": "LABORATORY",
-        "0720": "LABOR ROOM/DELIVERY",
-        "0370": "ANESTHESIA"
-      },
-      "icd10pcs": {
-        "10E0XZZ": "Delivery of products of conception, external approach"
-      },
       "icd10cm": {
-        "O80": "Encounter for full-term uncomplicated delivery",
-        "Z37.0": "Single live birth",
-        "Z3A.39": "39 weeks gestation of pregnancy"
+        "M17.12": "Unilateral primary osteoarthritis, left knee"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97162": "PT evaluation, moderate complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0420": "PHYSICAL THERP",
+        "0424": "PHYS THERP/EVAL"
       }
     },
     "rng_key": "20261204:37:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

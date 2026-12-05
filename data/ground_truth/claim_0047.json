@@ -1,38 +1,51 @@
 {
   "fields": {
     "claim_id": "claim_0047",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "NORTHGATE MEMORIAL HOSPITAL",
+    "payer": {
+      "name": "CIGNA HEALTHCARE",
       "address": {
-        "line1": "1358 MEDICAL CENTER DR",
+        "line1": "PO BOX 52856",
+        "line2": null,
+        "city": "CHATTANOOGA",
+        "state": "TN",
+        "zip": "37422"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "U4882750401",
+      "name": {
+        "last": "MOORE",
+        "first": "SAMUEL",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6969 VALLEY WAY",
         "line2": null,
         "city": "KANSAS CITY",
         "state": "MO",
-        "zip": "64106"
+        "zip": "64131"
       },
-      "phone": "(816) 555-0159",
-      "npi": "2821823111"
-    },
-    "pay_to_provider": null,
-    "patient_control_number": "437900983",
-    "medical_record_number": "M0938550",
-    "type_of_bill": "0111",
-    "federal_tax_id": "31-7871929",
-    "statement_period": {
-      "from": "2026-04-19",
-      "through": "2026-04-23"
+      "phone": "(816) 555-0176",
+      "policy_group_or_feca_number": "8113495",
+      "date_of_birth": "1965-04-25",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "CIGNA CONNECT"
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "MCDONALD",
+        "last": "MOORE",
         "first": "SAMUEL",
         "middle_initial": "H",
         "suffix": null
       },
+      "date_of_birth": "1965-04-25",
+      "sex": "M",
       "address": {
         "line1": "6969 VALLEY WAY",
         "line2": null,
@@ -40,280 +53,154 @@
         "state": "MO",
         "zip": "64131"
       },
-      "date_of_birth": "1952-03-10",
-      "sex": "M"
+      "phone": "(816) 555-0176",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT746392470"
     },
-    "admission": {
-      "date": "2026-04-19",
-      "hour": "18",
-      "type": "1",
-      "point_of_origin": "1"
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
     },
-    "discharge_hour": "09",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "MCDONALD",
-        "first": "SAMUEL",
-        "middle_initial": "H",
-        "suffix": null
-      },
-      "address": {
-        "line1": "6969 VALLEY WAY",
-        "line2": null,
-        "city": "KANSAS CITY",
-        "state": "MO",
-        "zip": "64131"
-      }
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-06-06"
     },
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 4.0
-      }
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "I10"
     ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0120",
-        "description": "ROOM-BOARD/SEMI",
-        "hcpcs": null,
+        "line_number": 1,
+        "date_from": "2026-06-03",
+        "date_to": "2026-06-03",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99213",
         "modifiers": [],
-        "rate": 2056.0,
-        "service_date": null,
-        "units": 4,
-        "total_charges": 8224.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 170.0,
         "units": 1,
-        "total_charges": 3647.55,
-        "non_covered_charges": null,
-        "line_number": 2
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1744495841",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
+        "line_number": 2,
+        "date_from": "2026-06-03",
+        "date_to": "2026-06-03",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
         "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 60,
-        "total_charges": 6642.6,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 9,
-        "total_charges": 459.9,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 21,
-        "total_charges": 1859.13,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 7,
-        "total_charges": 1573.88,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 5,
-        "total_charges": 443.2,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 18.0,
         "units": 1,
-        "total_charges": 185.0,
-        "non_covered_charges": null,
-        "line_number": 8
-      },
-      {
-        "revenue_code": "0324",
-        "description": "DX X-RAY/CHEST",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 3,
-        "total_charges": 1013.73,
-        "non_covered_charges": null,
-        "line_number": 9
-      },
-      {
-        "revenue_code": "0410",
-        "description": "RESPIRATORY SVC",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 4,
-        "total_charges": 655.84,
-        "non_covered_charges": null,
-        "line_number": 10
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1744495841",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 24704.83,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-04-25",
-    "payers": [
-      {
-        "name": "AETNA MEDICARE",
-        "health_plan_id": "60054",
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "MCDONALD",
-          "first": "SAMUEL",
-          "middle_initial": "H",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "W488275048",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "J18.9",
-      "poa": "Y"
+    "federal_tax_id": {
+      "number": "415945127",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "E11.9",
-        "poa": "Y"
-      },
-      {
-        "code": "J44.9",
-        "poa": "Y"
-      },
-      {
-        "code": "Z88.0",
-        "poa": null
-      },
-      {
-        "code": "N18.30",
-        "poa": "Y"
-      },
-      {
-        "code": "E03.9",
-        "poa": "Y"
-      }
-    ],
-    "admitting_diagnosis": "R05.9",
-    "patient_reason_diagnoses": [],
-    "pps_code": "195",
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1031031002",
-      "last": "SANCHEZ",
-      "first": "MALIK"
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 188.0,
+    "amount_paid": 20.0,
+    "physician_signature": {
+      "name": "GEORGE COHEN DO",
+      "date": "2026-05-17"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": {
+      "name": "PINECREST INTERNAL MEDICINE PC",
+      "address": {
+        "line1": "2616 MAGNOLIA AVE",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64111"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "PINECREST INTERNAL MEDICINE PC",
+      "address": {
+        "line1": "2616 MAGNOLIA AVE",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64111"
+      },
+      "phone": "(816) 555-0110",
+      "npi": "2936401100",
+      "other_id": "ZZ207R00000X"
     }
   },
   "metadata": {
-    "scenario": "ip_pneumonia",
-    "setting": "inpatient",
-    "payer_category": "medicare_advantage",
+    "scenario": "pcp_hypertension",
+    "specialty": "Internal Medicine",
+    "setting": "professional",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "AETNA MEDICARE PREMIER PPO",
+    "payer_plan": "CIGNA CONNECT",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 74,
-    "length_of_stay": 4,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "moderate",
+    "patient_age": 61,
+    "rendering_provider": {
+      "name": "GEORGE COHEN DO",
+      "npi": "1744495841",
+      "taxonomy": "207R00000X"
+    },
+    "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG",
-        "0324": "DX X-RAY/CHEST",
-        "0410": "RESPIRATORY SVC"
-      },
       "icd10cm": {
-        "J18.9": "Pneumonia, unspecified organism",
-        "E11.9": "Type 2 diabetes mellitus without complications",
-        "J44.9": "Chronic obstructive pulmonary disease, unspecified",
-        "Z88.0": "Allergy status to penicillin",
-        "N18.30": "Chronic kidney disease, stage 3 unspecified",
-        "E03.9": "Hypothyroidism, unspecified",
-        "R05.9": "Cough, unspecified"
+        "I10": "Essential (primary) hypertension"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "99213": "Office visit, established, low complexity"
       }
     },
     "rng_key": "20261204:47:0",
-    "planted_issues": [],
-    "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [
+      {
+        "type": "signature_date_before_service",
+        "location": "Box 31",
+        "field_path": "physician_signature.date",
+        "printed_value": "2026-05-17",
+        "expected_value": "2026-06-06",
+        "description": "Claim is signed/dated before the last date of service (services billed before they were rendered)."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

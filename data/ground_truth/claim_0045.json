@@ -1,34 +1,24 @@
 {
   "fields": {
     "claim_id": "claim_0045",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "GREENVALLEY HEALTH SYSTEM",
+    "payer": {
+      "name": "HUMANA MEDICARE",
       "address": {
-        "line1": "2333 HEALTH PKWY",
+        "line1": "PO BOX 96821",
         "line2": null,
-        "city": "MINNEAPOLIS",
-        "state": "MN",
-        "zip": "55407"
-      },
-      "phone": "(612) 555-0124",
-      "npi": "2669282644"
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40512"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "364138910093",
-    "medical_record_number": "MR01281614",
-    "type_of_bill": "0131",
-    "federal_tax_id": "54-2205768",
-    "statement_period": {
-      "from": "2026-01-22",
-      "through": "2026-01-22"
-    },
-    "patient": {
-      "id": null,
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "H76369715",
       "name": {
-        "last": "VAN DYKE",
+        "last": "DE LA CRUZ",
         "first": "PRIYA",
         "middle_initial": "E",
         "suffix": null
@@ -40,186 +30,149 @@
         "state": "MN",
         "zip": "55401"
       },
-      "date_of_birth": "2015-08-13",
-      "sex": "F"
+      "phone": "(612) 555-0159",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1943-05-27",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "HUMANA GOLD PLUS HMO"
     },
-    "admission": {
-      "date": "2026-01-22",
-      "hour": "07",
-      "type": "1",
-      "point_of_origin": "1"
-    },
-    "discharge_hour": null,
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [
-      {
-        "code": "05",
-        "date": "2026-01-22"
-      },
-      {
-        "code": "11",
-        "date": "2026-01-20"
-      }
-    ],
-    "occurrence_spans": [],
-    "responsible_party": {
+    "patient": {
       "name": {
-        "last": "SAINT-JOHN",
-        "first": "OLIVIA",
-        "middle_initial": null,
+        "last": "DE LA CRUZ",
+        "first": "PRIYA",
+        "middle_initial": "E",
         "suffix": null
       },
+      "date_of_birth": "1943-05-27",
+      "sex": "F",
       "address": {
         "line1": "1646 OAK LN",
         "line2": null,
         "city": "MINNEAPOLIS",
         "state": "MN",
         "zip": "55401"
-      }
+      },
+      "phone": "(612) 555-0159",
+      "relationship_to_insured": "self",
+      "account_number": "PT644453669"
     },
-    "value_codes": [],
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-11-09"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.00"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
+        "line_number": 1,
+        "date_from": "2026-11-05",
+        "date_to": "2026-11-05",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "G0438",
         "modifiers": [],
-        "rate": null,
-        "service_date": "2026-01-22",
-        "units": 2,
-        "total_charges": 150.86,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": "99283",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-01-22",
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 261.0,
         "units": 1,
-        "total_charges": 1551.45,
-        "non_covered_charges": null,
-        "line_number": 2
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1512507751",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "412434350",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 261.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "ROSA R LEE PA-C",
+      "date": "2026-11-09"
+    },
+    "service_facility": {
+      "name": "NORTHGATE PRIMARY CARE INC",
+      "address": {
+        "line1": "6503 WASHINGTON WAY",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
       },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": "12002",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-01-22",
-        "units": 1,
-        "total_charges": 1048.56,
-        "non_covered_charges": null,
-        "line_number": 3
-      }
-    ],
-    "total_charges": 2750.87,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-02-02",
-    "payers": [
-      {
-        "name": "BLUE CROSS AND BLUE SHIELD OF MINNESOTA",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "SAINT-JOHN",
-          "first": "OLIVIA",
-          "middle_initial": null,
-          "suffix": null
-        },
-        "relationship_code": "19",
-        "unique_id": null,
-        "group_name": "SUMMIT RIDGE ENGINEERING",
-        "group_number": "ST226715"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "S01.81XA",
-      "poa": null
+      "npi": null
     },
-    "other_diagnoses": [],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [
-      "S01.81XA"
-    ],
-    "pps_code": null,
-    "external_cause_codes": [
-      {
-        "code": "W22.8XXA",
-        "poa": null
-      }
-    ],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1472899453",
-      "last": "COHEN",
-      "first": "DONNA"
-    },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "billing_provider": {
+      "name": "NORTHGATE PRIMARY CARE INC",
+      "address": {
+        "line1": "6503 WASHINGTON WAY",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      },
+      "phone": "(612) 555-0119",
+      "npi": "2156569065",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "op_ed_laceration",
-    "setting": "outpatient",
-    "payer_category": "commercial",
+    "scenario": "medicare_wellness",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "medicare_advantage",
     "payer_subtype": null,
-    "payer_plan": "BLUE CROSS AND BLUE SHIELD PPO",
+    "payer_plan": "HUMANA GOLD PLUS HMO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 10,
-    "length_of_stay": null,
-    "drg_note": null,
-    "difficulty": "moderate",
+    "patient_age": 83,
+    "rendering_provider": {
+      "name": "ROSA R LEE PA-C",
+      "npi": "1512507751",
+      "taxonomy": "207Q00000X"
+    },
+    "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0450": "EMERG ROOM",
-        "0270": "MED-SUR SUPPLIES"
+      "icd10cm": {
+        "Z00.00": "General adult medical exam without abnormal findings"
       },
       "cpt_hcpcs": {
-        "99283": "ED visit, moderate complexity",
-        "12002": "Simple repair of superficial wound, 2.6-7.5 cm"
-      },
-      "icd10cm": {
-        "S01.81XA": "Laceration w/o foreign body of other part of head, initial",
-        "W22.8XXA": "Striking against or struck by other objects, initial"
+        "G0438": "Annual wellness visit, initial"
       }
     },
     "rng_key": "20261204:45:0",
-    "planted_issues": [
-      {
-        "type": "missing_insured_id",
-        "location": "FL60 line A",
-        "field_path": "insureds[0].unique_id",
-        "printed_value": null,
-        "expected_value": "WKN892871076",
-        "description": "Primary insured's unique ID (required) is missing."
-      }
-    ],
-    "has_planted_issues": true,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -1,327 +1,578 @@
 {
   "fields": {
     "claim_id": "claim_0120",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 2,
-    "payer": {
-      "name": "TEXAS MEDICAID",
+    "billing_provider": {
+      "name": "COLUMBUS GENERAL HOSPITAL",
       "address": {
-        "line1": "PO BOX 430424",
+        "line1": "1851 MARKET DR",
         "line2": null,
-        "city": "AUSTIN",
-        "state": "TX",
-        "zip": "78701"
-      }
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "phone": "(614) 555-0134",
+      "npi": "2451064572"
     },
-    "insurance_type": "MEDICAID",
-    "insured": {
-      "id": "501154935",
-      "name": {
-        "last": "SAINT-JOHN",
-        "first": "DOROTHY",
-        "middle_initial": "L",
-        "suffix": null
-      },
-      "address": {
-        "line1": "1873 CENTER PL",
-        "line2": null,
-        "city": "AUSTIN",
-        "state": "TX",
-        "zip": "78745"
-      },
-      "phone": null,
-      "policy_group_or_feca_number": null,
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": "TEXAS MEDICAID"
+    "pay_to_provider": null,
+    "patient_control_number": "39086701",
+    "medical_record_number": "M638984236",
+    "type_of_bill": "0111",
+    "federal_tax_id": "20-1198277",
+    "statement_period": {
+      "from": "2026-09-12",
+      "through": "2026-09-18"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "SAINT-JOHN",
-        "first": "DOROTHY",
-        "middle_initial": "L",
+        "last": "MACDONALD",
+        "first": "TERRELL",
+        "middle_initial": "P",
         "suffix": null
       },
-      "date_of_birth": "2003-07-21",
-      "sex": "F",
       "address": {
-        "line1": "1873 CENTER PL",
+        "line1": "3913 RIVER CT",
         "line2": null,
-        "city": "AUSTIN",
-        "state": "TX",
-        "zip": "78745"
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
       },
-      "phone": "(512) 555-0180",
-      "relationship_to_insured": "self",
-      "account_number": "PT959318275"
+      "date_of_birth": "1982-05-29",
+      "sex": "M"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-09-12",
+      "hour": "23",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-04-23"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DN",
-      "name": "ZOE N JAMES DO",
-      "npi": "1466979758"
-    },
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "M54.50"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "discharge_hour": "14",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-04-07",
-        "date_to": "2026-04-07",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97161",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 262.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1035919707",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-04-07",
-        "date_to": "2026-04-07",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 226.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1035919707",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-04-07",
-        "date_to": "2026-04-07",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 107.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1035919707",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-04-09",
-        "date_to": "2026-04-09",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 339.0,
-        "units": 3,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1035919707",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 5,
-        "date_from": "2026-04-12",
-        "date_to": "2026-04-12",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 113.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1035919707",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 6,
-        "date_from": "2026-04-12",
-        "date_to": "2026-04-12",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 107.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1035919707",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 7,
-        "date_from": "2026-04-12",
-        "date_to": "2026-04-12",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97112",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 117.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1035919707",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 8,
-        "date_from": "2026-04-16",
-        "date_to": "2026-04-16",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 226.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1035919707",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 9,
-        "date_from": "2026-04-16",
-        "date_to": "2026-04-16",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 107.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1035919707",
-        "supplemental_info": null
+        "code": "11",
+        "date": "2026-09-10"
       }
     ],
-    "federal_tax_id": {
-      "number": "62-6651911",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 1604.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "LISA J CHEN PT, DPT",
-      "date": "2026-04-23"
-    },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "STONEBRIDGE PHYSICAL THERAPY INC",
-      "address": {
-        "line1": "9285 FOREST WAY",
-        "line2": null,
-        "city": "AUSTIN",
-        "state": "TX",
-        "zip": "78701"
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "MACDONALD",
+        "first": "TERRELL",
+        "middle_initial": "P",
+        "suffix": null
       },
-      "phone": "(512) 555-0156",
-      "npi": "2431572009",
-      "other_id": "ZZ225100000X"
+      "address": {
+        "line1": "3913 RIVER CT",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 6.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2462.0,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 14772.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 36,
+        "total_charges": 2089.08,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 816.64,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 817.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 804.5,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 1456.64,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 133.11,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 275.92,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0310",
+        "description": "PATHOLOGY LAB",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 968.4,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0381",
+        "description": "BLOOD/PKD RED",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 2272.29,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0391",
+        "description": "BLOOD/ADMIN",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 385.75,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 804.58,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0412",
+        "description": "INHALATION SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 827.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0430",
+        "description": "OCCUPATION THER",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 156.87,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0434",
+        "description": "OCCUP THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 407.47,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0440",
+        "description": "SPEECH PATHOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 488.61,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0444",
+        "description": "SPEECH PATH/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 420.76,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3807.41,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0460",
+        "description": "PULMONARY FUNC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 416.94,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 320.92,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0731",
+        "description": "TELEMETRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 329.91,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0750",
+        "description": "GASTR-INTS SVS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3954.72,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 23
+      },
+      {
+        "revenue_code": "0921",
+        "description": "PERI VASCUL LAB",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 668.96,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 24
+      }
+    ],
+    "total_charges": 37951.68,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-09-23",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "CIGNA HEALTHCARE",
+        "health_plan_id": "62308",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "MACDONALD",
+          "first": "TERRELL",
+          "middle_initial": "P",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "983894231",
+        "group_name": "OAKHURST UNIVERSITY",
+        "group_number": "014198"
+      },
+      {
+        "name": {
+          "last": "WASHINGTON",
+          "first": "KAREN",
+          "middle_initial": "E",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "U9264062201",
+        "group_name": "NORTHFIELD LOGISTICS LLC",
+        "group_number": "9318941"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "OAKHURST UNIVERSITY"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "K92.2",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z79.01",
+        "poa": null
+      },
+      {
+        "code": "D62",
+        "poa": "Y"
+      },
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      },
+      {
+        "code": "K21.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z95.1",
+        "poa": null
+      },
+      {
+        "code": "Z88.0",
+        "poa": null
+      },
+      {
+        "code": "E03.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "K92.2",
+    "patient_reason_diagnoses": [],
+    "pps_code": "378",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "0DB68ZX",
+      "date": "2026-09-13"
+    },
+    "other_procedures": [
+      {
+        "code": "30233N1",
+        "date": "2026-09-13"
+      }
+    ],
+    "attending_provider": {
+      "npi": "1164951380",
+      "last": "FLORES",
+      "first": "ISABELLA"
+    },
+    "operating_provider": {
+      "npi": "1786469191",
+      "last": "MARTINEZ",
+      "first": "PAUL"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "physical_therapy_series",
-    "specialty": "Physical Therapy",
-    "setting": "professional",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_ffs",
-    "payer_plan": "TEXAS MEDICAID",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 22,
-    "rendering_provider": {
-      "name": "LISA J CHEN PT, DPT",
-      "npi": "1035919707",
-      "taxonomy": "225100000X"
-    },
-    "difficulty": "moderate",
+    "scenario": "ip_gi_bleed",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "UHC OPTIONS PPO",
+    "secondary_payer": "CIGNA HEALTHCARE",
+    "secondary_payer_category": "commercial",
+    "patient_age": 44,
+    "length_of_stay": 6,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "hard",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "97161": "PT evaluation, low complexity",
-        "97110": "Therapeutic exercise, each 15 minutes",
-        "97140": "Manual therapy techniques, each 15 minutes",
-        "97112": "Neuromuscular re-education, each 15 minutes"
-      },
       "icd10cm": {
-        "M54.50": "Low back pain, unspecified"
+        "D62": "Acute posthemorrhagic anemia",
+        "E03.9": "Hypothyroidism, unspecified",
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "K21.9": "Gastro-esophageal reflux disease without esophagitis",
+        "K92.2": "Gastrointestinal hemorrhage, unspecified",
+        "Z79.01": "Long term (current) use of anticoagulants",
+        "Z88.0": "Allergy status to penicillin",
+        "Z95.1": "Presence of aortocoronary bypass graft"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "0DB68ZX": "Excision of stomach, via natural/artificial opening endoscopic, diagnostic",
+        "30233N1": "Transfusion of nonautologous red blood cells into peripheral vein, percutaneous"
+      },
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0260": "IV THERAPY",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0307": "LAB/UROLOGY",
+        "0310": "PATHOLOGY LAB",
+        "0381": "BLOOD/PKD RED",
+        "0391": "BLOOD/ADMIN",
+        "0402": "ULTRASOUND",
+        "0412": "INHALATION SVC",
+        "0430": "OCCUPATION THER",
+        "0434": "OCCUP THERP/EVAL",
+        "0440": "SPEECH PATHOLOGY",
+        "0444": "SPEECH PATH/EVAL",
+        "0450": "EMERG ROOM",
+        "0460": "PULMONARY FUNC",
+        "0636": "DRUGS/DETAIL CODE",
+        "0730": "EKG/ECG",
+        "0731": "TELEMETRY",
+        "0750": "GASTR-INTS SVS",
+        "0921": "PERI VASCUL LAB"
       }
     },
-    "rng_key": "20261204:120:0",
+    "rng_key": "20261204:120:3",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

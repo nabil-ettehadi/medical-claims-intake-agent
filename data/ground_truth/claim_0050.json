@@ -3,59 +3,48 @@
     "claim_id": "claim_0050",
     "form_type": "CMS-1500",
     "form_version": "02/12",
-    "page_count": 3,
+    "page_count": 1,
     "payer": {
-      "name": "HIGHMARK BLUE CROSS BLUE SHIELD",
+      "name": "MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF)",
       "address": {
-        "line1": "PO BOX 915583",
+        "line1": "PO BOX 42368",
         "line2": null,
-        "city": "PITTSBURGH",
-        "state": "PA",
-        "zip": "15222"
+        "city": "FARGO",
+        "state": "ND",
+        "zip": "58108"
       }
     },
-    "insurance_type": "GROUP HEALTH PLAN",
+    "insurance_type": "MEDICARE",
     "insured": {
-      "id": "GBA668901332",
-      "name": {
-        "last": "SANCHEZ",
-        "first": "SARAH",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "address": {
-        "line1": "6297 WASHINGTON TRL",
-        "line2": null,
-        "city": "PITTSBURGH",
-        "state": "PA",
-        "zip": "15222"
-      },
-      "phone": "(412) 555-0161",
-      "policy_group_or_feca_number": "YU637841",
-      "date_of_birth": "1969-02-03",
-      "sex": "F",
+      "id": "8XU3T45PP80",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
       "other_claim_id": null,
-      "insurance_plan_name": "BCBS BLUECARD PPO"
+      "insurance_plan_name": null
     },
     "patient": {
       "name": {
-        "last": "SANCHEZ",
-        "first": "AMANDA",
-        "middle_initial": "D",
+        "last": "NELSON",
+        "first": "DEBORAH",
+        "middle_initial": "R",
         "suffix": null
       },
-      "date_of_birth": "1973-11-23",
+      "date_of_birth": "1954-09-06",
       "sex": "F",
       "address": {
-        "line1": "2922 N FAIRVIEW DR",
+        "line1": "1524 MAPLE TRL",
         "line2": null,
-        "city": "PITTSBURGH",
-        "state": "PA",
-        "zip": "15222"
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97229"
       },
-      "phone": "(412) 555-0161",
-      "relationship_to_insured": "spouse",
-      "account_number": "A6660662"
+      "phone": null,
+      "relationship_to_insured": null,
+      "account_number": "ACCT1499272"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,360 +56,131 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-05-19"
+      "date": "2026-09-11"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DN",
-      "name": "FRANK WILLIAMS NP",
-      "npi": "1791456936"
-    },
+    "referring_provider": null,
     "hospitalization_dates": null,
-    "additional_claim_information": "CORRECTED CLAIM",
+    "additional_claim_information": null,
     "outside_lab": {
       "yes": false,
       "charges": null
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "M75.101"
+      "I10"
     ],
-    "resubmission": {
-      "code": "7",
-      "original_ref_no": "4634134955436"
-    },
+    "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-05-01",
-        "date_to": "2026-05-01",
+        "date_from": "2026-09-03",
+        "date_to": "2026-09-03",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "97162",
-        "modifiers": [
-          "GP"
-        ],
+        "procedure_code": "99213",
+        "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 228.0,
+        "charges": 206.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1982083655",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-05-01",
-        "date_to": "2026-05-01",
+        "date_from": "2026-09-03",
+        "date_to": "2026-09-03",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
+        "procedure_code": "36415",
+        "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 264.0,
-        "units": 3,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-05-01",
-        "date_to": "2026-05-01",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 84.0,
+        "charges": 22.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-05-01",
-        "date_to": "2026-05-01",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 95.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 5,
-        "date_from": "2026-05-05",
-        "date_to": "2026-05-05",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 88.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 6,
-        "date_from": "2026-05-05",
-        "date_to": "2026-05-05",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 84.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 7,
-        "date_from": "2026-05-05",
-        "date_to": "2026-05-05",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97112",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 91.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 8,
-        "date_from": "2026-05-07",
-        "date_to": "2026-05-07",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 264.0,
-        "units": 3,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 9,
-        "date_from": "2026-05-07",
-        "date_to": "2026-05-07",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 168.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 10,
-        "date_from": "2026-05-07",
-        "date_to": "2026-05-07",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 190.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 11,
-        "date_from": "2026-05-07",
-        "date_to": "2026-05-07",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97112",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 91.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 12,
-        "date_from": "2026-05-09",
-        "date_to": "2026-05-09",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 176.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 13,
-        "date_from": "2026-05-09",
-        "date_to": "2026-05-09",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 84.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 14,
-        "date_from": "2026-05-09",
-        "date_to": "2026-05-09",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 190.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1113509032",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1982083655",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "61-6518282",
+      "number": "826718743",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 2097.0,
-    "amount_paid": 50.0,
+    "has_other_health_plan": null,
+    "total_charge": 228.0,
+    "amount_paid": null,
     "physician_signature": {
-      "name": "ELIJAH PATEL PT, DPT",
-      "date": "2026-05-19"
+      "name": "NGOC REYES MD",
+      "date": "2026-09-11"
     },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "EASTWOOD PHYSICAL THERAPY PA",
+    "service_facility": {
+      "name": "RIVERSIDE INTERNAL MEDICINE LLC",
       "address": {
-        "line1": "5594 MEADOW ST",
+        "line1": "1287 N CHURCH WAY",
         "line2": null,
-        "city": "PITTSBURGH",
-        "state": "PA",
-        "zip": "15237"
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97214"
       },
-      "phone": "(412) 555-0113",
-      "npi": "2721883165",
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "RIVERSIDE INTERNAL MEDICINE LLC",
+      "address": {
+        "line1": "1287 N CHURCH WAY",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97214"
+      },
+      "phone": "(503) 555-0149",
+      "npi": "2226913541",
       "other_id": null
     }
   },
   "metadata": {
-    "scenario": "physical_therapy_series",
-    "specialty": "Physical Therapy",
+    "scenario": "pcp_hypertension",
+    "specialty": "Internal Medicine",
     "setting": "professional",
-    "payer_category": "commercial",
+    "payer_category": "medicare",
     "payer_subtype": null,
-    "payer_plan": "BCBS BLUECARD PPO",
+    "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 52,
+    "patient_age": 71,
     "rendering_provider": {
-      "name": "ELIJAH PATEL PT, DPT",
-      "npi": "1113509032",
-      "taxonomy": "225100000X"
+      "name": "NGOC REYES MD",
+      "npi": "1982083655",
+      "taxonomy": "207R00000X"
     },
-    "difficulty": "hard",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "97162": "PT evaluation, moderate complexity",
-        "97110": "Therapeutic exercise, each 15 minutes",
-        "97140": "Manual therapy techniques, each 15 minutes",
-        "97530": "Therapeutic activities, each 15 minutes",
-        "97112": "Neuromuscular re-education, each 15 minutes"
-      },
       "icd10cm": {
-        "M75.101": "Unspecified rotator cuff tear, right shoulder, not traumatic"
+        "I10": "Essential (primary) hypertension"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "99213": "Office visit, established, low complexity"
       }
     },
-    "rng_key": "20261204:50:4",
+    "rng_key": "20261204:50:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

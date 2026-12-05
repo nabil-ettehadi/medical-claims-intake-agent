@@ -5,22 +5,22 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "PINECREST COMMUNITY HOSPITAL",
+      "name": "FAIRMONT MEMORIAL HOSPITAL",
       "address": {
-        "line1": "2629 MEDICAL CENTER DR",
+        "line1": "3063 WELLNESS WAY",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
-        "zip": "28210"
+        "zip": "28202"
       },
-      "phone": "(704) 555-0140",
-      "npi": "2833196704"
+      "phone": "(704) 555-0114",
+      "npi": "2339914394"
     },
     "pay_to_provider": null,
-    "patient_control_number": "73634730",
-    "medical_record_number": "M23053775",
+    "patient_control_number": "082199085931",
+    "medical_record_number": "MR6089672",
     "type_of_bill": "0131",
-    "federal_tax_id": "47-0071986",
+    "federal_tax_id": "75-9193140",
     "statement_period": {
       "from": "2026-04-13",
       "through": "2026-04-13"
@@ -28,7 +28,7 @@
     "patient": {
       "id": null,
       "name": {
-        "last": "O'CONNOR",
+        "last": "WILSON",
         "first": "LISA",
         "middle_initial": "M",
         "suffix": null
@@ -40,12 +40,12 @@
         "state": "NC",
         "zip": "28202"
       },
-      "date_of_birth": "1953-07-07",
+      "date_of_birth": "1986-07-07",
       "sex": "F"
     },
     "admission": {
       "date": "2026-04-13",
-      "hour": "13",
+      "hour": "19",
       "type": "1",
       "point_of_origin": "1"
     },
@@ -55,21 +55,7 @@
     "accident_state": null,
     "occurrence_codes": [],
     "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "O'CONNOR",
-        "first": "LISA",
-        "middle_initial": "M",
-        "suffix": null
-      },
-      "address": {
-        "line1": "4693 MAGNOLIA WAY STE 445",
-        "line2": null,
-        "city": "CHARLOTTE",
-        "state": "NC",
-        "zip": "28202"
-      }
-    },
+    "responsible_party": null,
     "value_codes": [],
     "service_lines": [
       {
@@ -80,8 +66,9 @@
         "rate": null,
         "service_date": "2026-04-13",
         "units": 1,
-        "total_charges": 232.05,
+        "total_charges": 184.02,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
@@ -92,8 +79,9 @@
         "rate": null,
         "service_date": "2026-04-13",
         "units": 1,
-        "total_charges": 314.93,
+        "total_charges": 249.74,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 2
       },
       {
@@ -104,8 +92,9 @@
         "rate": null,
         "service_date": "2026-04-13",
         "units": 1,
-        "total_charges": 132.6,
+        "total_charges": 105.16,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 3
       },
       {
@@ -116,20 +105,22 @@
         "rate": null,
         "service_date": "2026-04-13",
         "units": 1,
-        "total_charges": 464.1,
+        "total_charges": 368.04,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 4
       },
       {
         "revenue_code": "0450",
         "description": "EMERG ROOM",
-        "hcpcs": "99284",
+        "hcpcs": "99285",
         "modifiers": [],
         "rate": null,
         "service_date": "2026-04-13",
         "units": 1,
-        "total_charges": 2596.76,
+        "total_charges": 3373.74,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 5
       },
       {
@@ -140,18 +131,19 @@
         "rate": null,
         "service_date": "2026-04-13",
         "units": 1,
-        "total_charges": 204.43,
+        "total_charges": 162.11,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 6
       }
     ],
-    "total_charges": 3944.87,
+    "total_charges": 4442.81,
     "total_non_covered_charges": null,
-    "creation_date": "2026-04-26",
+    "creation_date": "2026-04-25",
     "payers": [
       {
-        "name": "AETNA MEDICARE",
-        "health_plan_id": "60054",
+        "name": "WELLCARE OF NORTH CAROLINA",
+        "health_plan_id": "84222",
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -161,13 +153,13 @@
     "insureds": [
       {
         "name": {
-          "last": "O'CONNOR",
+          "last": "WILSON",
           "first": "LISA",
           "middle_initial": "M",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "W774624549",
+        "unique_id": "493230032124",
         "group_name": null,
         "group_number": null
       }
@@ -177,31 +169,22 @@
     "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "R07.89",
+      "code": "R07.9",
       "poa": null
     },
-    "other_diagnoses": [
-      {
-        "code": "R00.2",
-        "poa": null
-      },
-      {
-        "code": "I10",
-        "poa": null
-      }
-    ],
+    "other_diagnoses": [],
     "admitting_diagnosis": null,
     "patient_reason_diagnoses": [
-      "R07.89"
+      "R07.9"
     ],
     "pps_code": null,
     "external_cause_codes": [],
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1089672178",
-      "last": "SANCHEZ",
-      "first": "DAVID"
+      "npi": "1688492366",
+      "last": "KOWALSKI",
+      "first": "OLIVIA"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -214,42 +197,41 @@
   "metadata": {
     "scenario": "op_ed_chest_pain",
     "setting": "outpatient",
-    "payer_category": "medicare_advantage",
-    "payer_subtype": null,
-    "payer_plan": "AETNA MEDICARE ELITE HMO",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "WELLCARE OF NORTH CAROLINA MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 72,
+    "patient_age": 39,
     "length_of_stay": null,
     "drg_note": null,
     "difficulty": "moderate",
     "code_descriptions": {
+      "icd10cm": {
+        "R07.9": "Chest pain, unspecified"
+      },
+      "cpt_hcpcs": {
+        "71046": "Chest X-ray, 2 views",
+        "80053": "Comprehensive metabolic panel",
+        "84484": "Troponin, quantitative",
+        "85025": "Complete blood count with automated differential",
+        "93005": "ECG, routine 12-lead, tracing only",
+        "99285": "ED visit, high medical decision making"
+      },
+      "icd10pcs": {},
       "revenue": {
-        "0450": "EMERG ROOM",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
         "0324": "DX X-RAY/CHEST",
+        "0450": "EMERG ROOM",
         "0730": "EKG/ECG"
-      },
-      "cpt_hcpcs": {
-        "99284": "ED visit, moderately high complexity",
-        "80053": "Comprehensive metabolic panel",
-        "85025": "Complete blood count with automated differential",
-        "84484": "Troponin, quantitative",
-        "71046": "Chest X-ray, 2 views",
-        "93005": "ECG, routine 12-lead, tracing only"
-      },
-      "icd10cm": {
-        "R07.89": "Other chest pain",
-        "R00.2": "Palpitations",
-        "I10": "Essential (primary) hypertension"
       }
     },
     "rng_key": "20261204:117:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

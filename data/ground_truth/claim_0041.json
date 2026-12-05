@@ -3,86 +3,143 @@
     "claim_id": "claim_0041",
     "form_type": "UB-04",
     "form_version": "CMS-1450",
-    "page_count": 1,
+    "page_count": 2,
     "billing_provider": {
-      "name": "BRIDGEWATER REGIONAL MEDICAL CENTER",
+      "name": "ST JUDE HOSPITAL",
       "address": {
-        "line1": "8928 FRANKLIN AVE",
+        "line1": "2872 HOSPITAL DR",
         "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37203"
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
       },
-      "phone": "(615) 555-0118",
-      "npi": "2210324655"
+      "phone": "(404) 555-0149",
+      "npi": "2149527758"
     },
     "pay_to_provider": null,
-    "patient_control_number": "7884410040",
-    "medical_record_number": "M087174513",
-    "type_of_bill": "0131",
-    "federal_tax_id": "95-2934619",
+    "patient_control_number": "496230470567",
+    "medical_record_number": "7594571",
+    "type_of_bill": "0111",
+    "federal_tax_id": "84-7132700",
     "statement_period": {
-      "from": "2026-06-23",
-      "through": "2026-06-23"
+      "from": "2026-01-23",
+      "through": "2026-01-27"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "WILSON",
-        "first": "DOROTHY",
-        "middle_initial": "W",
+        "last": "BROOKS",
+        "first": "MASON",
+        "middle_initial": null,
         "suffix": null
       },
       "address": {
-        "line1": "2090 FRANKLIN BLVD",
+        "line1": "5677 E SPRING PL",
         "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37203"
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
       },
-      "date_of_birth": "1980-08-15",
-      "sex": "F"
+      "date_of_birth": "1946-03-29",
+      "sex": "M"
     },
     "admission": {
-      "date": null,
-      "hour": null,
-      "type": null,
-      "point_of_origin": null
+      "date": "2026-01-23",
+      "hour": "20",
+      "type": "2",
+      "point_of_origin": "1"
     },
-    "discharge_hour": null,
+    "discharge_hour": "15",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
     "occurrence_codes": [],
     "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "WILSON",
-        "first": "DOROTHY",
-        "middle_initial": "W",
-        "suffix": null
-      },
-      "address": {
-        "line1": "2090 FRANKLIN BLVD",
-        "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37203"
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 4.0
       }
-    },
-    "value_codes": [],
+    ],
     "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2123.0,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 8492.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
       {
         "revenue_code": "0250",
         "description": "PHARMACY",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-06-23",
-        "units": 1,
-        "total_charges": 123.11,
+        "service_date": null,
+        "units": 27,
+        "total_charges": 1888.65,
         "non_covered_charges": null,
-        "line_number": 1
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0251",
+        "description": "DRUGS/GENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 14,
+        "total_charges": 427.14,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 944.36,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 589.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0271",
+        "description": "NONSTERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 271.26,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
       },
       {
         "revenue_code": "0272",
@@ -90,11 +147,90 @@
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-06-23",
-        "units": 2,
-        "total_charges": 245.58,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 91.41,
         "non_covered_charges": null,
-        "line_number": 2
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 4072.46,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0302",
+        "description": "LAB/IMMUNOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 505.78,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 377.45,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 522.96,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 68.36,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 8787.08,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
       },
       {
         "revenue_code": "0370",
@@ -102,11 +238,103 @@
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-06-23",
+        "service_date": null,
         "units": 1,
-        "total_charges": 2405.52,
+        "total_charges": 1801.0,
         "non_covered_charges": null,
-        "line_number": 3
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 799.78,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0412",
+        "description": "INHALATION SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 705.81,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0434",
+        "description": "OCCUP THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 336.15,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0440",
+        "description": "SPEECH PATHOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 247.85,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0444",
+        "description": "SPEECH PATH/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 370.26,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2960.07,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0460",
+        "description": "PULMONARY FUNC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 382.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 21
       },
       {
         "revenue_code": "0710",
@@ -114,33 +342,54 @@
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-06-23",
+        "service_date": null,
         "units": 1,
-        "total_charges": 2804.05,
+        "total_charges": 1596.63,
         "non_covered_charges": null,
-        "line_number": 4
+        "supplemental_info": null,
+        "line_number": 22
       },
       {
-        "revenue_code": "0750",
-        "description": "GASTR-INTS SVS",
-        "hcpcs": "45378",
-        "modifiers": [
-          "33"
-        ],
+        "revenue_code": "0731",
+        "description": "TELEMETRY",
+        "hcpcs": null,
+        "modifiers": [],
         "rate": null,
-        "service_date": "2026-06-23",
-        "units": 1,
-        "total_charges": 3905.05,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 784.14,
         "non_covered_charges": null,
-        "line_number": 5
+        "supplemental_info": null,
+        "line_number": 23
+      },
+      {
+        "revenue_code": "0942",
+        "description": "EDUC/TRAINING",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 128.78,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 24
       }
     ],
-    "total_charges": 9483.31,
+    "total_charges": 37151.27,
     "total_non_covered_charges": null,
-    "creation_date": "2026-07-06",
+    "creation_date": "2026-02-05",
     "payers": [
       {
-        "name": "BLUECROSS BLUESHIELD OF TENNESSEE",
+        "name": "MEDICARE PART A",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "CIGNA MEDICARE SUPPLEMENT",
         "health_plan_id": null,
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
@@ -151,48 +400,95 @@
     "insureds": [
       {
         "name": {
-          "last": "WILSON",
-          "first": "DOROTHY",
-          "middle_initial": "W",
+          "last": "BROOKS",
+          "first": "MASON",
+          "middle_initial": null,
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "REE202014711",
-        "group_name": "ALDER & PINE ACCOUNTING",
-        "group_number": "NX912563"
+        "unique_id": "6K84VR4XW99",
+        "group_name": null,
+        "group_number": null
+      },
+      {
+        "name": {
+          "last": "BROOKS",
+          "first": "MASON",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "909898502",
+        "group_name": null,
+        "group_number": null
       }
     ],
     "treatment_authorization_codes": [],
     "document_control_number": null,
-    "employer_names": [
-      "ALDER & PINE ACCOUNTING"
-    ],
+    "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "Z12.11",
-      "poa": null
+      "code": "K80.12",
+      "poa": "Y"
     },
-    "other_diagnoses": [],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [],
-    "pps_code": null,
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1396250486",
-      "last": "THOMPSON",
-      "first": "NOAH"
-    },
-    "operating_provider": null,
-    "other_providers": [
+    "other_diagnoses": [
       {
-        "qualifier": "DN",
-        "npi": "1697844755",
-        "last": "JONES",
-        "first": "JOAN"
+        "code": "E66.9",
+        "poa": "Y"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "E87.1",
+        "poa": "N"
+      },
+      {
+        "code": "K21.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "E03.9",
+        "poa": "Y"
+      },
+      {
+        "code": "M19.90",
+        "poa": "Y"
+      },
+      {
+        "code": "F41.1",
+        "poa": "Y"
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
       }
     ],
+    "admitting_diagnosis": "R10.11",
+    "patient_reason_diagnoses": [],
+    "pps_code": "418",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "0FT44ZZ",
+      "date": "2026-01-24"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1495350534",
+      "last": "JAMES",
+      "first": "MARTHA"
+    },
+    "operating_provider": {
+      "npi": "1495350534",
+      "last": "JAMES",
+      "first": "MARTHA"
+    },
+    "other_providers": [],
     "remarks": null,
     "code_code": {
       "qualifier": "B3",
@@ -200,37 +496,67 @@
     }
   },
   "metadata": {
-    "scenario": "op_colonoscopy",
-    "setting": "outpatient",
-    "payer_category": "commercial",
+    "scenario": "ip_lap_chole",
+    "setting": "inpatient",
+    "payer_category": "medicare",
     "payer_subtype": null,
-    "payer_plan": "BLUECROSS BLUESHIELD BLUE CHOICE HMO",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 45,
-    "length_of_stay": null,
-    "drg_note": null,
-    "difficulty": "easy",
+    "payer_plan": "MEDICARE",
+    "secondary_payer": "CIGNA MEDICARE SUPPLEMENT",
+    "secondary_payer_category": "medigap",
+    "patient_age": 79,
+    "length_of_stay": 4,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "hard",
     "code_descriptions": {
-      "revenue": {
-        "0750": "GASTR-INTS SVS",
-        "0370": "ANESTHESIA",
-        "0710": "RECOVERY ROOM",
-        "0250": "PHARMACY",
-        "0272": "STERILE SUPPLY"
-      },
-      "cpt_hcpcs": {
-        "45378": "Colonoscopy, diagnostic"
-      },
       "icd10cm": {
-        "Z12.11": "Encounter for screening for malignant neoplasm of colon"
+        "E03.9": "Hypothyroidism, unspecified",
+        "E66.9": "Obesity, unspecified",
+        "E78.5": "Hyperlipidemia, unspecified",
+        "E87.1": "Hypo-osmolality and hyponatremia",
+        "F41.1": "Generalized anxiety disorder",
+        "I10": "Essential (primary) hypertension",
+        "K21.9": "Gastro-esophageal reflux disease without esophagitis",
+        "K80.12": "Calculus of gallbladder w/ acute and chronic cholecystitis w/o obstruction",
+        "M19.90": "Unspecified osteoarthritis, unspecified site",
+        "R10.11": "Right upper quadrant pain",
+        "Z79.01": "Long term (current) use of anticoagulants"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "0FT44ZZ": "Resection of gallbladder, percutaneous endoscopic approach"
+      },
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0251": "DRUGS/GENERIC",
+        "0260": "IV THERAPY",
+        "0270": "MED-SUR SUPPLIES",
+        "0271": "NONSTERILE SUPPLY",
+        "0272": "STERILE SUPPLY",
+        "0301": "LAB/CHEMISTRY",
+        "0302": "LAB/IMMUNOLOGY",
+        "0305": "LAB/HEMATOLOGY",
+        "0306": "LAB/BACT-MICRO",
+        "0307": "LAB/UROLOGY",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0402": "ULTRASOUND",
+        "0412": "INHALATION SVC",
+        "0434": "OCCUP THERP/EVAL",
+        "0440": "SPEECH PATHOLOGY",
+        "0444": "SPEECH PATH/EVAL",
+        "0450": "EMERG ROOM",
+        "0460": "PULMONARY FUNC",
+        "0710": "RECOVERY ROOM",
+        "0731": "TELEMETRY",
+        "0942": "EDUC/TRAINING"
       }
     },
-    "rng_key": "20261204:41:0",
+    "rng_key": "20261204:41:1",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

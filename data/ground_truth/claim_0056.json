@@ -1,40 +1,38 @@
 {
   "fields": {
     "claim_id": "claim_0056",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "MEDICARE PART B - CGS ADMINISTRATORS (J15)",
+    "billing_provider": {
+      "name": "RIVERSIDE REGIONAL MEDICAL CENTER",
       "address": {
-        "line1": "PO BOX 316836",
+        "line1": "3562 WELLNESS WAY",
         "line2": null,
-        "city": "AUGUSTA",
-        "state": "GA",
-        "zip": "30903"
-      }
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      },
+      "phone": "(614) 555-0135",
+      "npi": "2152085413"
     },
-    "insurance_type": "MEDICARE",
-    "insured": {
-      "id": "4RP4AX7ER72",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
+    "pay_to_provider": null,
+    "patient_control_number": "59070571",
+    "medical_record_number": "MR100353461",
+    "type_of_bill": "0111",
+    "federal_tax_id": "87-6510047",
+    "statement_period": {
+      "from": "2026-03-24",
+      "through": "2026-03-29"
     },
     "patient": {
+      "id": null,
       "name": {
         "last": "BROOKS",
-        "first": "EMILY",
+        "first": "STEPHANIE",
         "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1953-11-25",
-      "sex": "F",
       "address": {
         "line1": "6152 MEADOWBROOK WAY UNIT 104",
         "line2": null,
@@ -42,146 +40,263 @@
         "state": "OH",
         "zip": "43201"
       },
-      "phone": "(614) 555-0183",
-      "relationship_to_insured": "self",
-      "account_number": "A71204037"
+      "date_of_birth": "2007-07-24",
+      "sex": "F"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-03-24",
+      "hour": "18",
+      "type": "2",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-01-25"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "L57.0",
-      "D49.2"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
-      {
-        "line_number": 1,
-        "date_from": "2026-01-19",
-        "date_to": "2026-01-19",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "17000",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 156.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1612262943",
-        "supplemental_info": null
+    "discharge_hour": "10",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "BROOKS",
+        "first": "LISA",
+        "middle_initial": null,
+        "suffix": null
       },
+      "address": {
+        "line1": "3785 WOODLAND TRL",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      }
+    },
+    "value_codes": [
       {
-        "line_number": 2,
-        "date_from": "2026-01-19",
-        "date_to": "2026-01-19",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "11102",
-        "modifiers": [
-          "59"
-        ],
-        "diagnosis_pointers": [
-          "B"
-        ],
-        "charges": 203.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1612262943",
-        "supplemental_info": null
+        "code": "80",
+        "amount": 5.0
       }
     ],
-    "federal_tax_id": {
-      "number": "61-9399143",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 359.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "JOHN H ADAMS DO",
-      "date": "2026-01-25"
-    },
-    "service_facility": {
-      "name": "COLUMBUS SKIN AND CANCER CENTER INC",
-      "address": {
-        "line1": "7648 MADISON ST",
-        "line2": null,
-        "city": "COLUMBUS",
-        "state": "OH",
-        "zip": "43215"
+    "service_lines": [
+      {
+        "revenue_code": "0122",
+        "description": "OB/2BED",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2018.0,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 10090.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "npi": "2429091228"
-    },
-    "billing_provider": {
-      "name": "COLUMBUS SKIN AND CANCER CENTER INC",
-      "address": {
-        "line1": "7648 MADISON ST",
-        "line2": null,
-        "city": "COLUMBUS",
-        "state": "OH",
-        "zip": "43215"
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 22,
+        "total_charges": 2021.58,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
       },
-      "phone": "(614) 555-0119",
-      "npi": "2429091228",
-      "other_id": null
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 890.04,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 538.7,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0300",
+        "description": "LABORATORY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 1483.37,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3790.76,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0720",
+        "description": "LABOR ROOM/DELIVERY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 6534.86,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      }
+    ],
+    "total_charges": 25349.31,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-13",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "BROOKS",
+          "first": "LISA",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "19",
+        "unique_id": "612262943",
+        "group_name": "OAKHURST UNIVERSITY",
+        "group_number": "536595"
+      },
+      {
+        "name": {
+          "last": "GARCIA",
+          "first": "MATTHEW",
+          "middle_initial": "B",
+          "suffix": null
+        },
+        "relationship_code": "19",
+        "unique_id": "W571204037",
+        "group_name": "GREENFIELD UNIFIED SCHOOLS",
+        "group_number": "246239802780904"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "O80",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z37.0",
+        "poa": null
+      },
+      {
+        "code": "Z3A.39",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "O80",
+    "patient_reason_diagnoses": [],
+    "pps_code": "807",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "10E0XZZ",
+      "date": "2026-03-24"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1614142978",
+      "last": "BAKER",
+      "first": "MALIK"
+    },
+    "operating_provider": {
+      "npi": "1614142978",
+      "last": "BAKER",
+      "first": "MALIK"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "dermatology_lesions",
-    "specialty": "Dermatology",
-    "setting": "professional",
-    "payer_category": "medicare",
+    "scenario": "ip_vaginal_delivery",
+    "setting": "inpatient",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "MEDICARE",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 72,
-    "rendering_provider": {
-      "name": "JOHN H ADAMS DO",
-      "npi": "1612262943",
-      "taxonomy": "207N00000X"
-    },
-    "difficulty": "moderate",
+    "payer_plan": "UHC OPTIONS PPO",
+    "secondary_payer": "AETNA",
+    "secondary_payer_category": "commercial",
+    "patient_age": 18,
+    "length_of_stay": 5,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "hard",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "17000": "Destruction of premalignant lesion, first lesion",
-        "11102": "Tangential biopsy of skin, single lesion"
-      },
       "icd10cm": {
-        "L57.0": "Actinic keratosis",
-        "D49.2": "Neoplasm of unspecified behavior of bone, soft tissue, and skin"
+        "O80": "Encounter for full-term uncomplicated delivery",
+        "Z37.0": "Single live birth",
+        "Z3A.39": "39 weeks gestation of pregnancy"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "10E0XZZ": "Delivery of products of conception, external approach"
+      },
+      "revenue": {
+        "0122": "OB/2BED",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0300": "LABORATORY",
+        "0370": "ANESTHESIA",
+        "0720": "LABOR ROOM/DELIVERY"
       }
     },
     "rng_key": "20261204:56:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

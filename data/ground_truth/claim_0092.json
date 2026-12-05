@@ -7,16 +7,16 @@
     "payer": {
       "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5)",
       "address": {
-        "line1": "PO BOX 37760",
+        "line1": "PO BOX 76030",
         "line2": null,
-        "city": "AUGUSTA",
-        "state": "GA",
-        "zip": "30903"
+        "city": "MADISON",
+        "state": "WI",
+        "zip": "53708"
       }
     },
     "insurance_type": "MEDICARE",
     "insured": {
-      "id": "4C00X82KX53",
+      "id": "1X82KX5HV10",
       "name": null,
       "address": null,
       "phone": null,
@@ -28,23 +28,23 @@
     },
     "patient": {
       "name": {
-        "last": "CAMPBELL",
+        "last": "CARTER",
         "first": "LUIS",
-        "middle_initial": "T",
+        "middle_initial": "J",
         "suffix": null
       },
-      "date_of_birth": "1961-01-16",
+      "date_of_birth": "1953-01-16",
       "sex": "M",
       "address": {
-        "line1": "4515 FRANKLIN ST",
+        "line1": "312 MONROE BLVD",
         "line2": null,
         "city": "KANSAS CITY",
         "state": "MO",
-        "zip": "64111"
+        "zip": "64131"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "A91608146"
+      "phone": "(816) 555-0162",
+      "relationship_to_insured": null,
+      "account_number": "139386"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -56,14 +56,17 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-07-24"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
     "referring_provider": null,
-    "hospitalization_dates": null,
+    "hospitalization_dates": {
+      "from": "2026-07-17",
+      "to": "2026-07-19"
+    },
     "additional_claim_information": null,
     "outside_lab": {
       "yes": false,
@@ -71,118 +74,97 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "J30.9",
-      "J45.909"
+      "K80.10"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
         "date_from": "2026-07-17",
         "date_to": "2026-07-17",
-        "place_of_service": "11",
+        "place_of_service": "21",
         "emergency": null,
-        "procedure_code": "99204",
-        "modifiers": [
-          "25"
-        ],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 392.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1528212214",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-07-17",
-        "date_to": "2026-07-17",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "95004",
+        "procedure_code": "47562",
         "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 403.0,
-        "units": 31,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1528212214",
+        "charges": 2971.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1489763247",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "83-1113938",
+      "number": "629733929",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 795.0,
+    "has_other_health_plan": null,
+    "total_charge": 2971.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "TAMIKA N REYES MD",
-      "date": "2026-07-24"
+      "name": "LISA A WILSON DO",
+      "date": "2026-07-29"
     },
     "service_facility": {
-      "name": "OAK PARK ALLERGY AND ASTHMA LLC",
+      "name": "ST LUCIA HOSPITAL",
       "address": {
-        "line1": "6852 BIRCH BLVD",
+        "line1": "6277 S MADISON WAY",
         "line2": null,
         "city": "KANSAS CITY",
         "state": "MO",
         "zip": "64111"
       },
-      "npi": "2382114926"
+      "npi": "2886224239"
     },
     "billing_provider": {
-      "name": "OAK PARK ALLERGY AND ASTHMA LLC",
+      "name": "SUMMIT SURGICAL ASSOCIATES LLC",
       "address": {
-        "line1": "6852 BIRCH BLVD",
+        "line1": "5260 WILLOW RD",
         "line2": null,
         "city": "KANSAS CITY",
         "state": "MO",
-        "zip": "64111"
+        "zip": "64106"
       },
-      "phone": "(816) 555-0175",
-      "npi": "2382114926",
-      "other_id": "ZZ207K00000X"
+      "phone": "(816) 555-0103",
+      "npi": "2694824121",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "allergy_testing",
-    "specialty": "Allergy",
+    "scenario": "surgeon_lap_chole",
+    "specialty": "General Surgery",
     "setting": "professional",
     "payer_category": "medicare",
     "payer_subtype": null,
     "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 65,
+    "patient_age": 73,
     "rendering_provider": {
-      "name": "TAMIKA N REYES MD",
-      "npi": "1528212214",
-      "taxonomy": "207K00000X"
+      "name": "LISA A WILSON DO",
+      "npi": "1489763247",
+      "taxonomy": "208600000X"
     },
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99204": "Office visit, new patient, moderate complexity",
-        "95004": "Percutaneous allergy skin tests, each allergen"
-      },
       "icd10cm": {
-        "J30.9": "Allergic rhinitis, unspecified",
-        "J45.909": "Unspecified asthma, uncomplicated"
+        "K80.10": "Calculus of gallbladder with chronic cholecystitis w/o obstruction"
+      },
+      "cpt_hcpcs": {
+        "47562": "Laparoscopic cholecystectomy"
       }
     },
     "rng_key": "20261204:92:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -3,119 +3,532 @@
     "claim_id": "claim_0048",
     "form_type": "UB-04",
     "form_version": "CMS-1450",
-    "page_count": 1,
+    "page_count": 2,
     "billing_provider": {
-      "name": "GREENVALLEY MEMORIAL HOSPITAL",
+      "name": "HARBOR POINT DIALYSIS CENTER",
       "address": {
-        "line1": "502 MEDICAL CENTER DR",
+        "line1": "1824 W MAGNOLIA PL",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
         "zip": "87102"
       },
-      "phone": "(505) 555-0159",
-      "npi": "2216915902"
+      "phone": "(505) 555-0141",
+      "npi": "2803127598"
     },
     "pay_to_provider": null,
-    "patient_control_number": "69225217",
-    "medical_record_number": "MR746520",
-    "type_of_bill": "0131",
-    "federal_tax_id": "45-9509082",
+    "patient_control_number": "5216922521",
+    "medical_record_number": "M0746520",
+    "type_of_bill": "0721",
+    "federal_tax_id": "35-5808324",
     "statement_period": {
-      "from": "2026-08-24",
-      "through": "2026-08-24"
+      "from": "2026-07-02",
+      "through": "2026-07-30"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "RUIZ",
-        "first": "BETTY",
-        "middle_initial": null,
+        "last": "MURPHY",
+        "first": "WALTER",
+        "middle_initial": "T",
         "suffix": null
       },
       "address": {
-        "line1": "8504 WASHINGTON AVE UNIT 303",
+        "line1": "4342 GROVE DR",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
-        "zip": "87102"
+        "zip": "87110"
       },
-      "date_of_birth": "1985-03-17",
-      "sex": "F"
+      "date_of_birth": "1971-05-17",
+      "sex": "M"
     },
     "admission": {
-      "date": "2026-08-24",
-      "hour": "10",
-      "type": "1",
-      "point_of_origin": "1"
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
     },
     "discharge_hour": null,
     "patient_discharge_status": "01",
-    "condition_codes": [],
+    "condition_codes": [
+      "71"
+    ],
     "accident_state": null,
-    "occurrence_codes": [],
+    "occurrence_codes": [
+      {
+        "code": "51",
+        "date": "2026-07-07"
+      }
+    ],
     "occurrence_spans": [],
     "responsible_party": {
       "name": {
-        "last": "RUIZ",
-        "first": "BETTY",
-        "middle_initial": null,
+        "last": "MURPHY",
+        "first": "WALTER",
+        "middle_initial": "T",
         "suffix": null
       },
       "address": {
-        "line1": "8504 WASHINGTON AVE UNIT 303",
+        "line1": "4342 GROVE DR",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
-        "zip": "87102"
+        "zip": "87110"
       }
     },
-    "value_codes": [],
+    "value_codes": [
+      {
+        "code": "48",
+        "amount": 10.2
+      },
+      {
+        "code": "A8",
+        "amount": 91.23
+      },
+      {
+        "code": "A9",
+        "amount": 186.0
+      },
+      {
+        "code": "D5",
+        "amount": 1.8
+      }
+    ],
     "service_lines": [
       {
-        "revenue_code": "0300",
-        "description": "LABORATORY",
-        "hcpcs": "81003",
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-08-24",
+        "service_date": "2026-07-02",
         "units": 1,
-        "total_charges": 61.67,
+        "total_charges": 182.69,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
-        "revenue_code": "0306",
-        "description": "LAB/BACT-MICRO",
-        "hcpcs": "87086",
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-08-24",
+        "service_date": "2026-07-02",
         "units": 1,
-        "total_charges": 185.02,
+        "total_charges": 104.39,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 2
       },
       {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": "99283",
-        "modifiers": [],
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
         "rate": null,
-        "service_date": "2026-08-24",
-        "units": 1,
-        "total_charges": 1625.9,
+        "service_date": "2026-07-02",
+        "units": 40,
+        "total_charges": 661.2,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 3
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-04",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-07",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-09",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-11",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-14",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-16",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-18",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-21",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-23",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-25",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-28",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-30",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-02",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-04",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-07",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-09",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-11",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-14",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-16",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-18",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 23
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-21",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 24
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-23",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 25
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-25",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 26
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-28",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 27
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4",
+          "V7"
+        ],
+        "rate": null,
+        "service_date": "2026-07-30",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 28
       }
     ],
-    "total_charges": 1872.59,
+    "total_charges": 14141.57,
     "total_non_covered_charges": null,
-    "creation_date": "2026-09-08",
+    "creation_date": "2026-08-04",
     "payers": [
       {
+        "name": "MEDICARE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
         "name": "MOLINA HEALTHCARE OF NEW MEXICO",
-        "health_plan_id": "36665",
+        "health_plan_id": "41491",
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -125,13 +538,25 @@
     "insureds": [
       {
         "name": {
-          "last": "RUIZ",
-          "first": "BETTY",
-          "middle_initial": null,
+          "last": "MURPHY",
+          "first": "WALTER",
+          "middle_initial": "T",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "741491558489",
+        "unique_id": "7FV9G60QC17",
+        "group_name": null,
+        "group_number": null
+      },
+      {
+        "name": {
+          "last": "MURPHY",
+          "first": "WALTER",
+          "middle_initial": "T",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "169159029",
         "group_name": null,
         "group_number": null
       }
@@ -141,69 +566,85 @@
     "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "N39.0",
+      "code": "I12.0",
       "poa": null
     },
     "other_diagnoses": [
       {
-        "code": "R50.9",
+        "code": "N18.6",
+        "poa": null
+      },
+      {
+        "code": "D63.1",
+        "poa": null
+      },
+      {
+        "code": "Z99.2",
+        "poa": null
+      },
+      {
+        "code": "E11.22",
         "poa": null
       }
     ],
     "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [
-      "N39.0"
-    ],
+    "patient_reason_diagnoses": [],
     "pps_code": null,
     "external_cause_codes": [],
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1444379899",
-      "last": "PEREZ",
-      "first": "DONALD"
+      "npi": "1429400611",
+      "last": "HARRIS",
+      "first": "RICHARD"
     },
     "operating_provider": null,
     "other_providers": [],
     "remarks": null,
     "code_code": {
       "qualifier": "B3",
-      "code": "282N00000X"
+      "code": "261QE0700X"
     }
   },
   "metadata": {
-    "scenario": "op_ed_uti",
+    "scenario": "op_dialysis_month",
     "setting": "outpatient",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_managed_care",
-    "payer_plan": "MOLINA HEALTHCARE OF NEW MEXICO MEDICAID",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 41,
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": "MOLINA HEALTHCARE OF NEW MEXICO",
+    "secondary_payer_category": "medicaid",
+    "patient_age": 55,
     "length_of_stay": null,
     "drg_note": null,
-    "difficulty": "easy",
+    "difficulty": "hard",
     "code_descriptions": {
-      "revenue": {
-        "0450": "EMERG ROOM",
-        "0300": "LABORATORY",
-        "0306": "LAB/BACT-MICRO"
+      "icd10cm": {
+        "D63.1": "Anemia in chronic kidney disease",
+        "E11.22": "Type 2 diabetes mellitus with diabetic chronic kidney disease",
+        "I12.0": "Hypertensive CKD with stage 5 CKD or end stage renal disease",
+        "N18.6": "End stage renal disease",
+        "Z99.2": "Dependence on renal dialysis"
       },
       "cpt_hcpcs": {
-        "99283": "ED visit, moderate complexity",
-        "81003": "Urinalysis, automated, without microscopy",
-        "87086": "Urine culture, quantitative colony count"
+        "80053": "Comprehensive metabolic panel",
+        "85025": "Complete blood count with automated differential",
+        "90999": "Unlisted dialysis procedure, inpatient or outpatient",
+        "Q4081": "Injection, epoetin alfa, 100 units (ESRD on dialysis)"
       },
-      "icd10cm": {
-        "N39.0": "Urinary tract infection, site not specified",
-        "R50.9": "Fever, unspecified"
+      "icd10pcs": {},
+      "revenue": {
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0634": "EPO/<10,000 UNITS",
+        "0821": "HEMO/COMPOSITE"
       }
     },
     "rng_key": "20261204:48:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

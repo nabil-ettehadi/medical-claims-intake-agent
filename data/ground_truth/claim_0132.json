@@ -5,22 +5,22 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "name": "HUMANA MEDICARE",
       "address": {
-        "line1": "PO BOX 95559",
+        "line1": "PO BOX 195559",
         "line2": null,
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "zip": "46204"
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40512"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "LJA760531780",
+      "id": "H94072770",
       "name": {
-        "last": "GUTIERREZ",
-        "first": "ELIJAH",
-        "middle_initial": "L",
+        "last": "BAKER",
+        "first": "NORA",
+        "middle_initial": "C",
         "suffix": null
       },
       "address": {
@@ -30,21 +30,21 @@
         "state": "IN",
         "zip": "46204"
       },
-      "phone": "(317) 555-0182",
-      "policy_group_or_feca_number": "UR065957",
-      "date_of_birth": "1982-01-12",
-      "sex": "M",
+      "phone": "(317) 555-0191",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1946-10-27",
+      "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "BCBS BLUECARD PPO"
+      "insurance_plan_name": "HUMANA GOLD PLUS HMO"
     },
     "patient": {
       "name": {
-        "last": "WATSON",
-        "first": "ASHLEY",
+        "last": "BAKER",
+        "first": "NORA",
         "middle_initial": "C",
         "suffix": null
       },
-      "date_of_birth": "1978-12-25",
+      "date_of_birth": "1946-10-27",
       "sex": "F",
       "address": {
         "line1": "8531 MADISON RD",
@@ -53,20 +53,11 @@
         "state": "IN",
         "zip": "46204"
       },
-      "phone": "(317) 555-0182",
-      "relationship_to_insured": "spouse",
-      "account_number": "A986081476"
+      "phone": "(317) 555-0191",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT322403"
     },
-    "other_insured": {
-      "insured_name": {
-        "last": "WATSON",
-        "first": "MARK",
-        "middle_initial": "R",
-        "suffix": null
-      },
-      "policy_or_group_number": "111547",
-      "insurance_plan_name": "AMBETTER BALANCED CARE"
-    },
+    "other_insured": null,
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
@@ -76,17 +67,18 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-07-09"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": {
-      "from": "2026-07-29",
-      "to": "2026-08-02"
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "MINH KIM MD",
+      "npi": "1011822347"
     },
+    "hospitalization_dates": null,
     "additional_claim_information": null,
     "outside_lab": {
       "yes": false,
@@ -94,95 +86,101 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "K80.10"
+      "R07.9",
+      "R50.9"
     ],
     "resubmission": null,
-    "prior_authorization_number": "01468535481",
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-07-30",
-        "date_to": "2026-07-30",
-        "place_of_service": "21",
-        "emergency": null,
-        "procedure_code": "47562",
-        "modifiers": [],
+        "date_from": "2026-07-01",
+        "date_to": "2026-07-01",
+        "place_of_service": "23",
+        "emergency": true,
+        "procedure_code": "71046",
+        "modifiers": [
+          "26"
+        ],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 3323.0,
+        "charges": 59.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1449315229",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1785299862",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "75-4274447",
+      "number": "269702810",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": true,
-    "total_charge": 3323.0,
+    "has_other_health_plan": false,
+    "total_charge": 59.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "THOMAS E HARRIS MD",
-      "date": "2026-08-01"
+      "name": "MIA R BAKER MD",
+      "date": "2026-07-09"
     },
     "service_facility": {
-      "name": "HIGHLAND PARK MEMORIAL HOSPITAL",
+      "name": "ST GABRIEL HOSPITAL",
       "address": {
-        "line1": "3577 HOSPITAL DR",
+        "line1": "9693 FAIRVIEW DR",
         "line2": null,
         "city": "INDIANAPOLIS",
         "state": "IN",
-        "zip": "46220"
+        "zip": "46204"
       },
-      "npi": "2273091092"
+      "npi": "2662941048"
     },
     "billing_provider": {
-      "name": "PINECREST SURGICAL ASSOCIATES PLLC",
+      "name": "RIVERSIDE RADIOLOGY ASSOCIATES",
       "address": {
-        "line1": "809 N HICKORY RD",
+        "line1": "7396 JACKSON TRL",
         "line2": null,
         "city": "INDIANAPOLIS",
         "state": "IN",
-        "zip": "46227"
+        "zip": "46204"
       },
-      "phone": "(317) 555-0187",
-      "npi": "2123137350",
+      "phone": "(317) 555-0119",
+      "npi": "2822805190",
       "other_id": null
     }
   },
   "metadata": {
-    "scenario": "surgeon_lap_chole",
-    "specialty": "General Surgery",
+    "scenario": "radiology_chest_read",
+    "specialty": "Radiology",
     "setting": "professional",
-    "payer_category": "commercial",
+    "payer_category": "medicare_advantage",
     "payer_subtype": null,
-    "payer_plan": "BCBS BLUECARD PPO",
-    "secondary_payer": "AMBETTER FROM CENTENE",
-    "secondary_payer_category": "commercial",
-    "patient_age": 47,
+    "payer_plan": "HUMANA GOLD PLUS HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 79,
     "rendering_provider": {
-      "name": "THOMAS E HARRIS MD",
-      "npi": "1449315229",
-      "taxonomy": "208600000X"
+      "name": "MIA R BAKER MD",
+      "npi": "1785299862",
+      "taxonomy": "2085R0202X"
     },
-    "difficulty": "moderate",
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "47562": "Laparoscopic cholecystectomy"
-      },
       "icd10cm": {
-        "K80.10": "Calculus of gallbladder with chronic cholecystitis w/o obstruction"
+        "R07.9": "Chest pain, unspecified",
+        "R50.9": "Fever, unspecified"
+      },
+      "cpt_hcpcs": {
+        "71046": "Chest X-ray, 2 views"
       }
     },
     "rng_key": "20261204:132:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

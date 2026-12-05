@@ -1,40 +1,38 @@
 {
   "fields": {
     "claim_id": "claim_0124",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+    "billing_provider": {
+      "name": "SUMMIT DIALYSIS CENTER",
       "address": {
-        "line1": "PO BOX 464329",
+        "line1": "8635 BROAD WAY",
         "line2": null,
-        "city": "NASHVILLE",
-        "state": "TN",
-        "zip": "37202"
-      }
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      },
+      "phone": "(404) 555-0116",
+      "npi": "2904863364"
     },
-    "insurance_type": "MEDICARE",
-    "insured": {
-      "id": "8W38YT6MY31",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
+    "pay_to_provider": null,
+    "patient_control_number": "202119111859",
+    "medical_record_number": "M21023288",
+    "type_of_bill": "0721",
+    "federal_tax_id": "31-0687555",
+    "statement_period": {
+      "from": "2026-02-03",
+      "through": "2026-02-28"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "KIM",
+        "last": "BUTLER",
         "first": "GUADALUPE",
-        "middle_initial": "F",
+        "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1945-09-12",
-      "sex": "F",
       "address": {
         "line1": "4485 WILLOW ST",
         "line2": null,
@@ -42,119 +40,374 @@
         "state": "GA",
         "zip": "30318"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "PT9740894"
+      "date_of_birth": "1965-04-03",
+      "sex": "F"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-07-20"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "K21.9",
-      "F41.1"
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [
+      "71"
     ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "accident_state": null,
+    "occurrence_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-07-15",
-        "date_to": "2026-07-15",
-        "place_of_service": "02",
-        "emergency": null,
-        "procedure_code": "99213",
-        "modifiers": [
-          "95"
-        ],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 167.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1954210237",
-        "supplemental_info": null
+        "code": "51",
+        "date": "2026-02-10"
       }
     ],
-    "federal_tax_id": {
-      "number": "52-0292021",
-      "type": "EIN"
-    },
-    "accept_assignment": false,
-    "has_other_health_plan": false,
-    "total_charge": 167.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "MALIK C LOPEZ NP",
-      "date": "2026-07-20"
-    },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "ATLANTA FAMILY MEDICINE PC",
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "BUTLER",
+        "first": "GUADALUPE",
+        "middle_initial": null,
+        "suffix": null
+      },
       "address": {
-        "line1": "2575 MAPLE ST",
+        "line1": "4485 WILLOW ST",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
-        "zip": "30303"
+        "zip": "30318"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "48",
+        "amount": 11.3
       },
-      "phone": "(404) 555-0198",
-      "npi": "2831735867",
-      "other_id": null
+      {
+        "code": "A8",
+        "amount": 114.03
+      },
+      {
+        "code": "A9",
+        "amount": 184.0
+      },
+      {
+        "code": "D5",
+        "amount": 1.48
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-03",
+        "units": 1,
+        "total_charges": 222.28,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-03",
+        "units": 1,
+        "total_charges": 127.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-02-03",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-02-05",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-02-07",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-02-10",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-02-12",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-02-14",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-02-17",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-02-19",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-02-21",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-02-24",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-02-26",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4",
+          "V7"
+        ],
+        "rate": null,
+        "service_date": "2026-02-28",
+        "units": 1,
+        "total_charges": 492.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      }
+    ],
+    "total_charges": 6255.46,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-03-13",
+    "payers": [
+      {
+        "name": "HUMANA MEDICARE",
+        "health_plan_id": "61101",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "BUTLER",
+          "first": "GUADALUPE",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "H88976493",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "I12.0",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "N18.6",
+        "poa": null
+      },
+      {
+        "code": "Z99.2",
+        "poa": null
+      },
+      {
+        "code": "D64.9",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1929943946",
+      "last": "RODRIGUEZ",
+      "first": "MICHAEL"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "261QE0700X"
     }
   },
   "metadata": {
-    "scenario": "telehealth_followup",
-    "specialty": "Family Medicine",
-    "setting": "professional",
-    "payer_category": "medicare",
+    "scenario": "op_dialysis_month",
+    "setting": "outpatient",
+    "payer_category": "medicare_advantage",
     "payer_subtype": null,
-    "payer_plan": "MEDICARE",
+    "payer_plan": "HUMANA CHOICE PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 80,
-    "rendering_provider": {
-      "name": "MALIK C LOPEZ NP",
-      "npi": "1954210237",
-      "taxonomy": "207Q00000X"
-    },
+    "patient_age": 60,
+    "length_of_stay": null,
+    "drg_note": null,
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99213": "Office visit, established, low complexity"
-      },
       "icd10cm": {
-        "K21.9": "Gastro-esophageal reflux disease without esophagitis",
-        "F41.1": "Generalized anxiety disorder"
+        "D64.9": "Anemia, unspecified",
+        "I12.0": "Hypertensive CKD with stage 5 CKD or end stage renal disease",
+        "N18.6": "End stage renal disease",
+        "Z99.2": "Dependence on renal dialysis"
+      },
+      "cpt_hcpcs": {
+        "80053": "Comprehensive metabolic panel",
+        "85025": "Complete blood count with automated differential",
+        "90999": "Unlisted dialysis procedure, inpatient or outpatient"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0821": "HEMO/COMPOSITE"
       }
     },
     "rng_key": "20261204:124:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

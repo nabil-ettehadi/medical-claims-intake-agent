@@ -3,59 +3,59 @@
     "claim_id": "claim_0080",
     "form_type": "CMS-1500",
     "form_version": "02/12",
-    "page_count": 2,
+    "page_count": 1,
     "payer": {
-      "name": "UNITEDHEALTHCARE",
+      "name": "TEXAS MEDICAID",
       "address": {
-        "line1": "PO BOX 69811",
+        "line1": "PO BOX 88631",
         "line2": null,
-        "city": "SALT LAKE CITY",
-        "state": "UT",
-        "zip": "84130"
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78701"
       }
     },
-    "insurance_type": "GROUP HEALTH PLAN",
+    "insurance_type": "MEDICAID",
     "insured": {
-      "id": "112838938",
+      "id": "025444985",
       "name": {
-        "last": "D'ANGELO",
-        "first": "JOSEPH",
-        "middle_initial": null,
+        "last": "MARTIN",
+        "first": "SOFIA",
+        "middle_initial": "C",
         "suffix": null
       },
       "address": {
-        "line1": "7931 HILL ST",
+        "line1": "7294 JACKSON ST",
         "line2": null,
-        "city": "MINNEAPOLIS",
-        "state": "MN",
-        "zip": "55419"
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78745"
       },
-      "phone": "(612) 555-0158",
+      "phone": null,
       "policy_group_or_feca_number": null,
-      "date_of_birth": "1943-07-10",
-      "sex": "M",
+      "date_of_birth": null,
+      "sex": null,
       "other_claim_id": null,
-      "insurance_plan_name": "AARP MEDICARE ADVANTAGE HMO"
+      "insurance_plan_name": "TEXAS MEDICAID"
     },
     "patient": {
       "name": {
-        "last": "D'ANGELO",
-        "first": "JOSEPH",
-        "middle_initial": null,
+        "last": "MARTIN",
+        "first": "SOFIA",
+        "middle_initial": "C",
         "suffix": null
       },
-      "date_of_birth": "1943-07-10",
-      "sex": "M",
+      "date_of_birth": "1967-08-11",
+      "sex": "F",
       "address": {
-        "line1": "7931 HILL ST",
+        "line1": "7294 JACKSON ST",
         "line2": null,
-        "city": "MINNEAPOLIS",
-        "state": "MN",
-        "zip": "55419"
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78745"
       },
-      "phone": "(612) 555-0158",
+      "phone": null,
       "relationship_to_insured": "self",
-      "account_number": "ACCT064096049"
+      "account_number": "ACCT769813"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,17 +67,13 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-03-19"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DN",
-      "name": "JOAN H GREEN MD",
-      "npi": "1028012304"
-    },
+    "referring_provider": null,
     "hospitalization_dates": null,
     "additional_claim_information": null,
     "outside_lab": {
@@ -86,310 +82,92 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "M54.16"
+      "J45.909",
+      "F41.1"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-10-05",
-        "date_to": "2026-10-05",
-        "place_of_service": "11",
+        "date_from": "2026-03-13",
+        "date_to": "2026-03-13",
+        "place_of_service": "10",
         "emergency": null,
-        "procedure_code": "97161",
+        "procedure_code": "99213",
         "modifiers": [
-          "GP"
+          "95"
         ],
         "diagnosis_pointers": [
-          "A"
+          "A",
+          "B"
         ],
-        "charges": 212.0,
+        "charges": 197.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-10-05",
-        "date_to": "2026-10-05",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 92.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-10-05",
-        "date_to": "2026-10-05",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 174.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-10-05",
-        "date_to": "2026-10-05",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 98.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 5,
-        "date_from": "2026-10-07",
-        "date_to": "2026-10-07",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 92.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 6,
-        "date_from": "2026-10-07",
-        "date_to": "2026-10-07",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 174.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 7,
-        "date_from": "2026-10-11",
-        "date_to": "2026-10-11",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 92.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 8,
-        "date_from": "2026-10-11",
-        "date_to": "2026-10-11",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 174.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 9,
-        "date_from": "2026-10-11",
-        "date_to": "2026-10-11",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97112",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 94.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 10,
-        "date_from": "2026-10-14",
-        "date_to": "2026-10-14",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 184.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 11,
-        "date_from": "2026-10-14",
-        "date_to": "2026-10-14",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 174.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 12,
-        "date_from": "2026-10-14",
-        "date_to": "2026-10-14",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 98.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1421130448",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1747340606",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "75-3303383",
+      "number": "828702176",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 1658.0,
+    "total_charge": 197.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "BRIAN WILSON PT, DPT",
-      "date": "2026-10-26"
+      "name": "JOHN D ROBINSON PA-C",
+      "date": "2026-03-19"
     },
-    "service_facility": {
-      "name": "HARBOR POINT PHYSICAL THERAPY PLLC",
-      "address": {
-        "line1": "615 RIVER CT",
-        "line2": null,
-        "city": "MINNEAPOLIS",
-        "state": "MN",
-        "zip": "55401"
-      },
-      "npi": "2169229723"
-    },
+    "service_facility": null,
     "billing_provider": {
-      "name": "HARBOR POINT PHYSICAL THERAPY PLLC",
+      "name": "OLSON FAMILY PRACTICE INC",
       "address": {
-        "line1": "615 RIVER CT",
+        "line1": "7999 WILLOW PL",
         "line2": null,
-        "city": "MINNEAPOLIS",
-        "state": "MN",
-        "zip": "55401"
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
       },
-      "phone": "(612) 555-0164",
-      "npi": "2169229723",
+      "phone": "(512) 555-0119",
+      "npi": "2110328038",
       "other_id": null
     }
   },
   "metadata": {
-    "scenario": "physical_therapy_series",
-    "specialty": "Physical Therapy",
+    "scenario": "telehealth_followup",
+    "specialty": "Family Medicine",
     "setting": "professional",
-    "payer_category": "medicare_advantage",
-    "payer_subtype": null,
-    "payer_plan": "AARP MEDICARE ADVANTAGE HMO",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "TEXAS MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 83,
+    "patient_age": 58,
     "rendering_provider": {
-      "name": "BRIAN WILSON PT, DPT",
-      "npi": "1421130448",
-      "taxonomy": "225100000X"
+      "name": "JOHN D ROBINSON PA-C",
+      "npi": "1747340606",
+      "taxonomy": "207Q00000X"
     },
-    "difficulty": "hard",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "97161": "PT evaluation, low complexity",
-        "97110": "Therapeutic exercise, each 15 minutes",
-        "97140": "Manual therapy techniques, each 15 minutes",
-        "97530": "Therapeutic activities, each 15 minutes",
-        "97112": "Neuromuscular re-education, each 15 minutes"
-      },
       "icd10cm": {
-        "M54.16": "Radiculopathy, lumbar region"
+        "F41.1": "Generalized anxiety disorder",
+        "J45.909": "Unspecified asthma, uncomplicated"
+      },
+      "cpt_hcpcs": {
+        "99213": "Office visit, established, low complexity"
       }
     },
-    "rng_key": "20261204:80:1",
+    "rng_key": "20261204:80:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

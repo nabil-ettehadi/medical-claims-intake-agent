@@ -1,215 +1,430 @@
 {
   "fields": {
     "claim_id": "claim_0061",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+    "billing_provider": {
+      "name": "ST SEBASTIAN HOSPITAL",
       "address": {
-        "line1": "PO BOX 673642",
-        "line2": null,
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "zip": "40201"
-      }
-    },
-    "insurance_type": "TRICARE",
-    "insured": {
-      "id": "07574648712",
-      "name": {
-        "last": "PEREZ",
-        "first": "MIA",
-        "middle_initial": "W",
-        "suffix": null
-      },
-      "address": {
-        "line1": "1222 S FOREST WAY",
+        "line1": "4675 WELLNESS WAY",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
-        "zip": "30309"
+        "zip": "30303"
       },
-      "phone": null,
-      "policy_group_or_feca_number": null,
-      "date_of_birth": "1966-04-10",
-      "sex": "F",
-      "other_claim_id": null,
-      "insurance_plan_name": "TRICARE SELECT"
+      "phone": "(404) 555-0122",
+      "npi": "2254674494"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "82771706",
+    "medical_record_number": "994319",
+    "type_of_bill": "0131",
+    "federal_tax_id": "95-6572538",
+    "statement_period": {
+      "from": "2026-02-02",
+      "through": "2026-02-23"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "PEREZ",
-        "first": "MIA",
-        "middle_initial": "W",
+        "last": "RAMIREZ",
+        "first": "LIAM",
+        "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1966-04-10",
-      "sex": "F",
       "address": {
-        "line1": "1222 S FOREST WAY",
+        "line1": "5173 MEADOW BLVD",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
         "zip": "30309"
       },
-      "phone": "(404) 555-0192",
-      "relationship_to_insured": "self",
-      "account_number": "6077310"
+      "date_of_birth": "1965-12-07",
+      "sex": "M"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-05-26"
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "RAMIREZ",
+        "first": "LIAM",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "5173 MEADOW BLVD",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      }
     },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "I48.91",
-      "R00.2"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
+    "value_codes": [],
     "service_lines": [
       {
-        "line_number": 1,
-        "date_from": "2026-05-20",
-        "date_to": "2026-05-20",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99215",
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": "J7030",
         "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 333.0,
+        "rate": null,
+        "service_date": "2026-02-02",
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1202134981",
-        "supplemental_info": null
+        "total_charges": 52.52,
+        "non_covered_charges": null,
+        "supplemental_info": "N400338004904 ML1000",
+        "line_number": 1
       },
       {
-        "line_number": 2,
-        "date_from": "2026-05-20",
-        "date_to": "2026-05-20",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "93000",
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": "J7030",
         "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 74.0,
+        "rate": null,
+        "service_date": "2026-02-23",
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1202134981",
-        "supplemental_info": null
+        "total_charges": 52.52,
+        "non_covered_charges": null,
+        "supplemental_info": "N400338004904 ML1000",
+        "line_number": 2
       },
       {
-        "line_number": 3,
-        "date_from": "2026-05-20",
-        "date_to": "2026-05-20",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "93306",
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": "96375",
         "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 1270.0,
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 2,
+        "total_charges": 404.88,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": "96375",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 2,
+        "total_charges": 404.88,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0335",
+        "description": "CHEMOTHERAPY/IV",
+        "hcpcs": "96413",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1202134981",
-        "supplemental_info": null
+        "total_charges": 1072.37,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0335",
+        "description": "CHEMOTHERAPY/IV",
+        "hcpcs": "96417",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 2,
+        "total_charges": 919.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0335",
+        "description": "CHEMOTHERAPY/IV",
+        "hcpcs": "96413",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 1,
+        "total_charges": 1072.37,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0335",
+        "description": "CHEMOTHERAPY/IV",
+        "hcpcs": "96417",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 2,
+        "total_charges": 919.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J9271",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 200,
+        "total_charges": 24512.0,
+        "non_covered_charges": null,
+        "supplemental_info": "N400006302602 ML8",
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J9305",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 82,
+        "total_charges": 7626.82,
+        "non_covered_charges": null,
+        "supplemental_info": "N400002762301 UN2",
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J9045",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 10,
+        "total_charges": 492.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N400703424801 ML50",
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J2405",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 8,
+        "total_charges": 52.56,
+        "non_covered_charges": null,
+        "supplemental_info": "N400409475503 ML4",
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J1100",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 12,
+        "total_charges": 65.64,
+        "non_covered_charges": null,
+        "supplemental_info": "N463323016501 ML3",
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J9271",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 200,
+        "total_charges": 24512.0,
+        "non_covered_charges": null,
+        "supplemental_info": "N400006302602 ML8",
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J9305",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 96,
+        "total_charges": 8928.96,
+        "non_covered_charges": null,
+        "supplemental_info": "N400002762301 UN2",
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J9045",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 14,
+        "total_charges": 689.36,
+        "non_covered_charges": null,
+        "supplemental_info": "N400703424801 ML70",
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J2405",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 8,
+        "total_charges": 52.56,
+        "non_covered_charges": null,
+        "supplemental_info": "N400409475503 ML4",
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J1100",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 12,
+        "total_charges": 65.64,
+        "non_covered_charges": null,
+        "supplemental_info": "N463323016501 ML3",
+        "line_number": 18
       }
     ],
-    "federal_tax_id": {
-      "number": "27-2113383",
-      "type": "EIN"
+    "total_charges": 71895.84,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-03-10",
+    "payers": [
+      {
+        "name": "PEACH STATE HEALTH PLAN",
+        "health_plan_id": "75746",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "RAMIREZ",
+          "first": "LIAM",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "2789041243",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [
+      "AUTH36126077310"
+    ],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "Z51.11",
+      "poa": null
     },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 1677.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "ETHAN R LEWIS DO",
-      "date": "2026-05-26"
-    },
-    "service_facility": {
-      "name": "ATLANTA HEART AND VASCULAR PLLC",
-      "address": {
-        "line1": "1153 MILL ST",
-        "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30309"
+    "other_diagnoses": [
+      {
+        "code": "Z51.12",
+        "poa": null
       },
-      "npi": "2666646890"
-    },
-    "billing_provider": {
-      "name": "ATLANTA HEART AND VASCULAR PLLC",
-      "address": {
-        "line1": "1153 MILL ST",
-        "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30309"
+      {
+        "code": "C34.90",
+        "poa": null
       },
-      "phone": "(404) 555-0169",
-      "npi": "2666646890",
-      "other_id": null
+      {
+        "code": "D64.9",
+        "poa": null
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1998034908",
+      "last": "TORRES",
+      "first": "DAVID"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "cardiology_afib",
-    "specialty": "Cardiology",
-    "setting": "professional",
-    "payer_category": "tricare",
-    "payer_subtype": null,
-    "payer_plan": "TRICARE SELECT",
+    "scenario": "op_chemotherapy",
+    "setting": "outpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "PEACH STATE HEALTH PLAN MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
     "patient_age": 60,
-    "rendering_provider": {
-      "name": "ETHAN R LEWIS DO",
-      "npi": "1202134981",
-      "taxonomy": "207RC0000X"
-    },
-    "difficulty": "easy",
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "hard",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99215": "Office visit, established, high complexity",
-        "93000": "ECG, routine 12-lead, with interpretation and report",
-        "93306": "Echocardiography, transthoracic, complete with Doppler"
-      },
       "icd10cm": {
-        "I48.91": "Unspecified atrial fibrillation",
-        "R00.2": "Palpitations"
+        "C34.90": "Malignant neoplasm of unsp part of unsp bronchus or lung",
+        "D64.9": "Anemia, unspecified",
+        "Z51.11": "Encounter for antineoplastic chemotherapy",
+        "Z51.12": "Encounter for antineoplastic immunotherapy",
+        "Z87.891": "Personal history of nicotine dependence"
+      },
+      "cpt_hcpcs": {
+        "96375": "IV push, each additional sequential new drug",
+        "96413": "Chemotherapy IV infusion, up to 1 hour, single/initial drug",
+        "96417": "Chemotherapy IV infusion, each additional sequential infusion, up to 1 hour",
+        "J1100": "Injection, dexamethasone sodium phosphate, 1 mg",
+        "J2405": "Injection, ondansetron HCl, per 1 mg",
+        "J7030": "Infusion, normal saline solution, 1000 cc",
+        "J9045": "Injection, carboplatin, 50 mg",
+        "J9271": "Injection, pembrolizumab, 1 mg",
+        "J9305": "Injection, pemetrexed, not otherwise specified, 10 mg"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0258": "IV SOLUTIONS",
+        "0260": "IV THERAPY",
+        "0335": "CHEMOTHERAPY/IV",
+        "0636": "DRUGS/DETAIL CODE"
       }
     },
     "rng_key": "20261204:61:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

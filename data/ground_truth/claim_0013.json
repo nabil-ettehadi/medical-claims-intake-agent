@@ -3,70 +3,61 @@
     "claim_id": "claim_0013",
     "form_type": "CMS-1500",
     "form_version": "02/12",
-    "page_count": 2,
+    "page_count": 1,
     "payer": {
-      "name": "BLUE CROSS AND BLUE SHIELD OF TEXAS",
+      "name": "CAREFIRST BLUECROSS BLUESHIELD",
       "address": {
-        "line1": "PO BOX 00731",
+        "line1": "PO BOX 015708",
         "line2": null,
-        "city": "AUSTIN",
-        "state": "TX",
-        "zip": "78701"
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "TFS407852293",
+      "id": "HEM532394643",
       "name": {
-        "last": "ADAMS",
-        "first": "SHIRLEY",
-        "middle_initial": null,
+        "last": "SHAH",
+        "first": "MARGARET",
+        "middle_initial": "C",
         "suffix": null
       },
       "address": {
-        "line1": "6893 BIRCH ST",
+        "line1": "2109 PARK PL",
         "line2": null,
-        "city": "AUSTIN",
-        "state": "TX",
-        "zip": "78745"
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
       },
-      "phone": null,
-      "policy_group_or_feca_number": "MX597955",
-      "date_of_birth": "1961-08-11",
+      "phone": "(410) 555-0196",
+      "policy_group_or_feca_number": "AG584180",
+      "date_of_birth": "1976-04-03",
       "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "BLUE CROSS AND BLUE SHIELD PPO"
+      "insurance_plan_name": "BCBS BLUECARD PPO"
     },
     "patient": {
       "name": {
-        "last": "ADAMS",
-        "first": "DONNA",
-        "middle_initial": "W",
+        "last": "SHAH",
+        "first": "MARGARET",
+        "middle_initial": "C",
         "suffix": null
       },
-      "date_of_birth": "1962-01-28",
+      "date_of_birth": "1976-04-03",
       "sex": "F",
       "address": {
-        "line1": "6893 BIRCH ST",
+        "line1": "2109 PARK PL",
         "line2": null,
-        "city": "AUSTIN",
-        "state": "TX",
-        "zip": "78745"
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
       },
-      "phone": "(512) 555-0107",
-      "relationship_to_insured": "spouse",
-      "account_number": "1711611"
+      "phone": "(410) 555-0196",
+      "relationship_to_insured": "self",
+      "account_number": "929350"
     },
-    "other_insured": {
-      "insured_name": {
-        "last": "ADAMS",
-        "first": "DONNA",
-        "middle_initial": "W",
-        "suffix": null
-      },
-      "policy_or_group_number": "800321",
-      "insurance_plan_name": "UHC CHOICE PLUS"
-    },
+    "other_insured": null,
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
@@ -76,18 +67,17 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-04-13"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DN",
-      "name": "NOAH S FLORES PA-C",
-      "npi": "1048223576"
+    "referring_provider": null,
+    "hospitalization_dates": {
+      "from": "2026-04-08",
+      "to": "2026-04-11"
     },
-    "hospitalization_dates": null,
     "additional_claim_information": null,
     "outside_lab": {
       "yes": false,
@@ -95,271 +85,97 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "M54.16"
+      "K80.10"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-08-12",
-        "date_to": "2026-08-12",
-        "place_of_service": "11",
+        "date_from": "2026-04-09",
+        "date_to": "2026-04-09",
+        "place_of_service": "21",
         "emergency": null,
-        "procedure_code": "97162",
-        "modifiers": [
-          "GP"
-        ],
+        "procedure_code": "47562",
+        "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 281.0,
+        "charges": 2871.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1703050066",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-08-12",
-        "date_to": "2026-08-12",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 218.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1703050066",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-08-12",
-        "date_to": "2026-08-12",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 103.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1703050066",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-08-14",
-        "date_to": "2026-08-14",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 327.0,
-        "units": 3,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1703050066",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 5,
-        "date_from": "2026-08-14",
-        "date_to": "2026-08-14",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 206.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1703050066",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 6,
-        "date_from": "2026-08-17",
-        "date_to": "2026-08-17",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 218.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1703050066",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 7,
-        "date_from": "2026-08-17",
-        "date_to": "2026-08-17",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 234.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1703050066",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 8,
-        "date_from": "2026-08-19",
-        "date_to": "2026-08-19",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 109.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1703050066",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 9,
-        "date_from": "2026-08-19",
-        "date_to": "2026-08-19",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 103.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1703050066",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 10,
-        "date_from": "2026-08-19",
-        "date_to": "2026-08-19",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 234.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1703050066",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1136573429",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "71-6599576",
+      "number": "270162704",
       "type": "EIN"
     },
-    "accept_assignment": false,
-    "has_other_health_plan": true,
-    "total_charge": 2033.0,
-    "amount_paid": 30.0,
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 2871.0,
+    "amount_paid": null,
     "physician_signature": {
-      "name": "ARTHUR SMITH PT, DPT",
-      "date": "2026-08-25"
+      "name": "SARAH F OKAFOR DO",
+      "date": "2026-04-13"
     },
     "service_facility": {
-      "name": "AUSTIN SPORTS AND SPINE REHAB PA",
+      "name": "RIVERSIDE MEMORIAL HOSPITAL",
       "address": {
-        "line1": "3416 CHESTNUT LN",
+        "line1": "462 HEALTH PKWY",
         "line2": null,
-        "city": "AUSTIN",
-        "state": "TX",
-        "zip": "78704"
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
       },
-      "npi": "2771559806"
+      "npi": "2919614083"
     },
     "billing_provider": {
-      "name": "AUSTIN SPORTS AND SPINE REHAB PA",
+      "name": "HARBOR POINT SURGICAL ASSOCIATES LLC",
       "address": {
-        "line1": "3416 CHESTNUT LN",
+        "line1": "5270 HIGHLAND CT",
         "line2": null,
-        "city": "AUSTIN",
-        "state": "TX",
-        "zip": "78704"
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21218"
       },
-      "phone": "(512) 555-0172",
-      "npi": "2771559806",
-      "other_id": null
+      "phone": "(410) 555-0126",
+      "npi": "2858381165",
+      "other_id": "ZZ208600000X"
     }
   },
   "metadata": {
-    "scenario": "physical_therapy_series",
-    "specialty": "Physical Therapy",
+    "scenario": "surgeon_lap_chole",
+    "specialty": "General Surgery",
     "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "BLUE CROSS AND BLUE SHIELD PPO",
-    "secondary_payer": "UNITEDHEALTHCARE",
-    "secondary_payer_category": "commercial",
-    "patient_age": 64,
+    "payer_plan": "BCBS BLUECARD PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 50,
     "rendering_provider": {
-      "name": "ARTHUR SMITH PT, DPT",
-      "npi": "1703050066",
-      "taxonomy": "225100000X"
+      "name": "SARAH F OKAFOR DO",
+      "npi": "1136573429",
+      "taxonomy": "208600000X"
     },
-    "difficulty": "hard",
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "97162": "PT evaluation, moderate complexity",
-        "97110": "Therapeutic exercise, each 15 minutes",
-        "97140": "Manual therapy techniques, each 15 minutes",
-        "97530": "Therapeutic activities, each 15 minutes"
-      },
       "icd10cm": {
-        "M54.16": "Radiculopathy, lumbar region"
+        "K80.10": "Calculus of gallbladder with chronic cholecystitis w/o obstruction"
+      },
+      "cpt_hcpcs": {
+        "47562": "Laparoscopic cholecystectomy"
       }
     },
-    "rng_key": "20261204:13:5",
+    "rng_key": "20261204:13:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

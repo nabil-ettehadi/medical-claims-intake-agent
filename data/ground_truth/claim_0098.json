@@ -5,57 +5,46 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "AETNA",
+      "name": "MEDICARE PART B - PALMETTO GBA (JM)",
       "address": {
-        "line1": "PO BOX 640719",
+        "line1": "PO BOX 096407",
         "line2": null,
-        "city": "EL PASO",
-        "state": "TX",
-        "zip": "79998"
+        "city": "COLUMBIA",
+        "state": "SC",
+        "zip": "29202"
       }
     },
-    "insurance_type": "GROUP HEALTH PLAN",
+    "insurance_type": "MEDICARE",
     "insured": {
-      "id": "W706380388",
-      "name": {
-        "last": "JAMES",
-        "first": "MATEO",
-        "middle_initial": "L",
-        "suffix": null
-      },
-      "address": {
-        "line1": "8488 RIDGE BLVD",
-        "line2": null,
-        "city": "RALEIGH",
-        "state": "NC",
-        "zip": "27601"
-      },
+      "id": "8CQ3VA3WV79",
+      "name": null,
+      "address": null,
       "phone": null,
-      "policy_group_or_feca_number": "7946512-823-26715",
-      "date_of_birth": "1991-02-09",
-      "sex": "M",
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
       "other_claim_id": null,
-      "insurance_plan_name": "AETNA OPEN ACCESS MANAGED CHOICE"
+      "insurance_plan_name": null
     },
     "patient": {
       "name": {
-        "last": "JAMES",
-        "first": "MATEO",
-        "middle_initial": "L",
+        "last": "BAKER",
+        "first": "MEI",
+        "middle_initial": "T",
         "suffix": null
       },
-      "date_of_birth": "1991-02-09",
-      "sex": "M",
+      "date_of_birth": "1956-01-31",
+      "sex": "F",
       "address": {
-        "line1": "8488 RIDGE BLVD",
+        "line1": "4951 MADISON WAY",
         "line2": null,
         "city": "RALEIGH",
         "state": "NC",
         "zip": "27601"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "753716"
+      "phone": "(919) 555-0197",
+      "relationship_to_insured": null,
+      "account_number": "PT116639"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +56,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-07-25"
+      "date": "2026-02-20"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -82,34 +71,36 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "E11.40",
-      "E66.9"
+      "E11.9",
+      "Z79.4"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": "31D1393925",
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-07-18",
-        "date_to": "2026-07-18",
+        "date_from": "2026-02-17",
+        "date_to": "2026-02-17",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "99213",
+        "procedure_code": "99214",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
           "B"
         ],
-        "charges": 214.0,
+        "charges": 295.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1774941375",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1707023473",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-07-18",
-        "date_to": "2026-07-18",
+        "date_from": "2026-02-17",
+        "date_to": "2026-02-17",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "83036",
@@ -117,33 +108,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 64.0,
+        "charges": 60.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1774941375",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1707023473",
         "supplemental_info": null
       },
       {
         "line_number": 3,
-        "date_from": "2026-07-18",
-        "date_to": "2026-07-18",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "80053",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 87.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1774941375",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-07-18",
-        "date_to": "2026-07-18",
+        "date_from": "2026-02-17",
+        "date_to": "2026-02-17",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "36415",
@@ -151,47 +126,48 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 23.0,
+        "charges": 22.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1774941375",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1707023473",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "62-4289009",
+      "number": "610438775",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 388.0,
+    "has_other_health_plan": null,
+    "total_charge": 377.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "ANTHONY M SMITH NP",
-      "date": "2026-07-25"
+      "name": "MICHAEL KHAN NP",
+      "date": "2026-02-20"
     },
     "service_facility": {
-      "name": "OAK PARK PRIMARY CARE PLLC",
+      "name": "HARRIS FAMILY PRACTICE",
       "address": {
-        "line1": "6951 FOREST LN",
+        "line1": "2869 MADISON DR",
         "line2": null,
         "city": "RALEIGH",
         "state": "NC",
-        "zip": "27615"
+        "zip": "27601"
       },
-      "npi": "2124728553"
+      "npi": null
     },
     "billing_provider": {
-      "name": "OAK PARK PRIMARY CARE PLLC",
+      "name": "HARRIS FAMILY PRACTICE",
       "address": {
-        "line1": "6951 FOREST LN",
+        "line1": "2869 MADISON DR",
         "line2": null,
         "city": "RALEIGH",
         "state": "NC",
-        "zip": "27615"
+        "zip": "27601"
       },
-      "phone": "(919) 555-0173",
-      "npi": "2124728553",
+      "phone": "(919) 555-0146",
+      "npi": "2336677382",
       "other_id": null
     }
   },
@@ -199,35 +175,34 @@
     "scenario": "pcp_diabetes_followup",
     "specialty": "Family Medicine",
     "setting": "professional",
-    "payer_category": "commercial",
+    "payer_category": "medicare",
     "payer_subtype": null,
-    "payer_plan": "AETNA OPEN ACCESS MANAGED CHOICE",
+    "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 35,
+    "patient_age": 70,
     "rendering_provider": {
-      "name": "ANTHONY M SMITH NP",
-      "npi": "1774941375",
+      "name": "MICHAEL KHAN NP",
+      "npi": "1707023473",
       "taxonomy": "207Q00000X"
     },
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99213": "Office visit, established, low complexity",
-        "83036": "Hemoglobin A1c",
-        "80053": "Comprehensive metabolic panel",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "E11.40": "Type 2 diabetes mellitus with diabetic neuropathy, unspecified",
-        "E66.9": "Obesity, unspecified"
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "Z79.4": "Long term (current) use of insulin"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "83036": "Hemoglobin A1c",
+        "99214": "Office visit, established, moderate complexity"
       }
     },
     "rng_key": "20261204:98:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

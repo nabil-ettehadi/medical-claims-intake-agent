@@ -5,57 +5,57 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "UNITEDHEALTHCARE",
+      "name": "AETNA MEDICARE",
       "address": {
-        "line1": "PO BOX 175080",
+        "line1": "PO BOX 068446",
         "line2": null,
-        "city": "SALT LAKE CITY",
-        "state": "UT",
-        "zip": "84130"
+        "city": "LEXINGTON",
+        "state": "KY",
+        "zip": "40512"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "446704408",
+      "id": "W044085664",
       "name": {
-        "last": "CHEN",
-        "first": "LUCAS",
-        "middle_initial": null,
+        "last": "BAKER",
+        "first": "SARAH",
+        "middle_initial": "N",
         "suffix": null
       },
       "address": {
-        "line1": "5654 ORCHARD BLVD",
+        "line1": "6763 HIGH RD",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
-        "zip": "87110"
+        "zip": "87102"
       },
-      "phone": null,
+      "phone": "(505) 555-0181",
       "policy_group_or_feca_number": null,
-      "date_of_birth": "1937-06-25",
-      "sex": "M",
+      "date_of_birth": "1960-02-17",
+      "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "AARP MEDICARE ADVANTAGE HMO"
+      "insurance_plan_name": "AETNA MEDICARE PREMIER PPO"
     },
     "patient": {
       "name": {
-        "last": "CHEN",
-        "first": "LUCAS",
-        "middle_initial": null,
+        "last": "BAKER",
+        "first": "SARAH",
+        "middle_initial": "N",
         "suffix": null
       },
-      "date_of_birth": "1937-06-25",
-      "sex": "M",
+      "date_of_birth": "1960-02-17",
+      "sex": "F",
       "address": {
-        "line1": "5654 ORCHARD BLVD",
+        "line1": "6763 HIGH RD",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
-        "zip": "87110"
+        "zip": "87102"
       },
-      "phone": "(505) 555-0160",
+      "phone": "(505) 555-0181",
       "relationship_to_insured": "self",
-      "account_number": "A380288230"
+      "account_number": "ACCT8253314"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-06-05"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -75,8 +75,8 @@
     "unable_to_work": null,
     "referring_provider": null,
     "hospitalization_dates": {
-      "from": "2026-05-29",
-      "to": "2026-05-30"
+      "from": "2026-09-14",
+      "to": "2026-09-15"
     },
     "additional_claim_information": null,
     "outside_lab": {
@@ -85,84 +85,87 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "J44.1",
-      "I10"
+      "J18.9",
+      "N17.9"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-05-29",
-        "date_to": "2026-05-29",
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
         "place_of_service": "21",
         "emergency": null,
-        "procedure_code": "99223",
+        "procedure_code": "99222",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
           "B"
         ],
-        "charges": 542.0,
+        "charges": 393.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1574185579",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1318343815",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-05-30",
-        "date_to": "2026-05-30",
+        "date_from": "2026-09-15",
+        "date_to": "2026-09-15",
         "place_of_service": "21",
         "emergency": null,
-        "procedure_code": "99239",
+        "procedure_code": "99238",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
           "B"
         ],
-        "charges": 280.0,
+        "charges": 196.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1574185579",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1318343815",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "62-8973825",
+      "number": "745331059",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 822.0,
+    "total_charge": 589.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "MARK K THOMAS MD",
-      "date": "2026-06-05"
+      "name": "AIDEN TAYLOR MD",
+      "date": "2026-09-18"
     },
     "service_facility": {
-      "name": "ALBUQUERQUE GENERAL HOSPITAL",
+      "name": "OAK PARK HEALTH SYSTEM",
       "address": {
-        "line1": "3645 MEDICAL CENTER DR",
+        "line1": "2203 MEDICAL CENTER DR",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
         "zip": "87120"
       },
-      "npi": "2658174984"
+      "npi": "2589731712"
     },
     "billing_provider": {
-      "name": "GREENVALLEY HOSPITALIST GROUP PLLC",
+      "name": "CEDAR HILLS HOSPITALIST GROUP PLLC",
       "address": {
-        "line1": "349 MAPLE LN",
+        "line1": "6402 MILL ST",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
-        "zip": "87102"
+        "zip": "87110"
       },
-      "phone": "(505) 555-0191",
-      "npi": "2292296128",
-      "other_id": "ZZ208M00000X"
+      "phone": "(505) 555-0131",
+      "npi": "2589332131",
+      "other_id": null
     }
   },
   "metadata": {
@@ -171,31 +174,31 @@
     "setting": "professional",
     "payer_category": "medicare_advantage",
     "payer_subtype": null,
-    "payer_plan": "AARP MEDICARE ADVANTAGE HMO",
+    "payer_plan": "AETNA MEDICARE PREMIER PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 88,
+    "patient_age": 66,
     "rendering_provider": {
-      "name": "MARK K THOMAS MD",
-      "npi": "1574185579",
+      "name": "AIDEN TAYLOR MD",
+      "npi": "1318343815",
       "taxonomy": "208M00000X"
     },
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99223": "Initial hospital care, high complexity",
-        "99239": "Hospital discharge day management, more than 30 min"
-      },
       "icd10cm": {
-        "J44.1": "COPD with (acute) exacerbation",
-        "I10": "Essential (primary) hypertension"
+        "J18.9": "Pneumonia, unspecified organism",
+        "N17.9": "Acute kidney failure, unspecified"
+      },
+      "cpt_hcpcs": {
+        "99222": "Initial hospital care, moderate complexity",
+        "99238": "Hospital discharge day management, 30 min or less"
       }
     },
     "rng_key": "20261204:179:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

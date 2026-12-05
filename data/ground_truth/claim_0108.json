@@ -7,7 +7,7 @@
     "payer": {
       "name": "MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF)",
       "address": {
-        "line1": "PO BOX 850328",
+        "line1": "PO BOX 98503",
         "line2": null,
         "city": "FARGO",
         "state": "ND",
@@ -16,7 +16,7 @@
     },
     "insurance_type": "MEDICARE",
     "insured": {
-      "id": "1TJ0Q97EX12",
+      "id": "9RC0TJ0QT19",
       "name": null,
       "address": null,
       "phone": null,
@@ -28,7 +28,7 @@
     },
     "patient": {
       "name": {
-        "last": "GARCIA-LOPEZ",
+        "last": "CHEN",
         "first": "MIA",
         "middle_initial": null,
         "suffix": null
@@ -42,9 +42,9 @@
         "state": "OR",
         "zip": "97204"
       },
-      "phone": "(503) 555-0191",
-      "relationship_to_insured": "self",
-      "account_number": "079061340"
+      "phone": "(503) 555-0195",
+      "relationship_to_insured": null,
+      "account_number": "ACCT251268"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -71,90 +71,71 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "I48.91",
-      "Z79.01",
-      "I10"
+      "R07.9"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
         "date_from": "2026-10-22",
         "date_to": "2026-10-22",
-        "place_of_service": "11",
+        "place_of_service": "23",
         "emergency": null,
-        "procedure_code": "99204",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B",
-          "C"
-        ],
-        "charges": 455.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1312723400",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-10-22",
-        "date_to": "2026-10-22",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "93000",
+        "procedure_code": "99285",
         "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 103.0,
+        "charges": 642.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1312723400",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1057360319",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "36-2689407",
+      "number": "714404840",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 558.0,
+    "has_other_health_plan": null,
+    "total_charge": 642.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "EUGENE H CHEN MD",
+      "name": "BETTY T BENNETT DO",
       "date": "2026-10-23"
     },
     "service_facility": {
-      "name": "FAIRMONT CARDIOLOGY ASSOCIATES INC",
+      "name": "EASTWOOD HEALTH SYSTEM",
       "address": {
-        "line1": "9879 RIVER ST",
+        "line1": "341 WELLNESS WAY",
         "line2": null,
         "city": "PORTLAND",
         "state": "OR",
         "zip": "97204"
       },
-      "npi": "2101781252"
+      "npi": "2458652833"
     },
     "billing_provider": {
-      "name": "FAIRMONT CARDIOLOGY ASSOCIATES INC",
+      "name": "PORTLAND EMERGENCY MEDICINE GROUP",
       "address": {
-        "line1": "9879 RIVER ST",
+        "line1": "3270 E FRANKLIN RD",
         "line2": null,
         "city": "PORTLAND",
         "state": "OR",
-        "zip": "97204"
+        "zip": "97214"
       },
-      "phone": "(503) 555-0169",
-      "npi": "2101781252",
-      "other_id": "ZZ207RC0000X"
+      "phone": "(503) 555-0100",
+      "npi": "2919099103",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "cardiology_afib",
-    "specialty": "Cardiology",
+    "scenario": "ed_physician",
+    "specialty": "Emergency Medicine",
     "setting": "professional",
     "payer_category": "medicare",
     "payer_subtype": null,
@@ -163,27 +144,24 @@
     "secondary_payer_category": null,
     "patient_age": 92,
     "rendering_provider": {
-      "name": "EUGENE H CHEN MD",
-      "npi": "1312723400",
-      "taxonomy": "207RC0000X"
+      "name": "BETTY T BENNETT DO",
+      "npi": "1057360319",
+      "taxonomy": "207P00000X"
     },
-    "difficulty": "moderate",
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99204": "Office visit, new patient, moderate complexity",
-        "93000": "ECG, routine 12-lead, with interpretation and report"
-      },
       "icd10cm": {
-        "I48.91": "Unspecified atrial fibrillation",
-        "Z79.01": "Long term (current) use of anticoagulants",
-        "I10": "Essential (primary) hypertension"
+        "R07.9": "Chest pain, unspecified"
+      },
+      "cpt_hcpcs": {
+        "99285": "ED visit, high medical decision making"
       }
     },
     "rng_key": "20261204:108:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

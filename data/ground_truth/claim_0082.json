@@ -5,31 +5,31 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "STONEBRIDGE HEALTH SYSTEM",
+      "name": "NASHVILLE GENERAL HOSPITAL",
       "address": {
-        "line1": "409 MEDICAL CENTER DR",
+        "line1": "4074 S WILLOW ST",
         "line2": null,
         "city": "NASHVILLE",
         "state": "TN",
-        "zip": "37206"
+        "zip": "37211"
       },
-      "phone": "(615) 555-0164",
-      "npi": "2362539282"
+      "phone": "(615) 555-0140",
+      "npi": "2657116143"
     },
     "pay_to_provider": null,
-    "patient_control_number": "80442361709",
-    "medical_record_number": "M42502951",
+    "patient_control_number": "5808339236",
+    "medical_record_number": "M01099917",
     "type_of_bill": "0111",
-    "federal_tax_id": "54-8169983",
+    "federal_tax_id": "39-2103394",
     "statement_period": {
-      "from": "2026-10-22",
-      "through": "2026-10-26"
+      "from": "2026-01-22",
+      "through": "2026-01-25"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "AL-RASHID",
-        "first": "LUIS",
+        "last": "GRAY",
+        "first": "ANA",
         "middle_initial": null,
         "suffix": null
       },
@@ -40,31 +40,26 @@
         "state": "TN",
         "zip": "37211"
       },
-      "date_of_birth": "1955-06-13",
-      "sex": "M"
+      "date_of_birth": "1966-02-16",
+      "sex": "F"
     },
     "admission": {
-      "date": "2026-10-22",
-      "hour": "22",
+      "date": "2026-01-22",
+      "hour": "23",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "19",
+    "discharge_hour": "15",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
-    "occurrence_codes": [
-      {
-        "code": "11",
-        "date": "2026-10-19"
-      }
-    ],
+    "occurrence_codes": [],
     "occurrence_spans": [],
     "responsible_party": null,
     "value_codes": [
       {
         "code": "80",
-        "amount": 4.0
+        "amount": 3.0
       }
     ],
     "service_lines": [
@@ -73,12 +68,91 @@
         "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 2496.0,
+        "rate": 2382.0,
         "service_date": null,
-        "units": 4,
-        "total_charges": 9984.0,
+        "units": 3,
+        "total_charges": 7146.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 46,
+        "total_charges": 8690.32,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 447.44,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 1679.52,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 565.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 741.24,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 21,
+        "total_charges": 3716.79,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
       },
       {
         "revenue_code": "0450",
@@ -88,102 +162,19 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 2831.5,
+        "total_charges": 3270.41,
         "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 42,
-        "total_charges": 8639.82,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 3,
-        "total_charges": 308.55,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 20,
-        "total_charges": 2307.0,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 11,
-        "total_charges": 1002.98,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 4,
-        "total_charges": 551.48,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 370.0,
-        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 8
-      },
-      {
-        "revenue_code": "0480",
-        "description": "CARDIOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 5181.68,
-        "non_covered_charges": null,
-        "line_number": 9
       }
     ],
-    "total_charges": 31177.01,
+    "total_charges": 26256.9,
     "total_non_covered_charges": null,
-    "creation_date": "2026-11-05",
+    "creation_date": "2026-02-07",
     "payers": [
       {
-        "name": "WELLCARE",
-        "health_plan_id": "14163",
+        "name": "AMBETTER FROM CENTENE",
+        "health_plan_id": null,
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -193,15 +184,15 @@
     "insureds": [
       {
         "name": {
-          "last": "AL-RASHID",
-          "first": "LUIS",
+          "last": "GRAY",
+          "first": "ANA",
           "middle_initial": null,
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "90987589",
-        "group_name": null,
-        "group_number": null
+        "unique_id": "U798758994",
+        "group_name": "COPPERLEAF HOSPITALITY",
+        "group_number": "442610"
       }
     ],
     "treatment_authorization_codes": [],
@@ -209,41 +200,25 @@
     "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "I11.0",
+      "code": "J44.1",
       "poa": "Y"
     },
     "other_diagnoses": [
       {
-        "code": "I50.23",
-        "poa": "Y"
-      },
-      {
-        "code": "N17.9",
-        "poa": "Y"
-      },
-      {
-        "code": "N18.4",
-        "poa": "Y"
-      },
-      {
-        "code": "Z79.01",
-        "poa": null
-      },
-      {
-        "code": "Z88.0",
+        "code": "Z87.891",
         "poa": null
       }
     ],
-    "admitting_diagnosis": "I11.0",
+    "admitting_diagnosis": "J44.1",
     "patient_reason_diagnoses": [],
-    "pps_code": "291",
+    "pps_code": "192",
     "external_cause_codes": [],
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1501099919",
-      "last": "PETERSON",
-      "first": "EUGENE"
+      "npi": "1498630379",
+      "last": "JONES",
+      "first": "ARJUN"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -254,43 +229,40 @@
     }
   },
   "metadata": {
-    "scenario": "ip_heart_failure",
+    "scenario": "ip_copd_exacerbation",
     "setting": "inpatient",
-    "payer_category": "medicare_advantage",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "WELLCARE GIVEBACK PPO",
+    "payer_plan": "AMBETTER BALANCED CARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 71,
-    "length_of_stay": 4,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "moderate",
+    "patient_age": 59,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "easy",
     "code_descriptions": {
+      "icd10cm": {
+        "J44.1": "COPD with (acute) exacerbation",
+        "Z87.891": "Personal history of nicotine dependence"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
       "revenue": {
         "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
         "0250": "PHARMACY",
         "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG",
-        "0480": "CARDIOLOGY"
-      },
-      "icd10cm": {
-        "I11.0": "Hypertensive heart disease with heart failure",
-        "I50.23": "Acute on chronic systolic (congestive) heart failure",
-        "N17.9": "Acute kidney failure, unspecified",
-        "N18.4": "Chronic kidney disease, stage 4 (severe)",
-        "Z79.01": "Long term (current) use of anticoagulants",
-        "Z88.0": "Allergy status to penicillin"
+        "0324": "DX X-RAY/CHEST",
+        "0410": "RESPIRATORY SVC",
+        "0450": "EMERG ROOM"
       }
     },
     "rng_key": "20261204:82:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -1,295 +1,338 @@
 {
   "fields": {
     "claim_id": "claim_0067",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
-    "page_count": 1,
-    "billing_provider": {
-      "name": "SACRAMENTO GENERAL HOSPITAL",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
       "address": {
-        "line1": "205 ADAMS LN",
+        "line1": "PO BOX 58328",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "349512556",
+      "name": {
+        "last": "WALKER",
+        "first": "MIGUEL",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9171 HICKORY ST",
         "line2": null,
         "city": "SACRAMENTO",
         "state": "CA",
         "zip": "95814"
       },
-      "phone": "(916) 555-0144",
-      "npi": "2510025036"
-    },
-    "pay_to_provider": null,
-    "patient_control_number": "378662164",
-    "medical_record_number": "MR1411002",
-    "type_of_bill": "0111",
-    "federal_tax_id": "47-1167343",
-    "statement_period": {
-      "from": "2026-09-10",
-      "through": "2026-09-14"
+      "phone": null,
+      "policy_group_or_feca_number": "476197",
+      "date_of_birth": "1990-07-24",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "UHC CHOICE PLUS"
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "LOPEZ",
-        "first": "STEPHANIE",
+        "last": "WALKER",
+        "first": "RUTH",
         "middle_initial": null,
         "suffix": null
       },
+      "date_of_birth": "1989-07-04",
+      "sex": "F",
       "address": {
-        "line1": "5692 LINCOLN CT",
+        "line1": "9171 HICKORY ST",
         "line2": null,
         "city": "SACRAMENTO",
         "state": "CA",
-        "zip": "95823"
+        "zip": "95814"
       },
-      "date_of_birth": "1978-08-27",
-      "sex": "F"
+      "phone": null,
+      "relationship_to_insured": "spouse",
+      "account_number": "81017164"
     },
-    "admission": {
-      "date": "2026-09-10",
-      "hour": "09",
-      "type": "1",
-      "point_of_origin": "1"
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
     },
-    "discharge_hour": "12",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": null,
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 4.0
-      }
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "DONALD THOMAS MD",
+      "npi": "1872551357"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M54.16"
     ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0120",
-        "description": "ROOM-BOARD/SEMI",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": 2333.0,
-        "service_date": null,
-        "units": 4,
-        "total_charges": 9332.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "line_number": 1,
+        "date_from": "2026-07-08",
+        "date_to": "2026-07-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 292.0,
         "units": 1,
-        "total_charges": 3255.45,
-        "non_covered_charges": null,
-        "line_number": 2
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675462711",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 54,
-        "total_charges": 6687.9,
-        "non_covered_charges": null,
-        "line_number": 3
+        "line_number": 2,
+        "date_from": "2026-07-08",
+        "date_to": "2026-07-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 339.0,
+        "units": 3,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675462711",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 9,
-        "total_charges": 803.97,
-        "non_covered_charges": null,
-        "line_number": 4
+        "line_number": 3,
+        "date_from": "2026-07-08",
+        "date_to": "2026-07-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 122.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675462711",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 19,
-        "total_charges": 1931.16,
-        "non_covered_charges": null,
-        "line_number": 5
+        "line_number": 4,
+        "date_from": "2026-07-13",
+        "date_to": "2026-07-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 339.0,
+        "units": 3,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675462711",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 19,
-        "total_charges": 3162.36,
-        "non_covered_charges": null,
-        "line_number": 6
+        "line_number": 5,
+        "date_from": "2026-07-13",
+        "date_to": "2026-07-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 107.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675462711",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 10,
-        "total_charges": 967.4,
-        "non_covered_charges": null,
-        "line_number": 7
+        "line_number": 6,
+        "date_from": "2026-07-13",
+        "date_to": "2026-07-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 117.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675462711",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "line_number": 7,
+        "date_from": "2026-07-15",
+        "date_to": "2026-07-15",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 226.0,
         "units": 2,
-        "total_charges": 370.0,
-        "non_covered_charges": null,
-        "line_number": 8
-      }
-    ],
-    "total_charges": 26510.24,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-09-16",
-    "payers": [
-      {
-        "name": "AETNA",
-        "health_plan_id": "60054",
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675462711",
+        "supplemental_info": null
       },
       {
-        "name": "CIGNA HEALTHCARE",
-        "health_plan_id": "62308",
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "LOPEZ",
-          "first": "STEPHANIE",
-          "middle_initial": null,
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "W754265349",
-        "group_name": "MERIDIAN INSURANCE SERVICES",
-        "group_number": "5125564-761-97466"
+        "line_number": 8,
+        "date_from": "2026-07-15",
+        "date_to": "2026-07-15",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 117.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675462711",
+        "supplemental_info": null
       },
       {
-        "name": {
-          "last": "LOPEZ",
-          "first": "ARJUN",
-          "middle_initial": "R",
-          "suffix": null
-        },
-        "relationship_code": "01",
-        "unique_id": "U6379939801",
-        "group_name": null,
-        "group_number": "8304945"
+        "line_number": 9,
+        "date_from": "2026-07-17",
+        "date_to": "2026-07-17",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 226.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675462711",
+        "supplemental_info": null
       }
     ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [
-      "MERIDIAN INSURANCE SERVICES"
-    ],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "N17.9",
-      "poa": "Y"
+    "federal_tax_id": {
+      "number": "271495646",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "E87.1",
-        "poa": "Y"
-      },
-      {
-        "code": "E11.9",
-        "poa": "Y"
-      },
-      {
-        "code": "D64.9",
-        "poa": "Y"
-      },
-      {
-        "code": "I10",
-        "poa": "Y"
-      }
-    ],
-    "admitting_diagnosis": "N17.9",
-    "patient_reason_diagnoses": [],
-    "pps_code": "683",
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1998665222",
-      "last": "BROWN",
-      "first": "MALIK"
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1885.0,
+    "amount_paid": 25.0,
+    "physician_signature": {
+      "name": "DOROTHY D HALL PT, DPT",
+      "date": "2026-07-20"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PRAIRIE VIEW PHYSICAL THERAPY PC",
+      "address": {
+        "line1": "4077 RIDGE RD",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95816"
+      },
+      "phone": "(916) 555-0148",
+      "npi": "2201406081",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "ip_acute_kidney_injury",
-    "setting": "inpatient",
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "AETNA HMO",
-    "secondary_payer": "CIGNA HEALTHCARE",
-    "secondary_payer_category": "commercial",
-    "patient_age": 48,
-    "length_of_stay": 4,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "payer_plan": "UHC CHOICE PLUS",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 37,
+    "rendering_provider": {
+      "name": "DOROTHY D HALL PT, DPT",
+      "npi": "1675462711",
+      "taxonomy": "225100000X"
+    },
     "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG"
-      },
       "icd10cm": {
-        "N17.9": "Acute kidney failure, unspecified",
-        "E87.1": "Hypo-osmolality and hyponatremia",
-        "E11.9": "Type 2 diabetes mellitus without complications",
-        "D64.9": "Anemia, unspecified",
-        "I10": "Essential (primary) hypertension"
+        "M54.16": "Radiculopathy, lumbar region"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97112": "Neuromuscular re-education, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97162": "PT evaluation, moderate complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
       }
     },
     "rng_key": "20261204:67:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

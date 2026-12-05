@@ -3,61 +3,54 @@
     "claim_id": "claim_0170",
     "form_type": "CMS-1500",
     "form_version": "02/12",
-    "page_count": 1,
+    "page_count": 3,
     "payer": {
-      "name": "MERIDIAN",
+      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JL)",
       "address": {
-        "line1": "PO BOX 45122",
+        "line1": "PO BOX 68635",
         "line2": null,
-        "city": "DETROIT",
-        "state": "MI",
-        "zip": "48226"
+        "city": "MECHANICSBURG",
+        "state": "PA",
+        "zip": "17055"
       }
     },
-    "insurance_type": "MEDICAID",
+    "insurance_type": "MEDICARE",
     "insured": {
-      "id": "653007593",
-      "name": {
-        "last": "MCDONALD",
-        "first": "MIA",
-        "middle_initial": "P",
-        "suffix": null
-      },
-      "address": {
-        "line1": "3622 MAIN RD",
-        "line2": null,
-        "city": "DETROIT",
-        "state": "MI",
-        "zip": "48228"
-      },
-      "phone": "(313) 555-0143",
-      "policy_group_or_feca_number": null,
+      "id": "5Y66Q99ND76",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
       "date_of_birth": null,
       "sex": null,
       "other_claim_id": null,
-      "insurance_plan_name": "MERIDIAN MEDICAID"
+      "insurance_plan_name": null
     },
     "patient": {
       "name": {
-        "last": "MCDONALD",
-        "first": "MIA",
-        "middle_initial": "P",
+        "last": "SHAH",
+        "first": "PRIYA",
+        "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1971-05-13",
+      "date_of_birth": "1955-03-01",
       "sex": "F",
       "address": {
-        "line1": "3622 MAIN RD",
+        "line1": "1695 CENTER PL",
         "line2": null,
-        "city": "DETROIT",
-        "state": "MI",
-        "zip": "48228"
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
       },
-      "phone": "(313) 555-0143",
-      "relationship_to_insured": "self",
-      "account_number": "2587705"
+      "phone": "(412) 555-0154",
+      "relationship_to_insured": null,
+      "account_number": "ACCT2109622"
     },
-    "other_insured": null,
+    "other_insured": {
+      "insured_name": "SAME",
+      "policy_or_group_number": "MEDIGAP 035177710",
+      "insurance_plan_name": "55891"
+    },
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
@@ -67,13 +60,17 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-09-08"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
-    "referring_provider": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "ANDREW E NELSON NP",
+      "npi": "1462483334"
+    },
     "hospitalization_dates": null,
     "additional_claim_information": null,
     "outside_lab": {
@@ -82,146 +79,345 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "I12.9",
-      "N18.30",
-      "D64.9"
+      "M54.50"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-09-03",
-        "date_to": "2026-09-03",
+        "date_from": "2026-01-16",
+        "date_to": "2026-01-16",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "99215",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B",
-          "C"
+        "procedure_code": "97161",
+        "modifiers": [
+          "GP"
         ],
-        "charges": 342.0,
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 269.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1389372784",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-09-03",
-        "date_to": "2026-09-03",
+        "date_from": "2026-01-16",
+        "date_to": "2026-01-16",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "80048",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B"
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
         ],
-        "charges": 49.0,
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 116.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1389372784",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
         "supplemental_info": null
       },
       {
         "line_number": 3,
-        "date_from": "2026-09-03",
-        "date_to": "2026-09-03",
+        "date_from": "2026-01-16",
+        "date_to": "2026-01-16",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "85025",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "B"
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
         ],
-        "charges": 40.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1389372784",
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 220.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
         "supplemental_info": null
       },
       {
         "line_number": 4,
-        "date_from": "2026-09-03",
-        "date_to": "2026-09-03",
+        "date_from": "2026-01-20",
+        "date_to": "2026-01-20",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "36415",
-        "modifiers": [],
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 18.0,
+        "charges": 232.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-01-20",
+        "date_to": "2026-01-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 220.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-01-20",
+        "date_to": "2026-01-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 125.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1389372784",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-01-20",
+        "date_to": "2026-01-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 120.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-01-22",
+        "date_to": "2026-01-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 348.0,
+        "units": 3,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-01-22",
+        "date_to": "2026-01-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 220.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-01-22",
+        "date_to": "2026-01-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 125.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 11,
+        "date_from": "2026-01-22",
+        "date_to": "2026-01-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 120.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 12,
+        "date_from": "2026-01-26",
+        "date_to": "2026-01-26",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 232.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 13,
+        "date_from": "2026-01-26",
+        "date_to": "2026-01-26",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 110.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1098119419",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "51-5437907",
+      "number": "274403041",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 449.0,
+    "has_other_health_plan": null,
+    "total_charge": 2457.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "MASON C PATEL MD",
-      "date": "2026-09-08"
+      "name": "LUIS E CARTER PT, DPT",
+      "date": "2026-02-01"
     },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "FAIRMONT INTERNAL MEDICINE LLC",
+    "service_facility": {
+      "name": "PITTSBURGH SPORTS AND SPINE REHAB",
       "address": {
-        "line1": "8793 MAIN PL",
+        "line1": "7564 WALNUT DR",
         "line2": null,
-        "city": "DETROIT",
-        "state": "MI",
-        "zip": "48226"
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
       },
-      "phone": "(313) 555-0136",
-      "npi": "2172828768",
-      "other_id": "ZZ207R00000X"
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "PITTSBURGH SPORTS AND SPINE REHAB",
+      "address": {
+        "line1": "7564 WALNUT DR",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
+      },
+      "phone": "(412) 555-0110",
+      "npi": "2627983408",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "pcp_htn_ckd",
-    "specialty": "Internal Medicine",
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
     "setting": "professional",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_managed_care",
-    "payer_plan": "MERIDIAN MEDICAID",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 55,
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": "AARP MEDICARE SUPPLEMENT",
+    "secondary_payer_category": "medigap",
+    "patient_age": 70,
     "rendering_provider": {
-      "name": "MASON C PATEL MD",
-      "npi": "1389372784",
-      "taxonomy": "207R00000X"
+      "name": "LUIS E CARTER PT, DPT",
+      "npi": "1098119419",
+      "taxonomy": "225100000X"
     },
-    "difficulty": "moderate",
+    "difficulty": "hard",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99215": "Office visit, established, high complexity",
-        "80048": "Basic metabolic panel",
-        "85025": "Complete blood count with automated differential",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "I12.9": "Hypertensive CKD with stage 1-4 or unspecified CKD",
-        "N18.30": "Chronic kidney disease, stage 3 unspecified",
-        "D64.9": "Anemia, unspecified"
+        "M54.50": "Low back pain, unspecified"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97112": "Neuromuscular re-education, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97161": "PT evaluation, low complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
       }
     },
-    "rng_key": "20261204:170:0",
+    "rng_key": "20261204:170:5",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

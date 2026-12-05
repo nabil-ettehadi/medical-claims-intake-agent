@@ -1,51 +1,38 @@
 {
   "fields": {
     "claim_id": "claim_0032",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "MO HEALTHNET",
+    "billing_provider": {
+      "name": "SILVER CREEK COMMUNITY HOSPITAL",
       "address": {
-        "line1": "PO BOX 67740",
+        "line1": "2428 HOSPITAL DR",
         "line2": null,
         "city": "KANSAS CITY",
         "state": "MO",
-        "zip": "64106"
-      }
+        "zip": "64111"
+      },
+      "phone": "(816) 555-0144",
+      "npi": "2077573246"
     },
-    "insurance_type": "MEDICAID",
-    "insured": {
-      "id": "939293443703",
-      "name": {
-        "last": "VAN DYKE",
-        "first": "JESSICA",
-        "middle_initial": "D",
-        "suffix": null
-      },
-      "address": {
-        "line1": "6151 HILL LN",
-        "line2": null,
-        "city": "KANSAS CITY",
-        "state": "MO",
-        "zip": "64131"
-      },
-      "phone": null,
-      "policy_group_or_feca_number": null,
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": "MO HEALTHNET"
+    "pay_to_provider": null,
+    "patient_control_number": "3017792211",
+    "medical_record_number": "164502433",
+    "type_of_bill": "0131",
+    "federal_tax_id": "41-2477627",
+    "statement_period": {
+      "from": "2026-05-05",
+      "through": "2026-05-05"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "VAN DYKE",
+        "last": "SCOTT",
         "first": "JESSICA",
         "middle_initial": "D",
         "suffix": null
       },
-      "date_of_birth": "1962-01-13",
-      "sex": "F",
       "address": {
         "line1": "6151 HILL LN",
         "line2": null,
@@ -53,145 +40,165 @@
         "state": "MO",
         "zip": "64131"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "PT892976314"
+      "date_of_birth": "1948-01-13",
+      "sex": "F"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-05-05",
+      "hour": "22",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-05-08"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "I48.91",
-      "Z79.01"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-05-05",
-        "date_to": "2026-05-05",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99204",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 464.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1404105276",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-05-05",
-        "date_to": "2026-05-05",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "93000",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 105.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1404105276",
-        "supplemental_info": null
+        "code": "11",
+        "date": "2026-05-02"
       }
     ],
-    "federal_tax_id": {
-      "number": "38-6450243",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 569.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "DESHAWN E GONZALEZ DO",
-      "date": "2026-05-08"
-    },
-    "service_facility": {
-      "name": "WESTSIDE CARDIOLOGY ASSOCIATES PA",
-      "address": {
-        "line1": "9158 LINCOLN DR",
-        "line2": null,
-        "city": "KANSAS CITY",
-        "state": "MO",
-        "zip": "64131"
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0300",
+        "description": "LABORATORY",
+        "hcpcs": "81003",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-05-05",
+        "units": 1,
+        "total_charges": 47.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "npi": "2779221177"
-    },
-    "billing_provider": {
-      "name": "WESTSIDE CARDIOLOGY ASSOCIATES PA",
-      "address": {
-        "line1": "9158 LINCOLN DR",
-        "line2": null,
-        "city": "KANSAS CITY",
-        "state": "MO",
-        "zip": "64131"
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": "87086",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-05-05",
+        "units": 1,
+        "total_charges": 143.41,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
       },
-      "phone": "(816) 555-0112",
-      "npi": "2779221177",
-      "other_id": null
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99283",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-05-05",
+        "units": 1,
+        "total_charges": 1260.23,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      }
+    ],
+    "total_charges": 1451.44,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-05-19",
+    "payers": [
+      {
+        "name": "HUMANA MEDICARE",
+        "health_plan_id": "61101",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "SCOTT",
+          "first": "JESSICA",
+          "middle_initial": "D",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "H93929344",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "N39.0",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z87.440",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "N39.0"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1396284147",
+      "last": "ROBERTS",
+      "first": "CHLOE"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "cardiology_afib",
-    "specialty": "Cardiology",
-    "setting": "professional",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_ffs",
-    "payer_plan": "MO HEALTHNET",
+    "scenario": "op_ed_uti",
+    "setting": "outpatient",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "HUMANA CHOICE PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 64,
-    "rendering_provider": {
-      "name": "DESHAWN E GONZALEZ DO",
-      "npi": "1404105276",
-      "taxonomy": "207RC0000X"
-    },
-    "difficulty": "moderate",
+    "patient_age": 78,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99204": "Office visit, new patient, moderate complexity",
-        "93000": "ECG, routine 12-lead, with interpretation and report"
-      },
       "icd10cm": {
-        "I48.91": "Unspecified atrial fibrillation",
-        "Z79.01": "Long term (current) use of anticoagulants"
+        "N39.0": "Urinary tract infection, site not specified",
+        "Z87.440": "Personal history of urinary (tract) infections"
+      },
+      "cpt_hcpcs": {
+        "81003": "Urinalysis, automated, without microscopy",
+        "87086": "Urine culture, quantitative colony count",
+        "99283": "ED visit, low medical decision making"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0300": "LABORATORY",
+        "0306": "LAB/BACT-MICRO",
+        "0450": "EMERG ROOM"
       }
     },
     "rng_key": "20261204:32:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

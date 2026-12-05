@@ -5,32 +5,32 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "ST SEBASTIAN HOSPITAL",
+      "name": "WESTSIDE HEALTH SYSTEM",
       "address": {
-        "line1": "958 HEALTH PKWY",
+        "line1": "1931 MEADOW PL",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
-        "zip": "28210"
+        "zip": "28205"
       },
-      "phone": "(704) 555-0138",
-      "npi": "2465403675"
+      "phone": "(704) 555-0111",
+      "npi": "2853876920"
     },
     "pay_to_provider": null,
-    "patient_control_number": "64745698127",
-    "medical_record_number": "M584665",
+    "patient_control_number": "28150795",
+    "medical_record_number": "985811643",
     "type_of_bill": "0111",
-    "federal_tax_id": "45-9147310",
+    "federal_tax_id": "47-4181565",
     "statement_period": {
-      "from": "2026-02-27",
-      "through": "2026-03-01"
+      "from": "2026-01-07",
+      "through": "2026-01-13"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "WANG",
+        "last": "MURPHY",
         "first": "CAROL",
-        "middle_initial": "L",
+        "middle_initial": null,
         "suffix": null
       },
       "address": {
@@ -40,26 +40,45 @@
         "state": "NC",
         "zip": "28202"
       },
-      "date_of_birth": "1941-08-07",
+      "date_of_birth": "1977-06-17",
       "sex": "F"
     },
     "admission": {
-      "date": "2026-02-27",
-      "hour": "16",
+      "date": "2026-01-07",
+      "hour": "15",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "19",
+    "discharge_hour": "17",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
-    "occurrence_codes": [],
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-01-04"
+      }
+    ],
     "occurrence_spans": [],
-    "responsible_party": null,
+    "responsible_party": {
+      "name": {
+        "last": "MURPHY",
+        "first": "CAROL",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8628 PRAIRIE BLVD",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28202"
+      }
+    },
     "value_codes": [
       {
         "code": "80",
-        "amount": 2.0
+        "amount": 6.0
       }
     ],
     "service_lines": [
@@ -68,23 +87,25 @@
         "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 2074.0,
+        "rate": 2063.0,
         "service_date": null,
-        "units": 2,
-        "total_charges": 4148.0,
+        "units": 5,
+        "total_charges": 10315.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
+        "revenue_code": "0200",
+        "description": "ICU",
         "hcpcs": null,
         "modifiers": [],
-        "rate": null,
+        "rate": 5181.0,
         "service_date": null,
         "units": 1,
-        "total_charges": 3787.21,
+        "total_charges": 5181.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 2
       },
       {
@@ -94,10 +115,24 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 23,
-        "total_charges": 4071.69,
+        "units": 36,
+        "total_charges": 2357.64,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 3
+      },
+      {
+        "revenue_code": "0252",
+        "description": "DRUGS/NONGENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 815.4,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
       },
       {
         "revenue_code": "0258",
@@ -106,10 +141,24 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 11,
-        "total_charges": 1251.47,
+        "units": 5,
+        "total_charges": 557.7,
         "non_covered_charges": null,
-        "line_number": 4
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 268.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
       },
       {
         "revenue_code": "0270",
@@ -118,10 +167,24 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 25,
-        "total_charges": 2986.5,
+        "units": 16,
+        "total_charges": 1733.92,
         "non_covered_charges": null,
-        "line_number": 5
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0278",
+        "description": "SUPPLY/IMPLANTS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 7118.08,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
       },
       {
         "revenue_code": "0301",
@@ -130,10 +193,24 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 16,
-        "total_charges": 2420.96,
+        "units": 14,
+        "total_charges": 1028.16,
         "non_covered_charges": null,
-        "line_number": 6
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0302",
+        "description": "LAB/IMMUNOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 157.15,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
       },
       {
         "revenue_code": "0305",
@@ -142,52 +219,155 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 587.44,
+        "units": 8,
+        "total_charges": 817.68,
         "non_covered_charges": null,
-        "line_number": 7
+        "supplemental_info": null,
+        "line_number": 11
       },
       {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 1,
-        "total_charges": 185.0,
+        "units": 4,
+        "total_charges": 952.04,
         "non_covered_charges": null,
-        "line_number": 8
+        "supplemental_info": null,
+        "line_number": 12
       },
       {
-        "revenue_code": "0410",
-        "description": "RESPIRATORY SVC",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 14,
-        "total_charges": 1571.78,
-        "non_covered_charges": null,
-        "line_number": 9
-      },
-      {
-        "revenue_code": "0324",
-        "description": "DX X-RAY/CHEST",
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
         "units": 2,
-        "total_charges": 779.42,
+        "total_charges": 148.22,
         "non_covered_charges": null,
-        "line_number": 10
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 830.96,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0412",
+        "description": "INHALATION SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 540.48,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0434",
+        "description": "OCCUP THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 411.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3235.05,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0460",
+        "description": "PULMONARY FUNC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 507.45,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0481",
+        "description": "CARDIAC CATH LAB",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 22192.83,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0731",
+        "description": "TELEMETRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 306.21,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0942",
+        "description": "EDUC/TRAINING",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 118.23,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 21
       }
     ],
-    "total_charges": 21789.47,
+    "total_charges": 59593.89,
     "total_non_covered_charges": null,
-    "creation_date": "2026-03-06",
+    "creation_date": "2026-01-23",
     "payers": [
+      {
+        "name": "BLUE CROSS AND BLUE SHIELD OF NORTH CAROLINA",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
       {
         "name": "UNITEDHEALTHCARE",
         "health_plan_id": "87726",
@@ -200,47 +380,97 @@
     "insureds": [
       {
         "name": {
-          "last": "WANG",
+          "last": "MURPHY",
           "first": "CAROL",
-          "middle_initial": "L",
+          "middle_initial": null,
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "866946609",
-        "group_name": null,
-        "group_number": null
+        "unique_id": "VYK314446540",
+        "group_name": "SUMMIT RIDGE ENGINEERING",
+        "group_number": "GP729147"
+      },
+      {
+        "name": {
+          "last": "RAMIREZ",
+          "first": "RICHARD",
+          "middle_initial": "H",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "171755611",
+        "group_name": "NORTHFIELD LOGISTICS LLC",
+        "group_number": "757888"
       }
     ],
     "treatment_authorization_codes": [],
     "document_control_number": null,
-    "employer_names": [],
+    "employer_names": [
+      "SUMMIT RIDGE ENGINEERING"
+    ],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "J44.1",
+      "code": "I21.4",
       "poa": "Y"
     },
     "other_diagnoses": [
       {
-        "code": "Z87.891",
-        "poa": null
+        "code": "I12.9",
+        "poa": "Y"
       },
       {
-        "code": "D64.9",
+        "code": "N17.9",
         "poa": "Y"
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      },
+      {
+        "code": "N18.30",
+        "poa": "Y"
+      },
+      {
+        "code": "M19.90",
+        "poa": "Y"
+      },
+      {
+        "code": "E11.22",
+        "poa": "Y"
+      },
+      {
+        "code": "F32.A",
+        "poa": "Y"
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
       }
     ],
-    "admitting_diagnosis": "J44.1",
+    "admitting_diagnosis": "R07.9",
     "patient_reason_diagnoses": [],
-    "pps_code": "192",
+    "pps_code": "322",
     "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1255391165",
-      "last": "CAMPBELL",
-      "first": "JUAN"
+    "principal_procedure": {
+      "code": "027034Z",
+      "date": "2026-01-07"
     },
-    "operating_provider": null,
+    "other_procedures": [
+      {
+        "code": "4A023N7",
+        "date": "2026-01-07"
+      }
+    ],
+    "attending_provider": {
+      "npi": "1731468405",
+      "last": "MILLER",
+      "first": "TERRELL"
+    },
+    "operating_provider": {
+      "npi": "1731468405",
+      "last": "MILLER",
+      "first": "TERRELL"
+    },
     "other_providers": [],
     "remarks": null,
     "code_code": {
@@ -249,41 +479,64 @@
     }
   },
   "metadata": {
-    "scenario": "ip_copd_exacerbation",
+    "scenario": "ip_nstemi_pci",
     "setting": "inpatient",
-    "payer_category": "medicare_advantage",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "AARP MEDICARE ADVANTAGE HMO",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 84,
-    "length_of_stay": 2,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "easy",
+    "payer_plan": "BLUE CROSS AND BLUE SHIELD BLUE CHOICE HMO",
+    "secondary_payer": "UNITEDHEALTHCARE",
+    "secondary_payer_category": "commercial",
+    "patient_age": 48,
+    "length_of_stay": 6,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "hard",
     "code_descriptions": {
+      "icd10cm": {
+        "E11.22": "Type 2 diabetes mellitus with diabetic chronic kidney disease",
+        "F32.A": "Depression, unspecified",
+        "G47.33": "Obstructive sleep apnea (adult) (pediatric)",
+        "I12.9": "Hypertensive CKD with stage 1-4 or unspecified CKD",
+        "I21.4": "Non-ST elevation (NSTEMI) myocardial infarction",
+        "M19.90": "Unspecified osteoarthritis, unspecified site",
+        "N17.9": "Acute kidney failure, unspecified",
+        "N18.30": "Chronic kidney disease, stage 3 unspecified",
+        "R07.9": "Chest pain, unspecified",
+        "Z79.01": "Long term (current) use of anticoagulants"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "027034Z": "Dilation of coronary artery, one artery, with drug-eluting intraluminal device, percutaneous",
+        "4A023N7": "Measurement of cardiac sampling and pressure, left heart, percutaneous"
+      },
       "revenue": {
         "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
+        "0200": "ICU",
         "0250": "PHARMACY",
+        "0252": "DRUGS/NONGENERIC",
         "0258": "IV SOLUTIONS",
+        "0260": "IV THERAPY",
         "0270": "MED-SUR SUPPLIES",
+        "0278": "SUPPLY/IMPLANTS",
         "0301": "LAB/CHEMISTRY",
+        "0302": "LAB/IMMUNOLOGY",
         "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG",
-        "0410": "RESPIRATORY SVC",
-        "0324": "DX X-RAY/CHEST"
-      },
-      "icd10cm": {
-        "J44.1": "COPD with (acute) exacerbation",
-        "Z87.891": "Personal history of nicotine dependence",
-        "D64.9": "Anemia, unspecified"
+        "0306": "LAB/BACT-MICRO",
+        "0307": "LAB/UROLOGY",
+        "0402": "ULTRASOUND",
+        "0412": "INHALATION SVC",
+        "0434": "OCCUP THERP/EVAL",
+        "0450": "EMERG ROOM",
+        "0460": "PULMONARY FUNC",
+        "0481": "CARDIAC CATH LAB",
+        "0731": "TELEMETRY",
+        "0942": "EDUC/TRAINING"
       }
     },
     "rng_key": "20261204:78:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

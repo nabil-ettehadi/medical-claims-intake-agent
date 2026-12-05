@@ -1,257 +1,313 @@
 {
   "fields": {
     "claim_id": "claim_0065",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
-    "page_count": 1,
-    "billing_provider": {
-      "name": "ST CLARE HOSPITAL",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "BANNER UNIVERSITY FAMILY CARE",
       "address": {
-        "line1": "7220 MARKET LN",
+        "line1": "PO BOX 469278",
         "line2": null,
-        "city": "RALEIGH",
-        "state": "NC",
-        "zip": "27615"
-      },
-      "phone": "(919) 555-0101",
-      "npi": "2836478505"
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85004"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "47243419839",
-    "medical_record_number": "MR88782647",
-    "type_of_bill": "0111",
-    "federal_tax_id": "81-5224482",
-    "statement_period": {
-      "from": "2026-03-03",
-      "through": "2026-03-04"
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "778809111",
+      "name": {
+        "last": "YOUNG",
+        "first": "LUIS",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "address": {
+        "line1": "167 COLLEGE WAY",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85004"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "BANNER UNIVERSITY FAMILY CARE MEDICAID"
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "ROBINSON",
-        "first": "JESSICA",
-        "middle_initial": "P",
+        "last": "YOUNG",
+        "first": "LUIS",
+        "middle_initial": "M",
         "suffix": null
       },
+      "date_of_birth": "2022-01-29",
+      "sex": "M",
       "address": {
-        "line1": "6377 E CHESTNUT RD",
+        "line1": "167 COLLEGE WAY",
         "line2": null,
-        "city": "RALEIGH",
-        "state": "NC",
-        "zip": "27609"
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85004"
       },
-      "date_of_birth": "2005-09-09",
-      "sex": "F"
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "ACCT13792624"
     },
-    "admission": {
-      "date": "2026-03-03",
-      "hour": "15",
-      "type": "2",
-      "point_of_origin": "1"
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
     },
-    "discharge_hour": "11",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "ROBINSON",
-        "first": "JESSICA",
-        "middle_initial": "P",
-        "suffix": null
-      },
-      "address": {
-        "line1": "6377 E CHESTNUT RD",
-        "line2": null,
-        "city": "RALEIGH",
-        "state": "NC",
-        "zip": "27609"
-      }
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
     },
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 1.0
-      }
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.129",
+      "Z23"
     ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0122",
-        "description": "OB/2BED",
-        "hcpcs": null,
+        "line_number": 1,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99392",
         "modifiers": [],
-        "rate": 2524.0,
-        "service_date": null,
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 244.0,
         "units": 1,
-        "total_charges": 2524.0,
-        "non_covered_charges": null,
-        "line_number": 1
+        "epsdt": "Y",
+        "family_planning": null,
+        "rendering_provider_npi": "1949324226",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 60,
-        "total_charges": 8699.4,
-        "non_covered_charges": null,
-        "line_number": 2
+        "line_number": 2,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90716",
+        "modifiers": [
+          "SL"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 0.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1949324226",
+        "supplemental_info": "N400006482700 ML0.5"
       },
       {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
+        "line_number": 3,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90707",
+        "modifiers": [
+          "SL"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 0.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1949324226",
+        "supplemental_info": "N400006468100 ML0.5"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90713",
+        "modifiers": [
+          "SL"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 0.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1949324226",
+        "supplemental_info": "N449281086010 ML0.5"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90700",
+        "modifiers": [
+          "SL"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 0.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1949324226",
+        "supplemental_info": "N449281028610 ML0.5"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90656",
+        "modifiers": [
+          "SL"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 0.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1949324226",
+        "supplemental_info": "N449281042550 ML0.5"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90460",
         "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 240.0,
         "units": 5,
-        "total_charges": 389.25,
-        "non_covered_charges": null,
-        "line_number": 3
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1949324226",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0300",
-        "description": "LABORATORY",
-        "hcpcs": null,
+        "line_number": 8,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90461",
         "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 8,
-        "total_charges": 1019.76,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0720",
-        "description": "LABOR ROOM/DELIVERY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 4119.39,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0370",
-        "description": "ANESTHESIA",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 4270.86,
-        "non_covered_charges": null,
-        "line_number": 6
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 128.0,
+        "units": 4,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1949324226",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 21022.66,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-03-12",
-    "payers": [
-      {
-        "name": "UNITEDHEALTHCARE",
-        "health_plan_id": "87726",
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "ROBINSON",
-          "first": "JESSICA",
-          "middle_initial": "P",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "539362526",
-        "group_name": "TRIDENT AEROSPACE CORP",
-        "group_number": "059762"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "O80",
-      "poa": "Y"
+    "federal_tax_id": {
+      "number": "462286539",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "Z37.0",
-        "poa": null
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 612.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "JOHN F MENSAH MD",
+      "date": "2026-02-14"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PHOENIX CHILDRENS CLINIC PLLC",
+      "address": {
+        "line1": "6384 S VALLEY WAY",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016"
       },
-      {
-        "code": "Z3A.39",
-        "poa": null
-      }
-    ],
-    "admitting_diagnosis": "O80",
-    "patient_reason_diagnoses": [],
-    "pps_code": "807",
-    "external_cause_codes": [],
-    "principal_procedure": {
-      "code": "10E0XZZ",
-      "date": "2026-03-03"
-    },
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1773845593",
-      "last": "MOORE",
-      "first": "DEBORAH"
-    },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+      "phone": "(602) 555-0125",
+      "npi": "2678065279",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "ip_vaginal_delivery",
-    "setting": "inpatient",
-    "payer_category": "commercial",
-    "payer_subtype": null,
-    "payer_plan": "UHC CHOICE PLUS",
+    "scenario": "well_child",
+    "specialty": "Pediatrics",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "BANNER UNIVERSITY FAMILY CARE MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 20,
-    "length_of_stay": 1,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "easy",
+    "patient_age": 4,
+    "rendering_provider": {
+      "name": "JOHN F MENSAH MD",
+      "npi": "1949324226",
+      "taxonomy": "208000000X"
+    },
+    "difficulty": "hard",
     "code_descriptions": {
-      "revenue": {
-        "0122": "OB/2BED",
-        "0250": "PHARMACY",
-        "0270": "MED-SUR SUPPLIES",
-        "0300": "LABORATORY",
-        "0720": "LABOR ROOM/DELIVERY",
-        "0370": "ANESTHESIA"
-      },
-      "icd10pcs": {
-        "10E0XZZ": "Delivery of products of conception, external approach"
-      },
       "icd10cm": {
-        "O80": "Encounter for full-term uncomplicated delivery",
-        "Z37.0": "Single live birth",
-        "Z3A.39": "39 weeks gestation of pregnancy"
+        "Z00.129": "Routine child health exam without abnormal findings",
+        "Z23": "Encounter for immunization"
+      },
+      "cpt_hcpcs": {
+        "90460": "Immunization admin through age 18 w/ counseling, first component",
+        "90461": "Immunization admin through age 18 w/ counseling, each addl component",
+        "90656": "Influenza vaccine, trivalent, preservative free, IM",
+        "90700": "DTaP vaccine, younger than 7 years, IM",
+        "90707": "MMR vaccine, live, subcutaneous",
+        "90713": "Poliovirus vaccine, inactivated (IPV)",
+        "90716": "Varicella vaccine, live, subcutaneous",
+        "99392": "Preventive visit, established, age 1-4"
       }
     },
-    "rng_key": "20261204:65:0",
+    "rng_key": "20261204:65:2",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

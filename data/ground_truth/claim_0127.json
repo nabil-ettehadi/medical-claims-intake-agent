@@ -1,232 +1,174 @@
 {
   "fields": {
     "claim_id": "claim_0127",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "OAK PARK HEALTH SYSTEM",
+    "payer": {
+      "name": "MEDICARE PART B - CGS ADMINISTRATORS (J15)",
       "address": {
-        "line1": "8703 MILL RD",
+        "line1": "PO BOX 340362",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37202"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "6XJ0FD9MK50",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "WANG",
+        "first": "MARTHA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1959-07-24",
+      "sex": "F",
+      "address": {
+        "line1": "6251 HIGHLAND WAY",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202"
+      },
+      "phone": null,
+      "relationship_to_insured": null,
+      "account_number": "3966622"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "LINDA D JOHNSON DO",
+      "npi": "1439159611"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M25.561"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-20",
+        "date_to": "2026-10-20",
+        "place_of_service": "22",
+        "emergency": null,
+        "procedure_code": "73721",
+        "modifiers": [
+          "26",
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 177.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1330550744",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "387329212",
+      "type": "EIN"
+    },
+    "accept_assignment": false,
+    "has_other_health_plan": null,
+    "total_charge": 177.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "JESSICA A LEWIS MD",
+      "date": "2026-10-30"
+    },
+    "service_facility": {
+      "name": "SUMMIT HEALTH SYSTEM",
+      "address": {
+        "line1": "2843 HOSPITAL DR",
         "line2": null,
         "city": "LOUISVILLE",
         "state": "KY",
         "zip": "40220"
       },
-      "phone": "(502) 555-0196",
-      "npi": "2064193503"
+      "npi": "2503684583"
     },
-    "pay_to_provider": null,
-    "patient_control_number": "3454431716",
-    "medical_record_number": "M271727839",
-    "type_of_bill": "0131",
-    "federal_tax_id": "38-1829705",
-    "statement_period": {
-      "from": "2026-08-07",
-      "through": "2026-08-07"
-    },
-    "patient": {
-      "id": null,
-      "name": {
-        "last": "WANG",
-        "first": "MINH",
-        "middle_initial": "C",
-        "suffix": null
-      },
+    "billing_provider": {
+      "name": "RIVERSIDE RADIOLOGY ASSOCIATES PA",
       "address": {
-        "line1": "4397 BROAD TRL",
+        "line1": "4802 CHESTNUT PL",
         "line2": null,
         "city": "LOUISVILLE",
         "state": "KY",
         "zip": "40205"
       },
-      "date_of_birth": "1954-01-20",
-      "sex": "M"
-    },
-    "admission": {
-      "date": null,
-      "hour": null,
-      "type": null,
-      "point_of_origin": null
-    },
-    "discharge_hour": null,
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "WANG",
-        "first": "MINH",
-        "middle_initial": "C",
-        "suffix": null
-      },
-      "address": {
-        "line1": "4397 BROAD TRL",
-        "line2": null,
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "zip": "40205"
-      }
-    },
-    "value_codes": [],
-    "service_lines": [
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-08-07",
-        "units": 2,
-        "total_charges": 226.88,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0272",
-        "description": "STERILE SUPPLY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-08-07",
-        "units": 2,
-        "total_charges": 115.12,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0370",
-        "description": "ANESTHESIA",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-08-07",
-        "units": 1,
-        "total_charges": 3228.82,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0710",
-        "description": "RECOVERY ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-08-07",
-        "units": 1,
-        "total_charges": 2795.9,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0750",
-        "description": "GASTR-INTS SVS",
-        "hcpcs": "G0121",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-08-07",
-        "units": 1,
-        "total_charges": 3803.89,
-        "non_covered_charges": null,
-        "line_number": 5
-      }
-    ],
-    "total_charges": 10170.61,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-08-11",
-    "payers": [
-      {
-        "name": "MEDICARE PART A - CGS ADMINISTRATORS",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "WANG",
-          "first": "MINH",
-          "middle_initial": "C",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "4A62DX4KN07",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "Z12.11",
-      "poa": null
-    },
-    "other_diagnoses": [],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [],
-    "pps_code": null,
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1792349536",
-      "last": "LARSON",
-      "first": "EMMA"
-    },
-    "operating_provider": null,
-    "other_providers": [
-      {
-        "qualifier": "DN",
-        "npi": "1889242461",
-        "last": "HERNANDEZ",
-        "first": "KAREN"
-      }
-    ],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+      "phone": "(502) 555-0115",
+      "npi": "2853769042",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "op_colonoscopy",
-    "setting": "outpatient",
+    "scenario": "radiology_mri_knee_read",
+    "specialty": "Radiology",
+    "setting": "professional",
     "payer_category": "medicare",
     "payer_subtype": null,
     "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 72,
-    "length_of_stay": null,
-    "drg_note": null,
-    "difficulty": "moderate",
+    "patient_age": 67,
+    "rendering_provider": {
+      "name": "JESSICA A LEWIS MD",
+      "npi": "1330550744",
+      "taxonomy": "2085R0202X"
+    },
+    "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0750": "GASTR-INTS SVS",
-        "0370": "ANESTHESIA",
-        "0710": "RECOVERY ROOM",
-        "0250": "PHARMACY",
-        "0272": "STERILE SUPPLY"
+      "icd10cm": {
+        "M25.561": "Pain in right knee"
       },
       "cpt_hcpcs": {
-        "G0121": "Colorectal cancer screening; colonoscopy, not high risk"
-      },
-      "icd10cm": {
-        "Z12.11": "Encounter for screening for malignant neoplasm of colon"
+        "73721": "MRI lower extremity joint without contrast"
       }
     },
     "rng_key": "20261204:127:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -1,316 +1,181 @@
 {
   "fields": {
     "claim_id": "claim_0197",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "GREENVALLEY COMMUNITY HOSPITAL",
+    "payer": {
+      "name": "VIRGINIA CARDINAL CARE",
       "address": {
-        "line1": "2115 OAK BLVD",
+        "line1": "PO BOX 758569",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "653706069833",
+      "name": {
+        "last": "KOWALSKI",
+        "first": "DAVID",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "2191 S BIRCH BLVD APT 230",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      },
+      "phone": "(804) 555-0183",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "VIRGINIA CARDINAL CARE"
+    },
+    "patient": {
+      "name": {
+        "last": "KOWALSKI",
+        "first": "DAVID",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1967-04-07",
+      "sex": "M",
+      "address": {
+        "line1": "2191 S BIRCH BLVD APT 230",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      },
+      "phone": "(804) 555-0183",
+      "relationship_to_insured": "self",
+      "account_number": "A768702"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-04-29"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": {
+      "date": "2026-04-26",
+      "qualifier": "431"
+    },
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "J02.9"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-28",
+        "date_to": "2026-04-28",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 220.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1535447852",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "528248101",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 220.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "DONALD P JAMES MD",
+      "date": "2026-04-29"
+    },
+    "service_facility": {
+      "name": "RICHMOND WALK-IN CLINIC PA",
+      "address": {
+        "line1": "8678 W BROAD WAY",
         "line2": null,
         "city": "RICHMOND",
         "state": "VA",
         "zip": "23233"
       },
-      "phone": "(804) 555-0172",
-      "npi": "2455131484"
+      "npi": null
     },
-    "pay_to_provider": null,
-    "patient_control_number": "2331552835",
-    "medical_record_number": "M7888072",
-    "type_of_bill": "0111",
-    "federal_tax_id": "87-0560653",
-    "statement_period": {
-      "from": "2026-10-15",
-      "through": "2026-10-18"
-    },
-    "patient": {
-      "id": null,
-      "name": {
-        "last": "GRAY",
-        "first": "SANDRA",
-        "middle_initial": "R",
-        "suffix": null
-      },
+    "billing_provider": {
+      "name": "RICHMOND WALK-IN CLINIC PA",
       "address": {
-        "line1": "8711 LAUREL CT",
+        "line1": "8678 W BROAD WAY",
         "line2": null,
         "city": "RICHMOND",
         "state": "VA",
-        "zip": "23225"
+        "zip": "23233"
       },
-      "date_of_birth": "1977-02-06",
-      "sex": "F"
-    },
-    "admission": {
-      "date": "2026-10-15",
-      "hour": "03",
-      "type": "1",
-      "point_of_origin": "1"
-    },
-    "discharge_hour": "10",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "GRAY",
-        "first": "SANDRA",
-        "middle_initial": "R",
-        "suffix": null
-      },
-      "address": {
-        "line1": "8711 LAUREL CT",
-        "line2": null,
-        "city": "RICHMOND",
-        "state": "VA",
-        "zip": "23225"
-      }
-    },
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 3.0
-      }
-    ],
-    "service_lines": [
-      {
-        "revenue_code": "0120",
-        "description": "ROOM-BOARD/SEMI",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": 1908.0,
-        "service_date": null,
-        "units": 3,
-        "total_charges": 5724.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 3661.98,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 17,
-        "total_charges": 752.25,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 8,
-        "total_charges": 1143.68,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 19,
-        "total_charges": 3605.63,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 10,
-        "total_charges": 664.5,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0360",
-        "description": "OR SERVICES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 10510.65,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0370",
-        "description": "ANESTHESIA",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 2458.21,
-        "non_covered_charges": null,
-        "line_number": 8
-      },
-      {
-        "revenue_code": "0710",
-        "description": "RECOVERY ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 2713.5,
-        "non_covered_charges": null,
-        "line_number": 9
-      },
-      {
-        "revenue_code": "0272",
-        "description": "STERILE SUPPLY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 3,
-        "total_charges": 306.45,
-        "non_covered_charges": null,
-        "line_number": 10
-      },
-      {
-        "revenue_code": "0352",
-        "description": "CT SCAN/BODY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 3651.83,
-        "non_covered_charges": null,
-        "line_number": 11
-      }
-    ],
-    "total_charges": 35192.68,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-10-20",
-    "payers": [
-      {
-        "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "GRAY",
-          "first": "SANDRA",
-          "middle_initial": "R",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "SAR585694865",
-        "group_name": "MIDLAND REGIONAL BANK",
-        "group_number": "GS060698"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "K35.80",
-      "poa": "Y"
-    },
-    "other_diagnoses": [],
-    "admitting_diagnosis": "R10.31",
-    "patient_reason_diagnoses": [],
-    "pps_code": "343",
-    "external_cause_codes": [],
-    "principal_procedure": {
-      "code": "0DTJ4ZZ",
-      "date": "2026-10-16"
-    },
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1990011128",
-      "last": "SMITH",
-      "first": "MALIK"
-    },
-    "operating_provider": {
-      "npi": "1990011128",
-      "last": "SMITH",
-      "first": "MALIK"
-    },
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+      "phone": "(804) 555-0113",
+      "npi": "2882456850",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "ip_appendectomy",
-    "setting": "inpatient",
-    "payer_category": "commercial",
-    "payer_subtype": null,
-    "payer_plan": "BCBS BLUE CHOICE HMO",
+    "scenario": "urgent_care_respiratory",
+    "specialty": "Urgent Care",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "VIRGINIA CARDINAL CARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 49,
-    "length_of_stay": 3,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "patient_age": 59,
+    "rendering_provider": {
+      "name": "DONALD P JAMES MD",
+      "npi": "1535447852",
+      "taxonomy": "261QU0200X"
+    },
     "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0360": "OR SERVICES",
-        "0370": "ANESTHESIA",
-        "0710": "RECOVERY ROOM",
-        "0272": "STERILE SUPPLY",
-        "0352": "CT SCAN/BODY"
-      },
-      "icd10pcs": {
-        "0DTJ4ZZ": "Resection of appendix, percutaneous endoscopic approach"
-      },
       "icd10cm": {
-        "K35.80": "Unspecified acute appendicitis",
-        "R10.31": "Right lower quadrant pain"
+        "J02.9": "Acute pharyngitis, unspecified"
+      },
+      "cpt_hcpcs": {
+        "99213": "Office visit, established, low complexity"
       }
     },
     "rng_key": "20261204:197:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

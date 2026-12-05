@@ -1,238 +1,513 @@
 {
   "fields": {
     "claim_id": "claim_0149",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
-    "page_count": 1,
-    "payer": {
-      "name": "FLORIDA BLUE",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 2,
+    "billing_provider": {
+      "name": "ST TERESA HOSPITAL",
       "address": {
-        "line1": "PO BOX 38556",
+        "line1": "9020 OAK PL",
         "line2": null,
-        "city": "TAMPA",
-        "state": "FL",
-        "zip": "33602"
-      }
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102"
+      },
+      "phone": "(402) 555-0106",
+      "npi": "2728578792"
     },
-    "insurance_type": "GROUP HEALTH PLAN",
-    "insured": {
-      "id": "DBV896719967",
-      "name": {
-        "last": "JAMES",
-        "first": "MATEO",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "address": {
-        "line1": "9121 WILLOW RD",
-        "line2": null,
-        "city": "TAMPA",
-        "state": "FL",
-        "zip": "33602"
-      },
-      "phone": "(813) 555-0146",
-      "policy_group_or_feca_number": "KS242836",
-      "date_of_birth": "1969-09-23",
-      "sex": "M",
-      "other_claim_id": null,
-      "insurance_plan_name": "BCBS PPO"
+    "pay_to_provider": null,
+    "patient_control_number": "8071529061",
+    "medical_record_number": "MR668866",
+    "type_of_bill": "0111",
+    "federal_tax_id": "62-8698805",
+    "statement_period": {
+      "from": "2026-03-31",
+      "through": "2026-04-06"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "JAMES",
-        "first": "AHMED",
+        "last": "SULLIVAN",
+        "first": "ROBERT",
         "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1967-05-13",
-      "sex": "M",
       "address": {
-        "line1": "9121 WILLOW RD",
+        "line1": "5093 MARKET DR",
         "line2": null,
-        "city": "TAMPA",
-        "state": "FL",
-        "zip": "33602"
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
       },
-      "phone": "(813) 555-0146",
-      "relationship_to_insured": "spouse",
-      "account_number": "A41888306"
+      "date_of_birth": "1976-12-02",
+      "sex": "M"
     },
-    "other_insured": {
-      "insured_name": {
-        "last": "JAMES",
-        "first": "AHMED",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "policy_or_group_number": "218845",
-      "insurance_plan_name": "UHC CHOICE PLUS"
+    "admission": {
+      "date": "2026-03-31",
+      "hour": "10",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
-    },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-02-10"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "M17.11",
-      "E66.9"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "discharge_hour": "15",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-02-03",
-        "date_to": "2026-02-03",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99213",
-        "modifiers": [
-          "25"
-        ],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 164.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1605803893",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-02-03",
-        "date_to": "2026-02-03",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "20610",
-        "modifiers": [
-          "RT"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 235.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1605803893",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-02-03",
-        "date_to": "2026-02-03",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "J3301",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 44.0,
-        "units": 4,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1605803893",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-02-03",
-        "date_to": "2026-02-03",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "73562",
-        "modifiers": [
-          "RT"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 159.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1605803893",
-        "supplemental_info": null
+        "code": "11",
+        "date": "2026-03-28"
       }
     ],
-    "federal_tax_id": {
-      "number": "56-1540298",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": true,
-    "total_charge": 602.0,
-    "amount_paid": 50.0,
-    "physician_signature": {
-      "name": "NOAH P PHAM MD",
-      "date": "2026-02-10"
-    },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "TAMPA BONE AND JOINT PC",
-      "address": {
-        "line1": "220 SPRING CT",
-        "line2": null,
-        "city": "TAMPA",
-        "state": "FL",
-        "zip": "33612"
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 6.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2209.0,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 13254.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "phone": "(813) 555-0167",
-      "npi": "2664713015",
-      "other_id": null
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 27,
+        "total_charges": 4386.69,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0251",
+        "description": "DRUGS/GENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 352.56,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0252",
+        "description": "DRUGS/NONGENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 1142.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 654.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 855.45,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 24,
+        "total_charges": 3028.56,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 621.12,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 1150.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 258.06,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 191.22,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 321.41,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 728.26,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 20,
+        "total_charges": 3607.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0412",
+        "description": "INHALATION SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 766.01,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0430",
+        "description": "OCCUPATION THER",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 210.59,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0440",
+        "description": "SPEECH PATHOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 394.3,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0444",
+        "description": "SPEECH PATH/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 418.3,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2582.01,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0460",
+        "description": "PULMONARY FUNC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 283.04,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 1702.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 185.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0921",
+        "description": "PERI VASCUL LAB",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 875.48,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 23
+      }
+    ],
+    "total_charges": 37968.96,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-13",
+    "payers": [
+      {
+        "name": "MOLINA HEALTHCARE OF NEBRASKA",
+        "health_plan_id": "35257",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "SULLIVAN",
+          "first": "ROBERT",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "494315043458",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "J44.1",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "F17.210",
+        "poa": "Y"
+      },
+      {
+        "code": "J96.01",
+        "poa": "Y"
+      },
+      {
+        "code": "E87.1",
+        "poa": "N"
+      },
+      {
+        "code": "I12.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z88.0",
+        "poa": null
+      },
+      {
+        "code": "N18.30",
+        "poa": "Y"
+      },
+      {
+        "code": "E55.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "J44.1",
+    "patient_reason_diagnoses": [],
+    "pps_code": "190",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1444341311",
+      "last": "WILLIAMS",
+      "first": "ARJUN"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "ortho_knee_injection",
-    "specialty": "Orthopedic Surgery",
-    "setting": "professional",
-    "payer_category": "commercial",
-    "payer_subtype": null,
-    "payer_plan": "BCBS PPO",
-    "secondary_payer": "UNITEDHEALTHCARE",
-    "secondary_payer_category": "commercial",
-    "patient_age": 58,
-    "rendering_provider": {
-      "name": "NOAH P PHAM MD",
-      "npi": "1605803893",
-      "taxonomy": "207X00000X"
-    },
-    "difficulty": "moderate",
+    "scenario": "ip_copd_exacerbation",
+    "setting": "inpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "MOLINA HEALTHCARE OF NEBRASKA MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 49,
+    "length_of_stay": 6,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "hard",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99213": "Office visit, established, low complexity",
-        "20610": "Arthrocentesis/injection, major joint, without ultrasound",
-        "J3301": "Injection, triamcinolone acetonide, per 10 mg",
-        "73562": "Knee X-ray, 3 views"
-      },
       "icd10cm": {
-        "M17.11": "Unilateral primary osteoarthritis, right knee",
-        "E66.9": "Obesity, unspecified"
+        "E55.9": "Vitamin D deficiency, unspecified",
+        "E87.1": "Hypo-osmolality and hyponatremia",
+        "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
+        "I12.9": "Hypertensive CKD with stage 1-4 or unspecified CKD",
+        "J44.1": "COPD with (acute) exacerbation",
+        "J96.01": "Acute respiratory failure with hypoxia",
+        "N18.30": "Chronic kidney disease, stage 3 unspecified",
+        "Z88.0": "Allergy status to penicillin"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0251": "DRUGS/GENERIC",
+        "0252": "DRUGS/NONGENERIC",
+        "0258": "IV SOLUTIONS",
+        "0260": "IV THERAPY",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0306": "LAB/BACT-MICRO",
+        "0307": "LAB/UROLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0402": "ULTRASOUND",
+        "0410": "RESPIRATORY SVC",
+        "0412": "INHALATION SVC",
+        "0430": "OCCUPATION THER",
+        "0440": "SPEECH PATHOLOGY",
+        "0444": "SPEECH PATH/EVAL",
+        "0450": "EMERG ROOM",
+        "0460": "PULMONARY FUNC",
+        "0636": "DRUGS/DETAIL CODE",
+        "0730": "EKG/ECG",
+        "0921": "PERI VASCUL LAB"
       }
     },
-    "rng_key": "20261204:149:0",
+    "rng_key": "20261204:149:5",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

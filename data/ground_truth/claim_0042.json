@@ -1,282 +1,244 @@
 {
   "fields": {
     "claim_id": "claim_0042",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "HARBOR POINT MEMORIAL HOSPITAL",
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
       "address": {
-        "line1": "3068 RIVER BLVD",
+        "line1": "PO BOX 36825",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "250539994",
+      "name": {
+        "last": "YOUNG",
+        "first": "NGOC",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3980 HILL ST",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": "744835",
+      "date_of_birth": "1966-09-10",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "UHC CHOICE PLUS"
+    },
+    "patient": {
+      "name": {
+        "last": "YOUNG",
+        "first": "NGOC",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "date_of_birth": "1966-09-10",
+      "sex": "F",
+      "address": {
+        "line1": "3980 HILL ST",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "ACCT91176510"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.00"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": "86D3702482",
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-08",
+        "date_to": "2026-04-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99395",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 324.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1175487770",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-04-08",
+        "date_to": "2026-04-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80061",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 78.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1175487770",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-04-08",
+        "date_to": "2026-04-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 84.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1175487770",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-04-08",
+        "date_to": "2026-04-08",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 22.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1175487770",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "260088624",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 508.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "JUAN C BROWN DO",
+      "date": "2026-04-13"
+    },
+    "service_facility": {
+      "name": "AUSTIN FAMILY MEDICINE",
+      "address": {
+        "line1": "8303 ADAMS PL",
         "line2": null,
         "city": "AUSTIN",
         "state": "TX",
         "zip": "78701"
       },
-      "phone": "(512) 555-0188",
-      "npi": "2664989482"
+      "npi": null
     },
-    "pay_to_provider": null,
-    "patient_control_number": "669146128896",
-    "medical_record_number": "M0461991",
-    "type_of_bill": "0111",
-    "federal_tax_id": "31-2412620",
-    "statement_period": {
-      "from": "2026-08-12",
-      "through": "2026-08-17"
-    },
-    "patient": {
-      "id": null,
-      "name": {
-        "last": "JAMES",
-        "first": "NGOC",
-        "middle_initial": "H",
-        "suffix": null
-      },
+    "billing_provider": {
+      "name": "AUSTIN FAMILY MEDICINE",
       "address": {
-        "line1": "1884 WASHINGTON LN UNIT 267",
+        "line1": "8303 ADAMS PL",
         "line2": null,
         "city": "AUSTIN",
         "state": "TX",
-        "zip": "78745"
+        "zip": "78701"
       },
-      "date_of_birth": "1974-01-14",
-      "sex": "F"
-    },
-    "admission": {
-      "date": "2026-08-12",
-      "hour": "20",
-      "type": "1",
-      "point_of_origin": "1"
-    },
-    "discharge_hour": "15",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "JAMES",
-        "first": "NGOC",
-        "middle_initial": "H",
-        "suffix": null
-      },
-      "address": {
-        "line1": "1884 WASHINGTON LN UNIT 267",
-        "line2": null,
-        "city": "AUSTIN",
-        "state": "TX",
-        "zip": "78745"
-      }
-    },
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 5.0
-      }
-    ],
-    "service_lines": [
-      {
-        "revenue_code": "0120",
-        "description": "ROOM-BOARD/SEMI",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": 2005.0,
-        "service_date": null,
-        "units": 5,
-        "total_charges": 10025.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 2755.13,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 39,
-        "total_charges": 8376.03,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 12,
-        "total_charges": 1608.72,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 13,
-        "total_charges": 467.74,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 20,
-        "total_charges": 4129.0,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 9,
-        "total_charges": 939.51,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0480",
-        "description": "CARDIOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 915.09,
-        "non_covered_charges": null,
-        "line_number": 8
-      }
-    ],
-    "total_charges": 29216.22,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-09-01",
-    "payers": [
-      {
-        "name": "UNITEDHEALTHCARE",
-        "health_plan_id": "87726",
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "JAMES",
-          "first": "NGOC",
-          "middle_initial": "H",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "025053999",
-        "group_name": "COPPERLEAF HOSPITALITY",
-        "group_number": "474483"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "I11.0",
-      "poa": "Y"
-    },
-    "other_diagnoses": [
-      {
-        "code": "I50.23",
-        "poa": "Y"
-      },
-      {
-        "code": "Z79.01",
-        "poa": null
-      },
-      {
-        "code": "F41.1",
-        "poa": "Y"
-      }
-    ],
-    "admitting_diagnosis": "I11.0",
-    "patient_reason_diagnoses": [],
-    "pps_code": "291",
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1415116825",
-      "last": "HERNANDEZ",
-      "first": "DONALD"
-    },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+      "phone": "(512) 555-0141",
+      "npi": "2069706457",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "ip_heart_failure",
-    "setting": "inpatient",
+    "scenario": "preventive_adult",
+    "specialty": "Family Medicine",
+    "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "UHC NAVIGATE HMO",
+    "payer_plan": "UHC CHOICE PLUS",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 52,
-    "length_of_stay": 5,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "patient_age": 59,
+    "rendering_provider": {
+      "name": "JUAN C BROWN DO",
+      "npi": "1175487770",
+      "taxonomy": "207Q00000X"
+    },
     "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0480": "CARDIOLOGY"
-      },
       "icd10cm": {
-        "I11.0": "Hypertensive heart disease with heart failure",
-        "I50.23": "Acute on chronic systolic (congestive) heart failure",
-        "Z79.01": "Long term (current) use of anticoagulants",
-        "F41.1": "Generalized anxiety disorder"
+        "Z00.00": "General adult medical exam without abnormal findings"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "80053": "Comprehensive metabolic panel",
+        "80061": "Lipid panel",
+        "99395": "Preventive visit, established, age 18-39"
       }
     },
     "rng_key": "20261204:42:0",
-    "planted_issues": [],
-    "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [
+      {
+        "type": "preventive_code_age_mismatch",
+        "location": "Box 24D line 1",
+        "field_path": "service_lines[0].procedure_code",
+        "printed_value": "99395",
+        "expected_value": "99396",
+        "description": "Preventive visit code is for a different age band than the patient's age."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

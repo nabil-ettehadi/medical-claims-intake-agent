@@ -1,250 +1,282 @@
 {
   "fields": {
     "claim_id": "claim_0009",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5)",
+    "billing_provider": {
+      "name": "ST VINCENT HOSPITAL",
       "address": {
-        "line1": "PO BOX 14505",
+        "line1": "3402 W HIGH RD",
         "line2": null,
-        "city": "MADISON",
-        "state": "WI",
-        "zip": "53708"
-      }
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102"
+      },
+      "phone": "(402) 555-0127",
+      "npi": "2957403670"
     },
-    "insurance_type": "MEDICARE",
-    "insured": {
-      "id": "3DF5KV6DG27",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
+    "pay_to_provider": null,
+    "patient_control_number": "94170355706",
+    "medical_record_number": "3127720",
+    "type_of_bill": "0111",
+    "federal_tax_id": "54-0519908",
+    "statement_period": {
+      "from": "2026-09-29",
+      "through": "2026-10-02"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "MURPHY",
-        "first": "FRANK",
-        "middle_initial": "B",
+        "last": "D'SOUZA",
+        "first": "YESENIA",
+        "middle_initial": "T",
         "suffix": null
       },
-      "date_of_birth": "1945-07-19",
-      "sex": "M",
       "address": {
-        "line1": "7834 BIRCH WAY",
+        "line1": "8335 W BIRCH WAY",
         "line2": null,
         "city": "OMAHA",
         "state": "NE",
-        "zip": "68134"
+        "zip": "68114"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "A277200"
+      "date_of_birth": "1986-08-21",
+      "sex": "F"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-09-29",
+      "hour": "02",
+      "type": "2",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-10-14"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DN",
-      "name": "NOAH R OLSON MD",
-      "npi": "1703557060"
-    },
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "M75.101"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
-      {
-        "line_number": 1,
-        "date_from": "2026-09-29",
-        "date_to": "2026-09-29",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97162",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 305.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1133825269",
-        "supplemental_info": null
+    "discharge_hour": "19",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "D'SOUZA",
+        "first": "GEORGE",
+        "middle_initial": "P",
+        "suffix": null
       },
+      "address": {
+        "line1": "8266 ORCHARD RD",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68114"
+      }
+    },
+    "value_codes": [
       {
-        "line_number": 2,
-        "date_from": "2026-09-29",
-        "date_to": "2026-09-29",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 118.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1133825269",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-09-29",
-        "date_to": "2026-09-29",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 254.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1133825269",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-10-03",
-        "date_to": "2026-10-03",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 118.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1133825269",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 5,
-        "date_from": "2026-10-03",
-        "date_to": "2026-10-03",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97112",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 122.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1133825269",
-        "supplemental_info": null
+        "code": "80",
+        "amount": 3.0
       }
     ],
-    "federal_tax_id": {
-      "number": "52-0717018",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 917.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "MICHAEL PARK PT, DPT",
-      "date": "2026-10-14"
-    },
-    "service_facility": {
-      "name": "OMAHA SPORTS AND SPINE REHAB PA",
-      "address": {
-        "line1": "1753 MEADOWBROOK PL",
-        "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68114"
+    "service_lines": [
+      {
+        "revenue_code": "0122",
+        "description": "OB/2BED",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2598.0,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 7794.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "npi": "2087690808"
-    },
-    "billing_provider": {
-      "name": "OMAHA SPORTS AND SPINE REHAB PA",
-      "address": {
-        "line1": "1753 MEADOWBROOK PL",
-        "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68114"
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 50,
+        "total_charges": 6185.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
       },
-      "phone": "(402) 555-0172",
-      "npi": "2087690808",
-      "other_id": null
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 1412.19,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 762.3,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0300",
+        "description": "LABORATORY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 20,
+        "total_charges": 1572.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2129.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0720",
+        "description": "LABOR ROOM/DELIVERY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 7260.1,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      }
+    ],
+    "total_charges": 27116.19,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-10-16",
+    "payers": [
+      {
+        "name": "BLUE CROSS AND BLUE SHIELD OF NEBRASKA",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "D'SOUZA",
+          "first": "GEORGE",
+          "middle_initial": "P",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "HND065439056",
+        "group_name": "TRIDENT AEROSPACE CORP",
+        "group_number": "MD261827"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "O80",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z37.0",
+        "poa": null
+      },
+      {
+        "code": "Z3A.39",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "O80",
+    "patient_reason_diagnoses": [],
+    "pps_code": "807",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "10E0XZZ",
+      "date": "2026-09-30"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1612878094",
+      "last": "TAYLOR",
+      "first": "HIEU"
+    },
+    "operating_provider": {
+      "npi": "1612878094",
+      "last": "TAYLOR",
+      "first": "HIEU"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "physical_therapy_series",
-    "specialty": "Physical Therapy",
-    "setting": "professional",
-    "payer_category": "medicare",
+    "scenario": "ip_vaginal_delivery",
+    "setting": "inpatient",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "MEDICARE",
+    "payer_plan": "BLUE CROSS AND BLUE SHIELD BLUE CHOICE HMO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 81,
-    "rendering_provider": {
-      "name": "MICHAEL PARK PT, DPT",
-      "npi": "1133825269",
-      "taxonomy": "225100000X"
-    },
-    "difficulty": "easy",
+    "patient_age": 40,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "97162": "PT evaluation, moderate complexity",
-        "97110": "Therapeutic exercise, each 15 minutes",
-        "97530": "Therapeutic activities, each 15 minutes",
-        "97112": "Neuromuscular re-education, each 15 minutes"
-      },
       "icd10cm": {
-        "M75.101": "Unspecified rotator cuff tear, right shoulder, not traumatic"
+        "O80": "Encounter for full-term uncomplicated delivery",
+        "Z37.0": "Single live birth",
+        "Z3A.39": "39 weeks gestation of pregnancy"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "10E0XZZ": "Delivery of products of conception, external approach"
+      },
+      "revenue": {
+        "0122": "OB/2BED",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0300": "LABORATORY",
+        "0370": "ANESTHESIA",
+        "0720": "LABOR ROOM/DELIVERY"
       }
     },
     "rng_key": "20261204:9:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

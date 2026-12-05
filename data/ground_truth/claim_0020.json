@@ -1,171 +1,184 @@
 {
   "fields": {
     "claim_id": "claim_0020",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "MEDICARE PART B - CGS ADMINISTRATORS (J15)",
+    "billing_provider": {
+      "name": "LOUISVILLE GENERAL HOSPITAL",
       "address": {
-        "line1": "PO BOX 541306",
+        "line1": "2454 N HILL PL",
         "line2": null,
-        "city": "AUGUSTA",
-        "state": "GA",
-        "zip": "30903"
-      }
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202"
+      },
+      "phone": "(502) 555-0144",
+      "npi": "2363744907"
     },
-    "insurance_type": "MEDICARE",
-    "insured": {
-      "id": "4PD1ME8NR81",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
+    "pay_to_provider": null,
+    "patient_control_number": "020633527924",
+    "medical_record_number": "MR866358275",
+    "type_of_bill": "0131",
+    "federal_tax_id": "71-1213301",
+    "statement_period": {
+      "from": "2026-06-29",
+      "through": "2026-06-29"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "MURPHY",
+        "last": "ANDERSON",
         "first": "GLORIA",
-        "middle_initial": "S",
+        "middle_initial": "P",
         "suffix": null
       },
-      "date_of_birth": "1950-07-18",
-      "sex": "F",
       "address": {
-        "line1": "6590 WOODLAND BLVD",
+        "line1": "6806 CEDAR BLVD",
         "line2": null,
         "city": "LOUISVILLE",
         "state": "KY",
-        "zip": "40205"
+        "zip": "40220"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "PT220914450"
+      "date_of_birth": "1972-12-23",
+      "sex": "F"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": null
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "ANDERSON",
+        "first": "GLORIA",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6806 CEDAR BLVD",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220"
+      }
     },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DK",
-      "name": "LUCAS R PATEL PA-C",
-      "npi": "1163289824"
-    },
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "G43.909"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
+    "value_codes": [],
     "service_lines": [
       {
-        "line_number": 1,
-        "date_from": "2026-01-22",
-        "date_to": "2026-01-22",
-        "place_of_service": "23",
-        "emergency": true,
-        "procedure_code": "70450",
+        "revenue_code": "0610",
+        "description": "MRI",
+        "hcpcs": "73721",
         "modifiers": [
-          "26"
+          "LT"
         ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 509.0,
+        "rate": null,
+        "service_date": "2026-06-29",
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1202155713",
-        "supplemental_info": null
+        "total_charges": 3289.79,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       }
     ],
-    "federal_tax_id": {
-      "number": "62-3188255",
-      "type": "EIN"
+    "total_charges": 3289.79,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-07-07",
+    "payers": [
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "ANDERSON",
+          "first": "GLORIA",
+          "middle_initial": "P",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "W568163578",
+        "group_name": "LAKESHORE RETAIL GROUP",
+        "group_number": "164816690812436"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "M25.562",
+      "poa": null
     },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 509.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "TAMIKA PHAM DO",
-      "date": "2026-01-30"
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1878348758",
+      "last": "WRIGHT",
+      "first": "EVELYN"
     },
-    "service_facility": {
-      "name": "EASTWOOD COMMUNITY HOSPITAL",
-      "address": {
-        "line1": "413 WELLNESS WAY",
-        "line2": null,
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "zip": "40220"
-      },
-      "npi": "2352792404"
-    },
-    "billing_provider": {
-      "name": "OAK PARK RADIOLOGY ASSOCIATES PLLC",
-      "address": {
-        "line1": "1919 MADISON BLVD",
-        "line2": null,
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "zip": "40220"
-      },
-      "phone": "(502) 555-0102",
-      "npi": "2812436550",
-      "other_id": "ZZ2085R0202X"
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1646669873",
+        "last": "GREEN",
+        "first": "AIDEN"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "radiology_ct_head_read",
-    "specialty": "Radiology",
-    "setting": "professional",
-    "payer_category": "medicare",
+    "scenario": "op_mri_knee",
+    "setting": "outpatient",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "MEDICARE",
+    "payer_plan": "AETNA OPEN ACCESS MANAGED CHOICE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 75,
-    "rendering_provider": {
-      "name": "TAMIKA PHAM DO",
-      "npi": "1202155713",
-      "taxonomy": "2085R0202X"
-    },
+    "patient_age": 53,
+    "length_of_stay": null,
+    "drg_note": null,
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "70450": "CT head/brain without contrast"
-      },
       "icd10cm": {
-        "G43.909": "Migraine, unspecified, not intractable, without status migrainosus"
+        "M25.562": "Pain in left knee"
+      },
+      "cpt_hcpcs": {
+        "73721": "MRI lower extremity joint without contrast"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0610": "MRI"
       }
     },
     "rng_key": "20261204:20:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

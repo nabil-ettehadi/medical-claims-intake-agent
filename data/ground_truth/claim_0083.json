@@ -5,46 +5,57 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JH)",
+      "name": "HEALTH FIRST COLORADO",
       "address": {
-        "line1": "PO BOX 563230",
+        "line1": "PO BOX 25632",
         "line2": null,
-        "city": "FARGO",
-        "state": "ND",
-        "zip": "58108"
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
       }
     },
-    "insurance_type": "MEDICARE",
+    "insurance_type": "MEDICAID",
     "insured": {
-      "id": "5RR9F36WW76",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
-    },
-    "patient": {
+      "id": "466926887612",
       "name": {
-        "last": "MORALES",
+        "last": "THOMPSON",
         "first": "EMILY",
-        "middle_initial": null,
+        "middle_initial": "G",
         "suffix": null
       },
-      "date_of_birth": "1954-06-03",
-      "sex": "F",
       "address": {
-        "line1": "4401 HILL DR",
+        "line1": "3662 JACKSON CT",
         "line2": null,
         "city": "DENVER",
         "state": "CO",
         "zip": "80202"
       },
-      "phone": "(303) 555-0160",
+      "phone": "(303) 555-0180",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "HEALTH FIRST COLORADO"
+    },
+    "patient": {
+      "name": {
+        "last": "THOMPSON",
+        "first": "EMILY",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "date_of_birth": "1982-06-03",
+      "sex": "F",
+      "address": {
+        "line1": "3662 JACKSON CT",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
+      },
+      "phone": "(303) 555-0180",
       "relationship_to_insured": "self",
-      "account_number": "A183135653"
+      "account_number": "8837441"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -56,13 +67,17 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-05-15"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
-    "referring_provider": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "SOFIA M WATTS DO",
+      "npi": "1586982757"
+    },
     "hospitalization_dates": null,
     "additional_claim_information": null,
     "outside_lab": {
@@ -71,95 +86,93 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "F43.23"
+      "I10"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
         "date_from": "2026-05-07",
         "date_to": "2026-05-07",
-        "place_of_service": "11",
+        "place_of_service": "81",
         "emergency": null,
-        "procedure_code": "90791",
+        "procedure_code": "36415",
         "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 393.0,
+        "charges": 20.0,
         "units": 1,
-        "epsdt_family_plan": null,
+        "epsdt": null,
+        "family_planning": null,
         "rendering_provider_npi": null,
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "91-5108288",
+      "number": "360086251",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 393.0,
+    "total_charge": 20.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "MIGUEL E SCOTT LPC",
-      "date": "2026-05-15"
+      "name": "SIGNATURE ON FILE",
+      "date": "2026-05-09"
     },
     "service_facility": {
-      "name": "MIGUEL SCOTT LPC",
+      "name": "SUMMIT DIAGNOSTIC LABORATORIES LLC",
       "address": {
-        "line1": "1990 HIGH LN",
+        "line1": "1413 E LAUREL BLVD",
         "line2": null,
         "city": "DENVER",
         "state": "CO",
-        "zip": "80202"
+        "zip": "80205"
       },
-      "npi": "1834148359"
+      "npi": null
     },
     "billing_provider": {
-      "name": "MIGUEL SCOTT LPC",
+      "name": "SUMMIT DIAGNOSTIC LABORATORIES LLC",
       "address": {
-        "line1": "1990 HIGH LN",
+        "line1": "1413 E LAUREL BLVD",
         "line2": null,
         "city": "DENVER",
         "state": "CO",
-        "zip": "80202"
+        "zip": "80205"
       },
-      "phone": "(303) 555-0196",
-      "npi": "1834148359",
-      "other_id": null
+      "phone": "(303) 555-0112",
+      "npi": "2657255354",
+      "other_id": "ZZ291U00000X"
     }
   },
   "metadata": {
-    "scenario": "psych_diagnostic_eval",
-    "specialty": "Psychology",
+    "scenario": "independent_lab",
+    "specialty": "Clinical Laboratory",
     "setting": "professional",
-    "payer_category": "medicare",
-    "payer_subtype": null,
-    "payer_plan": "MEDICARE",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "HEALTH FIRST COLORADO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 71,
-    "rendering_provider": {
-      "name": "MIGUEL E SCOTT LPC",
-      "npi": "1834148359",
-      "taxonomy": "103T00000X"
-    },
+    "patient_age": 43,
+    "rendering_provider": null,
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "90791": "Psychiatric diagnostic evaluation"
-      },
       "icd10cm": {
-        "F43.23": "Adjustment disorder with mixed anxiety and depressed mood"
+        "I10": "Essential (primary) hypertension"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture"
       }
     },
     "rng_key": "20261204:83:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

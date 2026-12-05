@@ -1,192 +1,306 @@
 {
   "fields": {
     "claim_id": "claim_0166",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "OSCAR HEALTH",
+    "billing_provider": {
+      "name": "BRIDGEWATER HEALTH SYSTEM",
       "address": {
-        "line1": "PO BOX 167952",
-        "line2": null,
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "zip": "78265"
-      }
-    },
-    "insurance_type": "GROUP HEALTH PLAN",
-    "insured": {
-      "id": "OSC91446870",
-      "name": {
-        "last": "WHITE",
-        "first": "JOHN",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "address": {
-        "line1": "4353 WILLOW RD",
+        "line1": "5483 HICKORY AVE",
         "line2": null,
         "city": "BIRMINGHAM",
         "state": "AL",
-        "zip": "35216"
+        "zip": "35203"
       },
-      "phone": "(205) 555-0144",
-      "policy_group_or_feca_number": "781968",
-      "date_of_birth": "1963-12-22",
-      "sex": "M",
-      "other_claim_id": null,
-      "insurance_plan_name": "OSCAR BRONZE CLASSIC"
+      "phone": "(205) 555-0141",
+      "npi": "2638043119"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "44732370",
+    "medical_record_number": "7243273",
+    "type_of_bill": "0131",
+    "federal_tax_id": "45-7984602",
+    "statement_period": {
+      "from": "2026-06-16",
+      "through": "2026-06-16"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "WHITE",
+        "last": "WILLIAMS",
         "first": "JOHN",
         "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1963-12-22",
-      "sex": "M",
       "address": {
-        "line1": "4353 WILLOW RD",
+        "line1": "1491 W MEADOWBROOK CT",
         "line2": null,
         "city": "BIRMINGHAM",
         "state": "AL",
         "zip": "35216"
       },
-      "phone": "(205) 555-0144",
-      "relationship_to_insured": "self",
-      "account_number": "PT323709372"
+      "date_of_birth": "1976-12-22",
+      "sex": "M"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-06-21"
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "WILLIAMS",
+        "first": "JOHN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "1491 W MEADOWBROOK CT",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35216"
+      }
     },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "H25.13"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
+    "value_codes": [],
     "service_lines": [
       {
-        "line_number": 1,
-        "date_from": "2026-06-16",
-        "date_to": "2026-06-16",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "92004",
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": "J7030",
         "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 305.0,
+        "rate": null,
+        "service_date": "2026-06-16",
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1819140959",
-        "supplemental_info": null
+        "total_charges": 55.57,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
       {
-        "line_number": 2,
-        "date_from": "2026-06-16",
-        "date_to": "2026-06-16",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "92004",
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": "96375",
         "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 305.0,
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 2,
+        "total_charges": 428.32,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0335",
+        "description": "CHEMOTHERAPY/IV",
+        "hcpcs": "96413",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1819140959",
-        "supplemental_info": null
+        "total_charges": 1134.46,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0335",
+        "description": "CHEMOTHERAPY/IV",
+        "hcpcs": "96417",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 2,
+        "total_charges": 972.4,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J9271",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 200,
+        "total_charges": 25930.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J9305",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 82,
+        "total_charges": 8068.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J9045",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 10,
+        "total_charges": 520.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J2405",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 8,
+        "total_charges": 55.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J1100",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 12,
+        "total_charges": 69.48,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
       }
     ],
-    "federal_tax_id": {
-      "number": "81-7219411",
-      "type": "EIN"
+    "total_charges": 37235.53,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-06-26",
+    "payers": [
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WILLIAMS",
+          "first": "JOHN",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "W707819682",
+        "group_name": "SUMMIT RIDGE ENGINEERING",
+        "group_number": "568061143352461"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "Z51.11",
+      "poa": null
     },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 610.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "SARAH A THOMAS OD",
-      "date": "2026-06-21"
-    },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "GREENVALLEY EYE ASSOCIATES PC",
-      "address": {
-        "line1": "6798 WILLOW RD",
-        "line2": null,
-        "city": "BIRMINGHAM",
-        "state": "AL",
-        "zip": "35216"
+    "other_diagnoses": [
+      {
+        "code": "Z51.12",
+        "poa": null
       },
-      "phone": "(205) 555-0177",
-      "npi": "2791664388",
-      "other_id": null
+      {
+        "code": "C34.90",
+        "poa": null
+      },
+      {
+        "code": "D64.9",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1724839554",
+      "last": "ORTIZ",
+      "first": "PAUL"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "ophthalmology_cataract",
-    "specialty": "Ophthalmology",
-    "setting": "professional",
+    "scenario": "op_chemotherapy",
+    "setting": "outpatient",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "OSCAR BRONZE CLASSIC",
+    "payer_plan": "AETNA CHOICE POS II",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 62,
-    "rendering_provider": {
-      "name": "SARAH A THOMAS OD",
-      "npi": "1819140959",
-      "taxonomy": "207W00000X"
-    },
-    "difficulty": "easy",
+    "patient_age": 49,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "92004": "Eye exam, new patient, comprehensive"
-      },
       "icd10cm": {
-        "H25.13": "Age-related nuclear cataract, bilateral"
+        "C34.90": "Malignant neoplasm of unsp part of unsp bronchus or lung",
+        "D64.9": "Anemia, unspecified",
+        "Z51.11": "Encounter for antineoplastic chemotherapy",
+        "Z51.12": "Encounter for antineoplastic immunotherapy"
+      },
+      "cpt_hcpcs": {
+        "96375": "IV push, each additional sequential new drug",
+        "96413": "Chemotherapy IV infusion, up to 1 hour, single/initial drug",
+        "96417": "Chemotherapy IV infusion, each additional sequential infusion, up to 1 hour",
+        "J1100": "Injection, dexamethasone sodium phosphate, 1 mg",
+        "J2405": "Injection, ondansetron HCl, per 1 mg",
+        "J7030": "Infusion, normal saline solution, 1000 cc",
+        "J9045": "Injection, carboplatin, 50 mg",
+        "J9271": "Injection, pembrolizumab, 1 mg",
+        "J9305": "Injection, pemetrexed, not otherwise specified, 10 mg"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0258": "IV SOLUTIONS",
+        "0260": "IV THERAPY",
+        "0335": "CHEMOTHERAPY/IV",
+        "0636": "DRUGS/DETAIL CODE"
       }
     },
     "rng_key": "20261204:166:0",
-    "planted_issues": [
-      {
-        "type": "duplicate_service_line",
-        "location": "Box 24 line 2",
-        "field_path": "service_lines[1]",
-        "printed_value": "92004",
-        "expected_value": null,
-        "description": "Service line 2 duplicates line 1 (same code, date and units) - likely duplicate billing."
-      }
-    ],
-    "has_planted_issues": true,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -7,11 +7,11 @@
     "payer": {
       "name": "MEDICARE PART B - CGS ADMINISTRATORS (J15)",
       "address": {
-        "line1": "PO BOX 37953",
+        "line1": "PO BOX 379536",
         "line2": null,
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "zip": "46206"
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37202"
       }
     },
     "insurance_type": "MEDICARE",
@@ -33,7 +33,7 @@
         "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1958-09-12",
+      "date_of_birth": "1938-07-19",
       "sex": "M",
       "address": {
         "line1": "5174 OAK CT",
@@ -42,9 +42,9 @@
         "state": "KY",
         "zip": "40205"
       },
-      "phone": "(502) 555-0110",
-      "relationship_to_insured": "self",
-      "account_number": "A80787477"
+      "phone": "(502) 555-0155",
+      "relationship_to_insured": null,
+      "account_number": "ACCT495971"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -64,8 +64,8 @@
     "unable_to_work": null,
     "referring_provider": {
       "qualifier": "DK",
-      "name": "LINDA CHEN MD",
-      "npi": "1058279187"
+      "name": "ROBERT K NGUYEN MD",
+      "npi": "1186167106"
     },
     "hospitalization_dates": null,
     "additional_claim_information": null,
@@ -75,16 +75,16 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "E11.9",
-      "Z79.84"
+      "E11.9"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": "33D1202246",
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-04-13",
-        "date_to": "2026-04-13",
+        "date_from": "2026-02-17",
+        "date_to": "2026-02-17",
         "place_of_service": "81",
         "emergency": null,
         "procedure_code": "83036",
@@ -92,16 +92,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 56.0,
+        "charges": 51.0,
         "units": 1,
-        "epsdt_family_plan": null,
+        "epsdt": null,
+        "family_planning": null,
         "rendering_provider_npi": null,
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-04-13",
-        "date_to": "2026-04-13",
+        "date_from": "2026-02-17",
+        "date_to": "2026-02-17",
         "place_of_service": "81",
         "emergency": null,
         "procedure_code": "36415",
@@ -109,37 +110,48 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 20.0,
+        "charges": 19.0,
         "units": 1,
-        "epsdt_family_plan": null,
+        "epsdt": null,
+        "family_planning": null,
         "rendering_provider_npi": null,
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "39-4917763",
+      "number": "203733810",
       "type": "EIN"
     },
-    "accept_assignment": false,
-    "has_other_health_plan": false,
-    "total_charge": 76.0,
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 70.0,
     "amount_paid": null,
     "physician_signature": {
       "name": "SIGNATURE ON FILE",
-      "date": "2026-04-19"
+      "date": "2026-02-18"
     },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "CEDAR HILLS DIAGNOSTIC LABORATORIES PLLC",
+    "service_facility": {
+      "name": "EASTWOOD DIAGNOSTIC LABORATORIES PC",
       "address": {
-        "line1": "497 E ADAMS BLVD",
+        "line1": "8085 LAUREL RD",
         "line2": null,
         "city": "LOUISVILLE",
         "state": "KY",
-        "zip": "40220"
+        "zip": "40202"
       },
-      "phone": "(502) 555-0139",
-      "npi": "2670495979",
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "EASTWOOD DIAGNOSTIC LABORATORIES PC",
+      "address": {
+        "line1": "8085 LAUREL RD",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202"
+      },
+      "phone": "(502) 555-0111",
+      "npi": "2857127866",
       "other_id": null
     }
   },
@@ -152,24 +164,23 @@
     "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 67,
+    "patient_age": 87,
     "rendering_provider": null,
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "83036": "Hemoglobin A1c",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "E11.9": "Type 2 diabetes mellitus without complications",
-        "Z79.84": "Long term (current) use of oral hypoglycemic drugs"
+        "E11.9": "Type 2 diabetes mellitus without complications"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "83036": "Hemoglobin A1c"
       }
     },
     "rng_key": "20261204:142:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

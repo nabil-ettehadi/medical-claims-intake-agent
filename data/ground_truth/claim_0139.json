@@ -18,8 +18,8 @@
     "insured": {
       "id": "316380126",
       "name": {
-        "last": "WHITE",
-        "first": "CARLOS",
+        "last": "DAVIS",
+        "first": "KEVIN",
         "middle_initial": "M",
         "suffix": null
       },
@@ -30,21 +30,21 @@
         "state": "MD",
         "zip": "21224"
       },
-      "phone": "(410) 555-0164",
+      "phone": null,
       "policy_group_or_feca_number": "822798",
-      "date_of_birth": "1996-03-31",
+      "date_of_birth": "1982-11-24",
       "sex": "M",
       "other_claim_id": null,
       "insurance_plan_name": "UHC NAVIGATE HMO"
     },
     "patient": {
       "name": {
-        "last": "WHITE",
-        "first": "CARLOS",
+        "last": "DAVIS",
+        "first": "KEVIN",
         "middle_initial": "M",
         "suffix": null
       },
-      "date_of_birth": "1996-03-31",
+      "date_of_birth": "1982-11-24",
       "sex": "M",
       "address": {
         "line1": "777 SPRING ST",
@@ -53,9 +53,9 @@
         "state": "MD",
         "zip": "21224"
       },
-      "phone": "(410) 555-0164",
+      "phone": null,
       "relationship_to_insured": "self",
-      "account_number": "ACCT66653247"
+      "account_number": "PT762341"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-10-20"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -75,8 +75,8 @@
     "unable_to_work": null,
     "referring_provider": {
       "qualifier": "DK",
-      "name": "ANDREW GARCIA DO",
-      "npi": "1020527929"
+      "name": "PATRICIA P DAVIS DO",
+      "npi": "1194986372"
     },
     "hospitalization_dates": null,
     "additional_claim_information": null,
@@ -86,18 +86,18 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "J18.9",
-      "R50.9"
+      "J18.9"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-10-19",
-        "date_to": "2026-10-19",
-        "place_of_service": "22",
-        "emergency": null,
+        "date_from": "2026-09-06",
+        "date_to": "2026-09-06",
+        "place_of_service": "23",
+        "emergency": true,
         "procedure_code": "71046",
         "modifiers": [
           "26"
@@ -105,47 +105,48 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 239.0,
+        "charges": 64.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1341471443",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1455702120",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "58-0053614",
+      "number": "916891493",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 239.0,
+    "total_charge": 64.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "SARAH P ABDULLAH MD",
-      "date": "2026-10-20"
+      "name": "CHARLES N NELSON MD",
+      "date": "2026-09-10"
     },
     "service_facility": {
-      "name": "ST MATTHIAS HOSPITAL",
+      "name": "MAPLEWOOD HEALTH SYSTEM",
       "address": {
-        "line1": "4934 MEDICAL CENTER DR",
+        "line1": "1389 WELLNESS WAY",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
-        "zip": "21218"
+        "zip": "21201"
       },
-      "npi": "2385291549"
+      "npi": "2217651324"
     },
     "billing_provider": {
-      "name": "BALTIMORE IMAGING PHYSICIANS LLC",
+      "name": "OAK PARK RADIOLOGY ASSOCIATES PLLC",
       "address": {
-        "line1": "4999 JEFFERSON TRL",
+        "line1": "3083 RIVER TRL",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
-        "zip": "21218"
+        "zip": "21224"
       },
-      "phone": "(410) 555-0149",
-      "npi": "2883695399",
+      "phone": "(410) 555-0109",
+      "npi": "2451135802",
       "other_id": "ZZ2085R0202X"
     }
   },
@@ -158,27 +159,26 @@
     "payer_plan": "UHC NAVIGATE HMO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 30,
+    "patient_age": 43,
     "rendering_provider": {
-      "name": "SARAH P ABDULLAH MD",
-      "npi": "1341471443",
+      "name": "CHARLES N NELSON MD",
+      "npi": "1455702120",
       "taxonomy": "2085R0202X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
+      "icd10cm": {
+        "J18.9": "Pneumonia, unspecified organism"
+      },
       "cpt_hcpcs": {
         "71046": "Chest X-ray, 2 views"
-      },
-      "icd10cm": {
-        "J18.9": "Pneumonia, unspecified organism",
-        "R50.9": "Fever, unspecified"
       }
     },
     "rng_key": "20261204:139:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

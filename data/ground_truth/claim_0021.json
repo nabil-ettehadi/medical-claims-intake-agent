@@ -7,29 +7,29 @@
     "billing_provider": {
       "name": "PRAIRIE VIEW HEALTH SYSTEM",
       "address": {
-        "line1": "395 HOSPITAL DR",
+        "line1": "4746 WELLNESS WAY",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
-        "zip": "21224"
+        "zip": "21218"
       },
-      "phone": "(410) 555-0147",
-      "npi": "2461431282"
+      "phone": "(410) 555-0125",
+      "npi": "2349964629"
     },
     "pay_to_provider": null,
-    "patient_control_number": "5853360090",
-    "medical_record_number": "MR390013",
+    "patient_control_number": "602915454",
+    "medical_record_number": "M3189528",
     "type_of_bill": "0111",
-    "federal_tax_id": "46-4874260",
+    "federal_tax_id": "91-6587920",
     "statement_period": {
-      "from": "2026-07-26",
-      "through": "2026-07-28"
+      "from": "2026-09-01",
+      "through": "2026-09-03"
     },
     "patient": {
       "id": null,
       "name": {
         "last": "JOHNSON",
-        "first": "JOHN",
+        "first": "SAMUEL",
         "middle_initial": null,
         "suffix": null
       },
@@ -40,20 +40,25 @@
         "state": "MD",
         "zip": "21224"
       },
-      "date_of_birth": "1965-08-13",
+      "date_of_birth": "1959-09-24",
       "sex": "M"
     },
     "admission": {
-      "date": "2026-07-26",
-      "hour": "00",
+      "date": "2026-09-01",
+      "hour": "05",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "12",
+    "discharge_hour": "19",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
-    "occurrence_codes": [],
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-08-31"
+      }
+    ],
     "occurrence_spans": [],
     "responsible_party": null,
     "value_codes": [
@@ -68,24 +73,13 @@
         "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 2328.0,
+        "rate": 2117.0,
         "service_date": null,
         "units": 2,
-        "total_charges": 4656.0,
+        "total_charges": 4234.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 2777.5,
-        "non_covered_charges": null,
-        "line_number": 2
       },
       {
         "revenue_code": "0250",
@@ -94,22 +88,24 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 18,
-        "total_charges": 1753.02,
+        "units": 54,
+        "total_charges": 8645.4,
         "non_covered_charges": null,
-        "line_number": 3
+        "supplemental_info": null,
+        "line_number": 2
       },
       {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
+        "revenue_code": "0251",
+        "description": "DRUGS/GENERIC",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 3,
-        "total_charges": 346.5,
+        "units": 14,
+        "total_charges": 1045.94,
         "non_covered_charges": null,
-        "line_number": 4
+        "supplemental_info": null,
+        "line_number": 3
       },
       {
         "revenue_code": "0270",
@@ -118,9 +114,23 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 6,
-        "total_charges": 528.0,
+        "units": 7,
+        "total_charges": 807.73,
         "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0272",
+        "description": "STERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 277.16,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 5
       },
       {
@@ -130,10 +140,24 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 16,
-        "total_charges": 736.16,
+        "units": 17,
+        "total_charges": 2269.67,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 6
+      },
+      {
+        "revenue_code": "0302",
+        "description": "LAB/IMMUNOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 299.26,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
       },
       {
         "revenue_code": "0305",
@@ -142,58 +166,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 6,
-        "total_charges": 385.14,
+        "units": 10,
+        "total_charges": 1089.7,
         "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 185.0,
-        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 8
-      },
-      {
-        "revenue_code": "0360",
-        "description": "OR SERVICES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 13834.87,
-        "non_covered_charges": null,
-        "line_number": 9
-      },
-      {
-        "revenue_code": "0370",
-        "description": "ANESTHESIA",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 4073.56,
-        "non_covered_charges": null,
-        "line_number": 10
-      },
-      {
-        "revenue_code": "0710",
-        "description": "RECOVERY ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 1483.08,
-        "non_covered_charges": null,
-        "line_number": 11
       },
       {
         "revenue_code": "0352",
@@ -203,17 +180,70 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 4036.78,
+        "total_charges": 4039.13,
         "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 8200.81,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3774.48,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3658.27,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 12
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1839.38,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
       }
     ],
-    "total_charges": 34795.61,
+    "total_charges": 40180.93,
     "total_non_covered_charges": null,
-    "creation_date": "2026-08-04",
+    "creation_date": "2026-09-06",
     "payers": [
       {
-        "name": "MARYLAND HEALTHCHOICE",
+        "name": "MEDICARE PART A",
         "health_plan_id": null,
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
@@ -225,12 +255,12 @@
       {
         "name": {
           "last": "JOHNSON",
-          "first": "JOHN",
+          "first": "SAMUEL",
           "middle_initial": null,
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "7193453336",
+        "unique_id": "8TE9HK5JH36",
         "group_name": null,
         "group_number": null
       }
@@ -249,32 +279,36 @@
         "poa": "W"
       },
       {
-        "code": "I10",
+        "code": "I12.9",
         "poa": "Y"
       },
       {
-        "code": "Z79.01",
-        "poa": null
+        "code": "N18.30",
+        "poa": "Y"
+      },
+      {
+        "code": "E66.9",
+        "poa": "Y"
       }
     ],
     "admitting_diagnosis": "R10.31",
     "patient_reason_diagnoses": [],
-    "pps_code": "343",
+    "pps_code": "399",
     "external_cause_codes": [],
     "principal_procedure": {
       "code": "0DTJ4ZZ",
-      "date": "2026-07-26"
+      "date": "2026-09-01"
     },
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1895288441",
-      "last": "HILL",
-      "first": "AMANDA"
+      "npi": "1236347575",
+      "last": "HUSSAIN",
+      "first": "ETHAN"
     },
     "operating_provider": {
-      "npi": "1895288441",
-      "last": "HILL",
-      "first": "AMANDA"
+      "npi": "1236347575",
+      "last": "HUSSAIN",
+      "first": "ETHAN"
     },
     "other_providers": [],
     "remarks": null,
@@ -286,46 +320,49 @@
   "metadata": {
     "scenario": "ip_appendectomy",
     "setting": "inpatient",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_ffs",
-    "payer_plan": "MARYLAND HEALTHCHOICE",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 60,
+    "patient_age": 66,
     "length_of_stay": 2,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
     "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG",
-        "0360": "OR SERVICES",
-        "0370": "ANESTHESIA",
-        "0710": "RECOVERY ROOM",
-        "0352": "CT SCAN/BODY"
+      "icd10cm": {
+        "E66.9": "Obesity, unspecified",
+        "E86.0": "Dehydration",
+        "I12.9": "Hypertensive CKD with stage 1-4 or unspecified CKD",
+        "K35.80": "Unspecified acute appendicitis",
+        "N18.30": "Chronic kidney disease, stage 3 unspecified",
+        "R10.31": "Right lower quadrant pain"
       },
+      "cpt_hcpcs": {},
       "icd10pcs": {
         "0DTJ4ZZ": "Resection of appendix, percutaneous endoscopic approach"
       },
-      "icd10cm": {
-        "K35.80": "Unspecified acute appendicitis",
-        "E86.0": "Dehydration",
-        "I10": "Essential (primary) hypertension",
-        "Z79.01": "Long term (current) use of anticoagulants",
-        "R10.31": "Right lower quadrant pain"
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0251": "DRUGS/GENERIC",
+        "0270": "MED-SUR SUPPLIES",
+        "0272": "STERILE SUPPLY",
+        "0301": "LAB/CHEMISTRY",
+        "0302": "LAB/IMMUNOLOGY",
+        "0305": "LAB/HEMATOLOGY",
+        "0352": "CT SCAN/BODY",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0450": "EMERG ROOM",
+        "0710": "RECOVERY ROOM"
       }
     },
     "rng_key": "20261204:21:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

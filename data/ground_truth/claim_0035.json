@@ -1,233 +1,354 @@
 {
   "fields": {
     "claim_id": "claim_0035",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "AMBETTER FROM CENTENE",
+    "billing_provider": {
+      "name": "RIVERSIDE REGIONAL MEDICAL CENTER",
       "address": {
-        "line1": "PO BOX 15844",
-        "line2": null,
-        "city": "FARMINGTON",
-        "state": "MO",
-        "zip": "63640"
-      }
-    },
-    "insurance_type": "GROUP HEALTH PLAN",
-    "insured": {
-      "id": "U748810452",
-      "name": {
-        "last": "WATTS",
-        "first": "GEORGE",
-        "middle_initial": "R",
-        "suffix": null
-      },
-      "address": {
-        "line1": "8851 MADISON BLVD",
+        "line1": "4314 HEALTH PKWY",
         "line2": null,
         "city": "BIRMINGHAM",
         "state": "AL",
-        "zip": "35209"
+        "zip": "35216"
       },
-      "phone": null,
-      "policy_group_or_feca_number": "096639",
-      "date_of_birth": "1991-07-10",
-      "sex": "M",
-      "other_claim_id": null,
-      "insurance_plan_name": "AMBETTER BALANCED CARE"
+      "phone": "(205) 555-0103",
+      "npi": "2933614739"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "474951204",
+    "medical_record_number": "MR796250067",
+    "type_of_bill": "0111",
+    "federal_tax_id": "45-3714225",
+    "statement_period": {
+      "from": "2026-03-03",
+      "through": "2026-03-07"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "WATTS",
-        "first": "GEORGE",
-        "middle_initial": "R",
+        "last": "WATSON",
+        "first": "HANNAH",
+        "middle_initial": "K",
         "suffix": null
       },
-      "date_of_birth": "1991-07-10",
-      "sex": "M",
       "address": {
-        "line1": "8851 MADISON BLVD",
+        "line1": "2811 MAIN WAY",
         "line2": null,
         "city": "BIRMINGHAM",
         "state": "AL",
         "zip": "35209"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "0730834"
+      "date_of_birth": "1938-04-15",
+      "sex": "F"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-03-03",
+      "hour": "05",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-08-19"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "E11.65",
-      "E78.5"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
-      {
-        "line_number": 1,
-        "date_from": "2026-08-11",
-        "date_to": "2026-08-11",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99213",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 229.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1528032430",
-        "supplemental_info": null
+    "discharge_hour": "10",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "WATSON",
+        "first": "HANNAH",
+        "middle_initial": "K",
+        "suffix": null
       },
+      "address": {
+        "line1": "2811 MAIN WAY",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35209"
+      }
+    },
+    "value_codes": [
       {
-        "line_number": 2,
-        "date_from": "2026-08-11",
-        "date_to": "2026-08-11",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "83036",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 68.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1528032430",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-08-11",
-        "date_to": "2026-08-11",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "80053",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 93.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1528032430",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-08-11",
-        "date_to": "2026-08-11",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "36415",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 25.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1528032430",
-        "supplemental_info": null
+        "code": "80",
+        "amount": 4.0
       }
     ],
-    "federal_tax_id": {
-      "number": "31-9131676",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 415.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "GEORGE L ROBINSON PA-C",
-      "date": "2026-08-19"
-    },
-    "service_facility": {
-      "name": "BIRMINGHAM FAMILY MEDICINE PA",
-      "address": {
-        "line1": "1966 MONROE PL",
-        "line2": null,
-        "city": "BIRMINGHAM",
-        "state": "AL",
-        "zip": "35203"
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2532.0,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 10128.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "npi": "2320677026"
-    },
-    "billing_provider": {
-      "name": "BIRMINGHAM FAMILY MEDICINE PA",
-      "address": {
-        "line1": "1966 MONROE PL",
-        "line2": null,
-        "city": "BIRMINGHAM",
-        "state": "AL",
-        "zip": "35203"
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 55,
+        "total_charges": 8286.85,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
       },
-      "phone": "(205) 555-0169",
-      "npi": "2320677026",
-      "other_id": "ZZ207Q00000X"
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 1251.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 20,
+        "total_charges": 873.4,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 847.36,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 870.3,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 266.92,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 196.68,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 390.69,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0412",
+        "description": "INHALATION SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 1132.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0444",
+        "description": "SPEECH PATH/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 401.55,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3753.1,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      }
+    ],
+    "total_charges": 28398.98,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-03-20",
+    "payers": [
+      {
+        "name": "WELLCARE MEDICARE",
+        "health_plan_id": "14163",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WATSON",
+          "first": "HANNAH",
+          "middle_initial": "K",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "58448488",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "A41.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "R65.20",
+        "poa": "N"
+      },
+      {
+        "code": "J96.01",
+        "poa": "Y"
+      },
+      {
+        "code": "E87.1",
+        "poa": "Y"
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "R50.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "871",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1795940307",
+      "last": "SCOTT",
+      "first": "MATTHEW"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "pcp_diabetes_followup",
-    "specialty": "Family Medicine",
-    "setting": "professional",
-    "payer_category": "commercial",
+    "scenario": "ip_sepsis",
+    "setting": "inpatient",
+    "payer_category": "medicare_advantage",
     "payer_subtype": null,
-    "payer_plan": "AMBETTER BALANCED CARE",
+    "payer_plan": "WELLCARE NO PREMIUM HMO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 35,
-    "rendering_provider": {
-      "name": "GEORGE L ROBINSON PA-C",
-      "npi": "1528032430",
-      "taxonomy": "207Q00000X"
-    },
-    "difficulty": "easy",
+    "patient_age": 87,
+    "length_of_stay": 4,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99213": "Office visit, established, low complexity",
-        "83036": "Hemoglobin A1c",
-        "80053": "Comprehensive metabolic panel",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "E11.65": "Type 2 diabetes mellitus with hyperglycemia",
-        "E78.5": "Hyperlipidemia, unspecified"
+        "A41.9": "Sepsis, unspecified organism",
+        "E87.1": "Hypo-osmolality and hyponatremia",
+        "J96.01": "Acute respiratory failure with hypoxia",
+        "R50.9": "Fever, unspecified",
+        "R65.20": "Severe sepsis without septic shock",
+        "Z87.891": "Personal history of nicotine dependence"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0306": "LAB/BACT-MICRO",
+        "0307": "LAB/UROLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0412": "INHALATION SVC",
+        "0444": "SPEECH PATH/EVAL",
+        "0450": "EMERG ROOM"
       }
     },
     "rng_key": "20261204:35:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

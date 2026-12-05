@@ -7,16 +7,16 @@
     "payer": {
       "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
       "address": {
-        "line1": "PO BOX 880821",
+        "line1": "PO BOX 82148",
         "line2": null,
-        "city": "AUGUSTA",
-        "state": "GA",
-        "zip": "30903"
+        "city": "COLUMBIA",
+        "state": "SC",
+        "zip": "29202"
       }
     },
     "insurance_type": "MEDICARE",
     "insured": {
-      "id": "2P92V18UA03",
+      "id": "6FV8UA0HN39",
       "name": null,
       "address": null,
       "phone": null,
@@ -28,23 +28,23 @@
     },
     "patient": {
       "name": {
-        "last": "ADAMS",
+        "last": "SCOTT",
         "first": "RUTH",
-        "middle_initial": "P",
+        "middle_initial": "D",
         "suffix": null
       },
       "date_of_birth": "1940-05-11",
       "sex": "F",
       "address": {
-        "line1": "7540 N MARKET TRL",
+        "line1": "1293 W WOODLAND BLVD",
         "line2": null,
         "city": "NASHVILLE",
         "state": "TN",
-        "zip": "37206"
+        "zip": "37211"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "A65100139"
+      "phone": "(615) 555-0182",
+      "relationship_to_insured": null,
+      "account_number": "ACCT1517343"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -71,11 +71,13 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "E11.40",
-      "I10"
+      "E11.9",
+      "E66.9",
+      "Z68.30"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": "87D5011525",
     "service_lines": [
       {
         "line_number": 1,
@@ -87,12 +89,14 @@
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
-          "B"
+          "B",
+          "C"
         ],
-        "charges": 290.0,
+        "charges": 273.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1950028039",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1991902374",
         "supplemental_info": null
       },
       {
@@ -106,14 +110,33 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 59.0,
+        "charges": 56.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1950028039",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1991902374",
         "supplemental_info": null
       },
       {
         "line_number": 3,
+        "date_from": "2026-06-10",
+        "date_to": "2026-06-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 76.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1991902374",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
         "date_from": "2026-06-10",
         "date_to": "2026-06-10",
         "place_of_service": "11",
@@ -123,37 +146,48 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 21.0,
+        "charges": 20.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1950028039",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1991902374",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "87-2151734",
+      "number": "812209453",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 370.0,
+    "has_other_health_plan": null,
+    "total_charge": 425.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "HIEU GUTIERREZ NP",
-      "date": "2026-06-13"
+      "name": "JOAN RODRIGUEZ PA-C",
+      "date": "2026-06-14"
     },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "NASHVILLE FAMILY MEDICINE PC",
+    "service_facility": {
+      "name": "NASHVILLE FAMILY MEDICINE",
       "address": {
-        "line1": "8388 COLLEGE PL",
+        "line1": "4707 FRANKLIN RD",
         "line2": null,
         "city": "NASHVILLE",
         "state": "TN",
         "zip": "37203"
       },
-      "phone": "(615) 555-0163",
-      "npi": "2777163603",
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "NASHVILLE FAMILY MEDICINE",
+      "address": {
+        "line1": "4707 FRANKLIN RD",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      },
+      "phone": "(615) 555-0109",
+      "npi": "2457469528",
       "other_id": null
     }
   },
@@ -168,27 +202,29 @@
     "secondary_payer_category": null,
     "patient_age": 86,
     "rendering_provider": {
-      "name": "HIEU GUTIERREZ NP",
-      "npi": "1950028039",
+      "name": "JOAN RODRIGUEZ PA-C",
+      "npi": "1991902374",
       "taxonomy": "207Q00000X"
     },
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99214": "Office visit, established, moderate complexity",
-        "83036": "Hemoglobin A1c",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "E11.40": "Type 2 diabetes mellitus with diabetic neuropathy, unspecified",
-        "I10": "Essential (primary) hypertension"
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "E66.9": "Obesity, unspecified",
+        "Z68.30": "Body mass index [BMI] 30.0-30.9, adult"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "80053": "Comprehensive metabolic panel",
+        "83036": "Hemoglobin A1c",
+        "99214": "Office visit, established, moderate complexity"
       }
     },
     "rng_key": "20261204:192:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

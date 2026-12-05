@@ -1,265 +1,192 @@
 {
   "fields": {
     "claim_id": "claim_0101",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "ST DOMINIC HOSPITAL",
+    "payer": {
+      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JH)",
       "address": {
-        "line1": "1370 WELLNESS WAY",
+        "line1": "PO BOX 597357",
+        "line2": null,
+        "city": "MECHANICSBURG",
+        "state": "PA",
+        "zip": "17055"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "5JC2N93CX39",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "JONES",
+        "first": "OLIVIA",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "date_of_birth": "1938-10-18",
+      "sex": "F",
+      "address": {
+        "line1": "6657 ADAMS CT",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "phone": "(512) 555-0168",
+      "relationship_to_insured": null,
+      "account_number": "ACCT24234354"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "I48.91",
+      "I25.10",
+      "E66.9"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-18",
+        "date_to": "2026-03-18",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "charges": 305.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1943977417",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-03-18",
+        "date_to": "2026-03-18",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "93000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 96.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1943977417",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "350837173",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 401.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "JUAN K CRUZ DO",
+      "date": "2026-03-28"
+    },
+    "service_facility": {
+      "name": "AUSTIN HEART AND VASCULAR",
+      "address": {
+        "line1": "490 S MONROE BLVD",
         "line2": null,
         "city": "AUSTIN",
         "state": "TX",
         "zip": "78745"
       },
-      "phone": "(512) 555-0168",
-      "npi": "2263926943"
+      "npi": null
     },
-    "pay_to_provider": null,
-    "patient_control_number": "205032857883",
-    "medical_record_number": "M163134891",
-    "type_of_bill": "0117",
-    "federal_tax_id": "82-5984874",
-    "statement_period": {
-      "from": "2026-08-11",
-      "through": "2026-08-12"
-    },
-    "patient": {
-      "id": null,
-      "name": {
-        "last": "O'BRIEN",
-        "first": "OLIVIA",
-        "middle_initial": "R",
-        "suffix": null
-      },
+    "billing_provider": {
+      "name": "AUSTIN HEART AND VASCULAR",
       "address": {
-        "line1": "6657 ADAMS CT",
+        "line1": "490 S MONROE BLVD",
         "line2": null,
         "city": "AUSTIN",
         "state": "TX",
-        "zip": "78704"
+        "zip": "78745"
       },
-      "date_of_birth": "1999-03-13",
-      "sex": "F"
-    },
-    "admission": {
-      "date": "2026-08-11",
-      "hour": "21",
-      "type": "1",
-      "point_of_origin": "1"
-    },
-    "discharge_hour": "10",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "O'BRIEN",
-        "first": "OLIVIA",
-        "middle_initial": "R",
-        "suffix": null
-      },
-      "address": {
-        "line1": "6657 ADAMS CT",
-        "line2": null,
-        "city": "AUSTIN",
-        "state": "TX",
-        "zip": "78704"
-      }
-    },
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 1.0
-      }
-    ],
-    "service_lines": [
-      {
-        "revenue_code": "0120",
-        "description": "ROOM-BOARD/SEMI",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": 1950.0,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 1950.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 2943.31,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 42,
-        "total_charges": 2177.28,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 4,
-        "total_charges": 607.56,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 18,
-        "total_charges": 1415.88,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 5,
-        "total_charges": 624.45,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 8,
-        "total_charges": 1201.28,
-        "non_covered_charges": null,
-        "line_number": 7
-      }
-    ],
-    "total_charges": 10919.76,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-08-27",
-    "payers": [
-      {
-        "name": "WELLPOINT TEXAS",
-        "health_plan_id": "59735",
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "O'BRIEN",
-          "first": "OLIVIA",
-          "middle_initial": "R",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "093917188",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": "03780722704560",
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "A08.4",
-      "poa": "Y"
-    },
-    "other_diagnoses": [
-      {
-        "code": "E86.0",
-        "poa": "N"
-      },
-      {
-        "code": "I10",
-        "poa": "Y"
-      }
-    ],
-    "admitting_diagnosis": "R10.9",
-    "patient_reason_diagnoses": [],
-    "pps_code": "392",
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1709885473",
-      "last": "HERNANDEZ",
-      "first": "KIMBERLY"
-    },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": "CORRECTED CLAIM",
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+      "phone": "(512) 555-0142",
+      "npi": "2851414823",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "ip_gastroenteritis",
-    "setting": "inpatient",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_managed_care",
-    "payer_plan": "WELLPOINT TEXAS MEDICAID",
+    "scenario": "cardiology_afib",
+    "specialty": "Cardiology",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 27,
-    "length_of_stay": 1,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "patient_age": 87,
+    "rendering_provider": {
+      "name": "JUAN K CRUZ DO",
+      "npi": "1943977417",
+      "taxonomy": "207RC0000X"
+    },
     "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY"
-      },
       "icd10cm": {
-        "A08.4": "Viral intestinal infection, unspecified",
-        "E86.0": "Dehydration",
-        "I10": "Essential (primary) hypertension",
-        "R10.9": "Unspecified abdominal pain"
+        "E66.9": "Obesity, unspecified",
+        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
+        "I48.91": "Unspecified atrial fibrillation"
+      },
+      "cpt_hcpcs": {
+        "93000": "ECG, routine 12-lead, with interpretation and report",
+        "99214": "Office visit, established, moderate complexity"
       }
     },
     "rng_key": "20261204:101:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

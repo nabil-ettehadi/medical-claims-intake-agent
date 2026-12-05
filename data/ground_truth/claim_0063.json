@@ -1,51 +1,38 @@
 {
   "fields": {
     "claim_id": "claim_0063",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "NC MEDICAID",
+    "billing_provider": {
+      "name": "CHARLOTTE GENERAL HOSPITAL",
       "address": {
-        "line1": "PO BOX 78516",
-        "line2": null,
-        "city": "CHARLOTTE",
-        "state": "NC",
-        "zip": "28202"
-      }
-    },
-    "insurance_type": "MEDICAID",
-    "insured": {
-      "id": "8211838652",
-      "name": {
-        "last": "KOWALSKI",
-        "first": "ROBERT",
-        "middle_initial": "C",
-        "suffix": null
-      },
-      "address": {
-        "line1": "9807 WOODLAND BLVD",
+        "line1": "9872 CEDAR DR",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
         "zip": "28205"
       },
-      "phone": null,
-      "policy_group_or_feca_number": null,
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": "NC MEDICAID"
+      "phone": "(704) 555-0120",
+      "npi": "2177702331"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "374498864",
+    "medical_record_number": "M567459",
+    "type_of_bill": "0111",
+    "federal_tax_id": "75-5752026",
+    "statement_period": {
+      "from": "2026-07-23",
+      "through": "2026-07-27"
     },
     "patient": {
+      "id": null,
       "name": {
         "last": "KOWALSKI",
         "first": "ROBERT",
         "middle_initial": "C",
         "suffix": null
       },
-      "date_of_birth": "1984-03-15",
-      "sex": "M",
       "address": {
         "line1": "9807 WOODLAND BLVD",
         "line2": null,
@@ -53,152 +40,320 @@
         "state": "NC",
         "zip": "28205"
       },
-      "phone": "(704) 555-0135",
-      "relationship_to_insured": "self",
-      "account_number": "A47754370"
+      "date_of_birth": "1937-05-07",
+      "sex": "M"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-07-23",
+      "hour": "08",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": null
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "Z00.00",
-      "E78.5"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "discharge_hour": "13",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-06-01",
-        "date_to": "2026-06-01",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99396",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 300.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1041198346",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-06-01",
-        "date_to": "2026-06-01",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "80061",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 73.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1041198346",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-06-01",
-        "date_to": "2026-06-01",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "80053",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 78.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1041198346",
-        "supplemental_info": null
+        "code": "80",
+        "amount": 4.0
       }
     ],
-    "federal_tax_id": {
-      "number": "83-9244218",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 451.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "ROSA RIVERA NP",
-      "date": "2026-06-04"
-    },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "STONEBRIDGE PRIMARY CARE",
-      "address": {
-        "line1": "7282 LAUREL RD",
-        "line2": null,
-        "city": "CHARLOTTE",
-        "state": "NC",
-        "zip": "28205"
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2700.0,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 10800.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "phone": "(704) 555-0158",
-      "npi": "2337281259",
-      "other_id": "ZZ207Q00000X"
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 627.12,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 729.05,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 25,
+        "total_charges": 1894.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 583.04,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 845.19,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 92.57,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 797.94,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 1462.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0412",
+        "description": "INHALATION SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 324.62,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2371.72,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 3159.72,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      }
+    ],
+    "total_charges": 23687.86,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-08-05",
+    "payers": [
+      {
+        "name": "MEDICARE PART A",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "AARP MEDICARE SUPPLEMENT",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "KOWALSKI",
+          "first": "ROBERT",
+          "middle_initial": "C",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "6G71RW6TR38",
+        "group_name": null,
+        "group_number": null
+      },
+      {
+        "name": {
+          "last": "KOWALSKI",
+          "first": "ROBERT",
+          "middle_initial": "C",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "962375779",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "J44.1",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "J96.01",
+        "poa": "Y"
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      },
+      {
+        "code": "I12.9",
+        "poa": "Y"
+      },
+      {
+        "code": "N18.30",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "J44.1",
+    "patient_reason_diagnoses": [],
+    "pps_code": "190",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1507835332",
+      "last": "ALLEN",
+      "first": "ROSA"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "preventive_adult",
-    "specialty": "Family Medicine",
-    "setting": "professional",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_ffs",
-    "payer_plan": "NC MEDICAID",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 42,
-    "rendering_provider": {
-      "name": "ROSA RIVERA NP",
-      "npi": "1041198346",
-      "taxonomy": "207Q00000X"
-    },
-    "difficulty": "easy",
+    "scenario": "ip_copd_exacerbation",
+    "setting": "inpatient",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": "AARP MEDICARE SUPPLEMENT",
+    "secondary_payer_category": "medigap",
+    "patient_age": 89,
+    "length_of_stay": 4,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99396": "Preventive visit, established, age 40-64",
-        "80061": "Lipid panel",
-        "80053": "Comprehensive metabolic panel"
-      },
       "icd10cm": {
-        "Z00.00": "General adult medical exam without abnormal findings",
-        "E78.5": "Hyperlipidemia, unspecified"
+        "I12.9": "Hypertensive CKD with stage 1-4 or unspecified CKD",
+        "J44.1": "COPD with (acute) exacerbation",
+        "J96.01": "Acute respiratory failure with hypoxia",
+        "N18.30": "Chronic kidney disease, stage 3 unspecified",
+        "Z87.891": "Personal history of nicotine dependence"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0307": "LAB/UROLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0410": "RESPIRATORY SVC",
+        "0412": "INHALATION SVC",
+        "0450": "EMERG ROOM",
+        "0636": "DRUGS/DETAIL CODE"
       }
     },
     "rng_key": "20261204:63:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

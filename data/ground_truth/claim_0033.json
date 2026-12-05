@@ -1,203 +1,168 @@
 {
   "fields": {
     "claim_id": "claim_0033",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "STONEBRIDGE HEALTH SYSTEM",
+    "payer": {
+      "name": "CIGNA HEALTHCARE",
       "address": {
-        "line1": "2825 LAKE ST",
+        "line1": "PO BOX 201053",
+        "line2": null,
+        "city": "CHATTANOOGA",
+        "state": "TN",
+        "zip": "37422"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "U2200740101",
+      "name": {
+        "last": "NOWAK",
+        "first": "GUADALUPE",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9842 MONROE RD",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
         "zip": "43085"
       },
-      "phone": "(614) 555-0115",
-      "npi": "2128179910"
-    },
-    "pay_to_provider": null,
-    "patient_control_number": "59243597",
-    "medical_record_number": "M31169507",
-    "type_of_bill": "0131",
-    "federal_tax_id": "20-8902553",
-    "statement_period": {
-      "from": "2026-09-11",
-      "through": "2026-09-11"
+      "phone": "(614) 555-0185",
+      "policy_group_or_feca_number": "9847220",
+      "date_of_birth": "1962-10-24",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "CIGNA LOCALPLUS"
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "PATEL",
-        "first": "SUSAN",
-        "middle_initial": null,
+        "last": "NOWAK",
+        "first": "GUADALUPE",
+        "middle_initial": "L",
         "suffix": null
       },
+      "date_of_birth": "1962-10-24",
+      "sex": "F",
       "address": {
-        "line1": "8883 COLLEGE BLVD",
+        "line1": "9842 MONROE RD",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
         "zip": "43085"
       },
-      "date_of_birth": "1949-02-07",
-      "sex": "F"
+      "phone": "(614) 555-0185",
+      "relationship_to_insured": "self",
+      "account_number": "PT932395"
     },
-    "admission": {
-      "date": "2026-09-11",
-      "hour": "18",
-      "type": "1",
-      "point_of_origin": "1"
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
     },
-    "discharge_hour": null,
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "PATEL",
-        "first": "SUSAN",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "address": {
-        "line1": "8883 COLLEGE BLVD",
-        "line2": null,
-        "city": "COLUMBUS",
-        "state": "OH",
-        "zip": "43085"
-      }
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-09-14"
     },
-    "value_codes": [],
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "H25.13"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0300",
-        "description": "LABORATORY",
-        "hcpcs": "81003",
+        "line_number": 1,
+        "date_from": "2026-09-11",
+        "date_to": "2026-09-11",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "92004",
         "modifiers": [],
-        "rate": null,
-        "service_date": "2026-09-11",
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 258.0,
         "units": 1,
-        "total_charges": 68.22,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0306",
-        "description": "LAB/BACT-MICRO",
-        "hcpcs": "87086",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-09-11",
-        "units": 1,
-        "total_charges": 204.65,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": "99283",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-09-11",
-        "units": 1,
-        "total_charges": 1798.46,
-        "non_covered_charges": null,
-        "line_number": 3
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1641061423",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 2071.33,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-09-24",
-    "payers": [
-      {
-        "name": "MEDICARE PART A - CGS ADMINISTRATORS",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "PATEL",
-          "first": "SUSAN",
-          "middle_initial": null,
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "4GF0C57MA19",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "N39.0",
-      "poa": null
+    "federal_tax_id": {
+      "number": "749521144",
+      "type": "EIN"
     },
-    "other_diagnoses": [],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [
-      "N39.0"
-    ],
-    "pps_code": null,
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1239540754",
-      "last": "JAMES",
-      "first": "SHIRLEY"
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 258.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "CHRISTOPHER N ADAMS MD",
+      "date": "2026-09-14"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": null,
+    "billing_provider": {
+      "name": "FAIRMONT EYE ASSOCIATES PLLC",
+      "address": {
+        "line1": "8158 RIDGE WAY",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      },
+      "phone": "(614) 555-0100",
+      "npi": "2651754220",
+      "other_id": "ZZ207W00000X"
     }
   },
   "metadata": {
-    "scenario": "op_ed_uti",
-    "setting": "outpatient",
-    "payer_category": "medicare",
+    "scenario": "ophthalmology_cataract",
+    "specialty": "Ophthalmology",
+    "setting": "professional",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "MEDICARE",
+    "payer_plan": "CIGNA LOCALPLUS",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 77,
-    "length_of_stay": null,
-    "drg_note": null,
+    "patient_age": 63,
+    "rendering_provider": {
+      "name": "CHRISTOPHER N ADAMS MD",
+      "npi": "1641061423",
+      "taxonomy": "207W00000X"
+    },
     "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0450": "EMERG ROOM",
-        "0300": "LABORATORY",
-        "0306": "LAB/BACT-MICRO"
+      "icd10cm": {
+        "H25.13": "Age-related nuclear cataract, bilateral"
       },
       "cpt_hcpcs": {
-        "99283": "ED visit, moderate complexity",
-        "81003": "Urinalysis, automated, without microscopy",
-        "87086": "Urine culture, quantitative colony count"
-      },
-      "icd10cm": {
-        "N39.0": "Urinary tract infection, site not specified"
+        "92004": "Eye exam, new patient, comprehensive"
       }
     },
     "rng_key": "20261204:33:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

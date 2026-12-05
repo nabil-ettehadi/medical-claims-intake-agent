@@ -5,26 +5,37 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JL)",
+      "name": "TRICARE EAST REGION (HUMANA MILITARY)",
       "address": {
         "line1": "PO BOX 14517",
         "line2": null,
-        "city": "FARGO",
-        "state": "ND",
-        "zip": "58108"
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40201"
       }
     },
-    "insurance_type": "MEDICARE",
+    "insurance_type": "TRICARE",
     "insured": {
-      "id": "3HE2DV7RG40",
-      "name": null,
-      "address": null,
+      "id": "23121876240",
+      "name": {
+        "last": "NELSON",
+        "first": "DEBORAH",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "address": {
+        "line1": "4492 PRAIRIE RD",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237"
+      },
       "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1977-12-24",
+      "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": null
+      "insurance_plan_name": "TRICARE SELECT"
     },
     "patient": {
       "name": {
@@ -33,7 +44,7 @@
         "middle_initial": "D",
         "suffix": null
       },
-      "date_of_birth": "1945-12-03",
+      "date_of_birth": "1977-12-24",
       "sex": "F",
       "address": {
         "line1": "4492 PRAIRIE RD",
@@ -42,9 +53,9 @@
         "state": "PA",
         "zip": "15237"
       },
-      "phone": "(412) 555-0135",
+      "phone": null,
       "relationship_to_insured": "self",
-      "account_number": "PT195650730"
+      "account_number": "A766425"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -56,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-03-23"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -64,112 +75,110 @@
     "unable_to_work": null,
     "referring_provider": {
       "qualifier": "DK",
-      "name": "FRANCES JOHNSON DO",
-      "npi": "1198620613"
+      "name": "JOAN MITCHELL NP",
+      "npi": "1464751605"
     },
     "hospitalization_dates": null,
-    "additional_claim_information": "CORRECTED CLAIM",
+    "additional_claim_information": null,
     "outside_lab": {
       "yes": false,
       "charges": null
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "M25.561"
+      "R55"
     ],
-    "resubmission": {
-      "code": "7",
-      "original_ref_no": "0927794652961"
-    },
+    "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-02-27",
-        "date_to": "2026-02-27",
+        "date_from": "2026-03-20",
+        "date_to": "2026-03-20",
         "place_of_service": "22",
         "emergency": null,
-        "procedure_code": "73721",
+        "procedure_code": "70450",
         "modifiers": [
-          "26",
-          "RT"
+          "26"
         ],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 565.0,
+        "charges": 130.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1448640247",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1085622128",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "82-9473076",
+      "number": "712931349",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 565.0,
+    "total_charge": 130.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "MICHELLE WHITE DO",
-      "date": "2026-03-09"
+      "name": "GEORGE P MORALES MD",
+      "date": "2026-03-23"
     },
     "service_facility": {
-      "name": "OAK PARK MEMORIAL HOSPITAL",
+      "name": "ST DOMINIC HOSPITAL",
       "address": {
-        "line1": "2824 MAGNOLIA LN",
+        "line1": "6732 COLLEGE RD",
         "line2": null,
         "city": "PITTSBURGH",
         "state": "PA",
-        "zip": "15222"
+        "zip": "15237"
       },
-      "npi": "2178015758"
+      "npi": "2309269621"
     },
     "billing_provider": {
-      "name": "PITTSBURGH IMAGING PHYSICIANS LLC",
+      "name": "OAK PARK RADIOLOGY ASSOCIATES LLC",
       "address": {
-        "line1": "7916 COLLEGE DR",
+        "line1": "7786 PINE AVE",
         "line2": null,
         "city": "PITTSBURGH",
         "state": "PA",
         "zip": "15213"
       },
-      "phone": "(412) 555-0189",
-      "npi": "2743752158",
-      "other_id": null
+      "phone": "(412) 555-0126",
+      "npi": "2502136809",
+      "other_id": "ZZ2085R0202X"
     }
   },
   "metadata": {
-    "scenario": "radiology_mri_knee_read",
+    "scenario": "radiology_ct_head_read",
     "specialty": "Radiology",
     "setting": "professional",
-    "payer_category": "medicare",
+    "payer_category": "tricare",
     "payer_subtype": null,
-    "payer_plan": "MEDICARE",
+    "payer_plan": "TRICARE SELECT",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 80,
+    "patient_age": 48,
     "rendering_provider": {
-      "name": "MICHELLE WHITE DO",
-      "npi": "1448640247",
+      "name": "GEORGE P MORALES MD",
+      "npi": "1085622128",
       "taxonomy": "2085R0202X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "73721": "MRI lower extremity joint without contrast"
-      },
       "icd10cm": {
-        "M25.561": "Pain in right knee"
+        "R55": "Syncope and collapse"
+      },
+      "cpt_hcpcs": {
+        "70450": "CT head/brain without contrast"
       }
     },
     "rng_key": "20261204:73:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -5,46 +5,57 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+      "name": "GEORGIA MEDICAID",
       "address": {
         "line1": "PO BOX 305755",
         "line2": null,
-        "city": "AUGUSTA",
+        "city": "ATLANTA",
         "state": "GA",
-        "zip": "30903"
+        "zip": "30303"
       }
     },
-    "insurance_type": "MEDICARE",
+    "insurance_type": "MEDICAID",
     "insured": {
-      "id": "6JX6PF4NT65",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
-    },
-    "patient": {
+      "id": "3965245765",
       "name": {
-        "last": "NOWAK",
+        "last": "ROBERTS",
         "first": "GLORIA",
-        "middle_initial": "N",
+        "middle_initial": "H",
         "suffix": null
       },
-      "date_of_birth": "1950-09-25",
-      "sex": "F",
       "address": {
-        "line1": "287 CEDAR DR UNIT 426",
+        "line1": "8677 FOREST DR",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
         "zip": "30303"
       },
-      "phone": "(404) 555-0162",
+      "phone": "(404) 555-0181",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "GEORGIA MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "ROBERTS",
+        "first": "GLORIA",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1970-09-25",
+      "sex": "F",
+      "address": {
+        "line1": "8677 FOREST DR",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      },
+      "phone": "(404) 555-0181",
       "relationship_to_insured": "self",
-      "account_number": "PT221138"
+      "account_number": "A7790024"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -56,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-02-03"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -75,6 +86,7 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
@@ -82,52 +94,55 @@
         "date_to": "2026-01-28",
         "place_of_service": "22",
         "emergency": null,
-        "procedure_code": "G0121",
-        "modifiers": [],
+        "procedure_code": "45378",
+        "modifiers": [
+          "33"
+        ],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 1000.0,
+        "charges": 1331.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1487504544",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1059625883",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "51-7790024",
+      "number": "514505305",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 1000.0,
+    "total_charge": 1331.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "OLIVIA WATTS MD",
-      "date": "2026-02-02"
+      "name": "STEVEN P PATEL MD",
+      "date": "2026-02-03"
     },
     "service_facility": {
-      "name": "LAKEVIEW MEMORIAL HOSPITAL",
+      "name": "BRIDGEWATER MEMORIAL HOSPITAL",
       "address": {
-        "line1": "2512 MEDICAL CENTER DR",
-        "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30309"
-      },
-      "npi": "2117081150"
-    },
-    "billing_provider": {
-      "name": "ATLANTA DIGESTIVE HEALTH PC",
-      "address": {
-        "line1": "2654 JACKSON WAY",
+        "line1": "150 MEDICAL CENTER DR",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
         "zip": "30318"
       },
-      "phone": "(404) 555-0175",
-      "npi": "2785502131",
+      "npi": "2801309933"
+    },
+    "billing_provider": {
+      "name": "ATLANTA DIGESTIVE HEALTH LLC",
+      "address": {
+        "line1": "6252 BIRCH DR",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      },
+      "phone": "(404) 555-0137",
+      "npi": "2935069494",
       "other_id": null
     }
   },
@@ -135,31 +150,31 @@
     "scenario": "colonoscopy",
     "specialty": "Gastroenterology",
     "setting": "professional",
-    "payer_category": "medicare",
-    "payer_subtype": null,
-    "payer_plan": "MEDICARE",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "GEORGIA MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 75,
+    "patient_age": 55,
     "rendering_provider": {
-      "name": "OLIVIA WATTS MD",
-      "npi": "1487504544",
+      "name": "STEVEN P PATEL MD",
+      "npi": "1059625883",
       "taxonomy": "207RG0100X"
     },
-    "difficulty": "easy",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "G0121": "Colorectal cancer screening; colonoscopy, not high risk"
-      },
       "icd10cm": {
         "Z12.11": "Encounter for screening for malignant neoplasm of colon"
+      },
+      "cpt_hcpcs": {
+        "45378": "Colonoscopy, diagnostic"
       }
     },
     "rng_key": "20261204:88:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

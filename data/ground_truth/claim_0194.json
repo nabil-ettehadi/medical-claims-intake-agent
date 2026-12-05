@@ -3,70 +3,61 @@
     "claim_id": "claim_0194",
     "form_type": "CMS-1500",
     "form_version": "02/12",
-    "page_count": 2,
+    "page_count": 1,
     "payer": {
-      "name": "UNITEDHEALTHCARE",
+      "name": "MOLINA HEALTHCARE OF CALIFORNIA",
       "address": {
-        "line1": "PO BOX 72676",
+        "line1": "PO BOX 01768",
         "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30374"
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95814"
       }
     },
-    "insurance_type": "GROUP HEALTH PLAN",
+    "insurance_type": "MEDICAID",
     "insured": {
-      "id": "551767208",
+      "id": "2676350653",
       "name": {
-        "last": "MACKENZIE",
-        "first": "JOSE",
-        "middle_initial": "T",
+        "last": "MILLER",
+        "first": "SOFIA",
+        "middle_initial": null,
         "suffix": null
       },
       "address": {
-        "line1": "6680 FRANKLIN LN UNIT 265",
+        "line1": "8050 MADISON BLVD",
         "line2": null,
         "city": "SACRAMENTO",
         "state": "CA",
         "zip": "95814"
       },
       "phone": null,
-      "policy_group_or_feca_number": "831856",
-      "date_of_birth": "1986-11-14",
-      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
       "other_claim_id": null,
-      "insurance_plan_name": "UHC NAVIGATE HMO"
+      "insurance_plan_name": "MOLINA HEALTHCARE OF CALIFORNIA MEDICAID"
     },
     "patient": {
       "name": {
-        "last": "MACKENZIE",
-        "first": "JOSE",
-        "middle_initial": "T",
+        "last": "MILLER",
+        "first": "SOFIA",
+        "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1986-11-14",
-      "sex": "M",
+      "date_of_birth": "1984-01-10",
+      "sex": "F",
       "address": {
-        "line1": "6680 FRANKLIN LN UNIT 265",
+        "line1": "8050 MADISON BLVD",
         "line2": null,
         "city": "SACRAMENTO",
         "state": "CA",
         "zip": "95814"
       },
-      "phone": "(916) 555-0109",
+      "phone": null,
       "relationship_to_insured": "self",
-      "account_number": "ACCT842200155"
+      "account_number": "ACCT6444687"
     },
-    "other_insured": {
-      "insured_name": {
-        "last": "MACKENZIE",
-        "first": "OLIVIA",
-        "middle_initial": "G",
-        "suffix": null
-      },
-      "policy_or_group_number": "AL910755",
-      "insurance_plan_name": "BLUE SHIELD PPO"
-    },
+    "other_insured": null,
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
@@ -76,18 +67,17 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-07-12"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DN",
-      "name": "MICHAEL E TRAN PA-C",
-      "npi": "1049387545"
+    "referring_provider": null,
+    "hospitalization_dates": {
+      "from": "2026-07-06",
+      "to": "2026-07-08"
     },
-    "hospitalization_dates": null,
     "additional_claim_information": null,
     "outside_lab": {
       "yes": false,
@@ -95,300 +85,97 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "M25.562"
+      "K35.80"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-03-10",
-        "date_to": "2026-03-10",
-        "place_of_service": "11",
+        "date_from": "2026-07-07",
+        "date_to": "2026-07-07",
+        "place_of_service": "21",
         "emergency": null,
-        "procedure_code": "97161",
-        "modifiers": [
-          "GP"
-        ],
+        "procedure_code": "44970",
+        "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 226.0,
+        "charges": 3272.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-03-10",
-        "date_to": "2026-03-10",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 291.0,
-        "units": 3,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-03-10",
-        "date_to": "2026-03-10",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 184.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-03-10",
-        "date_to": "2026-03-10",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97112",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 101.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 5,
-        "date_from": "2026-03-13",
-        "date_to": "2026-03-13",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 291.0,
-        "units": 3,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 6,
-        "date_from": "2026-03-13",
-        "date_to": "2026-03-13",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 105.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 7,
-        "date_from": "2026-03-17",
-        "date_to": "2026-03-17",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 291.0,
-        "units": 3,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 8,
-        "date_from": "2026-03-17",
-        "date_to": "2026-03-17",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 92.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 9,
-        "date_from": "2026-03-17",
-        "date_to": "2026-03-17",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 105.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 10,
-        "date_from": "2026-03-17",
-        "date_to": "2026-03-17",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97112",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 101.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 11,
-        "date_from": "2026-03-21",
-        "date_to": "2026-03-21",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 194.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 12,
-        "date_from": "2026-03-21",
-        "date_to": "2026-03-21",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97112",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 101.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1045833377",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1105613495",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "87-7204291",
+      "number": "461649179",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": true,
-    "total_charge": 2082.0,
+    "has_other_health_plan": false,
+    "total_charge": 3272.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "MARK COHEN PT, DPT",
-      "date": "2026-03-27"
+      "name": "RAJ TAYLOR DO",
+      "date": "2026-07-12"
     },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "SACRAMENTO SPORTS AND SPINE REHAB LLC",
+    "service_facility": {
+      "name": "SUMMIT COMMUNITY HOSPITAL",
       "address": {
-        "line1": "6329 BROAD RD",
+        "line1": "370 HOSPITAL DR",
         "line2": null,
         "city": "SACRAMENTO",
         "state": "CA",
-        "zip": "95816"
+        "zip": "95814"
       },
-      "phone": "(916) 555-0131",
-      "npi": "2816997730",
-      "other_id": null
+      "npi": "2166939845"
+    },
+    "billing_provider": {
+      "name": "SACRAMENTO GENERAL SURGERY PLLC",
+      "address": {
+        "line1": "3464 ADAMS ST",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95814"
+      },
+      "phone": "(916) 555-0117",
+      "npi": "2091796047",
+      "other_id": "ZZ208600000X"
     }
   },
   "metadata": {
-    "scenario": "physical_therapy_series",
-    "specialty": "Physical Therapy",
+    "scenario": "surgeon_lap_appy",
+    "specialty": "General Surgery",
     "setting": "professional",
-    "payer_category": "commercial",
-    "payer_subtype": null,
-    "payer_plan": "UHC NAVIGATE HMO",
-    "secondary_payer": "BLUE SHIELD OF CALIFORNIA",
-    "secondary_payer_category": "commercial",
-    "patient_age": 39,
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "MOLINA HEALTHCARE OF CALIFORNIA MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 42,
     "rendering_provider": {
-      "name": "MARK COHEN PT, DPT",
-      "npi": "1045833377",
-      "taxonomy": "225100000X"
+      "name": "RAJ TAYLOR DO",
+      "npi": "1105613495",
+      "taxonomy": "208600000X"
     },
-    "difficulty": "hard",
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "97161": "PT evaluation, low complexity",
-        "97110": "Therapeutic exercise, each 15 minutes",
-        "97140": "Manual therapy techniques, each 15 minutes",
-        "97112": "Neuromuscular re-education, each 15 minutes",
-        "97530": "Therapeutic activities, each 15 minutes"
-      },
       "icd10cm": {
-        "M25.562": "Pain in left knee"
+        "K35.80": "Unspecified acute appendicitis"
+      },
+      "cpt_hcpcs": {
+        "44970": "Laparoscopic appendectomy"
       }
     },
     "rng_key": "20261204:194:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

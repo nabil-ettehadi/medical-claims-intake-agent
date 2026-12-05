@@ -5,57 +5,57 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "AETNA",
+      "name": "UNITEDHEALTHCARE",
       "address": {
-        "line1": "PO BOX 88469",
+        "line1": "PO BOX 69559",
         "line2": null,
-        "city": "EL PASO",
-        "state": "TX",
-        "zip": "79998"
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "W089084167",
+      "id": "908416776",
       "name": {
-        "last": "O'BRIEN",
-        "first": "SAMUEL",
-        "middle_initial": "S",
+        "last": "HUSSAIN",
+        "first": "PATRICIA",
+        "middle_initial": "B",
         "suffix": null
       },
       "address": {
-        "line1": "933 FAIRVIEW BLVD",
+        "line1": "7053 FAIRVIEW CT",
         "line2": null,
         "city": "BOISE",
         "state": "ID",
         "zip": "83702"
       },
       "phone": null,
-      "policy_group_or_feca_number": "7675074-298-29575",
-      "date_of_birth": "1962-01-13",
-      "sex": "M",
+      "policy_group_or_feca_number": "750742",
+      "date_of_birth": "1963-11-16",
+      "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "AETNA HMO"
+      "insurance_plan_name": "UHC OPTIONS PPO"
     },
     "patient": {
       "name": {
-        "last": "O'BRIEN",
-        "first": "SAMUEL",
-        "middle_initial": "S",
+        "last": "HUSSAIN",
+        "first": "PATRICIA",
+        "middle_initial": "B",
         "suffix": null
       },
-      "date_of_birth": "1962-01-13",
-      "sex": "M",
+      "date_of_birth": "1963-11-16",
+      "sex": "F",
       "address": {
-        "line1": "933 FAIRVIEW BLVD",
+        "line1": "7053 FAIRVIEW CT",
         "line2": null,
         "city": "BOISE",
         "state": "ID",
         "zip": "83702"
       },
-      "phone": "(208) 555-0182",
+      "phone": null,
       "relationship_to_insured": "self",
-      "account_number": "ACCT979361464"
+      "account_number": "ACCT80957477"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-01-25"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -83,35 +83,17 @@
     "icd_indicator": "0",
     "diagnosis_codes": [
       "L57.0",
+      "D49.2",
       "L82.1"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-01-23",
-        "date_to": "2026-01-23",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99213",
-        "modifiers": [
-          "25"
-        ],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 199.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1932082682",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-01-23",
-        "date_to": "2026-01-23",
+        "date_from": "2026-02-19",
+        "date_to": "2026-02-19",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "17000",
@@ -119,16 +101,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 177.0,
+        "charges": 171.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1932082682",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1355603790",
         "supplemental_info": null
       },
       {
-        "line_number": 3,
-        "date_from": "2026-01-23",
-        "date_to": "2026-01-23",
+        "line_number": 2,
+        "date_from": "2026-02-19",
+        "date_to": "2026-02-19",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "17003",
@@ -136,38 +119,59 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 196.0,
-        "units": 7,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1932082682",
+        "charges": 243.0,
+        "units": 9,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1355603790",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-19",
+        "date_to": "2026-02-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "11102",
+        "modifiers": [
+          "59"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 223.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1355603790",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "35-0130549",
+      "number": "587790862",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 572.0,
+    "total_charge": 637.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "AVA W BROOKS DO",
-      "date": "2026-01-25"
+      "name": "STEVEN C HARRIS DO",
+      "date": "2026-02-24"
     },
     "service_facility": null,
     "billing_provider": {
-      "name": "BOISE SKIN AND CANCER CENTER INC",
+      "name": "BOISE SKIN AND CANCER CENTER PLLC",
       "address": {
-        "line1": "4848 LAUREL TRL",
+        "line1": "6408 MEADOWBROOK CT",
         "line2": null,
         "city": "BOISE",
         "state": "ID",
-        "zip": "83706"
+        "zip": "83709"
       },
-      "phone": "(208) 555-0170",
-      "npi": "2095747715",
-      "other_id": null
+      "phone": "(208) 555-0131",
+      "npi": "2038181527",
+      "other_id": "ZZ207N00000X"
     }
   },
   "metadata": {
@@ -176,32 +180,33 @@
     "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "AETNA HMO",
+    "payer_plan": "UHC OPTIONS PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 64,
+    "patient_age": 62,
     "rendering_provider": {
-      "name": "AVA W BROOKS DO",
-      "npi": "1932082682",
+      "name": "STEVEN C HARRIS DO",
+      "npi": "1355603790",
       "taxonomy": "207N00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99213": "Office visit, established, low complexity",
-        "17000": "Destruction of premalignant lesion, first lesion",
-        "17003": "Destruction of premalignant lesions, 2-14, each"
-      },
       "icd10cm": {
+        "D49.2": "Neoplasm of unspecified behavior of bone, soft tissue, and skin",
         "L57.0": "Actinic keratosis",
         "L82.1": "Other seborrheic keratosis"
+      },
+      "cpt_hcpcs": {
+        "11102": "Tangential biopsy of skin, single lesion",
+        "17000": "Destruction of premalignant lesion, first lesion",
+        "17003": "Destruction of premalignant lesions, 2-14, each"
       }
     },
     "rng_key": "20261204:6:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

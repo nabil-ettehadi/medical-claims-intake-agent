@@ -1,258 +1,180 @@
 {
   "fields": {
     "claim_id": "claim_0121",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "WESTSIDE REGIONAL MEDICAL CENTER",
+    "payer": {
+      "name": "CIGNA HEALTHCARE",
       "address": {
-        "line1": "7762 HILL DR",
+        "line1": "PO BOX 23235",
         "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30309"
-      },
-      "phone": "(404) 555-0122",
-      "npi": "2252344587"
+        "city": "CHATTANOOGA",
+        "state": "TN",
+        "zip": "37422"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "97800233994",
-    "medical_record_number": "M190718",
-    "type_of_bill": "0111",
-    "federal_tax_id": "38-9872307",
-    "statement_period": {
-      "from": "2026-08-07",
-      "through": "2026-08-10"
-    },
-    "patient": {
-      "id": null,
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "U2944643101",
       "name": {
-        "last": "DE LA CRUZ",
-        "first": "JESSICA",
-        "middle_initial": "T",
+        "last": "GUTIERREZ",
+        "first": "WEI",
+        "middle_initial": null,
         "suffix": null
       },
       "address": {
-        "line1": "3084 MILL TRL",
+        "line1": "9407 LAKE LN",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
         "zip": "30318"
       },
-      "date_of_birth": "1992-07-04",
-      "sex": "F"
+      "phone": "(404) 555-0185",
+      "policy_group_or_feca_number": "3944022",
+      "date_of_birth": "1994-08-30",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "CIGNA CONNECT"
     },
-    "admission": {
-      "date": "2026-08-07",
-      "hour": "19",
-      "type": "2",
-      "point_of_origin": "1"
+    "patient": {
+      "name": {
+        "last": "GUTIERREZ",
+        "first": "WEI",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1994-08-30",
+      "sex": "M",
+      "address": {
+        "line1": "9407 LAKE LN",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
+      },
+      "phone": "(404) 555-0185",
+      "relationship_to_insured": "self",
+      "account_number": "A743907"
     },
-    "discharge_hour": "12",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": null,
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 3.0
-      }
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-01-20"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "F32.A"
     ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0122",
-        "description": "OB/2BED",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": 3033.0,
-        "service_date": null,
-        "units": 3,
-        "total_charges": 9099.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 48,
-        "total_charges": 2031.84,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 6,
-        "total_charges": 840.9,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 9,
-        "total_charges": 370.62,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0300",
-        "description": "LABORATORY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 19,
-        "total_charges": 2526.43,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0720",
-        "description": "LABOR ROOM/DELIVERY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "line_number": 1,
+        "date_from": "2026-01-14",
+        "date_to": "2026-01-14",
+        "place_of_service": "02",
+        "emergency": null,
+        "procedure_code": "90832",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 161.0,
         "units": 1,
-        "total_charges": 5730.7,
-        "non_covered_charges": null,
-        "line_number": 6
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "206730471",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 161.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "ANTHONY F ABDULLAH PSYD",
+      "date": "2026-01-20"
+    },
+    "service_facility": {
+      "name": "ANTHONY ABDULLAH PSYD",
+      "address": {
+        "line1": "7826 PARK WAY",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
       },
-      {
-        "revenue_code": "0370",
-        "description": "ANESTHESIA",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 3025.2,
-        "non_covered_charges": null,
-        "line_number": 7
-      }
-    ],
-    "total_charges": 23624.69,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-08-20",
-    "payers": [
-      {
-        "name": "AMBETTER FROM CENTENE",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "DE LA CRUZ",
-          "first": "THOMAS",
-          "middle_initial": "J",
-          "suffix": null
-        },
-        "relationship_code": "01",
-        "unique_id": "U743139440",
-        "group_name": "TRIDENT AEROSPACE CORP",
-        "group_number": "229820"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [
-      "TRIDENT AEROSPACE CORP"
-    ],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "O80",
-      "poa": "Y"
+      "npi": null
     },
-    "other_diagnoses": [
-      {
-        "code": "Z37.0",
-        "poa": null
+    "billing_provider": {
+      "name": "ANTHONY ABDULLAH PSYD",
+      "address": {
+        "line1": "7826 PARK WAY",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
       },
-      {
-        "code": "Z3A.39",
-        "poa": null
-      }
-    ],
-    "admitting_diagnosis": "O80",
-    "patient_reason_diagnoses": [],
-    "pps_code": "807",
-    "external_cause_codes": [],
-    "principal_procedure": {
-      "code": "10E0XZZ",
-      "date": "2026-08-07"
-    },
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1610798401",
-      "last": "HUSSAIN",
-      "first": "OMAR"
-    },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+      "phone": "(404) 555-0143",
+      "npi": "1078473059",
+      "other_id": "ZZ103T00000X"
     }
   },
   "metadata": {
-    "scenario": "ip_vaginal_delivery",
-    "setting": "inpatient",
+    "scenario": "telehealth_psychotherapy",
+    "specialty": "Psychology",
+    "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "AMBETTER ESSENTIAL CARE",
+    "payer_plan": "CIGNA CONNECT",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 34,
-    "length_of_stay": 3,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "patient_age": 31,
+    "rendering_provider": {
+      "name": "ANTHONY F ABDULLAH PSYD",
+      "npi": "1078473059",
+      "taxonomy": "103T00000X"
+    },
     "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0122": "OB/2BED",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0300": "LABORATORY",
-        "0720": "LABOR ROOM/DELIVERY",
-        "0370": "ANESTHESIA"
-      },
-      "icd10pcs": {
-        "10E0XZZ": "Delivery of products of conception, external approach"
-      },
       "icd10cm": {
-        "O80": "Encounter for full-term uncomplicated delivery",
-        "Z37.0": "Single live birth",
-        "Z3A.39": "39 weeks gestation of pregnancy"
+        "F32.A": "Depression, unspecified"
+      },
+      "cpt_hcpcs": {
+        "90832": "Psychotherapy, 30 minutes"
       }
     },
     "rng_key": "20261204:121:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

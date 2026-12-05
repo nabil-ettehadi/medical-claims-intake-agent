@@ -5,57 +5,57 @@
     "form_version": "02/12",
     "page_count": 2,
     "payer": {
-      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "name": "AETNA",
       "address": {
-        "line1": "PO BOX 026720",
+        "line1": "PO BOX 72001",
         "line2": null,
-        "city": "COLUMBUS",
-        "state": "OH",
-        "zip": "43215"
+        "city": "EL PASO",
+        "state": "TX",
+        "zip": "79998"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "DAV098636820",
+      "id": "W205586447",
       "name": {
-        "last": "HARRIS",
-        "first": "JOSEPH",
-        "middle_initial": "K",
+        "last": "BAKER",
+        "first": "GUADALUPE",
+        "middle_initial": "P",
         "suffix": null
       },
       "address": {
-        "line1": "5143 MONROE BLVD",
+        "line1": "6934 ADAMS RD",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
         "zip": "43085"
       },
-      "phone": null,
-      "policy_group_or_feca_number": "LM864471",
-      "date_of_birth": "2000-12-18",
-      "sex": "M",
+      "phone": "(614) 555-0155",
+      "policy_group_or_feca_number": "166909426719602",
+      "date_of_birth": "1982-09-28",
+      "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "BCBS PPO"
+      "insurance_plan_name": "AETNA OPEN ACCESS MANAGED CHOICE"
     },
     "patient": {
       "name": {
-        "last": "HARRIS",
-        "first": "JOSEPH",
-        "middle_initial": "K",
+        "last": "BAKER",
+        "first": "CARLOS",
+        "middle_initial": "P",
         "suffix": null
       },
-      "date_of_birth": "2000-12-18",
+      "date_of_birth": "1985-05-17",
       "sex": "M",
       "address": {
-        "line1": "5143 MONROE BLVD",
+        "line1": "6934 ADAMS RD",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
         "zip": "43085"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "A96040991"
+      "phone": "(614) 555-0155",
+      "relationship_to_insured": "spouse",
+      "account_number": "A461339"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-06-06"
+      "date": "2026-02-15"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -75,8 +75,8 @@
     "unable_to_work": null,
     "referring_provider": {
       "qualifier": "DN",
-      "name": "EMMA E ABDULLAH MD",
-      "npi": "1945263048"
+      "name": "EMMA K LARSON PA-C",
+      "npi": "1089265635"
     },
     "hospitalization_dates": null,
     "additional_claim_information": null,
@@ -86,15 +86,16 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "M75.101"
+      "M25.561"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-06-02",
-        "date_to": "2026-06-02",
+        "date_from": "2026-02-06",
+        "date_to": "2026-02-06",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "97161",
@@ -104,16 +105,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 204.0,
+        "charges": 231.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1562009377",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1056646551",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-06-02",
-        "date_to": "2026-06-02",
+        "date_from": "2026-02-06",
+        "date_to": "2026-02-06",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "97110",
@@ -123,35 +125,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 176.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1562009377",
+        "charges": 100.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1056646551",
         "supplemental_info": null
       },
       {
         "line_number": 3,
-        "date_from": "2026-06-02",
-        "date_to": "2026-06-02",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 168.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1562009377",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-06-02",
-        "date_to": "2026-06-02",
+        "date_from": "2026-02-06",
+        "date_to": "2026-02-06",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "97530",
@@ -161,16 +145,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 95.0,
+        "charges": 107.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1562009377",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1056646551",
         "supplemental_info": null
       },
       {
-        "line_number": 5,
-        "date_from": "2026-06-04",
-        "date_to": "2026-06-04",
+        "line_number": 4,
+        "date_from": "2026-02-09",
+        "date_to": "2026-02-09",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "97110",
@@ -180,16 +165,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 176.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1562009377",
+        "charges": 300.0,
+        "units": 3,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1056646551",
         "supplemental_info": null
       },
       {
-        "line_number": 6,
-        "date_from": "2026-06-04",
-        "date_to": "2026-06-04",
+        "line_number": 5,
+        "date_from": "2026-02-09",
+        "date_to": "2026-02-09",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "97140",
@@ -199,16 +185,58 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 84.0,
+        "charges": 94.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1562009377",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1056646551",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-02-11",
+        "date_to": "2026-02-11",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 200.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1056646551",
         "supplemental_info": null
       },
       {
         "line_number": 7,
-        "date_from": "2026-06-04",
-        "date_to": "2026-06-04",
+        "date_from": "2026-02-11",
+        "date_to": "2026-02-11",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 94.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1056646551",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-02-11",
+        "date_to": "2026-02-11",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "97530",
@@ -218,37 +246,58 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 95.0,
+        "charges": 107.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1562009377",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1056646551",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-02-11",
+        "date_to": "2026-02-11",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 103.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1056646551",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "39-6049800",
+      "number": "754733340",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 998.0,
-    "amount_paid": 75.0,
+    "total_charge": 1336.0,
+    "amount_paid": null,
     "physician_signature": {
-      "name": "HAROLD JACKSON PT, DPT",
-      "date": "2026-06-06"
+      "name": "CHRISTOPHER A KHAN PT, DPT",
+      "date": "2026-02-15"
     },
     "service_facility": null,
     "billing_provider": {
-      "name": "COLUMBUS SPORTS AND SPINE REHAB PC",
+      "name": "LAKEVIEW PHYSICAL THERAPY INC",
       "address": {
-        "line1": "1912 CHESTNUT TRL",
+        "line1": "9016 CEDAR LN",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
-        "zip": "43085"
+        "zip": "43215"
       },
-      "phone": "(614) 555-0175",
-      "npi": "2903459818",
+      "phone": "(614) 555-0125",
+      "npi": "2073933139",
       "other_id": null
     }
   },
@@ -258,32 +307,33 @@
     "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "BCBS PPO",
+    "payer_plan": "AETNA OPEN ACCESS MANAGED CHOICE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 25,
+    "patient_age": 40,
     "rendering_provider": {
-      "name": "HAROLD JACKSON PT, DPT",
-      "npi": "1562009377",
+      "name": "CHRISTOPHER A KHAN PT, DPT",
+      "npi": "1056646551",
       "taxonomy": "225100000X"
     },
-    "difficulty": "easy",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "97161": "PT evaluation, low complexity",
-        "97110": "Therapeutic exercise, each 15 minutes",
-        "97140": "Manual therapy techniques, each 15 minutes",
-        "97530": "Therapeutic activities, each 15 minutes"
-      },
       "icd10cm": {
-        "M75.101": "Unspecified rotator cuff tear, right shoulder, not traumatic"
+        "M25.561": "Pain in right knee"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97112": "Neuromuscular re-education, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97161": "PT evaluation, low complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
       }
     },
     "rng_key": "20261204:155:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

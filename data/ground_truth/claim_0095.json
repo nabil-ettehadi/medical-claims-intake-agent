@@ -1,40 +1,38 @@
 {
   "fields": {
     "claim_id": "claim_0095",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+    "billing_provider": {
+      "name": "EASTWOOD REGIONAL MEDICAL CENTER",
       "address": {
-        "line1": "PO BOX 331455",
+        "line1": "3328 HEALTH PKWY",
         "line2": null,
-        "city": "MADISON",
-        "state": "WI",
-        "zip": "53708"
-      }
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      },
+      "phone": "(404) 555-0126",
+      "npi": "2913074128"
     },
-    "insurance_type": "MEDICARE",
-    "insured": {
-      "id": "7JF0X52AN59",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
+    "pay_to_provider": null,
+    "patient_control_number": "691198761",
+    "medical_record_number": "M7417907",
+    "type_of_bill": "0111",
+    "federal_tax_id": "20-6094601",
+    "statement_period": {
+      "from": "2026-04-25",
+      "through": "2026-04-28"
     },
     "patient": {
+      "id": null,
       "name": {
         "last": "WRIGHT",
         "first": "MICHELLE",
         "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1955-02-06",
-      "sex": "F",
       "address": {
         "line1": "7636 MARKET TRL",
         "line2": null,
@@ -42,169 +40,282 @@
         "state": "GA",
         "zip": "30309"
       },
-      "phone": "(404) 555-0106",
-      "relationship_to_insured": "self",
-      "account_number": "A254043375"
+      "date_of_birth": "1968-04-17",
+      "sex": "F"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-04-25",
+      "hour": "07",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": null
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "I10",
-      "F17.210",
-      "E78.5",
-      "K21.9"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "discharge_hour": "09",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-02-13",
-        "date_to": "2026-02-13",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99213",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B",
-          "C",
-          "D"
-        ],
-        "charges": 166.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1193927583",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-02-13",
-        "date_to": "2026-02-13",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "80048",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 49.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1193927583",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-02-13",
-        "date_to": "2026-02-13",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "36415",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 18.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1193927583",
-        "supplemental_info": null
+        "code": "80",
+        "amount": 3.0
       }
     ],
-    "federal_tax_id": {
-      "number": "75-4124658",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 233.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "DESHAWN LOPEZ DO",
-      "date": "2026-02-16"
-    },
-    "service_facility": {
-      "name": "NORTHGATE INTERNAL MEDICINE PC",
-      "address": {
-        "line1": "5408 MAGNOLIA TRL",
-        "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30309"
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 1860.0,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 5580.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "npi": "2300685676"
-    },
-    "billing_provider": {
-      "name": "NORTHGATE INTERNAL MEDICINE PC",
-      "address": {
-        "line1": "5408 MAGNOLIA TRL",
-        "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30309"
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 3441.09,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
       },
-      "phone": "(404) 555-0109",
-      "npi": "2300685676",
-      "other_id": null
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 615.64,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 16,
+        "total_charges": 1291.52,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 536.62,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 1001.46,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 861.15,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2869.19,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0480",
+        "description": "CARDIOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 5569.88,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0731",
+        "description": "TELEMETRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 1352.61,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      }
+    ],
+    "total_charges": 23119.16,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-30",
+    "payers": [
+      {
+        "name": "CIGNA HEALTHCARE",
+        "health_plan_id": "62308",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "GUTIERREZ",
+          "first": "ROBERT",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "U6523763001",
+        "group_name": "LAKESHORE RETAIL GROUP",
+        "group_number": "6739104"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "I13.0",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I50.23",
+        "poa": "Y"
+      },
+      {
+        "code": "N18.4",
+        "poa": "Y"
+      },
+      {
+        "code": "N17.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      },
+      {
+        "code": "E11.22",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "I13.0",
+    "patient_reason_diagnoses": [],
+    "pps_code": "291",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1689530875",
+      "last": "CAMPBELL",
+      "first": "PRIYA"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "pcp_hypertension",
-    "specialty": "Internal Medicine",
-    "setting": "professional",
-    "payer_category": "medicare",
+    "scenario": "ip_heart_failure",
+    "setting": "inpatient",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "MEDICARE",
+    "payer_plan": "CIGNA OPEN ACCESS PLUS",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 71,
-    "rendering_provider": {
-      "name": "DESHAWN LOPEZ DO",
-      "npi": "1193927583",
-      "taxonomy": "207R00000X"
-    },
+    "patient_age": 58,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99213": "Office visit, established, low complexity",
-        "80048": "Basic metabolic panel",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "I10": "Essential (primary) hypertension",
-        "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
-        "E78.5": "Hyperlipidemia, unspecified",
-        "K21.9": "Gastro-esophageal reflux disease without esophagitis"
+        "E11.22": "Type 2 diabetes mellitus with diabetic chronic kidney disease",
+        "G47.33": "Obstructive sleep apnea (adult) (pediatric)",
+        "I13.0": "Hypertensive heart and CKD with heart failure and stage 1-4/unsp CKD",
+        "I50.23": "Acute on chronic systolic (congestive) heart failure",
+        "N17.9": "Acute kidney failure, unspecified",
+        "N18.4": "Chronic kidney disease, stage 4 (severe)",
+        "Z79.01": "Long term (current) use of anticoagulants"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0402": "ULTRASOUND",
+        "0450": "EMERG ROOM",
+        "0480": "CARDIOLOGY",
+        "0731": "TELEMETRY"
       }
     },
     "rng_key": "20261204:95:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

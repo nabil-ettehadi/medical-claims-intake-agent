@@ -5,88 +5,80 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "CEDAR HILLS HEALTH SYSTEM",
+      "name": "HIGHLAND PARK REGIONAL MEDICAL CENTER",
       "address": {
-        "line1": "8338 PRAIRIE DR",
+        "line1": "535 HOSPITAL DR",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
-        "zip": "30318"
+        "zip": "30303"
       },
-      "phone": "(404) 555-0170",
-      "npi": "2413551104"
+      "phone": "(404) 555-0112",
+      "npi": "2517821809"
     },
     "pay_to_provider": null,
-    "patient_control_number": "8227937357",
-    "medical_record_number": "34252764",
+    "patient_control_number": "8893016458",
+    "medical_record_number": "MR7937357",
     "type_of_bill": "0111",
-    "federal_tax_id": "82-7361332",
+    "federal_tax_id": "83-6388353",
     "statement_period": {
-      "from": "2026-01-21",
-      "through": "2026-01-24"
+      "from": "2026-04-16",
+      "through": "2026-04-20"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "O'BRIEN",
-        "first": "MARGARET",
-        "middle_initial": null,
+        "last": "MARTINEZ",
+        "first": "ZOE",
+        "middle_initial": "P",
         "suffix": null
       },
       "address": {
-        "line1": "4017 HIGH AVE",
+        "line1": "4251 E MONROE PL STE 431",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
-        "zip": "30318"
+        "zip": "30309"
       },
-      "date_of_birth": "2005-05-07",
+      "date_of_birth": "1959-05-13",
       "sex": "F"
     },
     "admission": {
-      "date": "2026-01-21",
-      "hour": "08",
-      "type": "2",
+      "date": "2026-04-16",
+      "hour": "09",
+      "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "09",
-    "patient_discharge_status": "01",
+    "discharge_hour": "15",
+    "patient_discharge_status": "62",
     "condition_codes": [],
     "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "O'BRIEN",
-        "first": "MARGARET",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "address": {
-        "line1": "4017 HIGH AVE",
-        "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30318"
+    "occurrence_codes": [
+      {
+        "code": "05",
+        "date": "2026-04-15"
       }
-    },
+    ],
+    "occurrence_spans": [],
+    "responsible_party": null,
     "value_codes": [
       {
         "code": "80",
-        "amount": 3.0
+        "amount": 4.0
       }
     ],
     "service_lines": [
       {
-        "revenue_code": "0122",
-        "description": "OB/2BED",
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 2561.0,
+        "rate": 2688.0,
         "service_date": null,
-        "units": 3,
-        "total_charges": 7683.0,
+        "units": 4,
+        "total_charges": 10752.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
@@ -96,9 +88,10 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 11,
-        "total_charges": 607.97,
+        "units": 20,
+        "total_charges": 771.6,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 2
       },
       {
@@ -108,46 +101,89 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 11,
-        "total_charges": 705.98,
+        "units": 9,
+        "total_charges": 539.82,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 3
       },
       {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
+        "revenue_code": "0272",
+        "description": "STERILE SUPPLY",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 14,
-        "total_charges": 800.1,
+        "units": 3,
+        "total_charges": 250.02,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 4
       },
       {
-        "revenue_code": "0300",
-        "description": "LABORATORY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 12,
-        "total_charges": 1416.36,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0720",
-        "description": "LABOR ROOM/DELIVERY",
+        "revenue_code": "0278",
+        "description": "SUPPLY/IMPLANTS",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 7087.67,
+        "total_charges": 5773.41,
         "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 1291.08,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 496.68,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0320",
+        "description": "DX X-RAY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 1093.98,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 11330.42,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
       },
       {
         "revenue_code": "0370",
@@ -157,18 +193,84 @@
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 3058.61,
+        "total_charges": 1941.98,
         "non_covered_charges": null,
-        "line_number": 7
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 826.48,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 400.34,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3631.49,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3176.52,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 185.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
       }
     ],
-    "total_charges": 21359.69,
+    "total_charges": 42460.82,
     "total_non_covered_charges": null,
-    "creation_date": "2026-02-03",
+    "creation_date": "2026-04-30",
     "payers": [
       {
-        "name": "CARESOURCE GEORGIA",
-        "health_plan_id": "68186",
+        "name": "MEDICARE PART A",
+        "health_plan_id": null,
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -178,13 +280,13 @@
     "insureds": [
       {
         "name": {
-          "last": "O'BRIEN",
-          "first": "MARGARET",
-          "middle_initial": null,
+          "last": "MARTINEZ",
+          "first": "ZOE",
+          "middle_initial": "P",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "230900158740",
+        "unique_id": "3HC9AA1NV74",
         "group_name": null,
         "group_number": null
       }
@@ -194,34 +296,43 @@
     "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "O80",
+      "code": "S72.001A",
       "poa": "Y"
     },
     "other_diagnoses": [
       {
-        "code": "Z37.0",
-        "poa": null
+        "code": "D62",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "S72.001A",
+    "patient_reason_diagnoses": [],
+    "pps_code": "481",
+    "external_cause_codes": [
+      {
+        "code": "W19.XXXA",
+        "poa": "Y"
       },
       {
-        "code": "Z3A.39",
+        "code": "Y92.009",
         "poa": null
       }
     ],
-    "admitting_diagnosis": "O80",
-    "patient_reason_diagnoses": [],
-    "pps_code": "807",
-    "external_cause_codes": [],
     "principal_procedure": {
-      "code": "10E0XZZ",
-      "date": "2026-01-22"
+      "code": "0QS604Z",
+      "date": "2026-04-16"
     },
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1217506447",
-      "last": "MURPHY",
-      "first": "FATIMA"
+      "npi": "1178954776",
+      "last": "KHAN",
+      "first": "JOAN"
     },
-    "operating_provider": null,
+    "operating_provider": {
+      "npi": "1818680302",
+      "last": "BUTLER",
+      "first": "AMANDA"
+    },
     "other_providers": [],
     "remarks": null,
     "code_code": {
@@ -230,41 +341,51 @@
     }
   },
   "metadata": {
-    "scenario": "ip_vaginal_delivery",
+    "scenario": "ip_hip_fracture",
     "setting": "inpatient",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_managed_care",
-    "payer_plan": "CARESOURCE GEORGIA MEDICAID",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 20,
-    "length_of_stay": 3,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "moderate",
+    "patient_age": 66,
+    "length_of_stay": 4,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "easy",
     "code_descriptions": {
+      "icd10cm": {
+        "D62": "Acute posthemorrhagic anemia",
+        "S72.001A": "Fracture of unspecified part of neck of right femur, initial, closed",
+        "W19.XXXA": "Unspecified fall, initial encounter",
+        "Y92.009": "Unspecified place in unspecified non-institutional residence"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "0QS604Z": "Reposition right upper femur with internal fixation device, open"
+      },
       "revenue": {
-        "0122": "OB/2BED",
+        "0120": "ROOM-BOARD/SEMI",
         "0250": "PHARMACY",
         "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0300": "LABORATORY",
-        "0720": "LABOR ROOM/DELIVERY",
-        "0370": "ANESTHESIA"
-      },
-      "icd10pcs": {
-        "10E0XZZ": "Delivery of products of conception, external approach"
-      },
-      "icd10cm": {
-        "O80": "Encounter for full-term uncomplicated delivery",
-        "Z37.0": "Single live birth",
-        "Z3A.39": "39 weeks gestation of pregnancy"
+        "0272": "STERILE SUPPLY",
+        "0278": "SUPPLY/IMPLANTS",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0320": "DX X-RAY",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0420": "PHYSICAL THERP",
+        "0424": "PHYS THERP/EVAL",
+        "0450": "EMERG ROOM",
+        "0710": "RECOVERY ROOM",
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:129:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

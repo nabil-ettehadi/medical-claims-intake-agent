@@ -1,51 +1,38 @@
 {
   "fields": {
     "claim_id": "claim_0084",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+    "billing_provider": {
+      "name": "STONEBRIDGE HEALTH SYSTEM",
       "address": {
-        "line1": "PO BOX 439316",
-        "line2": null,
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "zip": "40201"
-      }
-    },
-    "insurance_type": "TRICARE",
-    "insured": {
-      "id": "04518875157",
-      "name": {
-        "last": "SULLIVAN",
-        "first": "MINH",
-        "middle_initial": "K",
-        "suffix": null
-      },
-      "address": {
-        "line1": "7046 CHESTNUT BLVD",
+        "line1": "4601 WELLNESS WAY",
         "line2": null,
         "city": "LOUISVILLE",
         "state": "KY",
         "zip": "40220"
       },
-      "phone": null,
-      "policy_group_or_feca_number": null,
-      "date_of_birth": "1971-07-07",
-      "sex": "M",
-      "other_claim_id": null,
-      "insurance_plan_name": "TRICARE PRIME"
+      "phone": "(502) 555-0117",
+      "npi": "2419200896"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "92094234554",
+    "medical_record_number": "67269962",
+    "type_of_bill": "0111",
+    "federal_tax_id": "45-4584749",
+    "statement_period": {
+      "from": "2026-09-03",
+      "through": "2026-09-05"
     },
     "patient": {
+      "id": null,
       "name": {
         "last": "SULLIVAN",
-        "first": "MINH",
+        "first": "DANIEL",
         "middle_initial": "K",
         "suffix": null
       },
-      "date_of_birth": "1971-07-07",
-      "sex": "M",
       "address": {
         "line1": "7046 CHESTNUT BLVD",
         "line2": null,
@@ -53,124 +40,278 @@
         "state": "KY",
         "zip": "40220"
       },
-      "phone": "(502) 555-0146",
-      "relationship_to_insured": "self",
-      "account_number": "PT893429408"
+      "date_of_birth": "1974-07-22",
+      "sex": "M"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-09-03",
+      "hour": "01",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": null
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "F43.23"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "discharge_hour": "18",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-03-25",
-        "date_to": "2026-03-25",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "90791",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 400.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": null,
-        "supplemental_info": null
+        "code": "11",
+        "date": "2026-09-03"
       }
     ],
-    "federal_tax_id": {
-      "number": "41-9465480",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 400.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "AIDEN N KOWALSKI PHD",
-      "date": "2026-03-27"
-    },
-    "service_facility": {
-      "name": "AIDEN KOWALSKI PHD",
-      "address": {
-        "line1": "4125 ORCHARD WAY",
-        "line2": null,
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "zip": "40220"
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2675.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 5350.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "npi": "1042312847"
-    },
-    "billing_provider": {
-      "name": "AIDEN KOWALSKI PHD",
-      "address": {
-        "line1": "4125 ORCHARD WAY",
-        "line2": null,
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "zip": "40220"
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 49,
+        "total_charges": 6812.47,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
       },
-      "phone": "(502) 555-0171",
-      "npi": "1042312847",
-      "other_id": "ZZ103T00000X"
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 736.5,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 1108.35,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 573.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0351",
+        "description": "CT SCAN/HEAD",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2238.01,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 1129.74,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 348.21,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2488.44,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      }
+    ],
+    "total_charges": 21340.23,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-09-18",
+    "payers": [
+      {
+        "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "SULLIVAN",
+          "first": "DANIEL",
+          "middle_initial": "K",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "KLZ188751570",
+        "group_name": "TRIDENT AEROSPACE CORP",
+        "group_number": "HJ144939"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "TRIDENT AEROSPACE CORP"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "I63.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "I63.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "066",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1122161882",
+      "last": "GONZALEZ",
+      "first": "ISABELLA"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "psych_diagnostic_eval",
-    "specialty": "Psychology",
-    "setting": "professional",
-    "payer_category": "tricare",
+    "scenario": "ip_stroke",
+    "setting": "inpatient",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "TRICARE PRIME",
+    "payer_plan": "BCBS BLUECARD PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 54,
-    "rendering_provider": {
-      "name": "AIDEN N KOWALSKI PHD",
-      "npi": "1042312847",
-      "taxonomy": "103T00000X"
-    },
-    "difficulty": "easy",
+    "patient_age": 52,
+    "length_of_stay": 2,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "90791": "Psychiatric diagnostic evaluation"
-      },
       "icd10cm": {
-        "F43.23": "Adjustment disorder with mixed anxiety and depressed mood"
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "G47.33": "Obstructive sleep apnea (adult) (pediatric)",
+        "I63.9": "Cerebral infarction, unspecified"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0351": "CT SCAN/HEAD",
+        "0420": "PHYSICAL THERP",
+        "0424": "PHYS THERP/EVAL",
+        "0450": "EMERG ROOM",
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:84:0",
-    "planted_issues": [],
-    "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [
+      {
+        "type": "total_charge_mismatch",
+        "location": "FL47 line 23 (totals)",
+        "field_path": "total_charges",
+        "printed_value": 21340.23,
+        "expected_value": 21340.32,
+        "description": "Total charges do not equal the sum of the line charges in FL47."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

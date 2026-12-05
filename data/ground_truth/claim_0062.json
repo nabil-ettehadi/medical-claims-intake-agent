@@ -18,44 +18,44 @@
     "insured": {
       "id": "OSC71075104",
       "name": {
-        "last": "YOUNG",
-        "first": "CHARLES",
-        "middle_initial": "J",
+        "last": "MARTINEZ",
+        "first": "RUTH",
+        "middle_initial": "H",
         "suffix": null
       },
       "address": {
-        "line1": "6664 CHESTNUT DR",
+        "line1": "1030 W CHURCH WAY",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
         "zip": "43215"
       },
-      "phone": null,
+      "phone": "(614) 555-0173",
       "policy_group_or_feca_number": "516918",
-      "date_of_birth": "1981-09-20",
-      "sex": "M",
+      "date_of_birth": "1973-05-20",
+      "sex": "F",
       "other_claim_id": null,
       "insurance_plan_name": "OSCAR SILVER EPO"
     },
     "patient": {
       "name": {
-        "last": "YOUNG",
-        "first": "CHARLES",
-        "middle_initial": "J",
+        "last": "MARTINEZ",
+        "first": "RUTH",
+        "middle_initial": "H",
         "suffix": null
       },
-      "date_of_birth": "1981-09-20",
-      "sex": "M",
+      "date_of_birth": "1973-05-20",
+      "sex": "F",
       "address": {
-        "line1": "6664 CHESTNUT DR",
+        "line1": "1030 W CHURCH WAY",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
         "zip": "43215"
       },
-      "phone": "(614) 555-0146",
+      "phone": "(614) 555-0173",
       "relationship_to_insured": "self",
-      "account_number": "PT6105914"
+      "account_number": "A10419768"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -82,86 +82,64 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "Z00.01",
-      "Z68.30"
+      "K21.9",
+      "E78.5"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-08-10",
-        "date_to": "2026-08-10",
-        "place_of_service": "11",
+        "date_from": "2026-10-14",
+        "date_to": "2026-10-14",
+        "place_of_service": "10",
         "emergency": null,
-        "procedure_code": "99396",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
+        "procedure_code": "99214",
+        "modifiers": [
+          "95"
         ],
-        "charges": 307.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1228957845",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-08-10",
-        "date_to": "2026-08-10",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "36415",
-        "modifiers": [],
         "diagnosis_pointers": [
-          "A"
+          "A",
+          "B"
         ],
-        "charges": 21.0,
+        "charges": 260.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1228957845",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1315868442",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "83-0241041",
+      "number": "365666125",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 328.0,
-    "amount_paid": 20.0,
+    "total_charge": 260.0,
+    "amount_paid": null,
     "physician_signature": {
-      "name": "AISHA PETERSON MD",
-      "date": "2026-08-15"
+      "name": "THOMAS N LEWIS NP",
+      "date": "2026-10-21"
     },
-    "service_facility": {
-      "name": "LEWIS FAMILY PRACTICE PLLC",
-      "address": {
-        "line1": "6706 FAIRVIEW BLVD",
-        "line2": null,
-        "city": "COLUMBUS",
-        "state": "OH",
-        "zip": "43201"
-      },
-      "npi": "2493169710"
-    },
+    "service_facility": null,
     "billing_provider": {
-      "name": "LEWIS FAMILY PRACTICE PLLC",
+      "name": "COLUMBUS FAMILY MEDICINE INC",
       "address": {
-        "line1": "6706 FAIRVIEW BLVD",
+        "line1": "5745 WALNUT AVE",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
-        "zip": "43201"
+        "zip": "43085"
       },
-      "phone": "(614) 555-0143",
-      "npi": "2493169710",
+      "phone": "(614) 555-0111",
+      "npi": "2893171944",
       "other_id": null
     }
   },
   "metadata": {
-    "scenario": "preventive_adult",
+    "scenario": "telehealth_followup",
     "specialty": "Family Medicine",
     "setting": "professional",
     "payer_category": "commercial",
@@ -169,28 +147,27 @@
     "payer_plan": "OSCAR SILVER EPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 44,
+    "patient_age": 53,
     "rendering_provider": {
-      "name": "AISHA PETERSON MD",
-      "npi": "1228957845",
+      "name": "THOMAS N LEWIS NP",
+      "npi": "1315868442",
       "taxonomy": "207Q00000X"
     },
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99396": "Preventive visit, established, age 40-64",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "Z00.01": "General adult medical exam with abnormal findings",
-        "Z68.30": "Body mass index [BMI] 30.0-30.9, adult"
+        "E78.5": "Hyperlipidemia, unspecified",
+        "K21.9": "Gastro-esophageal reflux disease without esophagitis"
+      },
+      "cpt_hcpcs": {
+        "99214": "Office visit, established, moderate complexity"
       }
     },
     "rng_key": "20261204:62:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

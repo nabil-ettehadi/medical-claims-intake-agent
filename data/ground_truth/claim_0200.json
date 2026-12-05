@@ -5,57 +5,71 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "FAIRMONT REGIONAL MEDICAL CENTER",
+      "name": "SUMMIT HEALTH SYSTEM",
       "address": {
-        "line1": "2421 PRAIRIE BLVD",
-        "line2": null,
-        "city": "COLUMBUS",
-        "state": "OH",
-        "zip": "43201"
-      },
-      "phone": "(614) 555-0108",
-      "npi": "2684737986"
-    },
-    "pay_to_provider": null,
-    "patient_control_number": "66010789488",
-    "medical_record_number": "MR0018739",
-    "type_of_bill": "0111",
-    "federal_tax_id": "58-8953829",
-    "statement_period": {
-      "from": "2026-11-05",
-      "through": "2026-11-07"
-    },
-    "patient": {
-      "id": null,
-      "name": {
-        "last": "CHAVEZ",
-        "first": "JOSEPH",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "address": {
-        "line1": "3060 LAKE PL STE 243",
+        "line1": "2390 MEADOWBROOK LN",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
         "zip": "43085"
       },
-      "date_of_birth": "1963-12-27",
+      "phone": "(614) 555-0111",
+      "npi": "2331668741"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "302664191937",
+    "medical_record_number": "4451110",
+    "type_of_bill": "0111",
+    "federal_tax_id": "86-1542739",
+    "statement_period": {
+      "from": "2026-07-19",
+      "through": "2026-07-21"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "TAYLOR",
+        "first": "JOSEPH",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2673 PARK RD",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "date_of_birth": "1947-09-09",
       "sex": "M"
     },
     "admission": {
-      "date": "2026-11-05",
-      "hour": "14",
+      "date": "2026-07-19",
+      "hour": "04",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "11",
-    "patient_discharge_status": "01",
+    "discharge_hour": "15",
+    "patient_discharge_status": "03",
     "condition_codes": [],
     "accident_state": null,
     "occurrence_codes": [],
     "occurrence_spans": [],
-    "responsible_party": null,
+    "responsible_party": {
+      "name": {
+        "last": "TAYLOR",
+        "first": "JOSEPH",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2673 PARK RD",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      }
+    },
     "value_codes": [
       {
         "code": "80",
@@ -68,24 +82,13 @@
         "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 2664.0,
+        "rate": 2584.0,
         "service_date": null,
         "units": 2,
-        "total_charges": 5328.0,
+        "total_charges": 5168.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 2573.15,
-        "non_covered_charges": null,
-        "line_number": 2
       },
       {
         "revenue_code": "0250",
@@ -94,10 +97,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 12,
-        "total_charges": 2260.08,
+        "units": 21,
+        "total_charges": 3547.53,
         "non_covered_charges": null,
-        "line_number": 3
+        "supplemental_info": null,
+        "line_number": 2
       },
       {
         "revenue_code": "0258",
@@ -106,10 +110,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 6,
-        "total_charges": 664.92,
+        "units": 11,
+        "total_charges": 1647.91,
         "non_covered_charges": null,
-        "line_number": 4
+        "supplemental_info": null,
+        "line_number": 3
       },
       {
         "revenue_code": "0270",
@@ -118,10 +123,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 11,
-        "total_charges": 322.85,
+        "units": 12,
+        "total_charges": 828.84,
         "non_covered_charges": null,
-        "line_number": 5
+        "supplemental_info": null,
+        "line_number": 4
       },
       {
         "revenue_code": "0301",
@@ -130,9 +136,23 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 1090.88,
+        "units": 15,
+        "total_charges": 2924.85,
         "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0302",
+        "description": "LAB/IMMUNOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 102.4,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 6
       },
       {
@@ -142,43 +162,85 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 3,
-        "total_charges": 269.67,
+        "units": 10,
+        "total_charges": 995.3,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 7
       },
       {
-        "revenue_code": "0750",
-        "description": "GASTR-INTS SVS",
+        "revenue_code": "0351",
+        "description": "CT SCAN/HEAD",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 3621.3,
+        "total_charges": 2535.24,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 8
       },
       {
-        "revenue_code": "0310",
-        "description": "PATHOLOGY LAB",
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 494.04,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 317.16,
+        "total_charges": 380.0,
         "non_covered_charges": null,
-        "line_number": 9
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3271.28,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
       }
     ],
-    "total_charges": 16448.01,
+    "total_charges": 22450.39,
     "total_non_covered_charges": null,
-    "creation_date": "2026-11-21",
+    "creation_date": "2026-08-05",
     "payers": [
       {
-        "name": "UNITEDHEALTHCARE",
-        "health_plan_id": "87726",
+        "name": "MEDICARE PART A",
+        "health_plan_id": null,
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -188,55 +250,45 @@
     "insureds": [
       {
         "name": {
-          "last": "CHAVEZ",
+          "last": "TAYLOR",
           "first": "JOSEPH",
-          "middle_initial": null,
+          "middle_initial": "F",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "817932362",
-        "group_name": "SILVERLINE TELECOM",
-        "group_number": "913533"
+        "unique_id": "1V31UY3FJ62",
+        "group_name": null,
+        "group_number": null
       }
     ],
     "treatment_authorization_codes": [],
     "document_control_number": null,
-    "employer_names": [
-      "SILVERLINE TELECOM"
-    ],
+    "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "K92.2",
+      "code": "I63.9",
       "poa": "Y"
     },
     "other_diagnoses": [
       {
-        "code": "D62",
-        "poa": "U"
+        "code": "I10",
+        "poa": "Y"
       },
       {
-        "code": "Z79.01",
-        "poa": null
+        "code": "E55.9",
+        "poa": "Y"
       }
     ],
-    "admitting_diagnosis": "K92.2",
+    "admitting_diagnosis": "I63.9",
     "patient_reason_diagnoses": [],
-    "pps_code": "378",
+    "pps_code": "066",
     "external_cause_codes": [],
-    "principal_procedure": {
-      "code": "0DB68ZX",
-      "date": "2026-11-05"
-    },
-    "other_procedures": [
-      {
-        "code": "30233N1",
-        "date": "2026-11-05"
-      }
-    ],
+    "principal_procedure": null,
+    "other_procedures": [],
     "attending_provider": {
-      "npi": "1734451119",
-      "last": "ANDERSON",
-      "first": "CAROL"
+      "npi": "1441528167",
+      "last": "MORALES",
+      "first": "MIGUEL"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -247,44 +299,45 @@
     }
   },
   "metadata": {
-    "scenario": "ip_gi_bleed",
+    "scenario": "ip_stroke",
     "setting": "inpatient",
-    "payer_category": "commercial",
+    "payer_category": "medicare",
     "payer_subtype": null,
-    "payer_plan": "UHC NAVIGATE HMO",
+    "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 62,
+    "patient_age": 78,
     "length_of_stay": 2,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "easy",
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
     "code_descriptions": {
+      "icd10cm": {
+        "E55.9": "Vitamin D deficiency, unspecified",
+        "I10": "Essential (primary) hypertension",
+        "I63.9": "Cerebral infarction, unspecified"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
       "revenue": {
         "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
         "0250": "PHARMACY",
         "0258": "IV SOLUTIONS",
         "0270": "MED-SUR SUPPLIES",
         "0301": "LAB/CHEMISTRY",
+        "0302": "LAB/IMMUNOLOGY",
         "0305": "LAB/HEMATOLOGY",
-        "0750": "GASTR-INTS SVS",
-        "0310": "PATHOLOGY LAB"
-      },
-      "icd10pcs": {
-        "0DB68ZX": "Excision of stomach, via natural/artificial opening endoscopic, diagnostic",
-        "30233N1": "Transfusion of nonautologous red blood cells into peripheral vein, percutaneous"
-      },
-      "icd10cm": {
-        "K92.2": "Gastrointestinal hemorrhage, unspecified",
-        "D62": "Acute posthemorrhagic anemia",
-        "Z79.01": "Long term (current) use of anticoagulants"
+        "0351": "CT SCAN/HEAD",
+        "0420": "PHYSICAL THERP",
+        "0424": "PHYS THERP/EVAL",
+        "0450": "EMERG ROOM",
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:200:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

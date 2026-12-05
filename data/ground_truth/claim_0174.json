@@ -1,302 +1,247 @@
 {
   "fields": {
     "claim_id": "claim_0174",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "FAIRMONT COMMUNITY HOSPITAL",
+    "payer": {
+      "name": "AETNA MEDICARE",
       "address": {
-        "line1": "3123 HEALTH PKWY",
+        "line1": "PO BOX 95000",
         "line2": null,
-        "city": "KANSAS CITY",
-        "state": "MO",
-        "zip": "64131"
-      },
-      "phone": "(816) 555-0170",
-      "npi": "2679328577"
+        "city": "LEXINGTON",
+        "state": "KY",
+        "zip": "40512"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "553852973049",
-    "medical_record_number": "MR9806917",
-    "type_of_bill": "0111",
-    "federal_tax_id": "87-4782759",
-    "statement_period": {
-      "from": "2026-07-21",
-      "through": "2026-07-23"
-    },
-    "patient": {
-      "id": null,
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W573303811",
       "name": {
-        "last": "ORTIZ",
-        "first": "STEVEN",
-        "middle_initial": "K",
+        "last": "WANG",
+        "first": "KEISHA",
+        "middle_initial": null,
         "suffix": null
       },
       "address": {
-        "line1": "572 ADAMS RD",
+        "line1": "6998 ADAMS RD",
         "line2": null,
         "city": "KANSAS CITY",
         "state": "MO",
-        "zip": "64131"
+        "zip": "64111"
       },
-      "date_of_birth": "1976-04-19",
-      "sex": "M"
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1952-02-16",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "AETNA MEDICARE PREMIER PPO"
     },
-    "admission": {
-      "date": "2026-07-21",
-      "hour": "07",
-      "type": "1",
-      "point_of_origin": "1"
+    "patient": {
+      "name": {
+        "last": "WANG",
+        "first": "KEISHA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1952-02-16",
+      "sex": "F",
+      "address": {
+        "line1": "6998 ADAMS RD",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64111"
+      },
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "PT7716263"
     },
-    "discharge_hour": "14",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": null,
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 2.0
-      }
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "F41.1",
+      "F17.210"
     ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0120",
-        "description": "ROOM-BOARD/SEMI",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": 2659.0,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 5318.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "line_number": 1,
+        "date_from": "2026-05-15",
+        "date_to": "2026-05-15",
+        "place_of_service": "10",
+        "emergency": null,
+        "procedure_code": "90832",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 165.0,
         "units": 1,
-        "total_charges": 2888.76,
-        "non_covered_charges": null,
-        "line_number": 2
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 55,
-        "total_charges": 11923.45,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 11,
-        "total_charges": 1306.58,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 16,
-        "total_charges": 2092.48,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 8,
-        "total_charges": 1750.88,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 7,
-        "total_charges": 779.52,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0351",
-        "description": "CT SCAN/HEAD",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "line_number": 2,
+        "date_from": "2026-05-26",
+        "date_to": "2026-05-26",
+        "place_of_service": "10",
+        "emergency": null,
+        "procedure_code": "90834",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 236.0,
         "units": 1,
-        "total_charges": 2218.65,
-        "non_covered_charges": null,
-        "line_number": 8
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0610",
-        "description": "MRI",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "line_number": 3,
+        "date_from": "2026-06-01",
+        "date_to": "2026-06-01",
+        "place_of_service": "10",
+        "emergency": null,
+        "procedure_code": "90834",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 236.0,
         "units": 1,
-        "total_charges": 3249.76,
-        "non_covered_charges": null,
-        "line_number": 9
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0420",
-        "description": "PHYSICAL THERP",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 5,
-        "total_charges": 950.5,
-        "non_covered_charges": null,
-        "line_number": 10
-      },
-      {
-        "revenue_code": "0424",
-        "description": "PHYS THERP/EVAL",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "line_number": 4,
+        "date_from": "2026-06-08",
+        "date_to": "2026-06-08",
+        "place_of_service": "10",
+        "emergency": null,
+        "procedure_code": "90834",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 236.0,
         "units": 1,
-        "total_charges": 416.11,
-        "non_covered_charges": null,
-        "line_number": 11
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": null,
+        "supplemental_info": null
       }
     ],
-    "total_charges": 32894.69,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-07-26",
-    "payers": [
-      {
-        "name": "MO HEALTHNET",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "ORTIZ",
-          "first": "STEVEN",
-          "middle_initial": "K",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "009557330",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "I63.9",
-      "poa": "Y"
+    "federal_tax_id": {
+      "number": "848653960",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "I10",
-        "poa": "Y"
-      },
-      {
-        "code": "M19.90",
-        "poa": "Y"
-      }
-    ],
-    "admitting_diagnosis": "I63.9",
-    "patient_reason_diagnoses": [],
-    "pps_code": "066",
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1064577152",
-      "last": "MORALES",
-      "first": "JOSE"
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 873.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "FATIMA L JENSEN PSYD",
+      "date": "2026-06-18"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": {
+      "name": "FATIMA JENSEN PSYD",
+      "address": {
+        "line1": "6711 HICKORY CT",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "FATIMA JENSEN PSYD",
+      "address": {
+        "line1": "6711 HICKORY CT",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      },
+      "phone": "(816) 555-0100",
+      "npi": "1172963427",
+      "other_id": "ZZ103T00000X"
     }
   },
   "metadata": {
-    "scenario": "ip_stroke",
-    "setting": "inpatient",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_ffs",
-    "payer_plan": "MO HEALTHNET",
+    "scenario": "telehealth_psychotherapy",
+    "specialty": "Psychology",
+    "setting": "professional",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "AETNA MEDICARE PREMIER PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 50,
-    "length_of_stay": 2,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "easy",
+    "patient_age": 74,
+    "rendering_provider": {
+      "name": "FATIMA L JENSEN PSYD",
+      "npi": "1172963427",
+      "taxonomy": "103T00000X"
+    },
+    "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0351": "CT SCAN/HEAD",
-        "0610": "MRI",
-        "0420": "PHYSICAL THERP",
-        "0424": "PHYS THERP/EVAL"
-      },
       "icd10cm": {
-        "I63.9": "Cerebral infarction, unspecified",
-        "I10": "Essential (primary) hypertension",
-        "M19.90": "Unspecified osteoarthritis, unspecified site"
+        "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
+        "F41.1": "Generalized anxiety disorder"
+      },
+      "cpt_hcpcs": {
+        "90832": "Psychotherapy, 30 minutes",
+        "90834": "Psychotherapy, 45 minutes"
       }
     },
     "rng_key": "20261204:174:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

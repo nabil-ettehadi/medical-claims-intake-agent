@@ -1,259 +1,320 @@
 {
   "fields": {
     "claim_id": "claim_0089",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
-    "page_count": 1,
-    "billing_provider": {
-      "name": "EASTWOOD HEALTH SYSTEM",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "CARESOURCE INDIANA",
       "address": {
-        "line1": "3749 COLLEGE TRL",
+        "line1": "PO BOX 14128",
         "line2": null,
         "city": "INDIANAPOLIS",
         "state": "IN",
-        "zip": "46227"
-      },
-      "phone": "(317) 555-0168",
-      "npi": "2829475039"
+        "zip": "46204"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "4135243915",
-    "medical_record_number": "M608677457",
-    "type_of_bill": "0131",
-    "federal_tax_id": "88-4145300",
-    "statement_period": {
-      "from": "2026-04-10",
-      "through": "2026-04-10"
-    },
-    "patient": {
-      "id": null,
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "063533831",
       "name": {
-        "last": "PETERSON",
-        "first": "MARGARET",
-        "middle_initial": "P",
+        "last": "SMITH-JONES",
+        "first": "AMANDA",
+        "middle_initial": "A",
         "suffix": null
       },
       "address": {
-        "line1": "851 PARK WAY STE 70",
+        "line1": "649 GROVE DR",
         "line2": null,
         "city": "INDIANAPOLIS",
         "state": "IN",
         "zip": "46227"
       },
-      "date_of_birth": "1963-09-26",
-      "sex": "F"
+      "phone": "(317) 555-0169",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "CARESOURCE INDIANA MEDICAID"
     },
-    "admission": {
-      "date": null,
-      "hour": null,
-      "type": null,
-      "point_of_origin": null
-    },
-    "discharge_hour": null,
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
+    "patient": {
       "name": {
-        "last": "PETERSON",
-        "first": "ROBERT",
-        "middle_initial": "D",
-        "suffix": "II"
+        "last": "SMITH-JONES",
+        "first": "AMANDA",
+        "middle_initial": "A",
+        "suffix": null
       },
+      "date_of_birth": "1998-05-06",
+      "sex": "F",
       "address": {
-        "line1": "851 PARK WAY STE 70",
+        "line1": "649 GROVE DR",
         "line2": null,
         "city": "INDIANAPOLIS",
         "state": "IN",
         "zip": "46227"
-      }
+      },
+      "phone": "(317) 555-0169",
+      "relationship_to_insured": "self",
+      "account_number": "PT4971497"
     },
-    "value_codes": [],
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "MIA H MORALES MD",
+      "npi": "1368607184"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": "CORRECTED CLAIM",
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M75.101"
+    ],
+    "resubmission": {
+      "code": "7",
+      "original_ref_no": "5140340904865"
+    },
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-04-10",
-        "units": 3,
-        "total_charges": 254.73,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0272",
-        "description": "STERILE SUPPLY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-04-10",
-        "units": 1,
-        "total_charges": 139.27,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0310",
-        "description": "PATHOLOGY LAB",
-        "hcpcs": "88305",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-04-10",
-        "units": 1,
-        "total_charges": 454.48,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0370",
-        "description": "ANESTHESIA",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-04-10",
-        "units": 1,
-        "total_charges": 3725.68,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0710",
-        "description": "RECOVERY ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-04-10",
-        "units": 1,
-        "total_charges": 1635.7,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0750",
-        "description": "GASTR-INTS SVS",
-        "hcpcs": "45380",
+        "line_number": 1,
+        "date_from": "2026-06-18",
+        "date_to": "2026-06-18",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97161",
         "modifiers": [
-          "33"
+          "GP"
         ],
-        "rate": null,
-        "service_date": "2026-04-10",
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 248.0,
         "units": 1,
-        "total_charges": 4003.79,
-        "non_covered_charges": null,
-        "line_number": 6
-      }
-    ],
-    "total_charges": 10213.65,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-04-22",
-    "payers": [
-      {
-        "name": "CIGNA HEALTHCARE",
-        "health_plan_id": "62308",
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "PETERSON",
-          "first": "ROBERT",
-          "middle_initial": "D",
-          "suffix": "II"
-        },
-        "relationship_code": "01",
-        "unique_id": "U1005075001",
-        "group_name": null,
-        "group_number": "6881687"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "Z12.11",
-      "poa": null
-    },
-    "other_diagnoses": [
-      {
-        "code": "K63.5",
-        "poa": null
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1941980405",
+        "supplemental_info": null
       },
       {
-        "code": "K57.30",
-        "poa": null
-      }
-    ],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [],
-    "pps_code": null,
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1662299068",
-      "last": "THOMPSON",
-      "first": "HAROLD"
-    },
-    "operating_provider": null,
-    "other_providers": [
+        "line_number": 2,
+        "date_from": "2026-06-18",
+        "date_to": "2026-06-18",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 321.0,
+        "units": 3,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1941980405",
+        "supplemental_info": null
+      },
       {
-        "qualifier": "DN",
-        "npi": "1898708791",
-        "last": "GREEN",
-        "first": "EVELYN"
+        "line_number": 3,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 107.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1941980405",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 230.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1941980405",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-06-26",
+        "date_to": "2026-06-26",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 214.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1941980405",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-06-26",
+        "date_to": "2026-06-26",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 102.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1941980405",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-06-29",
+        "date_to": "2026-06-29",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 321.0,
+        "units": 3,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1941980405",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-06-29",
+        "date_to": "2026-06-29",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 204.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1941980405",
+        "supplemental_info": null
       }
     ],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "federal_tax_id": {
+      "number": "547239910",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1747.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "THOMAS R RIVERA PT, DPT",
+      "date": "2026-07-07"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "INDIANAPOLIS SPORTS AND SPINE REHAB",
+      "address": {
+        "line1": "3401 BIRCH WAY",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46227"
+      },
+      "phone": "(317) 555-0141",
+      "npi": "2982476410",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "op_colonoscopy",
-    "setting": "outpatient",
-    "payer_category": "commercial",
-    "payer_subtype": null,
-    "payer_plan": "CIGNA CONNECT",
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "CARESOURCE INDIANA MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 62,
-    "length_of_stay": null,
-    "drg_note": null,
-    "difficulty": "moderate",
+    "patient_age": 28,
+    "rendering_provider": {
+      "name": "THOMAS R RIVERA PT, DPT",
+      "npi": "1941980405",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "hard",
     "code_descriptions": {
-      "revenue": {
-        "0750": "GASTR-INTS SVS",
-        "0310": "PATHOLOGY LAB",
-        "0370": "ANESTHESIA",
-        "0710": "RECOVERY ROOM",
-        "0250": "PHARMACY",
-        "0272": "STERILE SUPPLY"
+      "icd10cm": {
+        "M75.101": "Unspecified rotator cuff tear, right shoulder, not traumatic"
       },
       "cpt_hcpcs": {
-        "45380": "Colonoscopy with biopsy, single or multiple",
-        "88305": "Surgical pathology, gross and microscopic, level IV"
-      },
-      "icd10cm": {
-        "Z12.11": "Encounter for screening for malignant neoplasm of colon",
-        "K63.5": "Polyp of colon",
-        "K57.30": "Diverticulosis of large intestine w/o perforation/abscess w/o bleeding"
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97161": "PT evaluation, low complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
       }
     },
-    "rng_key": "20261204:89:0",
+    "rng_key": "20261204:89:4",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

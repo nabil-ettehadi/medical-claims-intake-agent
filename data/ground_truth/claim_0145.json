@@ -5,57 +5,57 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "AETNA",
+      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
       "address": {
-        "line1": "PO BOX 21120",
+        "line1": "PO BOX 531091",
         "line2": null,
-        "city": "EL PASO",
-        "state": "TX",
-        "zip": "79998"
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "W439366203",
+      "id": "DCF034393662",
       "name": {
-        "last": "WALKER",
-        "first": "DAVID",
-        "middle_initial": null,
+        "last": "RODRIGUEZ",
+        "first": "GLORIA",
+        "middle_initial": "L",
         "suffix": null
       },
       "address": {
-        "line1": "8571 N HILL RD",
+        "line1": "1068 MILL PL",
         "line2": null,
         "city": "INDIANAPOLIS",
         "state": "IN",
         "zip": "46204"
       },
-      "phone": null,
-      "policy_group_or_feca_number": "8862999-082-54162",
-      "date_of_birth": "1988-01-30",
-      "sex": "M",
+      "phone": "(317) 555-0156",
+      "policy_group_or_feca_number": "AX388629",
+      "date_of_birth": "1967-11-11",
+      "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "AETNA HMO"
+      "insurance_plan_name": "BCBS PPO"
     },
     "patient": {
       "name": {
-        "last": "WALKER",
-        "first": "DAVID",
-        "middle_initial": null,
+        "last": "RODRIGUEZ",
+        "first": "GLORIA",
+        "middle_initial": "L",
         "suffix": null
       },
-      "date_of_birth": "1988-01-30",
-      "sex": "M",
+      "date_of_birth": "1967-11-11",
+      "sex": "F",
       "address": {
-        "line1": "8571 N HILL RD",
+        "line1": "1068 MILL PL",
         "line2": null,
         "city": "INDIANAPOLIS",
         "state": "IN",
         "zip": "46204"
       },
-      "phone": "(317) 555-0142",
+      "phone": "(317) 555-0156",
       "relationship_to_insured": "self",
-      "account_number": "PT70378214"
+      "account_number": "157730"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-08-20"
+      "date": "2026-06-13"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -82,113 +82,106 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "R07.9"
+      "I10"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-08-15",
-        "date_to": "2026-08-15",
-        "place_of_service": "23",
-        "emergency": true,
-        "procedure_code": "99284",
+        "date_from": "2026-06-03",
+        "date_to": "2026-06-03",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99213",
         "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 503.0,
+        "charges": 192.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1921857540",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1709866374",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-08-15",
-        "date_to": "2026-08-15",
-        "place_of_service": "23",
-        "emergency": true,
-        "procedure_code": "93010",
+        "date_from": "2026-06-03",
+        "date_to": "2026-06-03",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
         "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 35.0,
+        "charges": 21.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1921857540",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1709866374",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "36-5773011",
+      "number": "935082192",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 538.0,
+    "total_charge": 213.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "ETHAN N WASHINGTON DO",
-      "date": "2026-08-20"
+      "name": "DONALD C HALL MD",
+      "date": "2026-06-13"
     },
-    "service_facility": {
-      "name": "SILVER CREEK COMMUNITY HOSPITAL",
-      "address": {
-        "line1": "5434 JACKSON DR",
-        "line2": null,
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "zip": "46227"
-      },
-      "npi": "2712689233"
-    },
+    "service_facility": null,
     "billing_provider": {
-      "name": "NORTHGATE EMERGENCY PHYSICIANS PA",
+      "name": "INDIANAPOLIS INTERNAL MEDICINE ASSOCIATES PLLC",
       "address": {
-        "line1": "1451 HIGH ST",
+        "line1": "4419 S HIGH LN",
         "line2": null,
         "city": "INDIANAPOLIS",
         "state": "IN",
         "zip": "46227"
       },
-      "phone": "(317) 555-0136",
-      "npi": "2091498115",
+      "phone": "(317) 555-0149",
+      "npi": "2079195162",
       "other_id": null
     }
   },
   "metadata": {
-    "scenario": "ed_physician",
-    "specialty": "Emergency Medicine",
+    "scenario": "pcp_hypertension",
+    "specialty": "Internal Medicine",
     "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "AETNA HMO",
+    "payer_plan": "BCBS PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 38,
+    "patient_age": 58,
     "rendering_provider": {
-      "name": "ETHAN N WASHINGTON DO",
-      "npi": "1921857540",
-      "taxonomy": "207P00000X"
+      "name": "DONALD C HALL MD",
+      "npi": "1709866374",
+      "taxonomy": "207R00000X"
     },
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99284": "ED visit, moderately high complexity",
-        "93010": "ECG, routine 12-lead, interpretation and report only"
-      },
       "icd10cm": {
-        "R07.9": "Chest pain, unspecified"
+        "I10": "Essential (primary) hypertension"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "99213": "Office visit, established, low complexity"
       }
     },
     "rng_key": "20261204:145:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

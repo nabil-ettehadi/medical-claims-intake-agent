@@ -5,48 +5,68 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF)",
+      "name": "OSCAR HEALTH",
       "address": {
-        "line1": "PO BOX 83625",
+        "line1": "PO BOX 023736",
         "line2": null,
-        "city": "MADISON",
-        "state": "WI",
-        "zip": "53708"
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "zip": "78265"
       }
     },
-    "insurance_type": "MEDICARE",
+    "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "1GH7J06AH17",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
-    },
-    "patient": {
+      "id": "OSC50808829",
       "name": {
-        "last": "MITCHELL",
-        "first": "ARTHUR",
+        "last": "CHEN",
+        "first": "AVA",
         "middle_initial": "P",
         "suffix": null
       },
-      "date_of_birth": "1941-01-04",
-      "sex": "M",
       "address": {
-        "line1": "9802 MONROE TRL",
+        "line1": "4837 JEFFERSON ST",
         "line2": null,
         "city": "PHOENIX",
         "state": "AZ",
-        "zip": "85016"
+        "zip": "85032"
       },
-      "phone": "(602) 555-0105",
-      "relationship_to_insured": "self",
-      "account_number": "193305"
+      "phone": "(602) 555-0163",
+      "policy_group_or_feca_number": "944116",
+      "date_of_birth": "1964-05-25",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "OSCAR BRONZE CLASSIC"
     },
-    "other_insured": null,
+    "patient": {
+      "name": {
+        "last": "CHEN",
+        "first": "AVA",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1964-05-25",
+      "sex": "F",
+      "address": {
+        "line1": "4837 JEFFERSON ST",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85032"
+      },
+      "phone": "(602) 555-0163",
+      "relationship_to_insured": "self",
+      "account_number": "25579396"
+    },
+    "other_insured": {
+      "insured_name": {
+        "last": "CHEN",
+        "first": "TIMOTHY",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "policy_or_group_number": "503953878104201",
+      "insurance_plan_name": "AETNA CHOICE POS II"
+    },
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
@@ -76,29 +96,31 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-02-23",
-        "date_to": "2026-02-23",
+        "date_from": "2026-11-16",
+        "date_to": "2026-11-16",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "99215",
+        "procedure_code": "99214",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
           "B"
         ],
-        "charges": 351.0,
+        "charges": 331.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1395387818",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1092155005",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-02-23",
-        "date_to": "2026-02-23",
+        "date_from": "2026-11-16",
+        "date_to": "2026-11-16",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "80048",
@@ -107,16 +129,17 @@
           "A",
           "B"
         ],
-        "charges": 51.0,
+        "charges": 67.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1395387818",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1092155005",
         "supplemental_info": null
       },
       {
         "line_number": 3,
-        "date_from": "2026-02-23",
-        "date_to": "2026-02-23",
+        "date_from": "2026-11-16",
+        "date_to": "2026-11-16",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "36415",
@@ -124,47 +147,48 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 18.0,
+        "charges": 25.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1395387818",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1092155005",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "47-2628342",
+      "number": "915808316",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 420.0,
+    "has_other_health_plan": true,
+    "total_charge": 423.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "JOAN M CRUZ MD",
-      "date": "2026-02-25"
+      "name": "BRIAN D SCOTT MD",
+      "date": "2026-11-17"
     },
     "service_facility": {
-      "name": "PHOENIX INTERNAL MEDICINE ASSOCIATES",
+      "name": "PHOENIX INTERNAL MEDICINE ASSOCIATES PC",
       "address": {
-        "line1": "6953 BROAD BLVD",
+        "line1": "4885 CHESTNUT WAY",
         "line2": null,
         "city": "PHOENIX",
         "state": "AZ",
-        "zip": "85032"
+        "zip": "85004"
       },
-      "npi": "2658540838"
+      "npi": null
     },
     "billing_provider": {
-      "name": "PHOENIX INTERNAL MEDICINE ASSOCIATES",
+      "name": "PHOENIX INTERNAL MEDICINE ASSOCIATES PC",
       "address": {
-        "line1": "6953 BROAD BLVD",
+        "line1": "4885 CHESTNUT WAY",
         "line2": null,
         "city": "PHOENIX",
         "state": "AZ",
-        "zip": "85032"
+        "zip": "85004"
       },
-      "phone": "(602) 555-0134",
-      "npi": "2658540838",
+      "phone": "(602) 555-0116",
+      "npi": "2362624308",
       "other_id": null
     }
   },
@@ -172,34 +196,34 @@
     "scenario": "pcp_htn_ckd",
     "specialty": "Internal Medicine",
     "setting": "professional",
-    "payer_category": "medicare",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "MEDICARE",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 85,
+    "payer_plan": "OSCAR BRONZE CLASSIC",
+    "secondary_payer": "AETNA",
+    "secondary_payer_category": "commercial",
+    "patient_age": 62,
     "rendering_provider": {
-      "name": "JOAN M CRUZ MD",
-      "npi": "1395387818",
+      "name": "BRIAN D SCOTT MD",
+      "npi": "1092155005",
       "taxonomy": "207R00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99215": "Office visit, established, high complexity",
-        "80048": "Basic metabolic panel",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
         "I12.9": "Hypertensive CKD with stage 1-4 or unspecified CKD",
         "N18.30": "Chronic kidney disease, stage 3 unspecified"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "80048": "Basic metabolic panel",
+        "99214": "Office visit, established, moderate complexity"
       }
     },
     "rng_key": "20261204:182:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

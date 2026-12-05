@@ -1,506 +1,173 @@
 {
   "fields": {
     "claim_id": "claim_0022",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
-    "page_count": 2,
-    "billing_provider": {
-      "name": "BALTIMORE GENERAL HOSPITAL",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JL)",
       "address": {
-        "line1": "3410 HEALTH PKWY",
+        "line1": "PO BOX 811276",
         "line2": null,
-        "city": "BALTIMORE",
-        "state": "MD",
-        "zip": "21224"
-      },
-      "phone": "(410) 555-0152",
-      "npi": "2000806812"
+        "city": "MECHANICSBURG",
+        "state": "PA",
+        "zip": "17055"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "209248077",
-    "medical_record_number": "M5403404",
-    "type_of_bill": "0111",
-    "federal_tax_id": "26-1462820",
-    "statement_period": {
-      "from": "2026-07-13",
-      "through": "2026-07-18"
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "3NF5U04QH93",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "AL-RASHID",
-        "first": "TIMOTHY",
-        "middle_initial": "G",
+        "last": "WILLIAMS",
+        "first": "KIMBERLY",
+        "middle_initial": null,
         "suffix": null
       },
+      "date_of_birth": "1957-08-13",
+      "sex": "F",
       "address": {
-        "line1": "4019 HIGHLAND BLVD",
+        "line1": "3497 CHESTNUT DR",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21218"
+      },
+      "phone": null,
+      "relationship_to_insured": null,
+      "account_number": "ACCT525997"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "ASHLEY H JAMES NP",
+      "npi": "1569088382"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "J18.9"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-08",
+        "date_to": "2026-02-08",
+        "place_of_service": "23",
+        "emergency": null,
+        "procedure_code": "71046",
+        "modifiers": [
+          "26"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 62.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1143853111",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "361126919",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 62.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "SHIRLEY G BAKER MD",
+      "date": "2026-02-12"
+    },
+    "service_facility": {
+      "name": "EASTWOOD COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "7457 S CENTER PL",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
         "zip": "21224"
       },
-      "date_of_birth": "1959-01-13",
-      "sex": "M"
+      "npi": "2145860740"
     },
-    "admission": {
-      "date": "2026-07-13",
-      "hour": "03",
-      "type": "1",
-      "point_of_origin": "1"
-    },
-    "discharge_hour": "12",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [
-      {
-        "code": "11",
-        "date": "2026-07-13"
-      }
-    ],
-    "occurrence_spans": [],
-    "responsible_party": null,
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 5.0
-      }
-    ],
-    "service_lines": [
-      {
-        "revenue_code": "0120",
-        "description": "ROOM-BOARD/SEMI",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": 2742.0,
-        "service_date": null,
-        "units": 5,
-        "total_charges": 13710.0,
-        "non_covered_charges": null,
-        "line_number": 1
+    "billing_provider": {
+      "name": "BALTIMORE IMAGING PHYSICIANS LLC",
+      "address": {
+        "line1": "8491 PRAIRIE LN",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
       },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 2946.86,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-13",
-        "units": 5,
-        "total_charges": 518.0,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-14",
-        "units": 5,
-        "total_charges": 1019.25,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-15",
-        "units": 5,
-        "total_charges": 477.6,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-16",
-        "units": 1,
-        "total_charges": 189.22,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-17",
-        "units": 7,
-        "total_charges": 1219.68,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-13",
-        "units": 1,
-        "total_charges": 133.28,
-        "non_covered_charges": null,
-        "line_number": 8
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-14",
-        "units": 1,
-        "total_charges": 54.68,
-        "non_covered_charges": null,
-        "line_number": 9
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-15",
-        "units": 1,
-        "total_charges": 98.16,
-        "non_covered_charges": null,
-        "line_number": 10
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-16",
-        "units": 1,
-        "total_charges": 100.34,
-        "non_covered_charges": null,
-        "line_number": 11
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-17",
-        "units": 2,
-        "total_charges": 212.28,
-        "non_covered_charges": null,
-        "line_number": 12
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 22,
-        "total_charges": 2370.28,
-        "non_covered_charges": null,
-        "line_number": 13
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-13",
-        "units": 1,
-        "total_charges": 55.27,
-        "non_covered_charges": null,
-        "line_number": 14
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-14",
-        "units": 1,
-        "total_charges": 171.01,
-        "non_covered_charges": null,
-        "line_number": 15
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-15",
-        "units": 2,
-        "total_charges": 248.78,
-        "non_covered_charges": null,
-        "line_number": 16
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-16",
-        "units": 3,
-        "total_charges": 385.95,
-        "non_covered_charges": null,
-        "line_number": 17
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-17",
-        "units": 3,
-        "total_charges": 151.62,
-        "non_covered_charges": null,
-        "line_number": 18
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-13",
-        "units": 1,
-        "total_charges": 65.64,
-        "non_covered_charges": null,
-        "line_number": 19
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-14",
-        "units": 1,
-        "total_charges": 133.83,
-        "non_covered_charges": null,
-        "line_number": 20
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-15",
-        "units": 2,
-        "total_charges": 178.52,
-        "non_covered_charges": null,
-        "line_number": 21
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-16",
-        "units": 1,
-        "total_charges": 44.94,
-        "non_covered_charges": null,
-        "line_number": 22
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-07-17",
-        "units": 1,
-        "total_charges": 156.71,
-        "non_covered_charges": null,
-        "line_number": 23
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 370.0,
-        "non_covered_charges": null,
-        "line_number": 24
-      }
-    ],
-    "total_charges": 25011.9,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-07-30",
-    "payers": [
-      {
-        "name": "MEDICARE PART A - NOVITAS SOLUTIONS",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      },
-      {
-        "name": "MUTUAL OF OMAHA",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "AL-RASHID",
-          "first": "TIMOTHY",
-          "middle_initial": "G",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "8UN0NQ3FH85",
-        "group_name": null,
-        "group_number": null
-      },
-      {
-        "name": {
-          "last": "AL-RASHID",
-          "first": "TIMOTHY",
-          "middle_initial": "G",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "538436032",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "A08.4",
-      "poa": "Y"
-    },
-    "other_diagnoses": [
-      {
-        "code": "E86.0",
-        "poa": "Y"
-      },
-      {
-        "code": "N17.9",
-        "poa": "Y"
-      },
-      {
-        "code": "I10",
-        "poa": "Y"
-      },
-      {
-        "code": "E87.1",
-        "poa": "Y"
-      },
-      {
-        "code": "F32.A",
-        "poa": "Y"
-      },
-      {
-        "code": "I25.10",
-        "poa": "Y"
-      },
-      {
-        "code": "D64.9",
-        "poa": "Y"
-      }
-    ],
-    "admitting_diagnosis": "R10.9",
-    "patient_reason_diagnoses": [],
-    "pps_code": "392",
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1715646810",
-      "last": "MITCHELL",
-      "first": "LISA"
-    },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+      "phone": "(410) 555-0138",
+      "npi": "2805074491",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "ip_gastroenteritis",
-    "setting": "inpatient",
+    "scenario": "radiology_chest_read",
+    "specialty": "Radiology",
+    "setting": "professional",
     "payer_category": "medicare",
     "payer_subtype": null,
     "payer_plan": "MEDICARE",
-    "secondary_payer": "MUTUAL OF OMAHA",
-    "secondary_payer_category": "medigap",
-    "patient_age": 67,
-    "length_of_stay": 5,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "hard",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 68,
+    "rendering_provider": {
+      "name": "SHIRLEY G BAKER MD",
+      "npi": "1143853111",
+      "taxonomy": "2085R0202X"
+    },
+    "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG"
-      },
       "icd10cm": {
-        "A08.4": "Viral intestinal infection, unspecified",
-        "E86.0": "Dehydration",
-        "N17.9": "Acute kidney failure, unspecified",
-        "I10": "Essential (primary) hypertension",
-        "E87.1": "Hypo-osmolality and hyponatremia",
-        "F32.A": "Depression, unspecified",
-        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
-        "D64.9": "Anemia, unspecified",
-        "R10.9": "Unspecified abdominal pain"
+        "J18.9": "Pneumonia, unspecified organism"
+      },
+      "cpt_hcpcs": {
+        "71046": "Chest X-ray, 2 views"
       }
     },
     "rng_key": "20261204:22:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

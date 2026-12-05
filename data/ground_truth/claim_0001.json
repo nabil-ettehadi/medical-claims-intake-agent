@@ -1,528 +1,197 @@
 {
   "fields": {
     "claim_id": "claim_0001",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
-    "page_count": 2,
-    "billing_provider": {
-      "name": "PRAIRIE VIEW DIALYSIS CENTER",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
       "address": {
-        "line1": "3126 E HICKORY WAY",
+        "line1": "PO BOX 30441",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "605230744",
+      "name": {
+        "last": "LOPEZ",
+        "first": "CHRISTOPHER",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "4197 BIRCH DR",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
         "zip": "87120"
       },
-      "phone": "(505) 555-0124",
-      "npi": "2967598642"
-    },
-    "pay_to_provider": null,
-    "patient_control_number": "57672710",
-    "medical_record_number": "1174105",
-    "type_of_bill": "0721",
-    "federal_tax_id": "27-9864592",
-    "statement_period": {
-      "from": "2026-05-29",
-      "through": "2026-06-27"
+      "phone": null,
+      "policy_group_or_feca_number": "486070",
+      "date_of_birth": "1967-04-26",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "UHC OPTIONS PPO"
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "CARTER",
-        "first": "MINH",
-        "middle_initial": null,
+        "last": "LOPEZ",
+        "first": "CHRISTOPHER",
+        "middle_initial": "S",
         "suffix": null
       },
+      "date_of_birth": "1967-04-26",
+      "sex": "M",
       "address": {
-        "line1": "9027 GROVE DR APT 159",
+        "line1": "4197 BIRCH DR",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
-        "zip": "87110"
+        "zip": "87120"
       },
-      "date_of_birth": "1979-09-03",
-      "sex": "M"
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "ACCT598640986"
     },
-    "admission": {
-      "date": null,
-      "hour": null,
-      "type": null,
-      "point_of_origin": null
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
     },
-    "discharge_hour": null,
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "CARTER",
-        "first": "MINH",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "address": {
-        "line1": "9027 GROVE DR APT 159",
-        "line2": null,
-        "city": "ALBUQUERQUE",
-        "state": "NM",
-        "zip": "87110"
-      }
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
     },
-    "value_codes": [
-      {
-        "code": "A8",
-        "amount": 85.14
-      },
-      {
-        "code": "A9",
-        "amount": 184.0
-      }
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z23"
     ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": "80053",
+        "line_number": 1,
+        "date_from": "2026-01-14",
+        "date_to": "2026-01-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90471",
         "modifiers": [],
-        "rate": null,
-        "service_date": "2026-05-29",
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 47.0,
         "units": 1,
-        "total_charges": 231.27,
-        "non_covered_charges": null,
-        "line_number": 1
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1876206776",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": "85025",
+        "line_number": 2,
+        "date_from": "2026-01-14",
+        "date_to": "2026-01-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90750",
         "modifiers": [],
-        "rate": null,
-        "service_date": "2026-05-29",
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 304.0,
         "units": 1,
-        "total_charges": 132.15,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-05-29",
-        "units": 80,
-        "total_charges": 1673.6,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-01",
-        "units": 40,
-        "total_charges": 836.8,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-03",
-        "units": 80,
-        "total_charges": 1673.6,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-05",
-        "units": 60,
-        "total_charges": 1255.2,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-07",
-        "units": 100,
-        "total_charges": 2092.0,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-09",
-        "units": 80,
-        "total_charges": 1673.6,
-        "non_covered_charges": null,
-        "line_number": 8
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-12",
-        "units": 100,
-        "total_charges": 2092.0,
-        "non_covered_charges": null,
-        "line_number": 9
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-15",
-        "units": 80,
-        "total_charges": 1673.6,
-        "non_covered_charges": null,
-        "line_number": 10
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-17",
-        "units": 80,
-        "total_charges": 1673.6,
-        "non_covered_charges": null,
-        "line_number": 11
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-19",
-        "units": 100,
-        "total_charges": 2092.0,
-        "non_covered_charges": null,
-        "line_number": 12
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-21",
-        "units": 60,
-        "total_charges": 1255.2,
-        "non_covered_charges": null,
-        "line_number": 13
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-24",
-        "units": 40,
-        "total_charges": 836.8,
-        "non_covered_charges": null,
-        "line_number": 14
-      },
-      {
-        "revenue_code": "0636",
-        "description": "DRUGS/DETAIL CODE",
-        "hcpcs": "Q4081",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-27",
-        "units": 60,
-        "total_charges": 1255.2,
-        "non_covered_charges": null,
-        "line_number": 15
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-05-29",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 16
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-01",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 17
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-03",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 18
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-05",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 19
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-07",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 20
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-09",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 21
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-12",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 22
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-15",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 23
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-17",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 24
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-19",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 25
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-21",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 26
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-24",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 27
-      },
-      {
-        "revenue_code": "0821",
-        "description": "HEMO/COMPOSITE",
-        "hcpcs": "90999",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-27",
-        "units": 1,
-        "total_charges": 512.1,
-        "non_covered_charges": null,
-        "line_number": 28
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1876206776",
+        "supplemental_info": "N458160084952 ML0.5"
       }
     ],
-    "total_charges": 27103.92,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-07-08",
-    "payers": [
-      {
-        "name": "OSCAR HEALTH",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "CARTER",
-          "first": "MINH",
-          "middle_initial": null,
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "OSC44860702",
-        "group_name": "COPPERLEAF HOSPITALITY",
-        "group_number": "744721"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "I12.0",
-      "poa": null
+    "federal_tax_id": {
+      "number": "814306228",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "N18.6",
-        "poa": null
-      },
-      {
-        "code": "Z99.2",
-        "poa": null
-      },
-      {
-        "code": "E11.9",
-        "poa": null
-      }
-    ],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [],
-    "pps_code": null,
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1039634666",
-      "last": "WANG",
-      "first": "JAMES"
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 351.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "SAMUEL J THOMAS NP",
+      "date": "2026-01-20"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "261QE0700X"
+    "service_facility": {
+      "name": "WATTS FAMILY PRACTICE LLC",
+      "address": {
+        "line1": "3739 MONROE BLVD",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "WATTS FAMILY PRACTICE LLC",
+      "address": {
+        "line1": "3739 MONROE BLVD",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102"
+      },
+      "phone": "(505) 555-0149",
+      "npi": "2658047347",
+      "other_id": "ZZ207Q00000X"
     }
   },
   "metadata": {
-    "scenario": "op_dialysis_month",
-    "setting": "outpatient",
+    "scenario": "adult_vaccines",
+    "specialty": "Family Medicine",
+    "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "OSCAR BRONZE CLASSIC",
+    "payer_plan": "UHC OPTIONS PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 46,
-    "length_of_stay": null,
-    "drg_note": null,
-    "difficulty": "hard",
+    "patient_age": 58,
+    "rendering_provider": {
+      "name": "SAMUEL J THOMAS NP",
+      "npi": "1876206776",
+      "taxonomy": "207Q00000X"
+    },
+    "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0821": "HEMO/COMPOSITE",
-        "0636": "DRUGS/DETAIL CODE",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY"
+      "icd10cm": {
+        "Z23": "Encounter for immunization"
       },
       "cpt_hcpcs": {
-        "90999": "Unlisted dialysis procedure, inpatient or outpatient",
-        "Q4081": "Injection, epoetin alfa, 100 units (ESRD on dialysis)",
-        "80053": "Comprehensive metabolic panel",
-        "85025": "Complete blood count with automated differential"
-      },
-      "icd10cm": {
-        "I12.0": "Hypertensive CKD with stage 5 CKD or end stage renal disease",
-        "N18.6": "End stage renal disease",
-        "Z99.2": "Dependence on renal dialysis",
-        "E11.9": "Type 2 diabetes mellitus without complications"
+        "90471": "Immunization administration, first vaccine",
+        "90750": "Zoster (shingles) vaccine, recombinant, IM"
       }
     },
     "rng_key": "20261204:1:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

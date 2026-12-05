@@ -16,7 +16,7 @@
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": null,
+      "id": "437791582",
       "name": {
         "last": "MARTINEZ",
         "first": "LUCAS",
@@ -30,8 +30,8 @@
         "state": "CO",
         "zip": "80220"
       },
-      "phone": null,
-      "policy_group_or_feca_number": "437791",
+      "phone": "(303) 555-0171",
+      "policy_group_or_feca_number": "184468",
       "date_of_birth": "1974-03-15",
       "sex": "M",
       "other_claim_id": null,
@@ -53,11 +53,20 @@
         "state": "CO",
         "zip": "80220"
       },
-      "phone": "(303) 555-0142",
+      "phone": "(303) 555-0171",
       "relationship_to_insured": "self",
-      "account_number": "PT1629003"
+      "account_number": "61879017"
     },
-    "other_insured": null,
+    "other_insured": {
+      "insured_name": {
+        "last": "MARTINEZ",
+        "first": "LINDA",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "policy_or_group_number": "JB586002",
+      "insurance_plan_name": "BCBS EPO"
+    },
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
@@ -67,7 +76,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-09-02"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -83,10 +92,11 @@
     "icd_indicator": "0",
     "diagnosis_codes": [
       "I48.91",
-      "I10"
+      "E66.9"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
@@ -94,16 +104,17 @@
         "date_to": "2026-08-27",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "99204",
+        "procedure_code": "99214",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
           "B"
         ],
-        "charges": 345.0,
+        "charges": 243.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1169107426",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1499963399",
         "supplemental_info": null
       },
       {
@@ -117,10 +128,11 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 78.0,
+        "charges": 77.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1169107426",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1499963399",
         "supplemental_info": null
       },
       {
@@ -134,48 +146,49 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 1334.0,
+        "charges": 1307.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1169107426",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1499963399",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "95-3954058",
+      "number": "882606440",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 1757.0,
-    "amount_paid": 30.0,
+    "has_other_health_plan": true,
+    "total_charge": 1627.0,
+    "amount_paid": null,
     "physician_signature": {
-      "name": "PATRICIA DAVIS DO",
-      "date": "2026-09-02"
+      "name": "TIMOTHY MURPHY MD",
+      "date": "2026-08-31"
     },
     "service_facility": {
-      "name": "DENVER HEART AND VASCULAR",
+      "name": "DENVER HEART AND VASCULAR LLC",
       "address": {
-        "line1": "4286 FRANKLIN AVE",
+        "line1": "2517 CEDAR TRL",
         "line2": null,
         "city": "DENVER",
         "state": "CO",
         "zip": "80205"
       },
-      "npi": "2404485064"
+      "npi": null
     },
     "billing_provider": {
-      "name": "DENVER HEART AND VASCULAR",
+      "name": "DENVER HEART AND VASCULAR LLC",
       "address": {
-        "line1": "4286 FRANKLIN AVE",
+        "line1": "2517 CEDAR TRL",
         "line2": null,
         "city": "DENVER",
         "state": "CO",
         "zip": "80205"
       },
-      "phone": "(303) 555-0186",
-      "npi": "2404485064",
-      "other_id": null
+      "phone": "(303) 555-0103",
+      "npi": "2622289058",
+      "other_id": "ZZ207RC0000X"
     }
   },
   "metadata": {
@@ -185,40 +198,31 @@
     "payer_category": "commercial",
     "payer_subtype": null,
     "payer_plan": "UHC CHOICE PLUS",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
+    "secondary_payer": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+    "secondary_payer_category": "commercial",
     "patient_age": 52,
     "rendering_provider": {
-      "name": "PATRICIA DAVIS DO",
-      "npi": "1169107426",
+      "name": "TIMOTHY MURPHY MD",
+      "npi": "1499963399",
       "taxonomy": "207RC0000X"
     },
-    "difficulty": "easy",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99204": "Office visit, new patient, moderate complexity",
-        "93000": "ECG, routine 12-lead, with interpretation and report",
-        "93306": "Echocardiography, transthoracic, complete with Doppler"
-      },
       "icd10cm": {
-        "I48.91": "Unspecified atrial fibrillation",
-        "I10": "Essential (primary) hypertension"
+        "E66.9": "Obesity, unspecified",
+        "I48.91": "Unspecified atrial fibrillation"
+      },
+      "cpt_hcpcs": {
+        "93000": "ECG, routine 12-lead, with interpretation and report",
+        "93306": "Echocardiography, transthoracic, complete with Doppler",
+        "99214": "Office visit, established, moderate complexity"
       }
     },
     "rng_key": "20261204:36:0",
-    "planted_issues": [
-      {
-        "type": "missing_insured_id",
-        "location": "Box 1a",
-        "field_path": "insured.id",
-        "printed_value": null,
-        "expected_value": "557017928",
-        "description": "Insured's ID number (required) is missing."
-      }
-    ],
-    "has_planted_issues": true,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

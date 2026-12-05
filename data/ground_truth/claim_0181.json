@@ -1,211 +1,170 @@
 {
   "fields": {
     "claim_id": "claim_0181",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "PRAIRIE VIEW MEMORIAL HOSPITAL",
+    "payer": {
+      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5)",
       "address": {
-        "line1": "9613 MILL DR",
+        "line1": "PO BOX 584295",
         "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68102"
-      },
-      "phone": "(402) 555-0160",
-      "npi": "2101534164"
+        "city": "MADISON",
+        "state": "WI",
+        "zip": "53708"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "03585848091",
-    "medical_record_number": "M327176676",
-    "type_of_bill": "0131",
-    "federal_tax_id": "62-0878289",
-    "statement_period": {
-      "from": "2026-01-13",
-      "through": "2026-01-13"
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "5W06AX8HG80",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "PARK",
-        "first": "JOAN",
-        "middle_initial": "J",
+        "last": "MARTIN",
+        "first": "PAUL",
+        "middle_initial": null,
         "suffix": null
       },
+      "date_of_birth": "1946-06-07",
+      "sex": "M",
       "address": {
-        "line1": "2654 CEDAR LN",
+        "line1": "8013 MAPLE BLVD",
         "line2": null,
         "city": "OMAHA",
         "state": "NE",
         "zip": "68134"
       },
-      "date_of_birth": "1998-10-05",
-      "sex": "F"
+      "phone": "(402) 555-0198",
+      "relationship_to_insured": null,
+      "account_number": "902417"
     },
-    "admission": {
-      "date": "2026-01-13",
-      "hour": "06",
-      "type": "1",
-      "point_of_origin": "1"
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
     },
-    "discharge_hour": null,
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "PARK",
-        "first": "JOAN",
-        "middle_initial": "J",
-        "suffix": null
-      },
-      "address": {
-        "line1": "2654 CEDAR LN",
-        "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68134"
-      }
+    "claim_codes": "MCD171015341684",
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-04-03"
     },
-    "value_codes": [],
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": {
+      "from": "2026-03-22",
+      "to": "2026-03-25"
+    },
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "K80.10"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0300",
-        "description": "LABORATORY",
-        "hcpcs": "81003",
+        "line_number": 1,
+        "date_from": "2026-03-23",
+        "date_to": "2026-03-23",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "47562",
         "modifiers": [],
-        "rate": null,
-        "service_date": "2026-01-13",
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 3729.0,
         "units": 1,
-        "total_charges": 59.53,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0306",
-        "description": "LAB/BACT-MICRO",
-        "hcpcs": "87086",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-01-13",
-        "units": 1,
-        "total_charges": 178.59,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": "99283",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-01-13",
-        "units": 1,
-        "total_charges": 1569.38,
-        "non_covered_charges": null,
-        "line_number": 3
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1195357425",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 1807.5,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-01-23",
-    "payers": [
-      {
-        "name": "OSCAR HEALTH",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "PARK",
-          "first": "JOAN",
-          "middle_initial": "J",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "OSC07246808",
-        "group_name": "TRIDENT AEROSPACE CORP",
-        "group_number": "876894"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [
-      "TRIDENT AEROSPACE CORP"
-    ],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "N39.0",
-      "poa": null
+    "federal_tax_id": {
+      "number": "749731262",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "R50.9",
-        "poa": null
-      }
-    ],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [
-      "N39.0"
-    ],
-    "pps_code": null,
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1902417660",
-      "last": "PETERSON",
-      "first": "DEBORAH"
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 3729.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "ELIZABETH KING MD",
+      "date": "2026-04-03"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": {
+      "name": "GREENVALLEY MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "2428 HEALTH PKWY",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
+      },
+      "npi": "2849684958"
+    },
+    "billing_provider": {
+      "name": "HIGHLAND PARK SURGICAL ASSOCIATES PA",
+      "address": {
+        "line1": "5438 HICKORY TRL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68114"
+      },
+      "phone": "(402) 555-0109",
+      "npi": "2934587165",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "op_ed_uti",
-    "setting": "outpatient",
-    "payer_category": "commercial",
+    "scenario": "surgeon_lap_chole",
+    "specialty": "General Surgery",
+    "setting": "professional",
+    "payer_category": "medicare",
     "payer_subtype": null,
-    "payer_plan": "OSCAR BRONZE CLASSIC",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 27,
-    "length_of_stay": null,
-    "drg_note": null,
-    "difficulty": "easy",
+    "payer_plan": "MEDICARE",
+    "secondary_payer": "NEBRASKA TOTAL CARE",
+    "secondary_payer_category": "medicaid",
+    "patient_age": 79,
+    "rendering_provider": {
+      "name": "ELIZABETH KING MD",
+      "npi": "1195357425",
+      "taxonomy": "208600000X"
+    },
+    "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0450": "EMERG ROOM",
-        "0300": "LABORATORY",
-        "0306": "LAB/BACT-MICRO"
+      "icd10cm": {
+        "K80.10": "Calculus of gallbladder with chronic cholecystitis w/o obstruction"
       },
       "cpt_hcpcs": {
-        "99283": "ED visit, moderate complexity",
-        "81003": "Urinalysis, automated, without microscopy",
-        "87086": "Urine culture, quantitative colony count"
-      },
-      "icd10cm": {
-        "N39.0": "Urinary tract infection, site not specified",
-        "R50.9": "Fever, unspecified"
+        "47562": "Laparoscopic cholecystectomy"
       }
     },
     "rng_key": "20261204:181:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

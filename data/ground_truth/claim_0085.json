@@ -1,255 +1,173 @@
 {
   "fields": {
     "claim_id": "claim_0085",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "WESTSIDE REGIONAL MEDICAL CENTER",
+    "payer": {
+      "name": "MEDICARE PART B - NATIONAL GOVERNMENT SERVICES (J6)",
       "address": {
-        "line1": "1446 PINE CT",
+        "line1": "PO BOX 77160",
         "line2": null,
-        "city": "MINNEAPOLIS",
-        "state": "MN",
-        "zip": "55407"
-      },
-      "phone": "(612) 555-0193",
-      "npi": "2135944710"
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46206"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "49375795",
-    "medical_record_number": "MR85830287",
-    "type_of_bill": "0111",
-    "federal_tax_id": "20-9618368",
-    "statement_period": {
-      "from": "2026-09-10",
-      "through": "2026-09-13"
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "2V81VR2AD20",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "RUIZ",
+        "last": "BROOKS",
         "first": "AISHA",
-        "middle_initial": "C",
+        "middle_initial": "F",
         "suffix": null
       },
+      "date_of_birth": "1945-09-17",
+      "sex": "F",
       "address": {
-        "line1": "9514 PARK LN",
+        "line1": "4472 PARK RD",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      },
+      "phone": null,
+      "relationship_to_insured": null,
+      "account_number": "A866925765"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "MARTHA N LOPEZ MD",
+      "npi": "1201926064"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "R51.9"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-16",
+        "date_to": "2026-02-16",
+        "place_of_service": "22",
+        "emergency": null,
+        "procedure_code": "70450",
+        "modifiers": [
+          "26"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 152.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1719832002",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "885078791",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 152.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "GEORGE C HUSSAIN MD",
+      "date": "2026-02-28"
+    },
+    "service_facility": {
+      "name": "STONEBRIDGE HEALTH SYSTEM",
+      "address": {
+        "line1": "2853 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419"
+      },
+      "npi": "2744774532"
+    },
+    "billing_provider": {
+      "name": "GREENVALLEY RADIOLOGY ASSOCIATES",
+      "address": {
+        "line1": "3728 FRANKLIN RD",
         "line2": null,
         "city": "MINNEAPOLIS",
         "state": "MN",
         "zip": "55407"
       },
-      "date_of_birth": "1968-04-10",
-      "sex": "F"
-    },
-    "admission": {
-      "date": "2026-09-10",
-      "hour": "06",
-      "type": "1",
-      "point_of_origin": "1"
-    },
-    "discharge_hour": "16",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": null,
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 3.0
-      }
-    ],
-    "service_lines": [
-      {
-        "revenue_code": "0120",
-        "description": "ROOM-BOARD/SEMI",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": 2657.0,
-        "service_date": null,
-        "units": 3,
-        "total_charges": 7971.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 3601.63,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 51,
-        "total_charges": 8905.11,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 15,
-        "total_charges": 2002.2,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 10,
-        "total_charges": 2220.8,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 7,
-        "total_charges": 652.82,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0480",
-        "description": "CARDIOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 2072.31,
-        "non_covered_charges": null,
-        "line_number": 7
-      }
-    ],
-    "total_charges": 27425.87,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-09-24",
-    "payers": [
-      {
-        "name": "MINNESOTA MEDICAL ASSISTANCE",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "RUIZ",
-          "first": "AISHA",
-          "middle_initial": "C",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "181862012007",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "I11.0",
-      "poa": "Y"
-    },
-    "other_diagnoses": [
-      {
-        "code": "I50.23",
-        "poa": "Y"
-      },
-      {
-        "code": "N18.4",
-        "poa": "Y"
-      },
-      {
-        "code": "Z87.891",
-        "poa": null
-      }
-    ],
-    "admitting_diagnosis": "I11.0",
-    "patient_reason_diagnoses": [],
-    "pps_code": "291",
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1741846103",
-      "last": "JONES",
-      "first": "SAMUEL"
-    },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+      "phone": "(612) 555-0101",
+      "npi": "2950096141",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "ip_heart_failure",
-    "setting": "inpatient",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_ffs",
-    "payer_plan": "MINNESOTA MEDICAL ASSISTANCE",
+    "scenario": "radiology_ct_head_read",
+    "specialty": "Radiology",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 58,
-    "length_of_stay": 3,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "patient_age": 80,
+    "rendering_provider": {
+      "name": "GEORGE C HUSSAIN MD",
+      "npi": "1719832002",
+      "taxonomy": "2085R0202X"
+    },
     "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0480": "CARDIOLOGY"
-      },
       "icd10cm": {
-        "I11.0": "Hypertensive heart disease with heart failure",
-        "I50.23": "Acute on chronic systolic (congestive) heart failure",
-        "N18.4": "Chronic kidney disease, stage 4 (severe)",
-        "Z87.891": "Personal history of nicotine dependence"
+        "R51.9": "Headache, unspecified"
+      },
+      "cpt_hcpcs": {
+        "70450": "CT head/brain without contrast"
       }
     },
     "rng_key": "20261204:85:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

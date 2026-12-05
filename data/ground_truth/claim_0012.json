@@ -1,298 +1,180 @@
 {
   "fields": {
     "claim_id": "claim_0012",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "COLUMBUS GENERAL HOSPITAL",
+    "payer": {
+      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
       "address": {
-        "line1": "3882 WASHINGTON PL",
+        "line1": "PO BOX 72504",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
-        "zip": "43201"
-      },
-      "phone": "(614) 555-0148",
-      "npi": "2922632627"
+        "zip": "43215"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "23880998",
-    "medical_record_number": "92363997",
-    "type_of_bill": "0111",
-    "federal_tax_id": "56-8654167",
-    "statement_period": {
-      "from": "2026-09-08",
-      "through": "2026-09-16"
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "VNW226326238",
+      "name": {
+        "last": "VON ESSEN",
+        "first": "KAREN",
+        "middle_initial": "K",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8489 MARKET WAY",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": "ZN541673",
+      "date_of_birth": "1988-01-21",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "BCBS PPO"
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "CAMPBELL",
-        "first": "STEVEN",
-        "middle_initial": "R",
+        "last": "VON ESSEN",
+        "first": "STEPHANIE",
+        "middle_initial": "T",
         "suffix": null
       },
+      "date_of_birth": "2019-05-03",
+      "sex": "F",
       "address": {
-        "line1": "8388 CHURCH WAY",
+        "line1": "8489 MARKET WAY",
         "line2": null,
         "city": "COLUMBUS",
         "state": "OH",
-        "zip": "43201"
+        "zip": "43215"
       },
-      "date_of_birth": "1983-04-10",
-      "sex": "M"
+      "phone": null,
+      "relationship_to_insured": "child",
+      "account_number": "328774"
     },
-    "admission": {
-      "date": "2026-09-08",
-      "hour": "15",
-      "type": "1",
-      "point_of_origin": "1"
-    },
-    "discharge_hour": "19",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "CAMPBELL",
-        "first": "ANA",
-        "middle_initial": "W",
+    "other_insured": {
+      "insured_name": {
+        "last": "VON ESSEN",
+        "first": "JOSHUA",
+        "middle_initial": "H",
         "suffix": null
       },
-      "address": {
-        "line1": "8388 CHURCH WAY",
-        "line2": null,
-        "city": "COLUMBUS",
-        "state": "OH",
-        "zip": "43201"
-      }
+      "policy_or_group_number": "886891",
+      "insurance_plan_name": "UHC NAVIGATE HMO"
     },
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 8.0
-      }
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": "CORRECTED CLAIM",
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.129"
     ],
+    "resubmission": {
+      "code": "7",
+      "original_ref_no": "2639972271133"
+    },
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0120",
-        "description": "ROOM-BOARD/SEMI",
-        "hcpcs": null,
+        "line_number": 1,
+        "date_from": "2026-05-04",
+        "date_to": "2026-05-04",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99393",
         "modifiers": [],
-        "rate": 2043.0,
-        "service_date": null,
-        "units": 8,
-        "total_charges": 16344.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 250.0,
         "units": 1,
-        "total_charges": 3294.3,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 12,
-        "total_charges": 634.92,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 10,
-        "total_charges": 639.0,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 19,
-        "total_charges": 2427.82,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 3,
-        "total_charges": 415.44,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0324",
-        "description": "DX X-RAY/CHEST",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 345.17,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0410",
-        "description": "RESPIRATORY SVC",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 8,
-        "total_charges": 1252.96,
-        "non_covered_charges": null,
-        "line_number": 8
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1280893458",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 25353.61,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-09-27",
-    "payers": [
-      {
-        "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "CAMPBELL",
-          "first": "ANA",
-          "middle_initial": "W",
-          "suffix": null
-        },
-        "relationship_code": "01",
-        "unique_id": "RTM461067905",
-        "group_name": "BLUE HERON SOFTWARE",
-        "group_number": "DZ200401"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "U07.1",
-      "poa": "Y"
+    "federal_tax_id": {
+      "number": "277874648",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "J12.82",
-        "poa": "Y"
-      },
-      {
-        "code": "E66.9",
-        "poa": "Y"
-      },
-      {
-        "code": "N17.9",
-        "poa": "N"
-      },
-      {
-        "code": "Z79.01",
-        "poa": null
-      },
-      {
-        "code": "I25.10",
-        "poa": "Y"
-      },
-      {
-        "code": "I10",
-        "poa": "Y"
-      }
-    ],
-    "admitting_diagnosis": "R50.9",
-    "patient_reason_diagnoses": [],
-    "pps_code": "178",
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1113351039",
-      "last": "WASHINGTON",
-      "first": "NANCY"
+    "accept_assignment": true,
+    "has_other_health_plan": true,
+    "total_charge": 250.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "RICHARD H CAMPBELL DO",
+      "date": "2026-05-06"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": null,
+    "billing_provider": {
+      "name": "COLUMBUS CHILDRENS CLINIC PC",
+      "address": {
+        "line1": "5706 VALLEY CT",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "phone": "(614) 555-0129",
+      "npi": "2503201115",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "ip_covid_pneumonia",
-    "setting": "inpatient",
+    "scenario": "well_child",
+    "specialty": "Pediatrics",
+    "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "BCBS BLUE CHOICE HMO",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 43,
-    "length_of_stay": 8,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "moderate",
+    "payer_plan": "BCBS PPO",
+    "secondary_payer": "UNITEDHEALTHCARE",
+    "secondary_payer_category": "commercial",
+    "patient_age": 7,
+    "rendering_provider": {
+      "name": "RICHARD H CAMPBELL DO",
+      "npi": "1280893458",
+      "taxonomy": "208000000X"
+    },
+    "difficulty": "hard",
     "code_descriptions": {
-      "revenue": {
-        "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
-        "0250": "PHARMACY",
-        "0270": "MED-SUR SUPPLIES",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0324": "DX X-RAY/CHEST",
-        "0410": "RESPIRATORY SVC"
-      },
       "icd10cm": {
-        "U07.1": "COVID-19",
-        "J12.82": "Pneumonia due to coronavirus disease 2019",
-        "E66.9": "Obesity, unspecified",
-        "N17.9": "Acute kidney failure, unspecified",
-        "Z79.01": "Long term (current) use of anticoagulants",
-        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
-        "I10": "Essential (primary) hypertension",
-        "R50.9": "Fever, unspecified"
+        "Z00.129": "Routine child health exam without abnormal findings"
+      },
+      "cpt_hcpcs": {
+        "99393": "Preventive visit, established, age 5-11"
       }
     },
     "rng_key": "20261204:12:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -1,176 +1,213 @@
 {
   "fields": {
     "claim_id": "claim_0185",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "WELLCARE",
+    "billing_provider": {
+      "name": "PRAIRIE VIEW COMMUNITY HOSPITAL",
       "address": {
-        "line1": "PO BOX 91637",
-        "line2": null,
-        "city": "TAMPA",
-        "state": "FL",
-        "zip": "33631"
-      }
-    },
-    "insurance_type": "GROUP HEALTH PLAN",
-    "insured": {
-      "id": "51590530",
-      "name": {
-        "last": "PETERSON",
-        "first": "HANNAH",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "address": {
-        "line1": "1015 S LINCOLN CT",
+        "line1": "884 HILL ST",
         "line2": null,
         "city": "PORTLAND",
         "state": "OR",
         "zip": "97229"
       },
-      "phone": null,
-      "policy_group_or_feca_number": null,
-      "date_of_birth": "1953-06-27",
-      "sex": "F",
-      "other_claim_id": null,
-      "insurance_plan_name": "WELLCARE GIVEBACK PPO"
+      "phone": "(503) 555-0126",
+      "npi": "2746365362"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "99074278262",
+    "medical_record_number": "MR736985",
+    "type_of_bill": "0131",
+    "federal_tax_id": "88-7142986",
+    "statement_period": {
+      "from": "2026-03-23",
+      "through": "2026-03-23"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "PETERSON",
-        "first": "HANNAH",
-        "middle_initial": null,
+        "last": "HALL",
+        "first": "CHLOE",
+        "middle_initial": "W",
         "suffix": null
       },
-      "date_of_birth": "1953-06-27",
-      "sex": "F",
       "address": {
-        "line1": "1015 S LINCOLN CT",
+        "line1": "5395 S LINCOLN CT",
         "line2": null,
         "city": "PORTLAND",
         "state": "OR",
         "zip": "97229"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "ACCT353806543"
+      "date_of_birth": "1943-02-12",
+      "sex": "F"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-03-23",
+      "hour": "14",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-03-28"
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "HALL",
+        "first": "CHLOE",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5395 S LINCOLN CT",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97229"
+      }
     },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "K80.10"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": "PA6362989101",
+    "value_codes": [],
     "service_lines": [
       {
-        "line_number": 1,
-        "date_from": "2026-03-23",
-        "date_to": "2026-03-23",
-        "place_of_service": "22",
-        "emergency": null,
-        "procedure_code": "47562",
+        "revenue_code": "0300",
+        "description": "LABORATORY",
+        "hcpcs": "81003",
         "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 4048.0,
+        "rate": null,
+        "service_date": "2026-03-23",
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1317369852",
-        "supplemental_info": null
+        "total_charges": 60.59,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": "87086",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-23",
+        "units": 1,
+        "total_charges": 181.76,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99283",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-23",
+        "units": 1,
+        "total_charges": 1597.26,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
       }
     ],
-    "federal_tax_id": {
-      "number": "51-5887799",
-      "type": "EIN"
+    "total_charges": 1839.61,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-01",
+    "payers": [
+      {
+        "name": "WELLCARE MEDICARE",
+        "health_plan_id": "14163",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "HALL",
+          "first": "CHLOE",
+          "middle_initial": "W",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "51590530",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "N39.0",
+      "poa": null
     },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 4048.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "MIGUEL T TORRES MD",
-      "date": "2026-03-28"
+    "other_diagnoses": [
+      {
+        "code": "R50.9",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "N39.0"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1253701373",
+      "last": "DAVIS",
+      "first": "MATTHEW"
     },
-    "service_facility": {
-      "name": "EASTWOOD COMMUNITY HOSPITAL",
-      "address": {
-        "line1": "855 HOSPITAL DR",
-        "line2": null,
-        "city": "PORTLAND",
-        "state": "OR",
-        "zip": "97229"
-      },
-      "npi": "2162033924"
-    },
-    "billing_provider": {
-      "name": "SILVER CREEK SURGICAL ASSOCIATES PA",
-      "address": {
-        "line1": "6798 HIGHLAND CT",
-        "line2": null,
-        "city": "PORTLAND",
-        "state": "OR",
-        "zip": "97204"
-      },
-      "phone": "(503) 555-0125",
-      "npi": "2010055970",
-      "other_id": "ZZ208600000X"
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "surgeon_lap_chole",
-    "specialty": "General Surgery",
-    "setting": "professional",
+    "scenario": "op_ed_uti",
+    "setting": "outpatient",
     "payer_category": "medicare_advantage",
     "payer_subtype": null,
     "payer_plan": "WELLCARE GIVEBACK PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 72,
-    "rendering_provider": {
-      "name": "MIGUEL T TORRES MD",
-      "npi": "1317369852",
-      "taxonomy": "208600000X"
-    },
+    "patient_age": 83,
+    "length_of_stay": null,
+    "drg_note": null,
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "47562": "Laparoscopic cholecystectomy"
-      },
       "icd10cm": {
-        "K80.10": "Calculus of gallbladder with chronic cholecystitis w/o obstruction"
+        "N39.0": "Urinary tract infection, site not specified",
+        "R50.9": "Fever, unspecified"
+      },
+      "cpt_hcpcs": {
+        "81003": "Urinalysis, automated, without microscopy",
+        "87086": "Urine culture, quantitative colony count",
+        "99283": "ED visit, low medical decision making"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0300": "LABORATORY",
+        "0306": "LAB/BACT-MICRO",
+        "0450": "EMERG ROOM"
       }
     },
     "rng_key": "20261204:185:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -7,20 +7,20 @@
     "billing_provider": {
       "name": "ST SEBASTIAN HOSPITAL",
       "address": {
-        "line1": "419 WELLNESS WAY",
+        "line1": "137 HEALTH PKWY",
         "line2": null,
         "city": "DETROIT",
         "state": "MI",
-        "zip": "48226"
+        "zip": "48202"
       },
-      "phone": "(313) 555-0175",
-      "npi": "2941868160"
+      "phone": "(313) 555-0113",
+      "npi": "2534418191"
     },
     "pay_to_provider": null,
-    "patient_control_number": "93888881269",
-    "medical_record_number": "MR48630778",
+    "patient_control_number": "0412711312",
+    "medical_record_number": "MR6892182",
     "type_of_bill": "0131",
-    "federal_tax_id": "93-8544041",
+    "federal_tax_id": "26-8780500",
     "statement_period": {
       "from": "2026-09-09",
       "through": "2026-09-09"
@@ -28,9 +28,9 @@
     "patient": {
       "id": null,
       "name": {
-        "last": "DAVIS",
+        "last": "LOPEZ",
         "first": "OLIVIA",
-        "middle_initial": "C",
+        "middle_initial": null,
         "suffix": null
       },
       "address": {
@@ -45,7 +45,7 @@
     },
     "admission": {
       "date": "2026-09-09",
-      "hour": "19",
+      "hour": "15",
       "type": "1",
       "point_of_origin": "1"
     },
@@ -60,7 +60,21 @@
       }
     ],
     "occurrence_spans": [],
-    "responsible_party": null,
+    "responsible_party": {
+      "name": {
+        "last": "LOPEZ",
+        "first": "OLIVIA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "2246 CHESTNUT RD",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48226"
+      }
+    },
     "value_codes": [],
     "service_lines": [
       {
@@ -71,20 +85,24 @@
         "rate": null,
         "service_date": "2026-09-09",
         "units": 1,
-        "total_charges": 40.79,
+        "total_charges": 38.88,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
         "revenue_code": "0450",
         "description": "EMERG ROOM",
         "hcpcs": "99283",
-        "modifiers": [],
+        "modifiers": [
+          "25"
+        ],
         "rate": null,
         "service_date": "2026-09-09",
         "units": 1,
-        "total_charges": 1314.68,
+        "total_charges": 1753.97,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 2
       },
       {
@@ -95,14 +113,15 @@
         "rate": null,
         "service_date": "2026-09-09",
         "units": 1,
-        "total_charges": 888.54,
+        "total_charges": 1185.44,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 3
       }
     ],
-    "total_charges": 2244.01,
+    "total_charges": 2978.29,
     "total_non_covered_charges": null,
-    "creation_date": "2026-09-17",
+    "creation_date": "2026-09-20",
     "payers": [
       {
         "name": "BLUE CROSS BLUE SHIELD OF MICHIGAN",
@@ -116,9 +135,9 @@
     "insureds": [
       {
         "name": {
-          "last": "DAVIS",
+          "last": "LOPEZ",
           "first": "OLIVIA",
-          "middle_initial": "C",
+          "middle_initial": null,
           "suffix": null
         },
         "relationship_code": "18",
@@ -152,9 +171,9 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1925026597",
-      "last": "COHEN",
-      "first": "JOSEPH"
+      "npi": "1595885165",
+      "last": "GRAY",
+      "first": "SARAH"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -177,24 +196,25 @@
     "drg_note": null,
     "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0450": "EMERG ROOM",
-        "0270": "MED-SUR SUPPLIES"
-      },
-      "cpt_hcpcs": {
-        "99283": "ED visit, moderate complexity",
-        "12002": "Simple repair of superficial wound, 2.6-7.5 cm"
-      },
       "icd10cm": {
         "S01.81XA": "Laceration w/o foreign body of other part of head, initial",
         "W22.8XXA": "Striking against or struck by other objects, initial"
+      },
+      "cpt_hcpcs": {
+        "12002": "Simple repair of superficial wound, 2.6-7.5 cm",
+        "99283": "ED visit, low medical decision making"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0270": "MED-SUR SUPPLIES",
+        "0450": "EMERG ROOM"
       }
     },
     "rng_key": "20261204:23:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

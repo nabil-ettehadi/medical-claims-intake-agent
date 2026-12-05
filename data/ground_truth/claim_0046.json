@@ -1,254 +1,195 @@
 {
   "fields": {
     "claim_id": "claim_0046",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "BOISE GENERAL HOSPITAL",
+    "payer": {
+      "name": "AMBETTER FROM CENTENE",
       "address": {
-        "line1": "4848 HIGHLAND TRL",
+        "line1": "PO BOX 59961",
         "line2": null,
-        "city": "BOISE",
-        "state": "ID",
-        "zip": "83706"
-      },
-      "phone": "(208) 555-0111",
-      "npi": "2381150525"
+        "city": "FARMINGTON",
+        "state": "MO",
+        "zip": "63640"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "107992886",
-    "medical_record_number": "0634613",
-    "type_of_bill": "0131",
-    "federal_tax_id": "74-3823377",
-    "statement_period": {
-      "from": "2026-06-26",
-      "through": "2026-06-26"
-    },
-    "patient": {
-      "id": null,
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "U724789488",
       "name": {
-        "last": "O'BRIEN",
-        "first": "AMANDA",
-        "middle_initial": "E",
+        "last": "SHAH",
+        "first": "GLORIA",
+        "middle_initial": "A",
         "suffix": null
       },
       "address": {
-        "line1": "4970 FAIRVIEW TRL",
+        "line1": "6363 OAK RD",
         "line2": null,
         "city": "BOISE",
         "state": "ID",
-        "zip": "83706"
+        "zip": "83709"
       },
-      "date_of_birth": "1977-01-19",
-      "sex": "F"
+      "phone": "(208) 555-0187",
+      "policy_group_or_feca_number": "449671",
+      "date_of_birth": "1976-03-23",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "AMBETTER ESSENTIAL CARE"
     },
-    "admission": {
-      "date": "2026-06-26",
-      "hour": "10",
-      "type": "1",
-      "point_of_origin": "1"
+    "patient": {
+      "name": {
+        "last": "SHAH",
+        "first": "GLORIA",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "date_of_birth": "1976-03-23",
+      "sex": "F",
+      "address": {
+        "line1": "6363 OAK RD",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709"
+      },
+      "phone": "(208) 555-0187",
+      "relationship_to_insured": "self",
+      "account_number": "6353959"
     },
-    "discharge_hour": null,
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": null,
-    "value_codes": [],
+    "other_insured": {
+      "insured_name": {
+        "last": "SHAH",
+        "first": "MATEO",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "policy_or_group_number": "KV756599",
+      "insurance_plan_name": "BLUE CROSS BLUECARD PPO"
+    },
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-11-01"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": "CORRECTED CLAIM",
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z12.11",
+      "K63.5"
+    ],
+    "resubmission": {
+      "code": "7",
+      "original_ref_no": "7992886306346"
+    },
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
-        "units": 6,
-        "total_charges": 959.28,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": "80053",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
+        "line_number": 1,
+        "date_from": "2026-10-20",
+        "date_to": "2026-10-20",
+        "place_of_service": "22",
+        "emergency": null,
+        "procedure_code": "45380",
+        "modifiers": [
+          "33"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 1168.0,
         "units": 1,
-        "total_charges": 269.78,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": "84484",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
-        "units": 3,
-        "total_charges": 1098.42,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": "85025",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
-        "units": 1,
-        "total_charges": 154.16,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": "99285",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
-        "units": 1,
-        "total_charges": 4946.05,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": "93005",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
-        "units": 1,
-        "total_charges": 237.67,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0762",
-        "description": "OBSERVATION ROOM",
-        "hcpcs": "G0378",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
-        "units": 22,
-        "total_charges": 1752.3,
-        "non_covered_charges": null,
-        "line_number": 7
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1529806311",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 9417.66,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-07-07",
-    "payers": [
-      {
-        "name": "TRICARE WEST REGION (TRIWEST)",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "O'BRIEN",
-          "first": "AMANDA",
-          "middle_initial": "E",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "95872324789",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "R07.89",
-      "poa": null
+    "federal_tax_id": {
+      "number": "838875639",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "E11.9",
-        "poa": null
-      },
-      {
-        "code": "I10",
-        "poa": null
-      }
-    ],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [
-      "R07.89"
-    ],
-    "pps_code": null,
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1531617474",
-      "last": "WRIGHT",
-      "first": "ROBERT"
+    "accept_assignment": true,
+    "has_other_health_plan": true,
+    "total_charge": 1168.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "LUIS C CLARK DO",
+      "date": "2026-11-01"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": {
+      "name": "ST VINCENT HOSPITAL",
+      "address": {
+        "line1": "7384 MEADOW LN",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702"
+      },
+      "npi": "2520932924"
+    },
+    "billing_provider": {
+      "name": "BOISE DIGESTIVE HEALTH PA",
+      "address": {
+        "line1": "1591 WILLOW WAY",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702"
+      },
+      "phone": "(208) 555-0143",
+      "npi": "2968940926",
+      "other_id": "ZZ207RG0100X"
     }
   },
   "metadata": {
-    "scenario": "op_observation",
-    "setting": "outpatient",
-    "payer_category": "tricare",
+    "scenario": "colonoscopy",
+    "specialty": "Gastroenterology",
+    "setting": "professional",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "TRICARE SELECT",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 49,
-    "length_of_stay": null,
-    "drg_note": null,
-    "difficulty": "moderate",
+    "payer_plan": "AMBETTER ESSENTIAL CARE",
+    "secondary_payer": "BLUE CROSS OF IDAHO",
+    "secondary_payer_category": "commercial",
+    "patient_age": 50,
+    "rendering_provider": {
+      "name": "LUIS C CLARK DO",
+      "npi": "1529806311",
+      "taxonomy": "207RG0100X"
+    },
+    "difficulty": "hard",
     "code_descriptions": {
-      "revenue": {
-        "0450": "EMERG ROOM",
-        "0762": "OBSERVATION ROOM",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG",
-        "0250": "PHARMACY"
+      "icd10cm": {
+        "K63.5": "Polyp of colon",
+        "Z12.11": "Encounter for screening for malignant neoplasm of colon"
       },
       "cpt_hcpcs": {
-        "99285": "ED visit, high complexity",
-        "G0378": "Hospital observation service, per hour",
-        "80053": "Comprehensive metabolic panel",
-        "84484": "Troponin, quantitative",
-        "85025": "Complete blood count with automated differential",
-        "93005": "ECG, routine 12-lead, tracing only"
-      },
-      "icd10cm": {
-        "R07.89": "Other chest pain",
-        "E11.9": "Type 2 diabetes mellitus without complications",
-        "I10": "Essential (primary) hypertension"
+        "45380": "Colonoscopy with biopsy, single or multiple"
       }
     },
     "rng_key": "20261204:46:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

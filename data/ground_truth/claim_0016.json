@@ -1,51 +1,38 @@
 {
   "fields": {
     "claim_id": "claim_0016",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "GEORGIA MEDICAID",
+    "billing_provider": {
+      "name": "MAPLEWOOD HEALTH SYSTEM",
       "address": {
-        "line1": "PO BOX 181432",
+        "line1": "2592 MEDICAL CENTER DR",
         "line2": null,
         "city": "ATLANTA",
         "state": "GA",
         "zip": "30303"
-      }
+      },
+      "phone": "(404) 555-0127",
+      "npi": "2159309683"
     },
-    "insurance_type": "MEDICAID",
-    "insured": {
-      "id": "8127586451",
-      "name": {
-        "last": "BROWN",
-        "first": "PATRICIA",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "address": {
-        "line1": "7436 W OAK BLVD APT 310",
-        "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30309"
-      },
-      "phone": null,
-      "policy_group_or_feca_number": null,
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": "GEORGIA MEDICAID"
+    "pay_to_provider": null,
+    "patient_control_number": "22655164",
+    "medical_record_number": "MR269175916",
+    "type_of_bill": "0131",
+    "federal_tax_id": "39-7872827",
+    "statement_period": {
+      "from": "2026-09-11",
+      "through": "2026-09-11"
     },
     "patient": {
+      "id": null,
       "name": {
         "last": "BROWN",
         "first": "PATRICIA",
         "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1970-12-08",
-      "sex": "F",
       "address": {
         "line1": "7436 W OAK BLVD APT 310",
         "line2": null,
@@ -53,135 +40,167 @@
         "state": "GA",
         "zip": "30309"
       },
-      "phone": "(404) 555-0144",
-      "relationship_to_insured": "self",
-      "account_number": "ACCT6917591"
+      "date_of_birth": "2000-12-08",
+      "sex": "F"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-09-11",
+      "hour": "01",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": null
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "I48.91",
-      "I10"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-09-11",
-        "date_to": "2026-09-11",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99204",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 423.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1350900225",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-09-11",
-        "date_to": "2026-09-11",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "93000",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 96.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1350900225",
-        "supplemental_info": null
+        "code": "05",
+        "date": "2026-09-11"
       }
     ],
-    "federal_tax_id": {
-      "number": "26-4625890",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 519.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "DANIEL H TORRES DO",
-      "date": "2026-09-17"
-    },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "ATLANTA HEART AND VASCULAR",
-      "address": {
-        "line1": "2712 PINE TRL",
-        "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30309"
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-09-11",
+        "units": 3,
+        "total_charges": 313.56,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "phone": "(404) 555-0164",
-      "npi": "2479344931",
-      "other_id": null
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99283",
+        "modifiers": [
+          "25"
+        ],
+        "rate": null,
+        "service_date": "2026-09-11",
+        "units": 1,
+        "total_charges": 1871.29,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "12002",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-09-11",
+        "units": 1,
+        "total_charges": 1264.73,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      }
+    ],
+    "total_charges": 3449.58,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-09-14",
+    "payers": [
+      {
+        "name": "OSCAR HEALTH",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "BROWN",
+          "first": "ROSA",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "19",
+        "unique_id": "OSC67380209",
+        "group_name": "COPPERLEAF HOSPITALITY",
+        "group_number": "768479"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "COPPERLEAF HOSPITALITY"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "S01.81XA",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "S01.81XA"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [
+      {
+        "code": "W22.8XXA",
+        "poa": null
+      }
+    ],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1994816381",
+      "last": "WALKER",
+      "first": "ANDREW"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "cardiology_afib",
-    "specialty": "Cardiology",
-    "setting": "professional",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_ffs",
-    "payer_plan": "GEORGIA MEDICAID",
+    "scenario": "op_ed_laceration",
+    "setting": "outpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "OSCAR SILVER EPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 55,
-    "rendering_provider": {
-      "name": "DANIEL H TORRES DO",
-      "npi": "1350900225",
-      "taxonomy": "207RC0000X"
-    },
-    "difficulty": "moderate",
+    "patient_age": 25,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99204": "Office visit, new patient, moderate complexity",
-        "93000": "ECG, routine 12-lead, with interpretation and report"
-      },
       "icd10cm": {
-        "I48.91": "Unspecified atrial fibrillation",
-        "I10": "Essential (primary) hypertension"
+        "S01.81XA": "Laceration w/o foreign body of other part of head, initial",
+        "W22.8XXA": "Striking against or struck by other objects, initial"
+      },
+      "cpt_hcpcs": {
+        "12002": "Simple repair of superficial wound, 2.6-7.5 cm",
+        "99283": "ED visit, low medical decision making"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0270": "MED-SUR SUPPLIES",
+        "0450": "EMERG ROOM"
       }
     },
     "rng_key": "20261204:16:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

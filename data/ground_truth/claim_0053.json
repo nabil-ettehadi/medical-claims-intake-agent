@@ -1,414 +1,433 @@
 {
   "fields": {
     "claim_id": "claim_0053",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
-    "page_count": 3,
-    "payer": {
-      "name": "HEALTHPARTNERS",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "MAPLEWOOD COMMUNITY HOSPITAL",
       "address": {
-        "line1": "PO BOX 196836",
+        "line1": "3646 HEALTH PKWY",
         "line2": null,
         "city": "MINNEAPOLIS",
         "state": "MN",
-        "zip": "55401"
-      }
+        "zip": "55407"
+      },
+      "phone": "(612) 555-0146",
+      "npi": "2467235737"
     },
-    "insurance_type": "MEDICAID",
-    "insured": {
-      "id": "197907506192",
-      "name": {
-        "last": "O'BRIEN",
-        "first": "WILLIAM",
-        "middle_initial": "P",
-        "suffix": null
-      },
-      "address": {
-        "line1": "8479 W MONROE BLVD",
-        "line2": null,
-        "city": "MINNEAPOLIS",
-        "state": "MN",
-        "zip": "55401"
-      },
-      "phone": "(612) 555-0103",
-      "policy_group_or_feca_number": null,
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": "HEALTHPARTNERS MEDICAID"
+    "pay_to_provider": null,
+    "patient_control_number": "52908177439",
+    "medical_record_number": "M031447",
+    "type_of_bill": "0111",
+    "federal_tax_id": "87-1502714",
+    "statement_period": {
+      "from": "2026-02-13",
+      "through": "2026-02-14"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "O'BRIEN",
-        "first": "WILLIAM",
-        "middle_initial": "P",
+        "last": "O'NEILL",
+        "first": "JOSHUA",
+        "middle_initial": "B",
         "suffix": null
       },
-      "date_of_birth": "1990-12-13",
-      "sex": "M",
       "address": {
-        "line1": "8479 W MONROE BLVD",
+        "line1": "6774 W MONROE BLVD",
         "line2": null,
         "city": "MINNEAPOLIS",
         "state": "MN",
         "zip": "55401"
       },
-      "phone": "(612) 555-0103",
-      "relationship_to_insured": "self",
-      "account_number": "774395"
+      "date_of_birth": "1995-03-18",
+      "sex": "M"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-02-13",
+      "hour": "12",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": null
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DN",
-      "name": "WALTER E RODRIGUEZ PA-C",
-      "npi": "1619148079"
-    },
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "M75.101"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "discharge_hour": "10",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-03-02",
-        "date_to": "2026-03-02",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97161",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 190.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-03-02",
-        "date_to": "2026-03-02",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 82.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-03-02",
-        "date_to": "2026-03-02",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 78.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-03-02",
-        "date_to": "2026-03-02",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 88.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 5,
-        "date_from": "2026-03-04",
-        "date_to": "2026-03-04",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 246.0,
-        "units": 3,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 6,
-        "date_from": "2026-03-04",
-        "date_to": "2026-03-04",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 156.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 7,
-        "date_from": "2026-03-04",
-        "date_to": "2026-03-04",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 88.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 8,
-        "date_from": "2026-03-04",
-        "date_to": "2026-03-04",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97112",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 85.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 9,
-        "date_from": "2026-03-06",
-        "date_to": "2026-03-06",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 246.0,
-        "units": 3,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 10,
-        "date_from": "2026-03-06",
-        "date_to": "2026-03-06",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 156.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 11,
-        "date_from": "2026-03-06",
-        "date_to": "2026-03-06",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97112",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 85.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 12,
-        "date_from": "2026-03-08",
-        "date_to": "2026-03-08",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 164.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 13,
-        "date_from": "2026-03-08",
-        "date_to": "2026-03-08",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 88.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1104681568",
-        "supplemental_info": null
+        "code": "11",
+        "date": "2026-02-10"
       }
     ],
-    "federal_tax_id": {
-      "number": "71-5327053",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 1752.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "NGOC N WATSON PT, DPT",
-      "date": "2026-03-18"
-    },
-    "service_facility": {
-      "name": "MINNEAPOLIS SPORTS AND SPINE REHAB PA",
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "O'NEILL",
+        "first": "JOSHUA",
+        "middle_initial": "B",
+        "suffix": null
+      },
       "address": {
-        "line1": "7791 HIGHLAND BLVD",
+        "line1": "6774 W MONROE BLVD",
         "line2": null,
         "city": "MINNEAPOLIS",
         "state": "MN",
-        "zip": "55419"
-      },
-      "npi": "2492496718"
+        "zip": "55401"
+      }
     },
-    "billing_provider": {
-      "name": "MINNEAPOLIS SPORTS AND SPINE REHAB PA",
-      "address": {
-        "line1": "7791 HIGHLAND BLVD",
-        "line2": null,
-        "city": "MINNEAPOLIS",
-        "state": "MN",
-        "zip": "55419"
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 1.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2162.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4324.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "phone": "(612) 555-0162",
-      "npi": "2492496718",
-      "other_id": null
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 59,
+        "total_charges": 10630.62,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0251",
+        "description": "DRUGS/GENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 13,
+        "total_charges": 585.65,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 1711.56,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 204.55,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 18,
+        "total_charges": 1373.94,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0272",
+        "description": "STERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 129.75,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 15,
+        "total_charges": 2459.7,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 653.31,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 98.79,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 13751.59,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2797.27,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 771.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3691.85,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1530.87,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 370.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      }
+    ],
+    "total_charges": 45085.35,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-02-22",
+    "payers": [
+      {
+        "name": "AMBETTER FROM CENTENE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "O'NEILL",
+          "first": "JOSHUA",
+          "middle_initial": "B",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": null,
+        "group_name": "COPPERLEAF HOSPITALITY",
+        "group_number": "750619"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "COPPERLEAF HOSPITALITY"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "K80.00",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I25.10",
+        "poa": "Y"
+      },
+      {
+        "code": "E66.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.11",
+    "patient_reason_diagnoses": [],
+    "pps_code": "419",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "0FT44ZZ",
+      "date": "2026-02-13"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1232449854",
+      "last": "JONES",
+      "first": "LIAM"
+    },
+    "operating_provider": {
+      "npi": "1232449854",
+      "last": "JONES",
+      "first": "LIAM"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "physical_therapy_series",
-    "specialty": "Physical Therapy",
-    "setting": "professional",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_managed_care",
-    "payer_plan": "HEALTHPARTNERS MEDICAID",
+    "scenario": "ip_lap_chole",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "AMBETTER ESSENTIAL CARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 35,
-    "rendering_provider": {
-      "name": "NGOC N WATSON PT, DPT",
-      "npi": "1104681568",
-      "taxonomy": "225100000X"
-    },
-    "difficulty": "hard",
+    "patient_age": 30,
+    "length_of_stay": 1,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "97161": "PT evaluation, low complexity",
-        "97110": "Therapeutic exercise, each 15 minutes",
-        "97140": "Manual therapy techniques, each 15 minutes",
-        "97530": "Therapeutic activities, each 15 minutes",
-        "97112": "Neuromuscular re-education, each 15 minutes"
-      },
       "icd10cm": {
-        "M75.101": "Unspecified rotator cuff tear, right shoulder, not traumatic"
+        "E66.9": "Obesity, unspecified",
+        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
+        "K80.00": "Calculus of gallbladder with acute cholecystitis w/o obstruction",
+        "R10.11": "Right upper quadrant pain"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "0FT44ZZ": "Resection of gallbladder, percutaneous endoscopic approach"
+      },
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0251": "DRUGS/GENERIC",
+        "0258": "IV SOLUTIONS",
+        "0260": "IV THERAPY",
+        "0270": "MED-SUR SUPPLIES",
+        "0272": "STERILE SUPPLY",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0307": "LAB/UROLOGY",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0402": "ULTRASOUND",
+        "0450": "EMERG ROOM",
+        "0710": "RECOVERY ROOM",
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:53:0",
-    "planted_issues": [],
-    "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [
+      {
+        "type": "room_units_los_mismatch",
+        "location": "FL46 line 1",
+        "field_path": "service_lines[0].units",
+        "printed_value": 2,
+        "expected_value": 1,
+        "description": "Room & board units do not match the number of days between admission and discharge (minus ICU days)."
+      },
+      {
+        "type": "missing_insured_id",
+        "location": "FL60 line A",
+        "field_path": "insureds[0].unique_id",
+        "printed_value": null,
+        "expected_value": "U768819790",
+        "description": "Primary insured's unique ID (required) is missing."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

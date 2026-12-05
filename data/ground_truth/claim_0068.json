@@ -1,34 +1,24 @@
 {
   "fields": {
     "claim_id": "claim_0068",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "SILVER CREEK MEMORIAL HOSPITAL",
+    "payer": {
+      "name": "HUMANA MEDICARE",
       "address": {
-        "line1": "6263 CHURCH TRL",
+        "line1": "PO BOX 293149",
         "line2": null,
-        "city": "ALBUQUERQUE",
-        "state": "NM",
-        "zip": "87110"
-      },
-      "phone": "(505) 555-0149",
-      "npi": "2617113081"
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40512"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "58886749",
-    "medical_record_number": "83837579",
-    "type_of_bill": "0131",
-    "federal_tax_id": "54-4038244",
-    "statement_period": {
-      "from": "2026-06-26",
-      "through": "2026-06-26"
-    },
-    "patient": {
-      "id": null,
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "H71945123",
       "name": {
-        "last": "SAINT-JOHN",
+        "last": "GREEN",
         "first": "ROBERT",
         "middle_initial": null,
         "suffix": null
@@ -40,193 +30,155 @@
         "state": "NM",
         "zip": "87120"
       },
-      "date_of_birth": "2001-02-04",
-      "sex": "M"
+      "phone": "(505) 555-0198",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1937-08-22",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "HUMANA GOLD PLUS HMO"
     },
-    "admission": {
-      "date": "2026-06-26",
-      "hour": "01",
-      "type": "1",
-      "point_of_origin": "1"
+    "patient": {
+      "name": {
+        "last": "GREEN",
+        "first": "ROBERT",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1937-08-22",
+      "sex": "M",
+      "address": {
+        "line1": "9468 MEADOW BLVD",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120"
+      },
+      "phone": "(505) 555-0198",
+      "relationship_to_insured": "self",
+      "account_number": "A893403"
     },
-    "discharge_hour": null,
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": null,
-    "value_codes": [],
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": {
+      "date": "2026-01-08",
+      "qualifier": "431"
+    },
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "R07.89",
+      "E86.0"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": "80053",
+        "line_number": 1,
+        "date_from": "2026-01-11",
+        "date_to": "2026-01-11",
+        "place_of_service": "23",
+        "emergency": true,
+        "procedure_code": "99283",
         "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 281.0,
         "units": 1,
-        "total_charges": 231.27,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": "84484",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
-        "units": 1,
-        "total_charges": 313.87,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": "85025",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
-        "units": 1,
-        "total_charges": 132.16,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0324",
-        "description": "DX X-RAY/CHEST",
-        "hcpcs": "71046",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
-        "units": 1,
-        "total_charges": 462.55,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": "99284",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
-        "units": 1,
-        "total_charges": 2588.06,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": "93005",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-06-26",
-        "units": 1,
-        "total_charges": 203.74,
-        "non_covered_charges": null,
-        "line_number": 6
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1525680983",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 3931.65,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-07-09",
-    "payers": [
-      {
-        "name": "UNITEDHEALTHCARE",
-        "health_plan_id": "87726",
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "SAINT-JOHN",
-          "first": "ROBERT",
-          "middle_initial": null,
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "571945123",
-        "group_name": "BRIGHTWATER FOODS INC",
-        "group_number": "370207"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [
-      "BRIGHTWATER FOODS INC"
-    ],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "R07.89",
-      "poa": null
+    "federal_tax_id": {
+      "number": "358233595",
+      "type": "EIN"
     },
-    "other_diagnoses": [],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [
-      "R07.89"
-    ],
-    "pps_code": null,
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1026371579",
-      "last": "BROWN",
-      "first": "OLIVIA"
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 281.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MIA N GRAY MD",
+      "date": "2026-01-18"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": {
+      "name": "FAIRMONT HEALTH SYSTEM",
+      "address": {
+        "line1": "1925 HOSPITAL DR",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "npi": "2155741772"
+    },
+    "billing_provider": {
+      "name": "SILVER CREEK EMERGENCY PHYSICIANS",
+      "address": {
+        "line1": "430 HILL PL",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "phone": "(505) 555-0137",
+      "npi": "2071443701",
+      "other_id": "ZZ207P00000X"
     }
   },
   "metadata": {
-    "scenario": "op_ed_chest_pain",
-    "setting": "outpatient",
-    "payer_category": "commercial",
+    "scenario": "ed_physician",
+    "specialty": "Emergency Medicine",
+    "setting": "professional",
+    "payer_category": "medicare_advantage",
     "payer_subtype": null,
-    "payer_plan": "UHC CHOICE PLUS",
+    "payer_plan": "HUMANA GOLD PLUS HMO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 25,
-    "length_of_stay": null,
-    "drg_note": null,
-    "difficulty": "moderate",
+    "patient_age": 88,
+    "rendering_provider": {
+      "name": "MIA N GRAY MD",
+      "npi": "1525680983",
+      "taxonomy": "207P00000X"
+    },
+    "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0450": "EMERG ROOM",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0324": "DX X-RAY/CHEST",
-        "0730": "EKG/ECG"
+      "icd10cm": {
+        "E86.0": "Dehydration",
+        "R07.89": "Other chest pain"
       },
       "cpt_hcpcs": {
-        "99284": "ED visit, moderately high complexity",
-        "80053": "Comprehensive metabolic panel",
-        "85025": "Complete blood count with automated differential",
-        "84484": "Troponin, quantitative",
-        "71046": "Chest X-ray, 2 views",
-        "93005": "ECG, routine 12-lead, tracing only"
-      },
-      "icd10cm": {
-        "R07.89": "Other chest pain"
+        "99283": "ED visit, low medical decision making"
       }
     },
     "rng_key": "20261204:68:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

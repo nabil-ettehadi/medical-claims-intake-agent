@@ -18,13 +18,13 @@
     "insured": {
       "id": "387233786243",
       "name": {
-        "last": "AL-RASHID",
-        "first": "STEPHANIE",
-        "middle_initial": null,
+        "last": "PEREZ",
+        "first": "FRANCES",
+        "middle_initial": "D",
         "suffix": null
       },
       "address": {
-        "line1": "8607 FOREST AVE STE 399",
+        "line1": "5788 MARKET RD",
         "line2": null,
         "city": "OMAHA",
         "state": "NE",
@@ -39,23 +39,23 @@
     },
     "patient": {
       "name": {
-        "last": "AL-RASHID",
-        "first": "STEPHANIE",
-        "middle_initial": null,
+        "last": "PEREZ",
+        "first": "FRANCES",
+        "middle_initial": "D",
         "suffix": null
       },
-      "date_of_birth": "1971-08-15",
+      "date_of_birth": "1968-05-12",
       "sex": "F",
       "address": {
-        "line1": "8607 FOREST AVE STE 399",
+        "line1": "5788 MARKET RD",
         "line2": null,
         "city": "OMAHA",
         "state": "NE",
         "zip": "68134"
       },
-      "phone": "(402) 555-0120",
+      "phone": null,
       "relationship_to_insured": "self",
-      "account_number": "193080"
+      "account_number": "ACCT536782239"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-11-13"
+      "date": "2026-02-07"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -75,8 +75,8 @@
     "unable_to_work": null,
     "referring_provider": null,
     "hospitalization_dates": {
-      "from": "2026-11-03",
-      "to": "2026-11-06"
+      "from": "2026-02-02",
+      "to": "2026-02-05"
     },
     "additional_claim_information": null,
     "outside_lab": {
@@ -86,118 +86,134 @@
     "icd_indicator": "0",
     "diagnosis_codes": [
       "A41.9",
-      "I10"
+      "R65.20",
+      "I10",
+      "N17.9",
+      "J96.01"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-11-03",
-        "date_to": "2026-11-03",
+        "date_from": "2026-02-02",
+        "date_to": "2026-02-02",
         "place_of_service": "21",
         "emergency": null,
         "procedure_code": "99223",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
-          "B"
+          "B",
+          "C",
+          "D"
         ],
-        "charges": 548.0,
+        "charges": 452.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1599611229",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1216067904",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-11-04",
-        "date_to": "2026-11-04",
-        "place_of_service": "21",
-        "emergency": null,
-        "procedure_code": "99233",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 307.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1599611229",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-11-05",
-        "date_to": "2026-11-05",
+        "date_from": "2026-02-03",
+        "date_to": "2026-02-03",
         "place_of_service": "21",
         "emergency": null,
         "procedure_code": "99231",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
-          "B"
+          "B",
+          "C",
+          "D"
         ],
-        "charges": 132.0,
+        "charges": 109.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1599611229",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1216067904",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-04",
+        "date_to": "2026-02-04",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99232",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 174.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1216067904",
         "supplemental_info": null
       },
       {
         "line_number": 4,
-        "date_from": "2026-11-06",
-        "date_to": "2026-11-06",
+        "date_from": "2026-02-05",
+        "date_to": "2026-02-05",
         "place_of_service": "21",
         "emergency": null,
-        "procedure_code": "99238",
+        "procedure_code": "99239",
         "modifiers": [],
         "diagnosis_pointers": [
           "A",
-          "B"
+          "B",
+          "C",
+          "D"
         ],
-        "charges": 199.0,
+        "charges": 233.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1599611229",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1216067904",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "74-3678223",
+      "number": "744061114",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 1186.0,
+    "total_charge": 968.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "DONALD DAVIS DO",
-      "date": "2026-11-13"
+      "name": "FRANCES P MARTIN MD",
+      "date": "2026-02-07"
     },
     "service_facility": {
-      "name": "ST BRENDAN HOSPITAL",
+      "name": "ST GABRIEL HOSPITAL",
       "address": {
-        "line1": "3098 HOSPITAL DR",
-        "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68102"
-      },
-      "npi": "2893526592"
-    },
-    "billing_provider": {
-      "name": "HARBOR POINT HOSPITALIST GROUP PA",
-      "address": {
-        "line1": "2594 PINE BLVD",
+        "line1": "973 MEDICAL CENTER DR",
         "line2": null,
         "city": "OMAHA",
         "state": "NE",
         "zip": "68114"
       },
-      "phone": "(402) 555-0124",
-      "npi": "2551190772",
+      "npi": "2005420023"
+    },
+    "billing_provider": {
+      "name": "OMAHA INPATIENT PHYSICIANS LLC",
+      "address": {
+        "line1": "8648 N LAUREL DR",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68114"
+      },
+      "phone": "(402) 555-0145",
+      "npi": "2709361101",
       "other_id": "ZZ208M00000X"
     }
   },
@@ -210,30 +226,33 @@
     "payer_plan": "MOLINA HEALTHCARE OF NEBRASKA MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 55,
+    "patient_age": 57,
     "rendering_provider": {
-      "name": "DONALD DAVIS DO",
-      "npi": "1599611229",
+      "name": "FRANCES P MARTIN MD",
+      "npi": "1216067904",
       "taxonomy": "208M00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99223": "Initial hospital care, high complexity",
-        "99233": "Subsequent hospital care, high",
-        "99231": "Subsequent hospital care, straightforward/low",
-        "99238": "Hospital discharge day management, 30 min or less"
-      },
       "icd10cm": {
         "A41.9": "Sepsis, unspecified organism",
-        "I10": "Essential (primary) hypertension"
+        "I10": "Essential (primary) hypertension",
+        "J96.01": "Acute respiratory failure with hypoxia",
+        "N17.9": "Acute kidney failure, unspecified",
+        "R65.20": "Severe sepsis without septic shock"
+      },
+      "cpt_hcpcs": {
+        "99223": "Initial hospital care, high complexity",
+        "99231": "Subsequent hospital care, straightforward/low",
+        "99232": "Subsequent hospital care, moderate",
+        "99239": "Hospital discharge day management, more than 30 min"
       }
     },
     "rng_key": "20261204:5:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

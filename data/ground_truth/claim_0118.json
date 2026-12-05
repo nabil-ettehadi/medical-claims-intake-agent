@@ -5,30 +5,30 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "EASTWOOD HEALTH SYSTEM",
+      "name": "ST HELENA HOSPITAL",
       "address": {
-        "line1": "3774 MEDICAL CENTER DR",
+        "line1": "8252 WOODLAND CT",
         "line2": null,
         "city": "MINNEAPOLIS",
         "state": "MN",
         "zip": "55407"
       },
-      "phone": "(612) 555-0186",
-      "npi": "2069173294"
+      "phone": "(612) 555-0132",
+      "npi": "2933569677"
     },
     "pay_to_provider": null,
-    "patient_control_number": "2914463665",
-    "medical_record_number": "M075012",
+    "patient_control_number": "323304425682",
+    "medical_record_number": "2122097",
     "type_of_bill": "0111",
-    "federal_tax_id": "88-8781932",
+    "federal_tax_id": "88-8873026",
     "statement_period": {
       "from": "2026-10-05",
-      "through": "2026-10-12"
+      "through": "2026-10-08"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "O'CONNOR",
+        "last": "GONZALEZ",
         "first": "PAUL",
         "middle_initial": null,
         "suffix": null
@@ -40,31 +40,40 @@
         "state": "MN",
         "zip": "55401"
       },
-      "date_of_birth": "1938-05-15",
+      "date_of_birth": "1963-05-15",
       "sex": "M"
     },
     "admission": {
       "date": "2026-10-05",
-      "hour": "01",
+      "hour": "03",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "13",
-    "patient_discharge_status": "01",
+    "discharge_hour": "09",
+    "patient_discharge_status": "06",
     "condition_codes": [],
     "accident_state": null,
-    "occurrence_codes": [
-      {
-        "code": "11",
-        "date": "2026-10-04"
-      }
-    ],
+    "occurrence_codes": [],
     "occurrence_spans": [],
-    "responsible_party": null,
+    "responsible_party": {
+      "name": {
+        "last": "GONZALEZ",
+        "first": "PAUL",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "6588 CHURCH BLVD",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      }
+    },
     "value_codes": [
       {
         "code": "80",
-        "amount": 7.0
+        "amount": 3.0
       }
     ],
     "service_lines": [
@@ -73,11 +82,12 @@
         "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 2074.0,
+        "rate": 1866.0,
         "service_date": null,
-        "units": 7,
-        "total_charges": 14518.0,
+        "units": 2,
+        "total_charges": 3732.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
@@ -85,24 +95,13 @@
         "description": "ICU",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 5209.0,
+        "rate": 4686.0,
         "service_date": null,
         "units": 1,
-        "total_charges": 5209.0,
+        "total_charges": 4686.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 2
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 3401.55,
-        "non_covered_charges": null,
-        "line_number": 3
       },
       {
         "revenue_code": "0250",
@@ -111,10 +110,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 12,
-        "total_charges": 596.52,
+        "units": 20,
+        "total_charges": 1842.2,
         "non_covered_charges": null,
-        "line_number": 4
+        "supplemental_info": null,
+        "line_number": 3
       },
       {
         "revenue_code": "0258",
@@ -123,9 +123,23 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 4,
-        "total_charges": 613.04,
+        "units": 12,
+        "total_charges": 875.64,
         "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 15,
+        "total_charges": 1293.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 5
       },
       {
@@ -135,9 +149,10 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 16,
-        "total_charges": 1872.48,
+        "units": 14,
+        "total_charges": 3261.3,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 6
       },
       {
@@ -147,22 +162,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 10,
-        "total_charges": 529.4,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
         "units": 2,
-        "total_charges": 370.0,
+        "total_charges": 168.12,
         "non_covered_charges": null,
-        "line_number": 8
+        "supplemental_info": null,
+        "line_number": 7
       },
       {
         "revenue_code": "0306",
@@ -171,31 +175,46 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 2,
-        "total_charges": 413.86,
+        "units": 4,
+        "total_charges": 1461.72,
         "non_covered_charges": null,
-        "line_number": 9
+        "supplemental_info": null,
+        "line_number": 8
       },
       {
-        "revenue_code": "0324",
-        "description": "DX X-RAY/CHEST",
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 3,
-        "total_charges": 1498.35,
+        "units": 1,
+        "total_charges": 2382.21,
         "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 13,
+        "total_charges": 4613.31,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 10
       }
     ],
-    "total_charges": 29022.2,
+    "total_charges": 24316.1,
     "total_non_covered_charges": null,
-    "creation_date": "2026-10-26",
+    "creation_date": "2026-10-11",
     "payers": [
       {
-        "name": "UNITEDHEALTHCARE",
-        "health_plan_id": "87726",
+        "name": "MINNESOTA MEDICAL ASSISTANCE",
+        "health_plan_id": null,
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -205,13 +224,13 @@
     "insureds": [
       {
         "name": {
-          "last": "O'CONNOR",
+          "last": "GONZALEZ",
           "first": "PAUL",
           "middle_initial": null,
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "460356611",
+        "unique_id": "460356611933",
         "group_name": null,
         "group_number": null
       }
@@ -226,20 +245,24 @@
     },
     "other_diagnoses": [
       {
-        "code": "G93.41",
+        "code": "R65.20",
         "poa": "Y"
       },
       {
-        "code": "N17.9",
+        "code": "J96.01",
         "poa": "Y"
       },
       {
-        "code": "Z79.01",
-        "poa": null
+        "code": "G47.33",
+        "poa": "Y"
       },
       {
-        "code": "Z86.73",
-        "poa": null
+        "code": "K21.9",
+        "poa": "Y"
+      },
+      {
+        "code": "I25.10",
+        "poa": "Y"
       }
     ],
     "admitting_diagnosis": "R50.9",
@@ -249,9 +272,9 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1425682923",
-      "last": "RAMIREZ",
-      "first": "MATTHEW"
+      "npi": "1749200824",
+      "last": "GONZALEZ",
+      "first": "ROSA"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -264,51 +287,45 @@
   "metadata": {
     "scenario": "ip_sepsis",
     "setting": "inpatient",
-    "payer_category": "medicare_advantage",
-    "payer_subtype": null,
-    "payer_plan": "AARP MEDICARE ADVANTAGE CHOICE PPO",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "MINNESOTA MEDICAL ASSISTANCE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 88,
-    "length_of_stay": 7,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "patient_age": 63,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
     "difficulty": "moderate",
     "code_descriptions": {
+      "icd10cm": {
+        "A41.9": "Sepsis, unspecified organism",
+        "G47.33": "Obstructive sleep apnea (adult) (pediatric)",
+        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
+        "J96.01": "Acute respiratory failure with hypoxia",
+        "K21.9": "Gastro-esophageal reflux disease without esophagitis",
+        "R50.9": "Fever, unspecified",
+        "R65.20": "Severe sepsis without septic shock"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
       "revenue": {
         "0120": "ROOM-BOARD/SEMI",
         "0200": "ICU",
-        "0450": "EMERG ROOM",
         "0250": "PHARMACY",
         "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG",
         "0306": "LAB/BACT-MICRO",
-        "0324": "DX X-RAY/CHEST"
-      },
-      "icd10cm": {
-        "A41.9": "Sepsis, unspecified organism",
-        "G93.41": "Metabolic encephalopathy",
-        "N17.9": "Acute kidney failure, unspecified",
-        "Z79.01": "Long term (current) use of anticoagulants",
-        "Z86.73": "Personal history of TIA and cerebral infarction w/o residual deficits",
-        "R50.9": "Fever, unspecified"
+        "0450": "EMERG ROOM",
+        "0636": "DRUGS/DETAIL CODE"
       }
     },
     "rng_key": "20261204:118:0",
-    "planted_issues": [
-      {
-        "type": "room_units_los_mismatch",
-        "location": "FL46 line 1",
-        "field_path": "service_lines[0].units",
-        "printed_value": 7,
-        "expected_value": 6,
-        "description": "Room & board units do not match the number of days between admission and discharge (minus ICU days)."
-      }
-    ],
-    "has_planted_issues": true,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

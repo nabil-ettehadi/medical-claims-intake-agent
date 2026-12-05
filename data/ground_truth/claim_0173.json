@@ -5,57 +5,57 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "AETNA",
+      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
       "address": {
         "line1": "PO BOX 64021",
         "line2": null,
-        "city": "EL PASO",
-        "state": "TX",
-        "zip": "79998"
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "W982549984",
+      "id": "WTF549984638",
       "name": {
-        "last": "KING",
+        "last": "THOMAS",
         "first": "SARAH",
-        "middle_initial": null,
+        "middle_initial": "M",
         "suffix": null
       },
       "address": {
-        "line1": "5603 FRANKLIN CT",
+        "line1": "6151 BROAD LN",
         "line2": null,
         "city": "RICHMOND",
         "state": "VA",
-        "zip": "23225"
+        "zip": "23233"
       },
-      "phone": "(804) 555-0186",
-      "policy_group_or_feca_number": "6381621-412-07528",
-      "date_of_birth": "1961-12-30",
+      "phone": "(804) 555-0178",
+      "policy_group_or_feca_number": "CP214120",
+      "date_of_birth": "1973-11-16",
       "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "AETNA HMO"
+      "insurance_plan_name": "BCBS BLUE CHOICE HMO"
     },
     "patient": {
       "name": {
-        "last": "KING",
+        "last": "THOMAS",
         "first": "SARAH",
-        "middle_initial": null,
+        "middle_initial": "M",
         "suffix": null
       },
-      "date_of_birth": "1961-12-30",
+      "date_of_birth": "1973-11-16",
       "sex": "F",
       "address": {
-        "line1": "5603 FRANKLIN CT",
+        "line1": "6151 BROAD LN",
         "line2": null,
         "city": "RICHMOND",
         "state": "VA",
-        "zip": "23225"
+        "zip": "23233"
       },
-      "phone": "(804) 555-0186",
+      "phone": "(804) 555-0178",
       "relationship_to_insured": "self",
-      "account_number": "ACCT1352095"
+      "account_number": "ACCT6595038"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -73,11 +73,7 @@
     "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DK",
-      "name": "LINDA B MITCHELL DO",
-      "npi": "1612926109"
-    },
+    "referring_provider": null,
     "hospitalization_dates": null,
     "additional_claim_information": null,
     "outside_lab": {
@@ -86,98 +82,118 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "M25.561"
+      "J30.9"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-02-27",
-        "date_to": "2026-02-27",
-        "place_of_service": "22",
+        "date_from": "2026-01-14",
+        "date_to": "2026-01-14",
+        "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "73721",
+        "procedure_code": "99204",
         "modifiers": [
-          "26",
-          "RT"
+          "25"
         ],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 494.0,
+        "charges": 364.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1889338004",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1470994751",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-01-14",
+        "date_to": "2026-01-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "95004",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 408.0,
+        "units": 34,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1470994751",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "38-0779673",
+      "number": "715253294",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 494.0,
+    "total_charge": 772.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "STEPHANIE A CHAVEZ MD",
-      "date": "2026-03-05"
+      "name": "KEVIN M MITCHELL DO",
+      "date": "2026-01-23"
     },
     "service_facility": {
-      "name": "BRIDGEWATER HEALTH SYSTEM",
+      "name": "RICHMOND ALLERGY CLINIC LLC",
       "address": {
-        "line1": "9217 WOODLAND RD",
+        "line1": "4593 JEFFERSON PL",
         "line2": null,
         "city": "RICHMOND",
         "state": "VA",
-        "zip": "23225"
+        "zip": "23233"
       },
-      "npi": "2880097425"
+      "npi": null
     },
     "billing_provider": {
-      "name": "STONEBRIDGE RADIOLOGY ASSOCIATES PC",
+      "name": "RICHMOND ALLERGY CLINIC LLC",
       "address": {
-        "line1": "905 WASHINGTON ST",
+        "line1": "4593 JEFFERSON PL",
         "line2": null,
         "city": "RICHMOND",
         "state": "VA",
-        "zip": "23219"
+        "zip": "23233"
       },
-      "phone": "(804) 555-0131",
-      "npi": "2585084884",
-      "other_id": "ZZ2085R0202X"
+      "phone": "(804) 555-0141",
+      "npi": "2029194166",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "radiology_mri_knee_read",
-    "specialty": "Radiology",
+    "scenario": "allergy_testing",
+    "specialty": "Allergy",
     "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "AETNA HMO",
+    "payer_plan": "BCBS BLUE CHOICE HMO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 64,
+    "patient_age": 52,
     "rendering_provider": {
-      "name": "STEPHANIE A CHAVEZ MD",
-      "npi": "1889338004",
-      "taxonomy": "2085R0202X"
+      "name": "KEVIN M MITCHELL DO",
+      "npi": "1470994751",
+      "taxonomy": "207K00000X"
     },
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "73721": "MRI lower extremity joint without contrast"
-      },
       "icd10cm": {
-        "M25.561": "Pain in right knee"
+        "J30.9": "Allergic rhinitis, unspecified"
+      },
+      "cpt_hcpcs": {
+        "95004": "Percutaneous allergy skin tests, each allergen",
+        "99204": "Office visit, new patient, moderate complexity"
       }
     },
     "rng_key": "20261204:173:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

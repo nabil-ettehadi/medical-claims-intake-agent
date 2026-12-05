@@ -5,65 +5,70 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "BRIDGEWATER COMMUNITY HOSPITAL",
+      "name": "GREENVALLEY MEMORIAL HOSPITAL",
       "address": {
-        "line1": "3036 MEDICAL CENTER DR",
-        "line2": null,
-        "city": "KANSAS CITY",
-        "state": "MO",
-        "zip": "64131"
-      },
-      "phone": "(816) 555-0196",
-      "npi": "2555743667"
-    },
-    "pay_to_provider": null,
-    "patient_control_number": "379999305731",
-    "medical_record_number": "MR123135237",
-    "type_of_bill": "0111",
-    "federal_tax_id": "74-8983959",
-    "statement_period": {
-      "from": "2026-07-13",
-      "through": "2026-07-15"
-    },
-    "patient": {
-      "id": null,
-      "name": {
-        "last": "DE LA CRUZ",
-        "first": "KIMBERLY",
-        "middle_initial": "W",
-        "suffix": null
-      },
-      "address": {
-        "line1": "6003 FRANKLIN LN STE 227",
+        "line1": "4545 HOSPITAL DR",
         "line2": null,
         "city": "KANSAS CITY",
         "state": "MO",
         "zip": "64106"
       },
-      "date_of_birth": "1980-12-12",
-      "sex": "F"
+      "phone": "(816) 555-0139",
+      "npi": "2039845898"
     },
-    "admission": {
-      "date": "2026-07-13",
-      "hour": "17",
-      "type": "1",
-      "point_of_origin": "1"
+    "pay_to_provider": null,
+    "patient_control_number": "313523772",
+    "medical_record_number": "98069490",
+    "type_of_bill": "0111",
+    "federal_tax_id": "84-3014007",
+    "statement_period": {
+      "from": "2026-07-04",
+      "through": "2026-07-07"
     },
-    "discharge_hour": "15",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
+    "patient": {
+      "id": null,
       "name": {
-        "last": "DE LA CRUZ",
-        "first": "KIMBERLY",
-        "middle_initial": "W",
+        "last": "SCOTT",
+        "first": "DESHAWN",
+        "middle_initial": "M",
         "suffix": null
       },
       "address": {
-        "line1": "6003 FRANKLIN LN STE 227",
+        "line1": "2852 SUNSET RD",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106"
+      },
+      "date_of_birth": "1951-11-09",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-07-04",
+      "hour": "14",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "09",
+    "patient_discharge_status": "62",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "05",
+        "date": "2026-07-04"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "SCOTT",
+        "first": "DESHAWN",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2852 SUNSET RD",
         "line2": null,
         "city": "KANSAS CITY",
         "state": "MO",
@@ -73,7 +78,7 @@
     "value_codes": [
       {
         "code": "80",
-        "amount": 2.0
+        "amount": 3.0
       }
     ],
     "service_lines": [
@@ -82,24 +87,13 @@
         "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 2282.0,
+        "rate": 2101.0,
         "service_date": null,
-        "units": 2,
-        "total_charges": 4564.0,
+        "units": 3,
+        "total_charges": 6303.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 3679.19,
-        "non_covered_charges": null,
-        "line_number": 2
       },
       {
         "revenue_code": "0250",
@@ -108,10 +102,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 38,
-        "total_charges": 6073.54,
+        "units": 50,
+        "total_charges": 9477.0,
         "non_covered_charges": null,
-        "line_number": 3
+        "supplemental_info": null,
+        "line_number": 2
       },
       {
         "revenue_code": "0258",
@@ -120,10 +115,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 858.41,
+        "units": 2,
+        "total_charges": 98.58,
         "non_covered_charges": null,
-        "line_number": 4
+        "supplemental_info": null,
+        "line_number": 3
       },
       {
         "revenue_code": "0270",
@@ -132,9 +128,23 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 6,
-        "total_charges": 428.34,
+        "units": 14,
+        "total_charges": 1008.7,
         "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0278",
+        "description": "SUPPLY/IMPLANTS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 8906.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 5
       },
       {
@@ -144,9 +154,10 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 16,
-        "total_charges": 3781.92,
+        "units": 14,
+        "total_charges": 2778.02,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 6
       },
       {
@@ -157,18 +168,157 @@
         "rate": null,
         "service_date": null,
         "units": 8,
-        "total_charges": 1255.44,
+        "total_charges": 1170.64,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 7
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 111.92,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0320",
+        "description": "DX X-RAY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 1183.64,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 11400.04,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3791.44,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 762.41,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 1015.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 380.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3696.98,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2056.44,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 185.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
       }
     ],
-    "total_charges": 20640.84,
+    "total_charges": 54325.93,
     "total_non_covered_charges": null,
-    "creation_date": "2026-07-25",
+    "creation_date": "2026-07-11",
     "payers": [
       {
-        "name": "BLUE CROSS AND BLUE SHIELD OF KANSAS CITY",
+        "name": "MEDICARE PART A",
         "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "HOME STATE HEALTH",
+        "health_plan_id": "23773",
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -178,57 +328,91 @@
     "insureds": [
       {
         "name": {
-          "last": "DE LA CRUZ",
-          "first": "KIMBERLY",
-          "middle_initial": "W",
+          "last": "SCOTT",
+          "first": "DESHAWN",
+          "middle_initial": "M",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "SWA237737359",
-        "group_name": "PIONEER FREIGHT SYSTEMS",
-        "group_number": "YC101165"
+        "unique_id": "1DE6PQ7JG75",
+        "group_name": null,
+        "group_number": null
+      },
+      {
+        "name": {
+          "last": "SCOTT",
+          "first": "DESHAWN",
+          "middle_initial": "M",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "9878075155",
+        "group_name": null,
+        "group_number": null
       }
     ],
     "treatment_authorization_codes": [],
     "document_control_number": null,
-    "employer_names": [
-      "PIONEER FREIGHT SYSTEMS"
-    ],
+    "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "N17.9",
+      "code": "S72.001A",
       "poa": "Y"
     },
     "other_diagnoses": [
       {
-        "code": "D64.9",
+        "code": "D62",
         "poa": "Y"
       },
       {
-        "code": "E66.9",
+        "code": "E87.1",
         "poa": "Y"
       },
       {
-        "code": "F32.A",
+        "code": "I12.9",
         "poa": "Y"
       },
       {
-        "code": "K21.9",
+        "code": "I25.10",
+        "poa": "Y"
+      },
+      {
+        "code": "E03.9",
+        "poa": "Y"
+      },
+      {
+        "code": "N18.30",
         "poa": "Y"
       }
     ],
-    "admitting_diagnosis": "N17.9",
+    "admitting_diagnosis": "S72.001A",
     "patient_reason_diagnoses": [],
-    "pps_code": "684",
-    "external_cause_codes": [],
-    "principal_procedure": null,
+    "pps_code": "481",
+    "external_cause_codes": [
+      {
+        "code": "W19.XXXA",
+        "poa": "Y"
+      },
+      {
+        "code": "Y92.009",
+        "poa": null
+      }
+    ],
+    "principal_procedure": {
+      "code": "0QS604Z",
+      "date": "2026-07-04"
+    },
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1632379461",
-      "last": "WANG",
-      "first": "KEVIN"
+      "npi": "1318711243",
+      "last": "KHAN",
+      "first": "RAJ"
     },
-    "operating_provider": null,
+    "operating_provider": {
+      "npi": "1900159231",
+      "last": "WILSON",
+      "first": "CARLOS"
+    },
     "other_providers": [],
     "remarks": null,
     "code_code": {
@@ -237,40 +421,58 @@
     }
   },
   "metadata": {
-    "scenario": "ip_acute_kidney_injury",
+    "scenario": "ip_hip_fracture",
     "setting": "inpatient",
-    "payer_category": "commercial",
+    "payer_category": "medicare",
     "payer_subtype": null,
-    "payer_plan": "BLUE CROSS AND BLUE SHIELD PPO",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 45,
-    "length_of_stay": 2,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "payer_plan": "MEDICARE",
+    "secondary_payer": "HOME STATE HEALTH",
+    "secondary_payer_category": "medicaid",
+    "patient_age": 74,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
     "difficulty": "moderate",
     "code_descriptions": {
+      "icd10cm": {
+        "D62": "Acute posthemorrhagic anemia",
+        "E03.9": "Hypothyroidism, unspecified",
+        "E87.1": "Hypo-osmolality and hyponatremia",
+        "I12.9": "Hypertensive CKD with stage 1-4 or unspecified CKD",
+        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
+        "N18.30": "Chronic kidney disease, stage 3 unspecified",
+        "S72.001A": "Fracture of unspecified part of neck of right femur, initial, closed",
+        "W19.XXXA": "Unspecified fall, initial encounter",
+        "Y92.009": "Unspecified place in unspecified non-institutional residence"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "0QS604Z": "Reposition right upper femur with internal fixation device, open"
+      },
       "revenue": {
         "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
         "0250": "PHARMACY",
         "0258": "IV SOLUTIONS",
         "0270": "MED-SUR SUPPLIES",
+        "0278": "SUPPLY/IMPLANTS",
         "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY"
-      },
-      "icd10cm": {
-        "N17.9": "Acute kidney failure, unspecified",
-        "D64.9": "Anemia, unspecified",
-        "E66.9": "Obesity, unspecified",
-        "F32.A": "Depression, unspecified",
-        "K21.9": "Gastro-esophageal reflux disease without esophagitis"
+        "0305": "LAB/HEMATOLOGY",
+        "0307": "LAB/UROLOGY",
+        "0320": "DX X-RAY",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0402": "ULTRASOUND",
+        "0420": "PHYSICAL THERP",
+        "0424": "PHYS THERP/EVAL",
+        "0450": "EMERG ROOM",
+        "0710": "RECOVERY ROOM",
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:123:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

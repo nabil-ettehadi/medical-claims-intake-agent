@@ -7,16 +7,16 @@
     "payer": {
       "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J8)",
       "address": {
-        "line1": "PO BOX 11916",
+        "line1": "PO BOX 81191",
         "line2": null,
-        "city": "FARGO",
-        "state": "ND",
-        "zip": "58108"
+        "city": "MADISON",
+        "state": "WI",
+        "zip": "53708"
       }
     },
     "insurance_type": "MEDICARE",
     "insured": {
-      "id": "2QG5RQ9FE46",
+      "id": "2MR0EG4UX61",
       "name": null,
       "address": null,
       "phone": null,
@@ -28,25 +28,29 @@
     },
     "patient": {
       "name": {
-        "last": "CHAVEZ",
-        "first": "JAMES",
-        "middle_initial": "D",
+        "last": "BUTLER",
+        "first": "EMMA",
+        "middle_initial": "L",
         "suffix": null
       },
-      "date_of_birth": "1954-08-23",
-      "sex": "M",
+      "date_of_birth": "1931-11-20",
+      "sex": "F",
       "address": {
-        "line1": "3841 FRANKLIN WAY",
+        "line1": "4346 SPRING CT APT 343",
         "line2": null,
         "city": "DETROIT",
         "state": "MI",
-        "zip": "48228"
+        "zip": "48202"
       },
-      "phone": "(313) 555-0147",
-      "relationship_to_insured": "self",
-      "account_number": "A7123034"
+      "phone": "(313) 555-0198",
+      "relationship_to_insured": null,
+      "account_number": "ACCT59234484"
     },
-    "other_insured": null,
+    "other_insured": {
+      "insured_name": "SAME",
+      "policy_or_group_number": "MEDIGAP 895138962",
+      "insurance_plan_name": "55891"
+    },
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
@@ -56,7 +60,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-01-18"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -75,11 +79,12 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-10-02",
-        "date_to": "2026-10-02",
+        "date_from": "2026-01-08",
+        "date_to": "2026-01-08",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "G0008",
@@ -87,55 +92,67 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 39.0,
+        "charges": 36.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1448401848",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1694176896",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-10-02",
-        "date_to": "2026-10-02",
+        "date_from": "2026-01-08",
+        "date_to": "2026-01-08",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "90656",
+        "procedure_code": "90653",
         "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 49.0,
+        "charges": 82.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1448401848",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1694176896",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "62-8263492",
+      "number": "865213904",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 88.0,
+    "has_other_health_plan": null,
+    "total_charge": 118.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "SOFIA E FLORES DO",
-      "date": "2026-10-13"
+      "name": "JOSEPH TORRES DO",
+      "date": "2026-01-18"
     },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "LOPEZ FAMILY PRACTICE PLLC",
+    "service_facility": {
+      "name": "ADAMS FAMILY PRACTICE PLLC",
       "address": {
-        "line1": "9784 JEFFERSON AVE",
+        "line1": "4603 COLLEGE RD",
         "line2": null,
         "city": "DETROIT",
         "state": "MI",
-        "zip": "48228"
+        "zip": "48202"
       },
-      "phone": "(313) 555-0150",
-      "npi": "2204565016",
-      "other_id": "ZZ207Q00000X"
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "ADAMS FAMILY PRACTICE PLLC",
+      "address": {
+        "line1": "4603 COLLEGE RD",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48202"
+      },
+      "phone": "(313) 555-0131",
+      "npi": "2577072913",
+      "other_id": null
     }
   },
   "metadata": {
@@ -145,29 +162,29 @@
     "payer_category": "medicare",
     "payer_subtype": null,
     "payer_plan": "MEDICARE",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 72,
+    "secondary_payer": "AARP MEDICARE SUPPLEMENT",
+    "secondary_payer_category": "medigap",
+    "patient_age": 94,
     "rendering_provider": {
-      "name": "SOFIA E FLORES DO",
-      "npi": "1448401848",
+      "name": "JOSEPH TORRES DO",
+      "npi": "1694176896",
       "taxonomy": "207Q00000X"
     },
     "difficulty": "hard",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "G0008": "Administration of influenza virus vaccine",
-        "90656": "Influenza vaccine, trivalent, preservative free, IM"
-      },
       "icd10cm": {
         "Z23": "Encounter for immunization"
+      },
+      "cpt_hcpcs": {
+        "90653": "Influenza vaccine, adjuvanted, IM",
+        "G0008": "Administration of influenza virus vaccine"
       }
     },
     "rng_key": "20261204:180:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

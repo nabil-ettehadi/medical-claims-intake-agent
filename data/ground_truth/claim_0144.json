@@ -18,8 +18,8 @@
     "insured": {
       "id": "256544280",
       "name": {
-        "last": "SAINT-JOHN",
-        "first": "JOSE",
+        "last": "JENSEN",
+        "first": "JOSEPH",
         "middle_initial": null,
         "suffix": null
       },
@@ -30,21 +30,21 @@
         "state": "MN",
         "zip": "55407"
       },
-      "phone": null,
+      "phone": "(612) 555-0190",
       "policy_group_or_feca_number": "381151",
-      "date_of_birth": "1972-01-01",
+      "date_of_birth": "1995-05-01",
       "sex": "M",
       "other_claim_id": null,
       "insurance_plan_name": "UHC CHOICE PLUS"
     },
     "patient": {
       "name": {
-        "last": "SAINT-JOHN",
-        "first": "JOSE",
+        "last": "JENSEN",
+        "first": "JOSEPH",
         "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1972-01-01",
+      "date_of_birth": "1995-05-01",
       "sex": "M",
       "address": {
         "line1": "5551 PRAIRIE RD APT 13",
@@ -53,9 +53,9 @@
         "state": "MN",
         "zip": "55407"
       },
-      "phone": "(612) 555-0181",
+      "phone": "(612) 555-0190",
       "relationship_to_insured": "self",
-      "account_number": "A587251"
+      "account_number": "ACCT356740"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-09-19"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -83,66 +83,72 @@
     "icd_indicator": "0",
     "diagnosis_codes": [
       "Z00.01",
+      "E66.9",
+      "Z68.30",
       "Z23"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": "65D7480371",
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-09-14",
-        "date_to": "2026-09-14",
+        "date_from": "2026-10-20",
+        "date_to": "2026-10-20",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "99396",
+        "procedure_code": "99395",
         "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 342.0,
+        "charges": 233.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1131204665",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1300269911",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-09-14",
-        "date_to": "2026-09-14",
+        "date_from": "2026-10-20",
+        "date_to": "2026-10-20",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "90471",
         "modifiers": [],
         "diagnosis_pointers": [
-          "B"
+          "D"
         ],
-        "charges": 45.0,
+        "charges": 34.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1131204665",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1300269911",
         "supplemental_info": null
       },
       {
         "line_number": 3,
-        "date_from": "2026-09-14",
-        "date_to": "2026-09-14",
+        "date_from": "2026-10-20",
+        "date_to": "2026-10-20",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "90656",
         "modifiers": [],
         "diagnosis_pointers": [
-          "B"
+          "D"
         ],
-        "charges": 57.0,
+        "charges": 43.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1131204665",
-        "supplemental_info": null
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1300269911",
+        "supplemental_info": "N449281042650 ML0.5"
       },
       {
         "line_number": 4,
-        "date_from": "2026-09-14",
-        "date_to": "2026-09-14",
+        "date_from": "2026-10-20",
+        "date_to": "2026-10-20",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "80061",
@@ -150,16 +156,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 82.0,
+        "charges": 63.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1131204665",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1300269911",
         "supplemental_info": null
       },
       {
         "line_number": 5,
-        "date_from": "2026-09-14",
-        "date_to": "2026-09-14",
+        "date_from": "2026-10-20",
+        "date_to": "2026-10-20",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "80053",
@@ -167,16 +174,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 88.0,
+        "charges": 67.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1131204665",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1300269911",
         "supplemental_info": null
       },
       {
         "line_number": 6,
-        "date_from": "2026-09-14",
-        "date_to": "2026-09-14",
+        "date_from": "2026-10-20",
+        "date_to": "2026-10-20",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "36415",
@@ -184,37 +192,38 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 24.0,
+        "charges": 18.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1131204665",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1300269911",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "41-3806035",
+      "number": "913589976",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 638.0,
-    "amount_paid": null,
+    "total_charge": 458.0,
+    "amount_paid": 50.0,
     "physician_signature": {
-      "name": "MEI P WRIGHT MD",
-      "date": "2026-09-19"
+      "name": "KAREN R RIVERA PA-C",
+      "date": "2026-10-24"
     },
     "service_facility": null,
     "billing_provider": {
-      "name": "PRAIRIE VIEW PRIMARY CARE PC",
+      "name": "PRAIRIE VIEW PRIMARY CARE INC",
       "address": {
-        "line1": "2312 HIGH BLVD",
+        "line1": "6397 LINCOLN PL",
         "line2": null,
         "city": "MINNEAPOLIS",
         "state": "MN",
-        "zip": "55419"
+        "zip": "55401"
       },
-      "phone": "(612) 555-0158",
-      "npi": "2135362400",
+      "phone": "(612) 555-0134",
+      "npi": "2070587383",
       "other_id": null
     }
   },
@@ -227,32 +236,34 @@
     "payer_plan": "UHC CHOICE PLUS",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 54,
+    "patient_age": 31,
     "rendering_provider": {
-      "name": "MEI P WRIGHT MD",
-      "npi": "1131204665",
+      "name": "KAREN R RIVERA PA-C",
+      "npi": "1300269911",
       "taxonomy": "207Q00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
+      "icd10cm": {
+        "E66.9": "Obesity, unspecified",
+        "Z00.01": "General adult medical exam with abnormal findings",
+        "Z23": "Encounter for immunization",
+        "Z68.30": "Body mass index [BMI] 30.0-30.9, adult"
+      },
       "cpt_hcpcs": {
-        "99396": "Preventive visit, established, age 40-64",
+        "36415": "Routine venipuncture",
+        "80053": "Comprehensive metabolic panel",
+        "80061": "Lipid panel",
         "90471": "Immunization administration, first vaccine",
         "90656": "Influenza vaccine, trivalent, preservative free, IM",
-        "80061": "Lipid panel",
-        "80053": "Comprehensive metabolic panel",
-        "36415": "Routine venipuncture"
-      },
-      "icd10cm": {
-        "Z00.01": "General adult medical exam with abnormal findings",
-        "Z23": "Encounter for immunization"
+        "99395": "Preventive visit, established, age 18-39"
       }
     },
     "rng_key": "20261204:144:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

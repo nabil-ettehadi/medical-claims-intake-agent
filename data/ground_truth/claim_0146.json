@@ -5,75 +5,61 @@
     "form_version": "CMS-1450",
     "page_count": 2,
     "billing_provider": {
-      "name": "CEDAR HILLS COMMUNITY HOSPITAL",
+      "name": "ST VINCENT HOSPITAL",
       "address": {
-        "line1": "3970 MEDICAL CENTER DR",
+        "line1": "4269 HOSPITAL DR",
         "line2": null,
         "city": "PITTSBURGH",
         "state": "PA",
-        "zip": "15237"
+        "zip": "15222"
       },
-      "phone": "(412) 555-0198",
-      "npi": "2974150775"
+      "phone": "(412) 555-0131",
+      "npi": "2445606322"
     },
     "pay_to_provider": null,
-    "patient_control_number": "99123553944",
-    "medical_record_number": "M20786715",
+    "patient_control_number": "4432656843",
+    "medical_record_number": "218252",
     "type_of_bill": "0111",
-    "federal_tax_id": "91-4631747",
+    "federal_tax_id": "56-0525562",
     "statement_period": {
-      "from": "2026-03-23",
-      "through": "2026-03-29"
+      "from": "2026-04-22",
+      "through": "2026-04-25"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "HALL",
-        "first": "STEVEN",
+        "last": "BROWN",
+        "first": "KAREN",
         "middle_initial": "E",
         "suffix": null
       },
       "address": {
-        "line1": "564 VALLEY RD",
+        "line1": "7384 S MAPLE DR UNIT 178",
         "line2": null,
         "city": "PITTSBURGH",
         "state": "PA",
-        "zip": "15222"
+        "zip": "15213"
       },
-      "date_of_birth": "1945-07-09",
-      "sex": "M"
+      "date_of_birth": "1953-04-15",
+      "sex": "F"
     },
     "admission": {
-      "date": "2026-03-23",
-      "hour": "01",
-      "type": "1",
-      "point_of_origin": "1"
+      "date": "2026-04-22",
+      "hour": "07",
+      "type": "3",
+      "point_of_origin": "2"
     },
     "discharge_hour": "11",
-    "patient_discharge_status": "01",
+    "patient_discharge_status": "62",
     "condition_codes": [],
     "accident_state": null,
     "occurrence_codes": [],
     "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "HALL",
-        "first": "STEVEN",
-        "middle_initial": "E",
-        "suffix": null
-      },
-      "address": {
-        "line1": "564 VALLEY RD",
-        "line2": null,
-        "city": "PITTSBURGH",
-        "state": "PA",
-        "zip": "15222"
-      }
-    },
+    "responsible_party": null,
     "value_codes": [
       {
         "code": "80",
-        "amount": 6.0
+        "amount": 3.0
       }
     ],
     "service_lines": [
@@ -82,168 +68,65 @@
         "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 1953.0,
+        "rate": 2747.0,
         "service_date": null,
-        "units": 6,
-        "total_charges": 11718.0,
+        "units": 3,
+        "total_charges": 8241.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 13,
+        "total_charges": 2207.79,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0251",
+        "description": "DRUGS/GENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 85.68,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0252",
+        "description": "DRUGS/NONGENERIC",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
         "units": 1,
-        "total_charges": 3635.62,
+        "total_charges": 299.57,
         "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-23",
-        "units": 1,
-        "total_charges": 97.51,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-24",
-        "units": 10,
-        "total_charges": 1298.7,
-        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 4
       },
       {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-03-25",
-        "units": 8,
-        "total_charges": 474.48,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 325.36,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 5
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-26",
-        "units": 1,
-        "total_charges": 46.13,
-        "non_covered_charges": null,
-        "line_number": 6
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-27",
-        "units": 5,
-        "total_charges": 483.45,
-        "non_covered_charges": null,
-        "line_number": 7
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-28",
-        "units": 8,
-        "total_charges": 555.44,
-        "non_covered_charges": null,
-        "line_number": 8
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-23",
-        "units": 1,
-        "total_charges": 90.9,
-        "non_covered_charges": null,
-        "line_number": 9
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-24",
-        "units": 1,
-        "total_charges": 112.51,
-        "non_covered_charges": null,
-        "line_number": 10
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-25",
-        "units": 1,
-        "total_charges": 75.37,
-        "non_covered_charges": null,
-        "line_number": 11
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-26",
-        "units": 2,
-        "total_charges": 176.98,
-        "non_covered_charges": null,
-        "line_number": 12
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-27",
-        "units": 1,
-        "total_charges": 113.89,
-        "non_covered_charges": null,
-        "line_number": 13
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-28",
-        "units": 1,
-        "total_charges": 55.9,
-        "non_covered_charges": null,
-        "line_number": 14
       },
       {
         "revenue_code": "0270",
@@ -252,186 +135,266 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 376.18,
+        "units": 23,
+        "total_charges": 2620.62,
         "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0272",
+        "description": "STERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 350.4,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0278",
+        "description": "SUPPLY/IMPLANTS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 9541.63,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 204.16,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 316.33,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 908.96,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 82.86,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0320",
+        "description": "DX X-RAY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 356.39,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 10165.93,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 4447.78,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 15
       },
       {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
+        "revenue_code": "0412",
+        "description": "INHALATION SVC",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-03-23",
-        "units": 1,
-        "total_charges": 158.05,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 1405.69,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 16
       },
       {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-03-24",
-        "units": 1,
-        "total_charges": 186.13,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 598.02,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 17
       },
       {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-03-25",
-        "units": 2,
-        "total_charges": 267.18,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 366.68,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 18
       },
       {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
+        "revenue_code": "0434",
+        "description": "OCCUP THERP/EVAL",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-03-26",
-        "units": 2,
-        "total_charges": 129.7,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 322.16,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 19
       },
       {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
+        "revenue_code": "0440",
+        "description": "SPEECH PATHOLOGY",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-03-27",
-        "units": 1,
-        "total_charges": 221.95,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 767.55,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 20
       },
       {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
+        "revenue_code": "0444",
+        "description": "SPEECH PATH/EVAL",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-03-28",
+        "service_date": null,
         "units": 1,
-        "total_charges": 163.11,
+        "total_charges": 430.4,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 21
       },
       {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-03-23",
-        "units": 1,
-        "total_charges": 40.37,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 1095.84,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 22
       },
       {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-03-24",
+        "service_date": null,
         "units": 1,
-        "total_charges": 119.86,
+        "total_charges": 1879.42,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 23
       },
       {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-03-25",
+        "service_date": null,
         "units": 1,
-        "total_charges": 74.32,
+        "total_charges": 185.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 24
       },
       {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
+        "revenue_code": "0921",
+        "description": "PERI VASCUL LAB",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-03-26",
+        "service_date": null,
         "units": 1,
-        "total_charges": 120.9,
+        "total_charges": 1048.06,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 25
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-27",
-        "units": 1,
-        "total_charges": 48.89,
-        "non_covered_charges": null,
-        "line_number": 26
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-28",
-        "units": 1,
-        "total_charges": 71.55,
-        "non_covered_charges": null,
-        "line_number": 27
-      },
-      {
-        "revenue_code": "0480",
-        "description": "CARDIOLOGY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 2047.85,
-        "non_covered_charges": null,
-        "line_number": 28
-      },
-      {
-        "revenue_code": "0324",
-        "description": "DX X-RAY/CHEST",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 716.62,
-        "non_covered_charges": null,
-        "line_number": 29
       }
     ],
-    "total_charges": 23677.54,
+    "total_charges": 48253.28,
     "total_non_covered_charges": null,
-    "creation_date": "2026-04-10",
+    "creation_date": "2026-05-08",
     "payers": [
       {
-        "name": "MEDICARE PART A - NOVITAS SOLUTIONS",
+        "name": "MEDICARE PART A",
         "health_plan_id": null,
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
@@ -439,8 +402,8 @@
         "estimated_amount_due": null
       },
       {
-        "name": "UPMC FOR YOU",
-        "health_plan_id": "83372",
+        "name": "HIGHMARK WHOLECARE",
+        "health_plan_id": "83468",
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -450,25 +413,25 @@
     "insureds": [
       {
         "name": {
-          "last": "HALL",
-          "first": "STEVEN",
+          "last": "BROWN",
+          "first": "KAREN",
           "middle_initial": "E",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "9KW1TN5UY71",
+        "unique_id": "8DT1XH5CY31",
         "group_name": null,
         "group_number": null
       },
       {
         "name": {
-          "last": "HALL",
-          "first": "STEVEN",
+          "last": "BROWN",
+          "first": "KAREN",
           "middle_initial": "E",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "1935093168",
+        "unique_id": "8241086719",
         "group_name": null,
         "group_number": null
       }
@@ -478,32 +441,24 @@
     "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "I11.0",
+      "code": "M17.11",
       "poa": "Y"
     },
     "other_diagnoses": [
       {
-        "code": "I50.23",
-        "poa": "Y"
-      },
-      {
-        "code": "N17.9",
-        "poa": "Y"
-      },
-      {
-        "code": "N18.4",
-        "poa": "Y"
+        "code": "Z68.30",
+        "poa": null
       },
       {
         "code": "E78.5",
         "poa": "Y"
       },
       {
-        "code": "Z86.73",
-        "poa": null
+        "code": "I10",
+        "poa": "Y"
       },
       {
-        "code": "K21.9",
+        "code": "E11.9",
         "poa": "Y"
       },
       {
@@ -511,26 +466,41 @@
         "poa": "Y"
       },
       {
-        "code": "D64.9",
+        "code": "E55.9",
         "poa": "Y"
       },
       {
-        "code": "G47.33",
+        "code": "Z95.1",
+        "poa": null
+      },
+      {
+        "code": "E03.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E66.9",
         "poa": "Y"
       }
     ],
-    "admitting_diagnosis": "I11.0",
+    "admitting_diagnosis": "M17.11",
     "patient_reason_diagnoses": [],
-    "pps_code": "291",
+    "pps_code": "470",
     "external_cause_codes": [],
-    "principal_procedure": null,
+    "principal_procedure": {
+      "code": "0SRC0J9",
+      "date": "2026-04-22"
+    },
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1218252389",
-      "last": "KIM",
-      "first": "EUGENE"
+      "npi": "1354671293",
+      "last": "JAMES",
+      "first": "ANDREW"
     },
-    "operating_provider": null,
+    "operating_provider": {
+      "npi": "1354671293",
+      "last": "JAMES",
+      "first": "ANDREW"
+    },
     "other_providers": [],
     "remarks": null,
     "code_code": {
@@ -539,47 +509,67 @@
     }
   },
   "metadata": {
-    "scenario": "ip_heart_failure",
+    "scenario": "ip_total_knee",
     "setting": "inpatient",
     "payer_category": "medicare",
     "payer_subtype": null,
     "payer_plan": "MEDICARE",
-    "secondary_payer": "UPMC FOR YOU",
+    "secondary_payer": "HIGHMARK WHOLECARE",
     "secondary_payer_category": "medicaid",
-    "patient_age": 80,
-    "length_of_stay": 6,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "patient_age": 73,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
     "difficulty": "hard",
     "code_descriptions": {
+      "icd10cm": {
+        "E03.9": "Hypothyroidism, unspecified",
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "E55.9": "Vitamin D deficiency, unspecified",
+        "E66.9": "Obesity, unspecified",
+        "E78.5": "Hyperlipidemia, unspecified",
+        "F32.A": "Depression, unspecified",
+        "I10": "Essential (primary) hypertension",
+        "M17.11": "Unilateral primary osteoarthritis, right knee",
+        "Z68.30": "Body mass index [BMI] 30.0-30.9, adult",
+        "Z95.1": "Presence of aortocoronary bypass graft"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "0SRC0J9": "Replacement of right knee joint with synthetic substitute, cemented, open"
+      },
       "revenue": {
         "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
         "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
+        "0251": "DRUGS/GENERIC",
+        "0252": "DRUGS/NONGENERIC",
+        "0260": "IV THERAPY",
         "0270": "MED-SUR SUPPLIES",
+        "0272": "STERILE SUPPLY",
+        "0278": "SUPPLY/IMPLANTS",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
-        "0480": "CARDIOLOGY",
-        "0324": "DX X-RAY/CHEST"
-      },
-      "icd10cm": {
-        "I11.0": "Hypertensive heart disease with heart failure",
-        "I50.23": "Acute on chronic systolic (congestive) heart failure",
-        "N17.9": "Acute kidney failure, unspecified",
-        "N18.4": "Chronic kidney disease, stage 4 (severe)",
-        "E78.5": "Hyperlipidemia, unspecified",
-        "Z86.73": "Personal history of TIA and cerebral infarction w/o residual deficits",
-        "K21.9": "Gastro-esophageal reflux disease without esophagitis",
-        "F32.A": "Depression, unspecified",
-        "D64.9": "Anemia, unspecified",
-        "G47.33": "Obstructive sleep apnea (adult) (pediatric)"
+        "0306": "LAB/BACT-MICRO",
+        "0307": "LAB/UROLOGY",
+        "0320": "DX X-RAY",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0412": "INHALATION SVC",
+        "0420": "PHYSICAL THERP",
+        "0424": "PHYS THERP/EVAL",
+        "0434": "OCCUP THERP/EVAL",
+        "0440": "SPEECH PATHOLOGY",
+        "0444": "SPEECH PATH/EVAL",
+        "0636": "DRUGS/DETAIL CODE",
+        "0710": "RECOVERY ROOM",
+        "0730": "EKG/ECG",
+        "0921": "PERI VASCUL LAB"
       }
     },
     "rng_key": "20261204:146:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

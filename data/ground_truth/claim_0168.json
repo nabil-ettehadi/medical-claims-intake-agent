@@ -1,194 +1,285 @@
 {
   "fields": {
     "claim_id": "claim_0168",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J8)",
+    "billing_provider": {
+      "name": "EASTWOOD HEALTH SYSTEM",
       "address": {
-        "line1": "PO BOX 362971",
-        "line2": null,
-        "city": "MADISON",
-        "state": "WI",
-        "zip": "53708"
-      }
-    },
-    "insurance_type": "MEDICARE",
-    "insured": {
-      "id": "4Y88UW3GW40",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
-    },
-    "patient": {
-      "name": {
-        "last": "WATTS",
-        "first": "ROSA",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "date_of_birth": "1960-05-25",
-      "sex": "F",
-      "address": {
-        "line1": "4763 ORCHARD WAY",
+        "line1": "527 WELLNESS WAY",
         "line2": null,
         "city": "INDIANAPOLIS",
         "state": "IN",
         "zip": "46220"
       },
-      "phone": "(317) 555-0179",
-      "relationship_to_insured": "self",
-      "account_number": "A94174424"
+      "phone": "(317) 555-0115",
+      "npi": "2573394451"
     },
-    "other_insured": {
-      "insured_name": {
-        "last": "WATTS",
-        "first": "ROSA",
+    "pay_to_provider": null,
+    "patient_control_number": "5042017625",
+    "medical_record_number": "MR144105",
+    "type_of_bill": "0131",
+    "federal_tax_id": "93-3177408",
+    "statement_period": {
+      "from": "2026-06-09",
+      "through": "2026-06-15"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "RUIZ",
+        "first": "FRANK",
         "middle_initial": null,
         "suffix": null
       },
-      "policy_or_group_number": "MEDIGAP 089538920",
-      "insurance_plan_name": "CIGNA MEDICARE SUPPLEMENT PLAN N"
-    },
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
-    },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-04-19"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "J30.9"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
-      {
-        "line_number": 1,
-        "date_from": "2026-04-14",
-        "date_to": "2026-04-14",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99204",
-        "modifiers": [
-          "25"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 459.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1249233671",
-        "supplemental_info": null
+      "address": {
+        "line1": "8894 VALLEY TRL",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
       },
+      "date_of_birth": "1949-05-24",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
       {
-        "line_number": 2,
-        "date_from": "2026-04-14",
-        "date_to": "2026-04-14",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "95004",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 570.0,
-        "units": 38,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1249233671",
-        "supplemental_info": null
+        "code": "35",
+        "date": "2026-06-09"
       }
     ],
-    "federal_tax_id": {
-      "number": "47-0176253",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": true,
-    "total_charge": 1029.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "JOSEPH C NGUYEN DO",
-      "date": "2026-04-19"
-    },
-    "service_facility": {
-      "name": "INDIANAPOLIS ALLERGY CLINIC PC",
-      "address": {
-        "line1": "350 PINE DR",
-        "line2": null,
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "zip": "46227"
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-09",
+        "units": 3,
+        "total_charges": 622.77,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "npi": "2684845045"
-    },
-    "billing_provider": {
-      "name": "INDIANAPOLIS ALLERGY CLINIC PC",
-      "address": {
-        "line1": "350 PINE DR",
-        "line2": null,
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "zip": "46227"
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-09",
+        "units": 1,
+        "total_charges": 201.3,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
       },
-      "phone": "(317) 555-0198",
-      "npi": "2684845045",
-      "other_id": null
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-12",
+        "units": 3,
+        "total_charges": 622.77,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-12",
+        "units": 2,
+        "total_charges": 402.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-12",
+        "units": 1,
+        "total_charges": 220.18,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-15",
+        "units": 3,
+        "total_charges": 622.77,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-15",
+        "units": 2,
+        "total_charges": 402.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
+        "hcpcs": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-09",
+        "units": 1,
+        "total_charges": 478.1,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      }
+    ],
+    "total_charges": 3573.09,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-06-25",
+    "payers": [
+      {
+        "name": "MEDICARE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "RUIZ",
+          "first": "FRANK",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "4AA5ED8JY87",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "M75.101",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1930420686",
+      "last": "SHAH",
+      "first": "JENNIFER"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1412820312",
+        "last": "ABDULLAH",
+        "first": "LIAM"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "allergy_testing",
-    "specialty": "Allergy",
-    "setting": "professional",
+    "scenario": "op_physical_therapy",
+    "setting": "outpatient",
     "payer_category": "medicare",
     "payer_subtype": null,
     "payer_plan": "MEDICARE",
-    "secondary_payer": "CIGNA HEALTHCARE",
-    "secondary_payer_category": "medigap",
-    "patient_age": 65,
-    "rendering_provider": {
-      "name": "JOSEPH C NGUYEN DO",
-      "npi": "1249233671",
-      "taxonomy": "207K00000X"
-    },
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 77,
+    "length_of_stay": null,
+    "drg_note": null,
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99204": "Office visit, new patient, moderate complexity",
-        "95004": "Percutaneous allergy skin tests, each allergen"
-      },
       "icd10cm": {
-        "J30.9": "Allergic rhinitis, unspecified"
+        "M75.101": "Unspecified rotator cuff tear, right shoulder, not traumatic"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97162": "PT evaluation, moderate complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0420": "PHYSICAL THERP",
+        "0424": "PHYS THERP/EVAL"
       }
     },
     "rng_key": "20261204:168:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

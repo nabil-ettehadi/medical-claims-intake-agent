@@ -1,38 +1,51 @@
 {
   "fields": {
     "claim_id": "claim_0136",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
     "page_count": 1,
-    "billing_provider": {
-      "name": "STONEBRIDGE HEALTH SYSTEM",
+    "payer": {
+      "name": "BLUE CROSS AND BLUE SHIELD OF NEW MEXICO",
       "address": {
-        "line1": "3941 WELLNESS WAY",
+        "line1": "PO BOX 39329",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
         "zip": "87102"
-      },
-      "phone": "(505) 555-0124",
-      "npi": "2460540703"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "819892252",
-    "medical_record_number": "MR51557306",
-    "type_of_bill": "0111",
-    "federal_tax_id": "56-6269831",
-    "statement_period": {
-      "from": "2026-05-15",
-      "through": "2026-05-17"
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "BET230198405",
+      "name": {
+        "last": "WRIGHT",
+        "first": "MARGARET",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8817 LAKE DR STE 33",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "phone": "(505) 555-0167",
+      "policy_group_or_feca_number": "NP493689",
+      "date_of_birth": "1998-02-11",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "BLUE CROSS AND BLUE SHIELD EPO"
     },
     "patient": {
-      "id": null,
       "name": {
         "last": "WRIGHT",
-        "first": "SANDRA",
+        "first": "MARGARET",
         "middle_initial": "H",
         "suffix": null
       },
+      "date_of_birth": "1998-02-11",
+      "sex": "F",
       "address": {
         "line1": "8817 LAKE DR STE 33",
         "line2": null,
@@ -40,218 +53,116 @@
         "state": "NM",
         "zip": "87110"
       },
-      "date_of_birth": "1989-08-20",
-      "sex": "F"
+      "phone": "(505) 555-0167",
+      "relationship_to_insured": "self",
+      "account_number": "2372191"
     },
-    "admission": {
-      "date": "2026-05-15",
-      "hour": "06",
-      "type": "2",
-      "point_of_origin": "1"
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
     },
-    "discharge_hour": "13",
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "WRIGHT",
-        "first": "SANDRA",
-        "middle_initial": "H",
-        "suffix": null
-      },
-      "address": {
-        "line1": "8817 LAKE DR STE 33",
-        "line2": null,
-        "city": "ALBUQUERQUE",
-        "state": "NM",
-        "zip": "87110"
-      }
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
     },
-    "value_codes": [
-      {
-        "code": "80",
-        "amount": 2.0
-      }
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "J02.0"
     ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0122",
-        "description": "OB/2BED",
-        "hcpcs": null,
+        "line_number": 1,
+        "date_from": "2026-04-24",
+        "date_to": "2026-04-24",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "99213",
         "modifiers": [],
-        "rate": 2032.0,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 4064.0,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 43,
-        "total_charges": 8805.97,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0258",
-        "description": "IV SOLUTIONS",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 2,
-        "total_charges": 271.34,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 13,
-        "total_charges": 858.13,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0300",
-        "description": "LABORATORY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 8,
-        "total_charges": 592.88,
-        "non_covered_charges": null,
-        "line_number": 5
-      },
-      {
-        "revenue_code": "0720",
-        "description": "LABOR ROOM/DELIVERY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 175.0,
         "units": 1,
-        "total_charges": 4682.44,
-        "non_covered_charges": null,
-        "line_number": 6
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1140929757",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 19274.76,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-05-19",
-    "payers": [
-      {
-        "name": "BLUE CROSS AND BLUE SHIELD OF NEW MEXICO",
-        "health_plan_id": null,
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "WRIGHT",
-          "first": "SANDRA",
-          "middle_initial": "H",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "USB282301984",
-        "group_name": null,
-        "group_number": "BM664936"
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "O80",
-      "poa": "Y"
+    "federal_tax_id": {
+      "number": "626432392",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "Z37.0",
-        "poa": null
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 175.0,
+    "amount_paid": 50.0,
+    "physician_signature": {
+      "name": "LINDA R WRIGHT DO",
+      "date": "2026-04-27"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "ALBUQUERQUE WALK-IN CLINIC INC",
+      "address": {
+        "line1": "285 BROAD BLVD",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
       },
-      {
-        "code": "Z3A.39",
-        "poa": null
-      }
-    ],
-    "admitting_diagnosis": "O80",
-    "patient_reason_diagnoses": [],
-    "pps_code": "807",
-    "external_cause_codes": [],
-    "principal_procedure": {
-      "code": "10E0XZZ",
-      "date": "2026-05-16"
-    },
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1864194133",
-      "last": "MARTIN",
-      "first": "ARTHUR"
-    },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+      "phone": "(505) 555-0109",
+      "npi": "2947576007",
+      "other_id": "ZZ261QU0200X"
     }
   },
   "metadata": {
-    "scenario": "ip_vaginal_delivery",
-    "setting": "inpatient",
+    "scenario": "urgent_care_respiratory",
+    "specialty": "Urgent Care",
+    "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
     "payer_plan": "BLUE CROSS AND BLUE SHIELD EPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 36,
-    "length_of_stay": 2,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
-    "difficulty": "easy",
+    "patient_age": 28,
+    "rendering_provider": {
+      "name": "LINDA R WRIGHT DO",
+      "npi": "1140929757",
+      "taxonomy": "261QU0200X"
+    },
+    "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0122": "OB/2BED",
-        "0250": "PHARMACY",
-        "0258": "IV SOLUTIONS",
-        "0270": "MED-SUR SUPPLIES",
-        "0300": "LABORATORY",
-        "0720": "LABOR ROOM/DELIVERY"
-      },
-      "icd10pcs": {
-        "10E0XZZ": "Delivery of products of conception, external approach"
-      },
       "icd10cm": {
-        "O80": "Encounter for full-term uncomplicated delivery",
-        "Z37.0": "Single live birth",
-        "Z3A.39": "39 weeks gestation of pregnancy"
+        "J02.0": "Streptococcal pharyngitis"
+      },
+      "cpt_hcpcs": {
+        "99213": "Office visit, established, low complexity"
       }
     },
     "rng_key": "20261204:136:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

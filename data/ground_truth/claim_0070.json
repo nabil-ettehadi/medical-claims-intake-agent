@@ -1,40 +1,38 @@
 {
   "fields": {
     "claim_id": "claim_0070",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "MEDICARE PART B - FIRST COAST SERVICE OPTIONS (JN)",
+    "billing_provider": {
+      "name": "TAMPA GENERAL HOSPITAL",
       "address": {
-        "line1": "PO BOX 78626",
+        "line1": "2298 HEALTH PKWY",
         "line2": null,
-        "city": "INDIANAPOLIS",
-        "state": "IN",
-        "zip": "46206"
-      }
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33602"
+      },
+      "phone": "(813) 555-0118",
+      "npi": "2070531662"
     },
-    "insurance_type": "MEDICARE",
-    "insured": {
-      "id": "9VX8X94UW69",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
+    "pay_to_provider": null,
+    "patient_control_number": "7628030834",
+    "medical_record_number": "M21268983",
+    "type_of_bill": "0131",
+    "federal_tax_id": "71-3804431",
+    "statement_period": {
+      "from": "2026-04-09",
+      "through": "2026-04-09"
     },
     "patient": {
+      "id": null,
       "name": {
         "last": "WILSON",
-        "first": "GUADALUPE",
+        "first": "DEBORAH",
         "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1952-08-05",
-      "sex": "F",
       "address": {
         "line1": "7420 VALLEY BLVD",
         "line2": null,
@@ -42,117 +40,143 @@
         "state": "FL",
         "zip": "33606"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "56502127"
+      "date_of_birth": "1991-02-13",
+      "sex": "F"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-06-05"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "H25.13",
-      "E11.9"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
-      {
-        "line_number": 1,
-        "date_from": "2026-05-26",
-        "date_to": "2026-05-26",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "92014",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 253.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1448421267",
-        "supplemental_info": null
-      }
-    ],
-    "federal_tax_id": {
-      "number": "52-5476280",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 253.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "ARTHUR MILLER MD",
-      "date": "2026-06-05"
-    },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "FAIRMONT EYE ASSOCIATES",
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "WILSON",
+        "first": "DEBORAH",
+        "middle_initial": null,
+        "suffix": null
+      },
       "address": {
-        "line1": "2546 PRAIRIE AVE",
+        "line1": "7420 VALLEY BLVD",
         "line2": null,
         "city": "TAMPA",
         "state": "FL",
         "zip": "33606"
-      },
-      "phone": "(813) 555-0123",
-      "npi": "2170147237",
-      "other_id": "ZZ207W00000X"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0351",
+        "description": "CT SCAN/HEAD",
+        "hcpcs": "70450",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-09",
+        "units": 1,
+        "total_charges": 2642.93,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      }
+    ],
+    "total_charges": 2642.93,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-20",
+    "payers": [
+      {
+        "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WILSON",
+          "first": "DEBORAH",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "88989478690",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "R51.9",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1142676067",
+      "last": "LOPEZ",
+      "first": "MARIA"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1541293290",
+        "last": "HERNANDEZ",
+        "first": "JOSEPH"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "ophthalmology_cataract",
-    "specialty": "Ophthalmology",
-    "setting": "professional",
-    "payer_category": "medicare",
+    "scenario": "op_ct_head",
+    "setting": "outpatient",
+    "payer_category": "tricare",
     "payer_subtype": null,
-    "payer_plan": "MEDICARE",
+    "payer_plan": "TRICARE PRIME",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 73,
-    "rendering_provider": {
-      "name": "ARTHUR MILLER MD",
-      "npi": "1448421267",
-      "taxonomy": "207W00000X"
-    },
+    "patient_age": 35,
+    "length_of_stay": null,
+    "drg_note": null,
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "92014": "Eye exam, established patient, comprehensive"
-      },
       "icd10cm": {
-        "H25.13": "Age-related nuclear cataract, bilateral",
-        "E11.9": "Type 2 diabetes mellitus without complications"
+        "R51.9": "Headache, unspecified"
+      },
+      "cpt_hcpcs": {
+        "70450": "CT head/brain without contrast"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0351": "CT SCAN/HEAD"
       }
     },
     "rng_key": "20261204:70:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

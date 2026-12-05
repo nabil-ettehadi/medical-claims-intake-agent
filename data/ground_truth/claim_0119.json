@@ -5,49 +5,49 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "ST GABRIEL HOSPITAL",
+      "name": "TAMPA GENERAL HOSPITAL",
       "address": {
-        "line1": "2794 HEALTH PKWY",
+        "line1": "2298 HEALTH PKWY",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33602"
+      },
+      "phone": "(813) 555-0118",
+      "npi": "2070531662"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "76140890",
+    "medical_record_number": "144612534",
+    "type_of_bill": "0131",
+    "federal_tax_id": "71-3804431",
+    "statement_period": {
+      "from": "2026-10-28",
+      "through": "2026-10-28"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "THOMPSON",
+        "first": "PAUL",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "4508 HICKORY ST",
         "line2": null,
         "city": "TAMPA",
         "state": "FL",
         "zip": "33606"
       },
-      "phone": "(813) 555-0187",
-      "npi": "2167566969"
-    },
-    "pay_to_provider": null,
-    "patient_control_number": "37511376162",
-    "medical_record_number": "85520296",
-    "type_of_bill": "0131",
-    "federal_tax_id": "31-9705103",
-    "statement_period": {
-      "from": "2026-04-06",
-      "through": "2026-04-06"
-    },
-    "patient": {
-      "id": null,
-      "name": {
-        "last": "KING",
-        "first": "TAMIKA",
-        "middle_initial": "A",
-        "suffix": null
-      },
-      "address": {
-        "line1": "9390 WILLOW LN",
-        "line2": null,
-        "city": "TAMPA",
-        "state": "FL",
-        "zip": "33612"
-      },
-      "date_of_birth": "1969-10-21",
-      "sex": "F"
+      "date_of_birth": "1979-09-30",
+      "sex": "M"
     },
     "admission": {
       "date": null,
       "hour": null,
-      "type": null,
-      "point_of_origin": null
+      "type": "3",
+      "point_of_origin": "2"
     },
     "discharge_hour": null,
     "patient_discharge_status": "01",
@@ -64,10 +64,11 @@
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-04-06",
-        "units": 2,
-        "total_charges": 398.42,
+        "service_date": "2026-10-28",
+        "units": 3,
+        "total_charges": 565.98,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
@@ -76,11 +77,25 @@
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-04-06",
+        "service_date": "2026-10-28",
         "units": 1,
-        "total_charges": 144.63,
+        "total_charges": 140.34,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 2
+      },
+      {
+        "revenue_code": "0310",
+        "description": "PATHOLOGY LAB",
+        "hcpcs": "88305",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-10-28",
+        "units": 1,
+        "total_charges": 446.19,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
       },
       {
         "revenue_code": "0370",
@@ -88,11 +103,12 @@
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-04-06",
+        "service_date": "2026-10-28",
         "units": 1,
-        "total_charges": 3082.97,
+        "total_charges": 2708.93,
         "non_covered_charges": null,
-        "line_number": 3
+        "supplemental_info": null,
+        "line_number": 4
       },
       {
         "revenue_code": "0710",
@@ -100,33 +116,35 @@
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-04-06",
+        "service_date": "2026-10-28",
         "units": 1,
-        "total_charges": 2495.38,
+        "total_charges": 1610.92,
         "non_covered_charges": null,
-        "line_number": 4
+        "supplemental_info": null,
+        "line_number": 5
       },
       {
         "revenue_code": "0750",
         "description": "GASTR-INTS SVS",
-        "hcpcs": "45378",
+        "hcpcs": "45380",
         "modifiers": [
           "33"
         ],
         "rate": null,
-        "service_date": "2026-04-06",
+        "service_date": "2026-10-28",
         "units": 1,
-        "total_charges": 2857.7,
+        "total_charges": 3930.74,
         "non_covered_charges": null,
-        "line_number": 5
+        "supplemental_info": null,
+        "line_number": 6
       }
     ],
-    "total_charges": 8979.1,
+    "total_charges": 9403.1,
     "total_non_covered_charges": null,
-    "creation_date": "2026-04-20",
+    "creation_date": "2026-11-11",
     "payers": [
       {
-        "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+        "name": "FLORIDA BLUE",
         "health_plan_id": null,
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
@@ -137,15 +155,15 @@
     "insureds": [
       {
         "name": {
-          "last": "KING",
-          "first": "TAMIKA",
-          "middle_initial": "A",
+          "last": "THOMPSON",
+          "first": "PAUL",
+          "middle_initial": "N",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "50796613074",
-        "group_name": null,
-        "group_number": null
+        "unique_id": "LBS966130747",
+        "group_name": "IRONWOOD CONSTRUCTION CO",
+        "group_number": "YG521446"
       }
     ],
     "treatment_authorization_codes": [],
@@ -158,7 +176,7 @@
     },
     "other_diagnoses": [
       {
-        "code": "K57.30",
+        "code": "K63.5",
         "poa": null
       }
     ],
@@ -169,17 +187,17 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1614089088",
-      "last": "NGUYEN",
-      "first": "MICHAEL"
+      "npi": "1716911296",
+      "last": "MARTIN",
+      "first": "CHRISTOPHER"
     },
     "operating_provider": null,
     "other_providers": [
       {
         "qualifier": "DN",
-        "npi": "1534818293",
-        "last": "WRIGHT",
-        "first": "SARAH"
+        "npi": "1857790434",
+        "last": "LEWIS",
+        "first": "RUTH"
       }
     ],
     "remarks": null,
@@ -191,36 +209,39 @@
   "metadata": {
     "scenario": "op_colonoscopy",
     "setting": "outpatient",
-    "payer_category": "tricare",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "TRICARE PRIME",
+    "payer_plan": "BCBS PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 56,
+    "patient_age": 47,
     "length_of_stay": null,
     "drg_note": null,
     "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0750": "GASTR-INTS SVS",
-        "0370": "ANESTHESIA",
-        "0710": "RECOVERY ROOM",
-        "0250": "PHARMACY",
-        "0272": "STERILE SUPPLY"
+      "icd10cm": {
+        "K63.5": "Polyp of colon",
+        "Z12.11": "Encounter for screening for malignant neoplasm of colon"
       },
       "cpt_hcpcs": {
-        "45378": "Colonoscopy, diagnostic"
+        "45380": "Colonoscopy with biopsy, single or multiple",
+        "88305": "Surgical pathology, gross and microscopic, level IV"
       },
-      "icd10cm": {
-        "Z12.11": "Encounter for screening for malignant neoplasm of colon",
-        "K57.30": "Diverticulosis of large intestine w/o perforation/abscess w/o bleeding"
+      "icd10pcs": {},
+      "revenue": {
+        "0250": "PHARMACY",
+        "0272": "STERILE SUPPLY",
+        "0310": "PATHOLOGY LAB",
+        "0370": "ANESTHESIA",
+        "0710": "RECOVERY ROOM",
+        "0750": "GASTR-INTS SVS"
       }
     },
     "rng_key": "20261204:119:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

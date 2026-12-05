@@ -1,196 +1,349 @@
 {
   "fields": {
     "claim_id": "claim_0141",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "AETNA",
-      "address": {
-        "line1": "PO BOX 256656",
-        "line2": null,
-        "city": "EL PASO",
-        "state": "TX",
-        "zip": "79998"
-      }
-    },
-    "insurance_type": "GROUP HEALTH PLAN",
-    "insured": {
-      "id": "W493628004",
-      "name": {
-        "last": "MCDONALD",
-        "first": "MALIK",
-        "middle_initial": "M",
-        "suffix": null
-      },
-      "address": {
-        "line1": "6683 MEADOW AVE",
-        "line2": null,
-        "city": "MINNEAPOLIS",
-        "state": "MN",
-        "zip": "55419"
-      },
-      "phone": null,
-      "policy_group_or_feca_number": "4651195-076-97936",
-      "date_of_birth": "1990-06-06",
-      "sex": "M",
-      "other_claim_id": null,
-      "insurance_plan_name": "AETNA OPEN ACCESS MANAGED CHOICE"
-    },
-    "patient": {
-      "name": {
-        "last": "MCDONALD",
-        "first": "MALIK",
-        "middle_initial": "M",
-        "suffix": null
-      },
-      "date_of_birth": "1990-06-06",
-      "sex": "M",
-      "address": {
-        "line1": "6683 MEADOW AVE",
-        "line2": null,
-        "city": "MINNEAPOLIS",
-        "state": "MN",
-        "zip": "55419"
-      },
-      "phone": "(612) 555-0193",
-      "relationship_to_insured": "self",
-      "account_number": "A434451368"
-    },
-    "other_insured": {
-      "insured_name": {
-        "last": "MCDONALD",
-        "first": "MEI",
-        "middle_initial": null,
-        "suffix": null
-      },
-      "policy_or_group_number": "037355",
-      "insurance_plan_name": "UHC OPTIONS PPO"
-    },
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
-    },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-08-04"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "I10",
-      "Z87.891"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
-      {
-        "line_number": 1,
-        "date_from": "2026-07-31",
-        "date_to": "2026-07-31",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99213",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 223.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1033434816",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-07-31",
-        "date_to": "2026-07-31",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "80048",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 66.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1033434816",
-        "supplemental_info": null
-      }
-    ],
-    "federal_tax_id": {
-      "number": "62-3320887",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": true,
-    "total_charge": 289.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "LIAM D THOMAS DO",
-      "date": "2026-08-04"
-    },
-    "service_facility": null,
     "billing_provider": {
-      "name": "PINECREST INTERNAL MEDICINE INC",
+      "name": "FAIRMONT HEALTH SYSTEM",
       "address": {
-        "line1": "3417 S LAKE CT",
+        "line1": "5476 N CEDAR ST",
         "line2": null,
         "city": "MINNEAPOLIS",
         "state": "MN",
         "zip": "55401"
       },
-      "phone": "(612) 555-0181",
-      "npi": "2130628680",
-      "other_id": "ZZ207R00000X"
+      "phone": "(612) 555-0138",
+      "npi": "2922739596"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "3320887017",
+    "medical_record_number": "MR950334",
+    "type_of_bill": "0111",
+    "federal_tax_id": "46-8901764",
+    "statement_period": {
+      "from": "2026-01-21",
+      "through": "2026-01-27"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "MITCHELL",
+        "first": "BETTY",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "6683 MEADOW AVE",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419"
+      },
+      "date_of_birth": "1956-10-25",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-01-21",
+      "hour": "20",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "17",
+    "patient_discharge_status": "06",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-01-18"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 6.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2110.0,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 12660.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 25,
+        "total_charges": 5290.5,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0251",
+        "description": "DRUGS/GENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 17,
+        "total_charges": 990.76,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 1393.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 24,
+        "total_charges": 1126.32,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 18,
+        "total_charges": 3549.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 996.73,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 82.58,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 1458.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 709.29,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2853.06,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0480",
+        "description": "CARDIOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4409.7,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      }
+    ],
+    "total_charges": 35520.94,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-02-09",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE MEDICARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "MITCHELL",
+          "first": "BETTY",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "799565553",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "I11.0",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I50.23",
+        "poa": "Y"
+      },
+      {
+        "code": "I48.91",
+        "poa": "Y"
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
+      },
+      {
+        "code": "E55.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z95.1",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "I11.0",
+    "patient_reason_diagnoses": [],
+    "pps_code": "291",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1452412772",
+      "last": "COHEN",
+      "first": "DONALD"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "pcp_hypertension",
-    "specialty": "Internal Medicine",
-    "setting": "professional",
-    "payer_category": "commercial",
+    "scenario": "ip_heart_failure",
+    "setting": "inpatient",
+    "payer_category": "medicare_advantage",
     "payer_subtype": null,
-    "payer_plan": "AETNA OPEN ACCESS MANAGED CHOICE",
-    "secondary_payer": "UNITEDHEALTHCARE",
-    "secondary_payer_category": "commercial",
-    "patient_age": 36,
-    "rendering_provider": {
-      "name": "LIAM D THOMAS DO",
-      "npi": "1033434816",
-      "taxonomy": "207R00000X"
-    },
+    "payer_plan": "AARP MEDICARE ADVANTAGE CHOICE PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 69,
+    "length_of_stay": 6,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99213": "Office visit, established, low complexity",
-        "80048": "Basic metabolic panel"
-      },
       "icd10cm": {
-        "I10": "Essential (primary) hypertension",
-        "Z87.891": "Personal history of nicotine dependence"
+        "E55.9": "Vitamin D deficiency, unspecified",
+        "I11.0": "Hypertensive heart disease with heart failure",
+        "I48.91": "Unspecified atrial fibrillation",
+        "I50.23": "Acute on chronic systolic (congestive) heart failure",
+        "Z79.01": "Long term (current) use of anticoagulants",
+        "Z95.1": "Presence of aortocoronary bypass graft"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0251": "DRUGS/GENERIC",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0307": "LAB/UROLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0402": "ULTRASOUND",
+        "0450": "EMERG ROOM",
+        "0480": "CARDIOLOGY"
       }
     },
     "rng_key": "20261204:141:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

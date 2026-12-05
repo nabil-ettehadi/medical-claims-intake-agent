@@ -1,172 +1,182 @@
 {
   "fields": {
     "claim_id": "claim_0110",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J8)",
+    "billing_provider": {
+      "name": "MAPLEWOOD REGIONAL MEDICAL CENTER",
       "address": {
-        "line1": "PO BOX 041471",
-        "line2": null,
-        "city": "AUGUSTA",
-        "state": "GA",
-        "zip": "30903"
-      }
-    },
-    "insurance_type": "MEDICARE",
-    "insured": {
-      "id": "6PK2R96AA81",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
-    },
-    "patient": {
-      "name": {
-        "last": "OKAFOR",
-        "first": "EUGENE",
-        "middle_initial": "C",
-        "suffix": null
-      },
-      "date_of_birth": "1950-02-02",
-      "sex": "M",
-      "address": {
-        "line1": "6499 MILL RD",
+        "line1": "8323 OAK ST",
         "line2": null,
         "city": "DETROIT",
         "state": "MI",
         "zip": "48226"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "366165"
+      "phone": "(313) 555-0113",
+      "npi": "2799791142"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "pay_to_provider": null,
+    "patient_control_number": "7697043136",
+    "medical_record_number": "MR369350",
+    "type_of_bill": "0131",
+    "federal_tax_id": "87-4764679",
+    "statement_period": {
+      "from": "2026-06-11",
+      "through": "2026-06-11"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-06-12"
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "OKAFOR",
+        "first": "FRANCES",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6888 W SPRING CT",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48226"
+      },
+      "date_of_birth": "1949-03-04",
+      "sex": "F"
     },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DK",
-      "name": "FRANK L JOHNSON PA-C",
-      "npi": "1699111955"
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
     },
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "OKAFOR",
+        "first": "FRANCES",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6888 W SPRING CT",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48226"
+      }
     },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "M25.562"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
+    "value_codes": [],
     "service_lines": [
       {
-        "line_number": 1,
-        "date_from": "2026-06-11",
-        "date_to": "2026-06-11",
-        "place_of_service": "22",
-        "emergency": null,
-        "procedure_code": "73721",
-        "modifiers": [
-          "26",
-          "LT"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 574.0,
+        "revenue_code": "0351",
+        "description": "CT SCAN/HEAD",
+        "hcpcs": "70450",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-11",
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1136203696",
-        "supplemental_info": null
+        "total_charges": 2524.55,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       }
     ],
-    "federal_tax_id": {
-      "number": "39-9703476",
-      "type": "EIN"
+    "total_charges": 2524.55,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-06-26",
+    "payers": [
+      {
+        "name": "MEDICARE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "OKAFOR",
+          "first": "FRANCES",
+          "middle_initial": "C",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "5F16RA0WD06",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "G43.909",
+      "poa": null
     },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 574.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "JOAN MILLER MD",
-      "date": "2026-06-12"
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1863333575",
+      "last": "KOWALSKI",
+      "first": "JOSHUA"
     },
-    "service_facility": {
-      "name": "HARBOR POINT COMMUNITY HOSPITAL",
-      "address": {
-        "line1": "2632 WELLNESS WAY",
-        "line2": null,
-        "city": "DETROIT",
-        "state": "MI",
-        "zip": "48228"
-      },
-      "npi": "2381143033"
-    },
-    "billing_provider": {
-      "name": "PINECREST RADIOLOGY ASSOCIATES INC",
-      "address": {
-        "line1": "1844 FRANKLIN RD",
-        "line2": null,
-        "city": "DETROIT",
-        "state": "MI",
-        "zip": "48228"
-      },
-      "phone": "(313) 555-0120",
-      "npi": "2922374691",
-      "other_id": "ZZ2085R0202X"
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1444867711",
+        "last": "KING",
+        "first": "LIAM"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "radiology_mri_knee_read",
-    "specialty": "Radiology",
-    "setting": "professional",
+    "scenario": "op_ct_head",
+    "setting": "outpatient",
     "payer_category": "medicare",
     "payer_subtype": null,
     "payer_plan": "MEDICARE",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 76,
-    "rendering_provider": {
-      "name": "JOAN MILLER MD",
-      "npi": "1136203696",
-      "taxonomy": "2085R0202X"
-    },
+    "patient_age": 77,
+    "length_of_stay": null,
+    "drg_note": null,
     "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "73721": "MRI lower extremity joint without contrast"
-      },
       "icd10cm": {
-        "M25.562": "Pain in left knee"
+        "G43.909": "Migraine, unspecified, not intractable, without status migrainosus"
+      },
+      "cpt_hcpcs": {
+        "70450": "CT head/brain without contrast"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0351": "CT SCAN/HEAD"
       }
     },
     "rng_key": "20261204:110:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

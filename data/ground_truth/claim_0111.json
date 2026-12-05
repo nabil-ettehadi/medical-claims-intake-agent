@@ -1,215 +1,323 @@
 {
   "fields": {
     "claim_id": "claim_0111",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "AETNA MEDICARE",
+    "billing_provider": {
+      "name": "OMAHA GENERAL HOSPITAL",
       "address": {
-        "line1": "PO BOX 13299",
-        "line2": null,
-        "city": "LEXINGTON",
-        "state": "KY",
-        "zip": "40512"
-      }
-    },
-    "insurance_type": "GROUP HEALTH PLAN",
-    "insured": {
-      "id": "W321143748",
-      "name": {
-        "last": "WANG",
-        "first": "RUTH",
-        "middle_initial": "R",
-        "suffix": null
-      },
-      "address": {
-        "line1": "8438 PRAIRIE RD",
+        "line1": "4439 MARKET TRL",
         "line2": null,
         "city": "OMAHA",
         "state": "NE",
-        "zip": "68134"
+        "zip": "68102"
       },
-      "phone": "(402) 555-0190",
-      "policy_group_or_feca_number": null,
-      "date_of_birth": "1940-06-22",
-      "sex": "F",
-      "other_claim_id": null,
-      "insurance_plan_name": "AETNA MEDICARE PREMIER PPO"
+      "phone": "(402) 555-0134",
+      "npi": "2540015411"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "66049253410",
+    "medical_record_number": "610660114",
+    "type_of_bill": "0111",
+    "federal_tax_id": "52-8688178",
+    "statement_period": {
+      "from": "2026-07-26",
+      "through": "2026-07-28"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "WANG",
-        "first": "RUTH",
+        "last": "JAMES",
+        "first": "NGOC",
+        "middle_initial": "K",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5503 MAIN PL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68114"
+      },
+      "date_of_birth": "2006-07-11",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-07-26",
+      "hour": "09",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "10",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "JAMES",
+        "first": "JOSEPH",
         "middle_initial": "R",
         "suffix": null
       },
-      "date_of_birth": "1940-06-22",
-      "sex": "F",
       "address": {
-        "line1": "8438 PRAIRIE RD",
+        "line1": "5503 MAIN PL",
         "line2": null,
         "city": "OMAHA",
         "state": "NE",
-        "zip": "68134"
-      },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "ACCT629255"
+        "zip": "68114"
+      }
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
-    },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": "2026-07-31"
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "I48.91",
-      "I25.10"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
+    "value_codes": [
       {
-        "line_number": 1,
-        "date_from": "2026-07-29",
-        "date_to": "2026-07-29",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99215",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A",
-          "B"
-        ],
-        "charges": 378.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1975157532",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 2,
-        "date_from": "2026-07-29",
-        "date_to": "2026-07-29",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "93000",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 85.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1975157532",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-07-29",
-        "date_to": "2026-07-29",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "93306",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 1444.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1975157532",
-        "supplemental_info": null
+        "code": "80",
+        "amount": 2.0
       }
     ],
-    "federal_tax_id": {
-      "number": "88-4252953",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 1907.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "AIDEN J THOMPSON DO",
-      "date": "2026-07-31"
-    },
-    "service_facility": {
-      "name": "OMAHA HEART AND VASCULAR PC",
-      "address": {
-        "line1": "7946 SPRING WAY",
-        "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68102"
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2785.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 5570.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "npi": "2961308394"
-    },
-    "billing_provider": {
-      "name": "OMAHA HEART AND VASCULAR PC",
-      "address": {
-        "line1": "7946 SPRING WAY",
-        "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68102"
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 31,
+        "total_charges": 1452.35,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
       },
-      "phone": "(402) 555-0108",
-      "npi": "2961308394",
-      "other_id": "ZZ207RC0000X"
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 444.25,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 256.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 18,
+        "total_charges": 3576.42,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 1002.24,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 1117.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0440",
+        "description": "SPEECH PATHOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 204.57,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3256.25,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0921",
+        "description": "PERI VASCUL LAB",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 822.07,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      }
+    ],
+    "total_charges": 17702.04,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-08-06",
+    "payers": [
+      {
+        "name": "OSCAR HEALTH",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "JAMES",
+          "first": "JOSEPH",
+          "middle_initial": "R",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "OSC35031075",
+        "group_name": "SUMMIT RIDGE ENGINEERING",
+        "group_number": "670866"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "SUMMIT RIDGE ENGINEERING"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "A08.4",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E86.0",
+        "poa": "Y"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "E66.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "392",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1457517542",
+      "last": "DAVIS",
+      "first": "FRANK"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "cardiology_afib",
-    "specialty": "Cardiology",
-    "setting": "professional",
-    "payer_category": "medicare_advantage",
+    "scenario": "ip_gastroenteritis",
+    "setting": "inpatient",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "AETNA MEDICARE PREMIER PPO",
+    "payer_plan": "OSCAR SILVER EPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 86,
-    "rendering_provider": {
-      "name": "AIDEN J THOMPSON DO",
-      "npi": "1975157532",
-      "taxonomy": "207RC0000X"
-    },
+    "patient_age": 20,
+    "length_of_stay": 2,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99215": "Office visit, established, high complexity",
-        "93000": "ECG, routine 12-lead, with interpretation and report",
-        "93306": "Echocardiography, transthoracic, complete with Doppler"
-      },
       "icd10cm": {
-        "I48.91": "Unspecified atrial fibrillation",
-        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina"
+        "A08.4": "Viral intestinal infection, unspecified",
+        "E66.9": "Obesity, unspecified",
+        "E86.0": "Dehydration",
+        "I10": "Essential (primary) hypertension",
+        "R10.9": "Unspecified abdominal pain"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0306": "LAB/BACT-MICRO",
+        "0440": "SPEECH PATHOLOGY",
+        "0450": "EMERG ROOM",
+        "0921": "PERI VASCUL LAB"
       }
     },
     "rng_key": "20261204:111:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

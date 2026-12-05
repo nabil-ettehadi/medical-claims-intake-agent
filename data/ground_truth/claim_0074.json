@@ -5,57 +5,57 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+      "name": "BLUE CROSS AND BLUE SHIELD OF NORTH CAROLINA",
       "address": {
-        "line1": "PO BOX 91152",
-        "line2": null,
-        "city": "LOUISVILLE",
-        "state": "KY",
-        "zip": "40201"
-      }
-    },
-    "insurance_type": "TRICARE",
-    "insured": {
-      "id": "64755587610",
-      "name": {
-        "last": "AL-RASHID",
-        "first": "EMMA",
-        "middle_initial": "G",
-        "suffix": null
-      },
-      "address": {
-        "line1": "4882 HICKORY DR",
+        "line1": "PO BOX 25081",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
-        "zip": "28210"
+        "zip": "28202"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "LML876102591",
+      "name": {
+        "last": "CAMPBELL",
+        "first": "BETTY",
+        "middle_initial": "W",
+        "suffix": null
       },
-      "phone": null,
-      "policy_group_or_feca_number": null,
-      "date_of_birth": "1970-03-10",
+      "address": {
+        "line1": "4921 HIGHLAND TRL",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "phone": "(704) 555-0162",
+      "policy_group_or_feca_number": "VF404408",
+      "date_of_birth": "1974-08-07",
       "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "TRICARE PRIME"
+      "insurance_plan_name": "BLUE CROSS AND BLUE SHIELD PPO"
     },
     "patient": {
       "name": {
-        "last": "AL-RASHID",
-        "first": "EMMA",
-        "middle_initial": "G",
+        "last": "CAMPBELL",
+        "first": "DESHAWN",
+        "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "1970-03-10",
-      "sex": "F",
+      "date_of_birth": "1969-11-08",
+      "sex": "M",
       "address": {
-        "line1": "4882 HICKORY DR",
+        "line1": "4921 HIGHLAND TRL",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
-        "zip": "28210"
+        "zip": "28205"
       },
-      "phone": "(704) 555-0111",
-      "relationship_to_insured": "self",
-      "account_number": "ACCT12226962"
+      "phone": null,
+      "relationship_to_insured": "spouse",
+      "account_number": "A404428"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -86,11 +86,12 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-10-27",
-        "date_to": "2026-10-27",
+        "date_from": "2026-09-02",
+        "date_to": "2026-09-02",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "99214",
@@ -100,16 +101,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 288.0,
+        "charges": 273.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1021404425",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1175961303",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-10-27",
-        "date_to": "2026-10-27",
+        "date_from": "2026-09-02",
+        "date_to": "2026-09-02",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "20610",
@@ -119,16 +121,17 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 282.0,
+        "charges": 268.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1021404425",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1175961303",
         "supplemental_info": null
       },
       {
         "line_number": 3,
-        "date_from": "2026-10-27",
-        "date_to": "2026-10-27",
+        "date_from": "2026-09-02",
+        "date_to": "2026-09-02",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "J3301",
@@ -136,91 +139,82 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 52.0,
+        "charges": 48.0,
         "units": 4,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1021404425",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-10-27",
-        "date_to": "2026-10-27",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "73562",
-        "modifiers": [
-          "RT"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 192.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1021404425",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1175961303",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "58-6754365",
+      "number": "201308926",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 814.0,
+    "total_charge": 589.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "OLIVIA D MARTIN DO",
-      "date": "2026-10-31"
+      "name": "JOSHUA N KIM DO",
+      "date": "2026-09-12"
     },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "PINECREST ORTHOPEDIC GROUP PLLC",
+    "service_facility": {
+      "name": "CHARLOTTE BONE AND JOINT PLLC",
       "address": {
-        "line1": "7422 OAK AVE",
+        "line1": "5234 HIGH PL",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
         "zip": "28205"
       },
-      "phone": "(704) 555-0185",
-      "npi": "2382432617",
-      "other_id": "ZZ207X00000X"
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "CHARLOTTE BONE AND JOINT PLLC",
+      "address": {
+        "line1": "5234 HIGH PL",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "phone": "(704) 555-0121",
+      "npi": "2378866364",
+      "other_id": null
     }
   },
   "metadata": {
     "scenario": "ortho_knee_injection",
     "specialty": "Orthopedic Surgery",
     "setting": "professional",
-    "payer_category": "tricare",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "TRICARE PRIME",
+    "payer_plan": "BLUE CROSS AND BLUE SHIELD PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
     "patient_age": 56,
     "rendering_provider": {
-      "name": "OLIVIA D MARTIN DO",
-      "npi": "1021404425",
+      "name": "JOSHUA N KIM DO",
+      "npi": "1175961303",
       "taxonomy": "207X00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99214": "Office visit, established, moderate complexity",
-        "20610": "Arthrocentesis/injection, major joint, without ultrasound",
-        "J3301": "Injection, triamcinolone acetonide, per 10 mg",
-        "73562": "Knee X-ray, 3 views"
-      },
       "icd10cm": {
         "M17.11": "Unilateral primary osteoarthritis, right knee"
+      },
+      "cpt_hcpcs": {
+        "20610": "Arthrocentesis/injection, major joint, without ultrasound",
+        "99214": "Office visit, established, moderate complexity",
+        "J3301": "Injection, triamcinolone acetonide, per 10 mg"
       }
     },
     "rng_key": "20261204:74:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

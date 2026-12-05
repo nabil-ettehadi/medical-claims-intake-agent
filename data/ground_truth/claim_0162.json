@@ -5,20 +5,20 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "MARYLAND PHYSICIANS CARE",
+      "name": "CAREFIRST BLUECROSS BLUESHIELD",
       "address": {
-        "line1": "PO BOX 42550",
+        "line1": "PO BOX 94094",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
         "zip": "21201"
       }
     },
-    "insurance_type": "MEDICAID",
+    "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "590953085325",
+      "id": "EYL509590953",
       "name": {
-        "last": "DE LA CRUZ",
+        "last": "ROBINSON",
         "first": "LIN",
         "middle_initial": "S",
         "suffix": null
@@ -30,21 +30,21 @@
         "state": "MD",
         "zip": "21201"
       },
-      "phone": null,
-      "policy_group_or_feca_number": null,
-      "date_of_birth": null,
-      "sex": null,
+      "phone": "(410) 555-0199",
+      "policy_group_or_feca_number": "AT532583",
+      "date_of_birth": "1974-12-24",
+      "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "MARYLAND PHYSICIANS CARE MEDICAID"
+      "insurance_plan_name": "BCBS EPO"
     },
     "patient": {
       "name": {
-        "last": "DE LA CRUZ",
+        "last": "ROBINSON",
         "first": "LIN",
         "middle_initial": "S",
         "suffix": null
       },
-      "date_of_birth": "1990-12-24",
+      "date_of_birth": "1974-12-24",
       "sex": "F",
       "address": {
         "line1": "5259 FRANKLIN BLVD",
@@ -53,9 +53,9 @@
         "state": "MD",
         "zip": "21201"
       },
-      "phone": "(410) 555-0198",
+      "phone": "(410) 555-0199",
       "relationship_to_insured": "self",
-      "account_number": "864428"
+      "account_number": "ACCT63895835"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,13 +67,17 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-06-09"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
-    "referring_provider": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "EMMA L RIVERA MD",
+      "npi": "1889918011"
+    },
     "hospitalization_dates": null,
     "additional_claim_information": null,
     "outside_lab": {
@@ -82,104 +86,99 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "J06.9"
+      "R07.9"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
         "date_from": "2026-06-02",
         "date_to": "2026-06-02",
-        "place_of_service": "20",
-        "emergency": null,
-        "procedure_code": "99213",
-        "modifiers": [],
+        "place_of_service": "23",
+        "emergency": true,
+        "procedure_code": "71046",
+        "modifiers": [
+          "26"
+        ],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 207.0,
+        "charges": 77.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1638958359",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1544557881",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "93-9745969",
+      "number": "394782470",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 27.0,
+    "total_charge": 77.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "GUADALUPE S WILSON NP",
-      "date": "2026-06-11"
+      "name": "KEVIN C TRAN DO",
+      "date": "2026-06-09"
     },
     "service_facility": {
-      "name": "HIGHLAND PARK URGENT CARE PC",
+      "name": "BALTIMORE GENERAL HOSPITAL",
       "address": {
-        "line1": "5051 JEFFERSON WAY",
+        "line1": "1944 HEALTH PKWY",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
         "zip": "21201"
       },
-      "npi": "2646547671"
+      "npi": "2656652981"
     },
     "billing_provider": {
-      "name": "HIGHLAND PARK URGENT CARE PC",
+      "name": "HARBOR POINT RADIOLOGY ASSOCIATES LLC",
       "address": {
-        "line1": "5051 JEFFERSON WAY",
+        "line1": "1628 ORCHARD BLVD",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
-        "zip": "21201"
+        "zip": "21224"
       },
-      "phone": "(410) 555-0164",
-      "npi": "2646547671",
+      "phone": "(410) 555-0118",
+      "npi": "2568438339",
       "other_id": null
     }
   },
   "metadata": {
-    "scenario": "urgent_care_respiratory",
-    "specialty": "Urgent Care",
+    "scenario": "radiology_chest_read",
+    "specialty": "Radiology",
     "setting": "professional",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_managed_care",
-    "payer_plan": "MARYLAND PHYSICIANS CARE MEDICAID",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS EPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 35,
+    "patient_age": 51,
     "rendering_provider": {
-      "name": "GUADALUPE S WILSON NP",
-      "npi": "1638958359",
-      "taxonomy": "261QU0200X"
+      "name": "KEVIN C TRAN DO",
+      "npi": "1544557881",
+      "taxonomy": "2085R0202X"
     },
-    "difficulty": "moderate",
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99213": "Office visit, established, low complexity"
-      },
       "icd10cm": {
-        "J06.9": "Acute upper respiratory infection, unspecified"
+        "R07.9": "Chest pain, unspecified"
+      },
+      "cpt_hcpcs": {
+        "71046": "Chest X-ray, 2 views"
       }
     },
     "rng_key": "20261204:162:0",
-    "planted_issues": [
-      {
-        "type": "total_charge_mismatch",
-        "location": "Box 28",
-        "field_path": "total_charge",
-        "printed_value": 27.0,
-        "expected_value": 207.0,
-        "description": "Total charge does not equal the sum of the line charges in 24F."
-      }
-    ],
-    "has_planted_issues": true,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

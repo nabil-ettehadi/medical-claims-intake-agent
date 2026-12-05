@@ -5,76 +5,62 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "PRAIRIE VIEW HEALTH SYSTEM",
+      "name": "CEDAR HILLS COMMUNITY HOSPITAL",
       "address": {
-        "line1": "3422 HOSPITAL DR",
-        "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68134"
-      },
-      "phone": "(402) 555-0188",
-      "npi": "2383316066"
-    },
-    "pay_to_provider": null,
-    "patient_control_number": "869506748163",
-    "medical_record_number": "548559899",
-    "type_of_bill": "0111",
-    "federal_tax_id": "91-1996638",
-    "statement_period": {
-      "from": "2026-04-10",
-      "through": "2026-04-13"
-    },
-    "patient": {
-      "id": null,
-      "name": {
-        "last": "BROWN",
-        "first": "TAMIKA",
-        "middle_initial": "W",
-        "suffix": null
-      },
-      "address": {
-        "line1": "7205 WILLOW DR UNIT 384",
+        "line1": "3279 MONROE AVE",
         "line2": null,
         "city": "OMAHA",
         "state": "NE",
         "zip": "68102"
       },
-      "date_of_birth": "1980-08-25",
+      "phone": "(402) 555-0143",
+      "npi": "2195571825"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "48925883",
+    "medical_record_number": "MR2760051",
+    "type_of_bill": "0111",
+    "federal_tax_id": "35-5140200",
+    "statement_period": {
+      "from": "2026-01-12",
+      "through": "2026-01-15"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "GRAY",
+        "first": "JENNIFER",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3629 W MAPLE LN APT 7",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102"
+      },
+      "date_of_birth": "1968-10-04",
       "sex": "F"
     },
     "admission": {
-      "date": "2026-04-10",
-      "hour": "08",
+      "date": "2026-01-12",
+      "hour": "04",
       "type": "1",
       "point_of_origin": "1"
     },
-    "discharge_hour": "09",
+    "discharge_hour": "19",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
     "occurrence_codes": [
       {
         "code": "11",
-        "date": "2026-04-08"
+        "date": "2026-01-11"
       }
     ],
     "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "BROWN",
-        "first": "TAMIKA",
-        "middle_initial": "W",
-        "suffix": null
-      },
-      "address": {
-        "line1": "7205 WILLOW DR UNIT 384",
-        "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68102"
-      }
-    },
+    "responsible_party": null,
     "value_codes": [
       {
         "code": "80",
@@ -87,24 +73,13 @@
         "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": 2781.0,
+        "rate": 2019.0,
         "service_date": null,
         "units": 3,
-        "total_charges": 8343.0,
+        "total_charges": 6057.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
-      },
-      {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": null,
-        "units": 1,
-        "total_charges": 2590.16,
-        "non_covered_charges": null,
-        "line_number": 2
       },
       {
         "revenue_code": "0250",
@@ -113,10 +88,11 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 25,
-        "total_charges": 4589.25,
+        "units": 18,
+        "total_charges": 2283.84,
         "non_covered_charges": null,
-        "line_number": 3
+        "supplemental_info": null,
+        "line_number": 2
       },
       {
         "revenue_code": "0258",
@@ -125,9 +101,23 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 7,
-        "total_charges": 684.67,
+        "units": 10,
+        "total_charges": 1468.2,
         "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 1625.4,
+        "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 4
       },
       {
@@ -137,9 +127,10 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 8,
-        "total_charges": 402.16,
+        "units": 9,
+        "total_charges": 958.95,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 5
       },
       {
@@ -149,21 +140,23 @@
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 5,
-        "total_charges": 363.85,
+        "units": 3,
+        "total_charges": 184.8,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 6
       },
       {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 1,
-        "total_charges": 185.0,
+        "units": 2,
+        "total_charges": 953.36,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 7
       },
       {
@@ -174,26 +167,41 @@
         "rate": null,
         "service_date": null,
         "units": 9,
-        "total_charges": 1815.12,
+        "total_charges": 1017.18,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 8
       },
       {
-        "revenue_code": "0324",
-        "description": "DX X-RAY/CHEST",
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
         "hcpcs": null,
         "modifiers": [],
         "rate": null,
         "service_date": null,
-        "units": 3,
-        "total_charges": 919.08,
+        "units": 1,
+        "total_charges": 2568.24,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 9
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 370.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
       }
     ],
-    "total_charges": 19892.29,
+    "total_charges": 17486.97,
     "total_non_covered_charges": null,
-    "creation_date": "2026-04-17",
+    "creation_date": "2026-01-22",
     "payers": [
       {
         "name": "BLUE CROSS AND BLUE SHIELD OF NEBRASKA",
@@ -207,20 +215,22 @@
     "insureds": [
       {
         "name": {
-          "last": "BROWN",
-          "first": "TAMIKA",
-          "middle_initial": "W",
+          "last": "GRAY",
+          "first": "JENNIFER",
+          "middle_initial": "C",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "PSK276423038",
-        "group_name": "LAKESHORE RETAIL GROUP",
-        "group_number": "HA620292"
+        "unique_id": "KFG038306202",
+        "group_name": "CITY OF RIVERTON",
+        "group_number": "VY299596"
       }
     ],
     "treatment_authorization_codes": [],
     "document_control_number": null,
-    "employer_names": [],
+    "employer_names": [
+      "CITY OF RIVERTON"
+    ],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
       "code": "J44.1",
@@ -228,24 +238,20 @@
     },
     "other_diagnoses": [
       {
-        "code": "J96.01",
-        "poa": "Y"
-      },
-      {
-        "code": "E11.9",
+        "code": "E87.1",
         "poa": "Y"
       }
     ],
     "admitting_diagnosis": "J44.1",
     "patient_reason_diagnoses": [],
-    "pps_code": "190",
+    "pps_code": "191",
     "external_cause_codes": [],
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1883122768",
-      "last": "KIM",
-      "first": "ARTHUR"
+      "npi": "1594110144",
+      "last": "LEE",
+      "first": "SOFIA"
     },
     "operating_provider": null,
     "other_providers": [],
@@ -260,36 +266,38 @@
     "setting": "inpatient",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "BLUE CROSS AND BLUE SHIELD PPO",
+    "payer_plan": "BLUE CROSS AND BLUE SHIELD BLUE CHOICE HMO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 45,
+    "patient_age": 57,
     "length_of_stay": 3,
-    "drg_note": "MS-DRG assigned with simplified CC/MCC logic, not a certified grouper",
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
     "difficulty": "easy",
     "code_descriptions": {
+      "icd10cm": {
+        "E87.1": "Hypo-osmolality and hyponatremia",
+        "J44.1": "COPD with (acute) exacerbation"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
       "revenue": {
         "0120": "ROOM-BOARD/SEMI",
-        "0450": "EMERG ROOM",
         "0250": "PHARMACY",
         "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
         "0301": "LAB/CHEMISTRY",
         "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG",
+        "0324": "DX X-RAY/CHEST",
         "0410": "RESPIRATORY SVC",
-        "0324": "DX X-RAY/CHEST"
-      },
-      "icd10cm": {
-        "J44.1": "COPD with (acute) exacerbation",
-        "J96.01": "Acute respiratory failure with hypoxia",
-        "E11.9": "Type 2 diabetes mellitus without complications"
+        "0450": "EMERG ROOM",
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:184:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

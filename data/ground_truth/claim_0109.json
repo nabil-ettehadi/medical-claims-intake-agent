@@ -5,49 +5,49 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "BLUE SHIELD OF CALIFORNIA",
+      "name": "UNITEDHEALTHCARE MEDICARE",
       "address": {
-        "line1": "PO BOX 34887",
+        "line1": "PO BOX 48874",
         "line2": null,
-        "city": "SACRAMENTO",
-        "state": "CA",
-        "zip": "95814"
+        "city": "SALT LAKE CITY",
+        "state": "UT",
+        "zip": "84130"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "REM871275697",
+      "id": "472587127",
       "name": {
-        "last": "DE LA CRUZ",
-        "first": "TIMOTHY",
-        "middle_initial": "W",
+        "last": "PETERSON",
+        "first": "MELISSA",
+        "middle_initial": "F",
         "suffix": null
       },
       "address": {
-        "line1": "2683 WALNUT AVE",
+        "line1": "2163 HICKORY BLVD",
         "line2": null,
         "city": "SACRAMENTO",
         "state": "CA",
         "zip": "95823"
       },
-      "phone": "(916) 555-0169",
-      "policy_group_or_feca_number": "XW803615",
-      "date_of_birth": "1966-12-09",
-      "sex": "M",
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1942-11-24",
+      "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "BLUE SHIELD BLUE CHOICE HMO"
+      "insurance_plan_name": "AARP MEDICARE ADVANTAGE CHOICE PPO"
     },
     "patient": {
       "name": {
-        "last": "DE LA CRUZ",
-        "first": "TIMOTHY",
-        "middle_initial": "W",
+        "last": "PETERSON",
+        "first": "MELISSA",
+        "middle_initial": "F",
         "suffix": null
       },
-      "date_of_birth": "1966-12-09",
-      "sex": "M",
+      "date_of_birth": "1942-11-24",
+      "sex": "F",
       "address": {
-        "line1": "2683 WALNUT AVE",
+        "line1": "2163 HICKORY BLVD",
         "line2": null,
         "city": "SACRAMENTO",
         "state": "CA",
@@ -55,7 +55,7 @@
       },
       "phone": null,
       "relationship_to_insured": "self",
-      "account_number": "ACCT531498441"
+      "account_number": "PT898916652"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -67,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-03-25"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -82,32 +82,40 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "I10"
+      "I10",
+      "E66.9",
+      "E78.5",
+      "F17.210"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": "70D5648441",
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-02-14",
-        "date_to": "2026-02-14",
+        "date_from": "2026-03-13",
+        "date_to": "2026-03-13",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "99214",
+        "procedure_code": "99213",
         "modifiers": [],
         "diagnosis_pointers": [
-          "A"
+          "A",
+          "B",
+          "C",
+          "D"
         ],
-        "charges": 237.0,
+        "charges": 213.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1742194305",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1203994466",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-02-14",
-        "date_to": "2026-02-14",
+        "date_from": "2026-03-13",
+        "date_to": "2026-03-13",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "80048",
@@ -115,37 +123,66 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 48.0,
+        "charges": 63.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1742194305",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1203994466",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-03-13",
+        "date_to": "2026-03-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 23.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1203994466",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "20-0577850",
+      "number": "840596244",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 285.0,
+    "total_charge": 299.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "ARTHUR C CRUZ DO",
-      "date": "2026-02-21"
+      "name": "STEPHANIE A PETERSON MD",
+      "date": "2026-03-25"
     },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "SACRAMENTO INTERNAL MEDICINE ASSOCIATES PLLC",
+    "service_facility": {
+      "name": "RIVERSIDE INTERNAL MEDICINE",
       "address": {
-        "line1": "8329 COLLEGE AVE",
+        "line1": "2411 WILLOW BLVD",
         "line2": null,
         "city": "SACRAMENTO",
         "state": "CA",
-        "zip": "95816"
+        "zip": "95814"
       },
-      "phone": "(916) 555-0143",
-      "npi": "2253779179",
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "RIVERSIDE INTERNAL MEDICINE",
+      "address": {
+        "line1": "2411 WILLOW BLVD",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95814"
+      },
+      "phone": "(916) 555-0126",
+      "npi": "2903275412",
       "other_id": null
     }
   },
@@ -153,32 +190,36 @@
     "scenario": "pcp_hypertension",
     "specialty": "Internal Medicine",
     "setting": "professional",
-    "payer_category": "commercial",
+    "payer_category": "medicare_advantage",
     "payer_subtype": null,
-    "payer_plan": "BLUE SHIELD BLUE CHOICE HMO",
+    "payer_plan": "AARP MEDICARE ADVANTAGE CHOICE PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 59,
+    "patient_age": 83,
     "rendering_provider": {
-      "name": "ARTHUR C CRUZ DO",
-      "npi": "1742194305",
+      "name": "STEPHANIE A PETERSON MD",
+      "npi": "1203994466",
       "taxonomy": "207R00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99214": "Office visit, established, moderate complexity",
-        "80048": "Basic metabolic panel"
-      },
       "icd10cm": {
+        "E66.9": "Obesity, unspecified",
+        "E78.5": "Hyperlipidemia, unspecified",
+        "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
         "I10": "Essential (primary) hypertension"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "80048": "Basic metabolic panel",
+        "99213": "Office visit, established, low complexity"
       }
     },
     "rng_key": "20261204:109:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

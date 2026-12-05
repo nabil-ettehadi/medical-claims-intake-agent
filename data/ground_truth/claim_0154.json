@@ -5,48 +5,68 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JL)",
+      "name": "AMBETTER FROM CENTENE",
       "address": {
-        "line1": "PO BOX 864434",
+        "line1": "PO BOX 473212",
         "line2": null,
-        "city": "AUGUSTA",
-        "state": "GA",
-        "zip": "30903"
+        "city": "FARMINGTON",
+        "state": "MO",
+        "zip": "63640"
       }
     },
-    "insurance_type": "MEDICARE",
+    "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "3E42FR1FD38",
-      "name": null,
-      "address": null,
-      "phone": null,
-      "policy_group_or_feca_number": "NONE",
-      "date_of_birth": null,
-      "sex": null,
-      "other_claim_id": null,
-      "insurance_plan_name": null
-    },
-    "patient": {
+      "id": "U767853146",
       "name": {
-        "last": "MARTINEZ",
-        "first": "KAREN",
-        "middle_initial": "C",
+        "last": "PHAM",
+        "first": "LUCAS",
+        "middle_initial": "R",
         "suffix": null
       },
-      "date_of_birth": "1957-05-23",
-      "sex": "F",
       "address": {
-        "line1": "5277 WOODLAND DR",
+        "line1": "7665 MAGNOLIA WAY",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
-        "zip": "21218"
+        "zip": "21224"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "64733830"
+      "phone": "(410) 555-0190",
+      "policy_group_or_feca_number": "126000",
+      "date_of_birth": "1983-10-16",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "AMBETTER BALANCED CARE"
     },
-    "other_insured": null,
+    "patient": {
+      "name": {
+        "last": "PHAM",
+        "first": "LUCAS",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "date_of_birth": "1983-10-16",
+      "sex": "M",
+      "address": {
+        "line1": "7665 MAGNOLIA WAY",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "phone": "(410) 555-0190",
+      "relationship_to_insured": "self",
+      "account_number": "PT1146473"
+    },
+    "other_insured": {
+      "insured_name": {
+        "last": "PHAM",
+        "first": "DOROTHY",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "policy_or_group_number": "850306439720071",
+      "insurance_plan_name": "AETNA OPEN ACCESS MANAGED CHOICE"
+    },
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
@@ -56,7 +76,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-05-19"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -64,8 +84,8 @@
     "unable_to_work": null,
     "referring_provider": null,
     "hospitalization_dates": {
-      "from": "2026-05-18",
-      "to": "2026-05-20"
+      "from": "2026-05-07",
+      "to": "2026-05-11"
     },
     "additional_claim_information": null,
     "outside_lab": {
@@ -74,97 +94,179 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "M17.11"
+      "I50.23",
+      "N17.9"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-05-18",
-        "date_to": "2026-05-18",
+        "date_from": "2026-05-07",
+        "date_to": "2026-05-07",
         "place_of_service": "21",
         "emergency": null,
-        "procedure_code": "27447",
-        "modifiers": [
-          "RT"
-        ],
+        "procedure_code": "99222",
+        "modifiers": [],
         "diagnosis_pointers": [
-          "A"
+          "A",
+          "B"
         ],
-        "charges": 7872.0,
+        "charges": 350.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1439720073",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1209149834",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-08",
+        "date_to": "2026-05-08",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99232",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 185.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1209149834",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-05-09",
+        "date_to": "2026-05-09",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99232",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 185.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1209149834",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-05-10",
+        "date_to": "2026-05-10",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99233",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 270.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1209149834",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-05-11",
+        "date_to": "2026-05-11",
+        "place_of_service": "21",
+        "emergency": null,
+        "procedure_code": "99239",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 249.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1209149834",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "47-8682812",
+      "number": "863394388",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 7872.0,
+    "has_other_health_plan": true,
+    "total_charge": 1239.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "CHRISTOPHER B KOWALSKI DO",
-      "date": "2026-05-19"
+      "name": "MARIA B GREEN DO",
+      "date": "2026-05-16"
     },
     "service_facility": {
-      "name": "PINECREST REGIONAL MEDICAL CENTER",
+      "name": "PINECREST MEMORIAL HOSPITAL",
       "address": {
-        "line1": "2888 WELLNESS WAY",
+        "line1": "3241 VALLEY ST",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
         "zip": "21224"
       },
-      "npi": "2918070857"
+      "npi": "2575205093"
     },
     "billing_provider": {
-      "name": "BALTIMORE BONE AND JOINT LLC",
+      "name": "HIGHLAND PARK HOSPITALIST GROUP INC",
       "address": {
-        "line1": "1661 S ADAMS ST",
+        "line1": "7453 W MAGNOLIA RD",
         "line2": null,
         "city": "BALTIMORE",
         "state": "MD",
         "zip": "21201"
       },
-      "phone": "(410) 555-0107",
-      "npi": "2113833976",
-      "other_id": "ZZ207X00000X"
+      "phone": "(410) 555-0100",
+      "npi": "2088015047",
+      "other_id": null
     }
   },
   "metadata": {
-    "scenario": "surgeon_total_knee",
-    "specialty": "Orthopedic Surgery",
+    "scenario": "hospitalist_admission",
+    "specialty": "Hospitalist",
     "setting": "professional",
-    "payer_category": "medicare",
+    "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "MEDICARE",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 68,
+    "payer_plan": "AMBETTER BALANCED CARE",
+    "secondary_payer": "AETNA",
+    "secondary_payer_category": "commercial",
+    "patient_age": 42,
     "rendering_provider": {
-      "name": "CHRISTOPHER B KOWALSKI DO",
-      "npi": "1439720073",
-      "taxonomy": "207X00000X"
+      "name": "MARIA B GREEN DO",
+      "npi": "1209149834",
+      "taxonomy": "208M00000X"
     },
-    "difficulty": "easy",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "27447": "Total knee arthroplasty"
-      },
       "icd10cm": {
-        "M17.11": "Unilateral primary osteoarthritis, right knee"
+        "I50.23": "Acute on chronic systolic (congestive) heart failure",
+        "N17.9": "Acute kidney failure, unspecified"
+      },
+      "cpt_hcpcs": {
+        "99222": "Initial hospital care, moderate complexity",
+        "99232": "Subsequent hospital care, moderate",
+        "99233": "Subsequent hospital care, high",
+        "99239": "Hospital discharge day management, more than 30 min"
       }
     },
     "rng_key": "20261204:154:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

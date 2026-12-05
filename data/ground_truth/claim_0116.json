@@ -5,49 +5,49 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "SILVER CREEK REGIONAL MEDICAL CENTER",
+      "name": "SUMMIT COMMUNITY HOSPITAL",
       "address": {
-        "line1": "1578 MEDICAL CENTER DR",
+        "line1": "815 WELLNESS WAY",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
         "zip": "87120"
       },
-      "phone": "(505) 555-0182",
-      "npi": "2585861521"
+      "phone": "(505) 555-0125",
+      "npi": "2118469933"
     },
     "pay_to_provider": null,
-    "patient_control_number": "5581809278",
-    "medical_record_number": "35403221",
-    "type_of_bill": "0141",
-    "federal_tax_id": "26-2085054",
+    "patient_control_number": "0475588631",
+    "medical_record_number": "MR987390",
+    "type_of_bill": "0131",
+    "federal_tax_id": "82-6539381",
     "statement_period": {
-      "from": "2026-03-05",
-      "through": "2026-03-05"
+      "from": "2026-11-02",
+      "through": "2026-11-02"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "HUSSAIN",
-        "first": "LIAM",
-        "middle_initial": "C",
+        "last": "RODRIGUEZ",
+        "first": "OLIVIA",
+        "middle_initial": "H",
         "suffix": null
       },
       "address": {
-        "line1": "3754 HILL PL STE 310",
+        "line1": "3336 CENTER RD",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
-        "zip": "87102"
+        "zip": "87110"
       },
-      "date_of_birth": "2003-02-10",
-      "sex": "M"
+      "date_of_birth": "1954-07-14",
+      "sex": "F"
     },
     "admission": {
       "date": null,
       "hour": null,
-      "type": null,
-      "point_of_origin": null
+      "type": "3",
+      "point_of_origin": "2"
     },
     "discharge_hour": null,
     "patient_discharge_status": "01",
@@ -57,89 +57,44 @@
     "occurrence_spans": [],
     "responsible_party": {
       "name": {
-        "last": "HUSSAIN",
-        "first": "LIAM",
-        "middle_initial": "C",
+        "last": "RODRIGUEZ",
+        "first": "OLIVIA",
+        "middle_initial": "H",
         "suffix": null
       },
       "address": {
-        "line1": "3754 HILL PL STE 310",
+        "line1": "3336 CENTER RD",
         "line2": null,
         "city": "ALBUQUERQUE",
         "state": "NM",
-        "zip": "87102"
+        "zip": "87110"
       }
     },
     "value_codes": [],
     "service_lines": [
       {
-        "revenue_code": "0300",
-        "description": "LABORATORY",
-        "hcpcs": "36415",
-        "modifiers": [],
+        "revenue_code": "0610",
+        "description": "MRI",
+        "hcpcs": "73721",
+        "modifiers": [
+          "LT"
+        ],
         "rate": null,
-        "service_date": "2026-03-05",
+        "service_date": "2026-11-02",
         "units": 1,
-        "total_charges": 32.7,
+        "total_charges": 2780.72,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": "80053",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-05",
-        "units": 1,
-        "total_charges": 196.21,
-        "non_covered_charges": null,
-        "line_number": 2
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": "80061",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-05",
-        "units": 1,
-        "total_charges": 172.85,
-        "non_covered_charges": null,
-        "line_number": 3
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": "83036",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-05",
-        "units": 1,
-        "total_charges": 130.81,
-        "non_covered_charges": null,
-        "line_number": 4
-      },
-      {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": "85025",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-03-05",
-        "units": 1,
-        "total_charges": 112.12,
-        "non_covered_charges": null,
-        "line_number": 5
       }
     ],
-    "total_charges": 644.69,
+    "total_charges": 2780.72,
     "total_non_covered_charges": null,
-    "creation_date": "2026-03-08",
+    "creation_date": "2026-11-10",
     "payers": [
       {
-        "name": "NEW MEXICO TURQUOISE CARE",
-        "health_plan_id": null,
+        "name": "WELLCARE MEDICARE",
+        "health_plan_id": "14163",
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -149,31 +104,28 @@
     "insureds": [
       {
         "name": {
-          "last": "HUSSAIN",
-          "first": "LIAM",
-          "middle_initial": "C",
+          "last": "RODRIGUEZ",
+          "first": "OLIVIA",
+          "middle_initial": "H",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "698220771423",
+        "unique_id": "22077142",
         "group_name": null,
         "group_number": null
       }
     ],
-    "treatment_authorization_codes": [],
+    "treatment_authorization_codes": [
+      "85054265"
+    ],
     "document_control_number": null,
     "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "E11.9",
+      "code": "M25.561",
       "poa": null
     },
-    "other_diagnoses": [
-      {
-        "code": "I10",
-        "poa": null
-      }
-    ],
+    "other_diagnoses": [],
     "admitting_diagnosis": null,
     "patient_reason_diagnoses": [],
     "pps_code": null,
@@ -181,17 +133,17 @@
     "principal_procedure": null,
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1536425949",
-      "last": "JENSEN",
-      "first": "TERRELL"
+      "npi": "1208713754",
+      "last": "WILLIAMS",
+      "first": "AISHA"
     },
     "operating_provider": null,
     "other_providers": [
       {
         "qualifier": "DN",
-        "npi": "1636771135",
-        "last": "FLORES",
-        "first": "PRIYA"
+        "npi": "1919521637",
+        "last": "LOPEZ",
+        "first": "EVELYN"
       }
     ],
     "remarks": null,
@@ -201,40 +153,47 @@
     }
   },
   "metadata": {
-    "scenario": "op_reference_lab",
+    "scenario": "op_mri_knee",
     "setting": "outpatient",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_ffs",
-    "payer_plan": "NEW MEXICO TURQUOISE CARE",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "WELLCARE NO PREMIUM HMO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 23,
+    "patient_age": 72,
     "length_of_stay": null,
     "drg_note": null,
     "difficulty": "moderate",
     "code_descriptions": {
-      "revenue": {
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0300": "LABORATORY"
+      "icd10cm": {
+        "M25.561": "Pain in right knee"
       },
       "cpt_hcpcs": {
-        "80053": "Comprehensive metabolic panel",
-        "80061": "Lipid panel",
-        "85025": "Complete blood count with automated differential",
-        "83036": "Hemoglobin A1c",
-        "36415": "Routine venipuncture"
+        "73721": "MRI lower extremity joint without contrast"
       },
-      "icd10cm": {
-        "E11.9": "Type 2 diabetes mellitus without complications",
-        "I10": "Essential (primary) hypertension"
+      "icd10pcs": {},
+      "revenue": {
+        "0610": "MRI"
       }
     },
     "rng_key": "20261204:116:0",
-    "planted_issues": [],
-    "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [
+      {
+        "type": "laterality_mismatch",
+        "location": "FL44 line 1",
+        "field_path": "service_lines[0].modifiers",
+        "printed_value": [
+          "LT"
+        ],
+        "expected_value": [
+          "RT"
+        ],
+        "description": "Laterality modifier contradicts the laterality of the diagnosis code."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

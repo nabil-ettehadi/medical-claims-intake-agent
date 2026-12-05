@@ -5,112 +5,207 @@
     "form_version": "CMS-1450",
     "page_count": 1,
     "billing_provider": {
-      "name": "EASTWOOD REGIONAL MEDICAL CENTER",
+      "name": "ST LUCIA HOSPITAL",
       "address": {
-        "line1": "4188 HEALTH PKWY",
+        "line1": "899 FRANKLIN AVE",
         "line2": null,
         "city": "PORTLAND",
         "state": "OR",
         "zip": "97214"
       },
-      "phone": "(503) 555-0169",
-      "npi": "2067578437"
+      "phone": "(503) 555-0144",
+      "npi": "2936516154"
     },
     "pay_to_provider": null,
-    "patient_control_number": "72931866",
-    "medical_record_number": "MR15901891",
-    "type_of_bill": "0131",
-    "federal_tax_id": "36-2954328",
+    "patient_control_number": "89680685090",
+    "medical_record_number": "MR9172685",
+    "type_of_bill": "0111",
+    "federal_tax_id": "71-4124203",
     "statement_period": {
-      "from": "2026-02-10",
-      "through": "2026-02-10"
+      "from": "2026-09-18",
+      "through": "2026-09-19"
     },
     "patient": {
       "id": null,
       "name": {
-        "last": "RUIZ",
-        "first": "RAJ",
-        "middle_initial": "H",
+        "last": "ROBINSON",
+        "first": "MIA",
+        "middle_initial": "T",
         "suffix": null
       },
       "address": {
-        "line1": "8640 SPRING TRL",
+        "line1": "3864 ORCHARD RD",
         "line2": null,
         "city": "PORTLAND",
         "state": "OR",
-        "zip": "97214"
+        "zip": "97204"
       },
-      "date_of_birth": "1965-08-22",
-      "sex": "M"
+      "date_of_birth": "1988-05-27",
+      "sex": "F"
     },
     "admission": {
-      "date": "2026-02-10",
-      "hour": "21",
-      "type": "1",
+      "date": "2026-09-18",
+      "hour": "22",
+      "type": "2",
       "point_of_origin": "1"
     },
-    "discharge_hour": null,
+    "discharge_hour": "16",
     "patient_discharge_status": "01",
     "condition_codes": [],
     "accident_state": null,
     "occurrence_codes": [
       {
-        "code": "05",
-        "date": "2026-02-10"
-      },
-      {
         "code": "11",
-        "date": "2026-02-09"
+        "date": "2026-09-18"
       }
     ],
     "occurrence_spans": [],
     "responsible_party": null,
-    "value_codes": [],
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
     "service_lines": [
       {
-        "revenue_code": "0270",
-        "description": "MED-SUR SUPPLIES",
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
         "hcpcs": null,
         "modifiers": [],
-        "rate": null,
-        "service_date": "2026-02-10",
-        "units": 3,
-        "total_charges": 307.02,
+        "rate": 1840.0,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1840.0,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 1
       },
       {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": "99283",
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-02-10",
-        "units": 1,
-        "total_charges": 1685.58,
+        "service_date": null,
+        "units": 47,
+        "total_charges": 7670.4,
         "non_covered_charges": null,
+        "supplemental_info": null,
         "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 262.25,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 1016.12,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 728.07,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 7493.12,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2552.14,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 878.49,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
       },
       {
         "revenue_code": "0450",
         "description": "EMERG ROOM",
-        "hcpcs": "12002",
+        "hcpcs": null,
         "modifiers": [],
         "rate": null,
-        "service_date": "2026-02-10",
+        "service_date": null,
         "units": 1,
-        "total_charges": 1139.22,
+        "total_charges": 2949.91,
         "non_covered_charges": null,
-        "line_number": 3
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3027.93,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
       }
     ],
-    "total_charges": 3131.82,
+    "total_charges": 28418.43,
     "total_non_covered_charges": null,
-    "creation_date": "2026-02-17",
+    "creation_date": "2026-09-29",
     "payers": [
       {
-        "name": "OREGON HEALTH PLAN",
-        "health_plan_id": null,
+        "name": "CAREOREGON",
+        "health_plan_id": "43606",
         "release_of_information": "Y",
         "assignment_of_benefits": "Y",
         "prior_payments": null,
@@ -120,13 +215,13 @@
     "insureds": [
       {
         "name": {
-          "last": "RUIZ",
-          "first": "RAJ",
-          "middle_initial": "H",
+          "last": "ROBINSON",
+          "first": "MIA",
+          "middle_initial": "T",
           "suffix": null
         },
         "relationship_code": "18",
-        "unique_id": "4957792672",
+        "unique_id": "030567649",
         "group_name": null,
         "group_number": null
       }
@@ -136,29 +231,38 @@
     "employer_names": [],
     "dx_version_qualifier": "0",
     "principal_diagnosis": {
-      "code": "S01.81XA",
-      "poa": null
+      "code": "K80.12",
+      "poa": "Y"
     },
-    "other_diagnoses": [],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [
-      "S01.81XA"
-    ],
-    "pps_code": null,
-    "external_cause_codes": [
+    "other_diagnoses": [
       {
-        "code": "W22.8XXA",
-        "poa": null
+        "code": "E66.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E55.9",
+        "poa": "Y"
       }
     ],
-    "principal_procedure": null,
+    "admitting_diagnosis": "R10.11",
+    "patient_reason_diagnoses": [],
+    "pps_code": "419",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "0FT44ZZ",
+      "date": "2026-09-18"
+    },
     "other_procedures": [],
     "attending_provider": {
-      "npi": "1132858410",
-      "last": "ORTIZ",
-      "first": "GUADALUPE"
+      "npi": "1915435766",
+      "last": "DAVIS",
+      "first": "FRANCES"
     },
-    "operating_provider": null,
+    "operating_provider": {
+      "npi": "1915435766",
+      "last": "DAVIS",
+      "first": "FRANCES"
+    },
     "other_providers": [],
     "remarks": null,
     "code_code": {
@@ -167,36 +271,55 @@
     }
   },
   "metadata": {
-    "scenario": "op_ed_laceration",
-    "setting": "outpatient",
+    "scenario": "ip_lap_chole",
+    "setting": "inpatient",
     "payer_category": "medicaid",
-    "payer_subtype": "medicaid_ffs",
-    "payer_plan": "OREGON HEALTH PLAN",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "CAREOREGON MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 60,
-    "length_of_stay": null,
-    "drg_note": null,
+    "patient_age": 38,
+    "length_of_stay": 1,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
     "difficulty": "easy",
     "code_descriptions": {
-      "revenue": {
-        "0450": "EMERG ROOM",
-        "0270": "MED-SUR SUPPLIES"
-      },
-      "cpt_hcpcs": {
-        "99283": "ED visit, moderate complexity",
-        "12002": "Simple repair of superficial wound, 2.6-7.5 cm"
-      },
       "icd10cm": {
-        "S01.81XA": "Laceration w/o foreign body of other part of head, initial",
-        "W22.8XXA": "Striking against or struck by other objects, initial"
+        "E55.9": "Vitamin D deficiency, unspecified",
+        "E66.9": "Obesity, unspecified",
+        "K80.12": "Calculus of gallbladder w/ acute and chronic cholecystitis w/o obstruction",
+        "R10.11": "Right upper quadrant pain"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "0FT44ZZ": "Resection of gallbladder, percutaneous endoscopic approach"
+      },
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0402": "ULTRASOUND",
+        "0450": "EMERG ROOM",
+        "0710": "RECOVERY ROOM"
       }
     },
     "rng_key": "20261204:134:0",
-    "planted_issues": [],
-    "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [
+      {
+        "type": "covered_days_mismatch",
+        "location": "FL39 value code 80",
+        "field_path": "value_codes[code=80].amount",
+        "printed_value": 3.0,
+        "expected_value": 1.0,
+        "description": "Covered days (value code 80) disagree with the statement covers period."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

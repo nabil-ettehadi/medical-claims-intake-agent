@@ -5,20 +5,20 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "MERCY CARE",
+      "name": "AETNA MEDICARE",
       "address": {
-        "line1": "PO BOX 610105",
+        "line1": "PO BOX 938861",
         "line2": null,
-        "city": "PHOENIX",
-        "state": "AZ",
-        "zip": "85004"
+        "city": "LEXINGTON",
+        "state": "KY",
+        "zip": "40512"
       }
     },
-    "insurance_type": "MEDICAID",
+    "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "776368078",
+      "id": "W050377636",
       "name": {
-        "last": "DE LA CRUZ",
+        "last": "LEWIS",
         "first": "ELIZABETH",
         "middle_initial": "H",
         "suffix": null
@@ -30,21 +30,21 @@
         "state": "AZ",
         "zip": "85004"
       },
-      "phone": null,
+      "phone": "(602) 555-0187",
       "policy_group_or_feca_number": null,
-      "date_of_birth": null,
-      "sex": null,
+      "date_of_birth": "1938-01-27",
+      "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "MERCY CARE MEDICAID"
+      "insurance_plan_name": "AETNA MEDICARE PREMIER PPO"
     },
     "patient": {
       "name": {
-        "last": "DE LA CRUZ",
+        "last": "LEWIS",
         "first": "ELIZABETH",
         "middle_initial": "H",
         "suffix": null
       },
-      "date_of_birth": "1974-11-06",
+      "date_of_birth": "1938-01-27",
       "sex": "F",
       "address": {
         "line1": "219 MAGNOLIA TRL",
@@ -53,9 +53,9 @@
         "state": "AZ",
         "zip": "85004"
       },
-      "phone": "(602) 555-0174",
+      "phone": "(602) 555-0187",
       "relationship_to_insured": "self",
-      "account_number": "PT581670"
+      "account_number": "019643641"
     },
     "other_insured": null,
     "condition_related_to": {
@@ -73,11 +73,7 @@
     "date_of_current_illness": null,
     "other_date": null,
     "unable_to_work": null,
-    "referring_provider": {
-      "qualifier": "DK",
-      "name": "JENNIFER M GONZALEZ DO",
-      "npi": "1020798538"
-    },
+    "referring_provider": null,
     "hospitalization_dates": null,
     "additional_claim_information": null,
     "outside_lab": {
@@ -86,108 +82,141 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "J18.9",
-      "R50.9"
+      "E11.40",
+      "E66.9",
+      "Z68.30"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": "46D4346481",
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-08-26",
-        "date_to": "2026-08-26",
-        "place_of_service": "23",
-        "emergency": true,
-        "procedure_code": "71046",
-        "modifiers": [
-          "26"
+        "date_from": "2026-11-16",
+        "date_to": "2026-11-16",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C"
         ],
+        "charges": 316.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1285192005",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-11-16",
+        "date_to": "2026-11-16",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "83036",
+        "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 215.0,
+        "charges": 64.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1861144545",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1285192005",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-11-16",
+        "date_to": "2026-11-16",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 23.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1285192005",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "36-7019643",
+      "number": "277142731",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 215.0,
+    "total_charge": 403.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "MICHELLE ANDERSON MD",
-      "date": "2026-08-30"
+      "name": "LIN T BROWN PA-C",
+      "date": "2026-11-18"
     },
     "service_facility": {
-      "name": "HARBOR POINT COMMUNITY HOSPITAL",
+      "name": "WALKER FAMILY PRACTICE",
       "address": {
-        "line1": "1393 HIGHLAND TRL",
+        "line1": "4910 ADAMS BLVD",
         "line2": null,
         "city": "PHOENIX",
         "state": "AZ",
-        "zip": "85016"
+        "zip": "85004"
       },
-      "npi": "2827160542"
+      "npi": null
     },
     "billing_provider": {
-      "name": "PHOENIX IMAGING PHYSICIANS PLLC",
+      "name": "WALKER FAMILY PRACTICE",
       "address": {
-        "line1": "1407 MAIN DR",
+        "line1": "4910 ADAMS BLVD",
         "line2": null,
         "city": "PHOENIX",
         "state": "AZ",
-        "zip": "85016"
+        "zip": "85004"
       },
-      "phone": "(602) 555-0131",
-      "npi": "2008314184",
-      "other_id": null
+      "phone": "(602) 555-0145",
+      "npi": "2710033350",
+      "other_id": "ZZ207Q00000X"
     }
   },
   "metadata": {
-    "scenario": "radiology_chest_read",
-    "specialty": "Radiology",
+    "scenario": "pcp_diabetes_followup",
+    "specialty": "Family Medicine",
     "setting": "professional",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_managed_care",
-    "payer_plan": "MERCY CARE MEDICAID",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "AETNA MEDICARE PREMIER PPO",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 51,
+    "patient_age": 88,
     "rendering_provider": {
-      "name": "MICHELLE ANDERSON MD",
-      "npi": "1861144545",
-      "taxonomy": "2085R0202X"
+      "name": "LIN T BROWN PA-C",
+      "npi": "1285192005",
+      "taxonomy": "207Q00000X"
     },
-    "difficulty": "moderate",
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "71046": "Chest X-ray, 2 views"
-      },
       "icd10cm": {
-        "J18.9": "Pneumonia, unspecified organism",
-        "R50.9": "Fever, unspecified"
+        "E11.40": "Type 2 diabetes mellitus with diabetic neuropathy, unspecified",
+        "E66.9": "Obesity, unspecified",
+        "Z68.30": "Body mass index [BMI] 30.0-30.9, adult"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "83036": "Hemoglobin A1c",
+        "99214": "Office visit, established, moderate complexity"
       }
     },
     "rng_key": "20261204:186:0",
-    "planted_issues": [
-      {
-        "type": "invalid_npi_check_digit",
-        "location": "Box 33a",
-        "field_path": "billing_provider.npi",
-        "printed_value": "2008314184",
-        "expected_value": "2008314181",
-        "description": "Billing provider NPI fails the NPI Luhn check-digit validation."
-      }
-    ],
-    "has_planted_issues": true,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

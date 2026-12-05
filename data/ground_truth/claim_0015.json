@@ -5,72 +5,75 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "HUMANA",
+      "name": "AETNA MEDICARE",
       "address": {
-        "line1": "PO BOX 774778",
+        "line1": "PO BOX 862019",
         "line2": null,
-        "city": "LOUISVILLE",
+        "city": "LEXINGTON",
         "state": "KY",
         "zip": "40512"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "H01936553",
+      "id": "W553845782",
       "name": {
-        "last": "SMITH-JONES",
+        "last": "DOS SANTOS",
         "first": "KEISHA",
-        "middle_initial": "N",
+        "middle_initial": "G",
         "suffix": null
       },
       "address": {
-        "line1": "4974 FRANKLIN RD",
+        "line1": "6478 N MEADOWBROOK BLVD STE 299",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
-        "zip": "28210"
+        "zip": "28205"
       },
-      "phone": null,
+      "phone": "(704) 555-0180",
       "policy_group_or_feca_number": null,
-      "date_of_birth": "1949-11-12",
+      "date_of_birth": "1950-01-07",
       "sex": "F",
       "other_claim_id": null,
-      "insurance_plan_name": "HUMANA GOLD PLUS HMO"
+      "insurance_plan_name": "AETNA MEDICARE ELITE HMO"
     },
     "patient": {
       "name": {
-        "last": "SMITH-JONES",
+        "last": "DOS SANTOS",
         "first": "KEISHA",
-        "middle_initial": "N",
+        "middle_initial": "G",
         "suffix": null
       },
-      "date_of_birth": "1949-11-12",
+      "date_of_birth": "1950-01-07",
       "sex": "F",
       "address": {
-        "line1": "4974 FRANKLIN RD",
+        "line1": "6478 N MEADOWBROOK BLVD STE 299",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
-        "zip": "28210"
+        "zip": "28205"
       },
-      "phone": null,
+      "phone": "(704) 555-0180",
       "relationship_to_insured": "self",
-      "account_number": "ACCT74849984"
+      "account_number": "5940975"
     },
     "other_insured": null,
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
       "auto_accident_state": null,
-      "other_accident": false
+      "other_accident": true
     },
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-03-21"
+      "date": "2026-05-08"
     },
     "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
+    "date_of_current_illness": {
+      "date": "2026-05-05",
+      "qualifier": "431"
+    },
     "other_date": null,
     "unable_to_work": null,
     "referring_provider": null,
@@ -82,126 +85,135 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "Z23"
+      "S52.501A",
+      "W19.XXXA"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-03-11",
-        "date_to": "2026-03-11",
+        "date_from": "2026-05-06",
+        "date_to": "2026-05-06",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "G0008",
-        "modifiers": [],
+        "procedure_code": "25600",
+        "modifiers": [
+          "LT"
+        ],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 37.0,
+        "charges": 798.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1689197394",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1940655685",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-03-11",
-        "date_to": "2026-03-11",
+        "date_from": "2026-05-06",
+        "date_to": "2026-05-06",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "90656",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "C"
+        "procedure_code": "73110",
+        "modifiers": [
+          "RT"
         ],
-        "charges": 47.0,
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 231.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1689197394",
-        "supplemental_info": "N449281012488 ML0.5"
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1940655685",
+        "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "20-2739125",
+      "number": "845451334",
       "type": "EIN"
     },
     "accept_assignment": true,
     "has_other_health_plan": false,
-    "total_charge": 84.0,
+    "total_charge": 1029.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "PATRICIA L CHAVEZ NP",
-      "date": "2026-03-21"
+      "name": "TERRELL S LOPEZ DO",
+      "date": "2026-05-08"
     },
     "service_facility": {
-      "name": "CHARLOTTE FAMILY MEDICINE",
+      "name": "CEDAR HILLS ORTHOPEDIC GROUP LLC",
       "address": {
-        "line1": "3116 WALNUT LN",
+        "line1": "4944 CHURCH PL",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
-        "zip": "28210"
+        "zip": "28205"
       },
-      "npi": "2948134715"
+      "npi": null
     },
     "billing_provider": {
-      "name": "CHARLOTTE FAMILY MEDICINE",
+      "name": "CEDAR HILLS ORTHOPEDIC GROUP LLC",
       "address": {
-        "line1": "3116 WALNUT LN",
+        "line1": "4944 CHURCH PL",
         "line2": null,
         "city": "CHARLOTTE",
         "state": "NC",
-        "zip": "28210"
+        "zip": "28205"
       },
-      "phone": "(704) 555-0120",
-      "npi": "2948134715",
+      "phone": "(704) 555-0143",
+      "npi": "2202741189",
       "other_id": null
     }
   },
   "metadata": {
-    "scenario": "medicare_flu_shot",
-    "specialty": "Family Medicine",
+    "scenario": "wrist_fracture",
+    "specialty": "Orthopedic Surgery",
     "setting": "professional",
     "payer_category": "medicare_advantage",
     "payer_subtype": null,
-    "payer_plan": "HUMANA GOLD PLUS HMO",
+    "payer_plan": "AETNA MEDICARE ELITE HMO",
     "secondary_payer": null,
     "secondary_payer_category": null,
     "patient_age": 76,
     "rendering_provider": {
-      "name": "PATRICIA L CHAVEZ NP",
-      "npi": "1689197394",
-      "taxonomy": "207Q00000X"
+      "name": "TERRELL S LOPEZ DO",
+      "npi": "1940655685",
+      "taxonomy": "207X00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "G0008": "Administration of influenza virus vaccine",
-        "90656": "Influenza vaccine, trivalent, preservative free, IM"
-      },
       "icd10cm": {
-        "Z23": "Encounter for immunization"
+        "S52.501A": "Unspecified fracture of lower end of right radius, initial, closed",
+        "W19.XXXA": "Unspecified fall, initial encounter"
+      },
+      "cpt_hcpcs": {
+        "25600": "Closed treatment distal radial fracture, without manipulation",
+        "73110": "Wrist X-ray, 3 or more views"
       }
     },
     "rng_key": "20261204:15:0",
     "planted_issues": [
       {
-        "type": "diagnosis_pointer_out_of_range",
-        "location": "Box 24E line 2",
-        "field_path": "service_lines[1].diagnosis_pointers",
+        "type": "laterality_mismatch",
+        "location": "Box 24D line 1",
+        "field_path": "service_lines[0].modifiers",
         "printed_value": [
-          "C"
+          "LT"
         ],
         "expected_value": [
-          "A"
+          "RT"
         ],
-        "description": "Diagnosis pointer 'C' refers to a diagnosis that is not listed in box 21."
+        "description": "Laterality modifier contradicts the laterality of the linked diagnosis code."
       }
     ],
     "has_planted_issues": true,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -3,296 +3,194 @@
     "claim_id": "claim_0176",
     "form_type": "CMS-1500",
     "form_version": "02/12",
-    "page_count": 2,
+    "page_count": 1,
     "payer": {
-      "name": "UNITEDHEALTHCARE",
+      "name": "CIGNA HEALTHCARE",
       "address": {
-        "line1": "PO BOX 62250",
+        "line1": "PO BOX 54418",
         "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30374"
+        "city": "CHATTANOOGA",
+        "state": "TN",
+        "zip": "37422"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "730744353",
+      "id": "U8066482901",
       "name": {
-        "last": "CARTER",
-        "first": "ASHLEY",
-        "middle_initial": "K",
-        "suffix": null
-      },
-      "address": {
-        "line1": "984 LAUREL DR",
-        "line2": null,
-        "city": "BIRMINGHAM",
-        "state": "AL",
-        "zip": "35209"
-      },
-      "phone": "(205) 555-0193",
-      "policy_group_or_feca_number": "438584",
-      "date_of_birth": "1993-08-19",
-      "sex": "F",
-      "other_claim_id": null,
-      "insurance_plan_name": "UHC NAVIGATE HMO"
-    },
-    "patient": {
-      "name": {
-        "last": "GRAY",
-        "first": "MICHAEL",
-        "middle_initial": "J",
-        "suffix": null
-      },
-      "date_of_birth": "2021-05-23",
-      "sex": "M",
-      "address": {
-        "line1": "7752 W ORCHARD PL",
-        "line2": null,
-        "city": "BIRMINGHAM",
-        "state": "AL",
-        "zip": "35216"
-      },
-      "phone": null,
-      "relationship_to_insured": "child",
-      "account_number": "PT663206"
-    },
-    "other_insured": {
-      "insured_name": {
-        "last": "GRAY",
-        "first": "HANNAH",
+        "last": "JONES",
+        "first": "NGOC",
         "middle_initial": null,
         "suffix": null
       },
-      "policy_or_group_number": "194290",
-      "insurance_plan_name": "OSCAR BRONZE CLASSIC"
+      "address": {
+        "line1": "3570 E PARK BLVD",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95823"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": "1543153",
+      "date_of_birth": "1983-10-09",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "CIGNA OPEN ACCESS PLUS"
     },
+    "patient": {
+      "name": {
+        "last": "JONES",
+        "first": "NGOC",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1983-10-09",
+      "sex": "F",
+      "address": {
+        "line1": "3570 E PARK BLVD",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95823"
+      },
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "238560630"
+    },
+    "other_insured": null,
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
       "auto_accident_state": null,
-      "other_accident": false
+      "other_accident": true
     },
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-06-17"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
+    "date_of_current_illness": {
+      "date": "2026-08-25",
+      "qualifier": "431"
+    },
     "other_date": null,
     "unable_to_work": null,
     "referring_provider": null,
     "hospitalization_dates": null,
-    "additional_claim_information": "CORRECTED CLAIM",
+    "additional_claim_information": null,
     "outside_lab": {
       "yes": false,
       "charges": null
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "Z00.129",
-      "Z23"
+      "S52.501A",
+      "W01.0XXA"
     ],
-    "resubmission": {
-      "code": "7",
-      "original_ref_no": "6646204603484"
-    },
+    "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-06-06",
-        "date_to": "2026-06-06",
-        "place_of_service": "11",
+        "date_from": "2026-08-26",
+        "date_to": "2026-08-26",
+        "place_of_service": "20",
         "emergency": null,
-        "procedure_code": "99393",
-        "modifiers": [],
+        "procedure_code": "25600",
+        "modifiers": [
+          "RT"
+        ],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 253.0,
+        "charges": 712.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1330654181",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1645484662",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-06-06",
-        "date_to": "2026-06-06",
-        "place_of_service": "11",
+        "date_from": "2026-08-26",
+        "date_to": "2026-08-26",
+        "place_of_service": "20",
         "emergency": null,
-        "procedure_code": "90713",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "B"
+        "procedure_code": "73110",
+        "modifiers": [
+          "RT"
         ],
-        "charges": 74.0,
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 206.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1330654181",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-06-06",
-        "date_to": "2026-06-06",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "90700",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "B"
-        ],
-        "charges": 71.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1330654181",
-        "supplemental_info": "N449281028610 ML0.5"
-      },
-      {
-        "line_number": 4,
-        "date_from": "2026-06-06",
-        "date_to": "2026-06-06",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "90716",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "B"
-        ],
-        "charges": 224.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1330654181",
-        "supplemental_info": "N400006482700 UN1"
-      },
-      {
-        "line_number": 5,
-        "date_from": "2026-06-06",
-        "date_to": "2026-06-06",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "90744",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "B"
-        ],
-        "charges": 55.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1330654181",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 6,
-        "date_from": "2026-06-06",
-        "date_to": "2026-06-06",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "90460",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "B"
-        ],
-        "charges": 192.0,
-        "units": 4,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1330654181",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 7,
-        "date_from": "2026-06-06",
-        "date_to": "2026-06-06",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "90461",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "B"
-        ],
-        "charges": 64.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1330654181",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1645484662",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "91-5118660",
+      "number": "935410905",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": true,
-    "total_charge": 933.0,
+    "has_other_health_plan": false,
+    "total_charge": 918.0,
     "amount_paid": null,
     "physician_signature": {
-      "name": "MALIK CLARK DO",
-      "date": "2026-06-17"
+      "name": "LUCAS K HALL MD",
+      "date": "2026-09-07"
     },
-    "service_facility": {
-      "name": "LAKEVIEW PEDIATRICS",
-      "address": {
-        "line1": "3351 E LINCOLN DR",
-        "line2": null,
-        "city": "BIRMINGHAM",
-        "state": "AL",
-        "zip": "35203"
-      },
-      "npi": "2676714662"
-    },
+    "service_facility": null,
     "billing_provider": {
-      "name": "LAKEVIEW PEDIATRICS",
+      "name": "SILVER CREEK ORTHOPEDIC GROUP PA",
       "address": {
-        "line1": "3351 E LINCOLN DR",
+        "line1": "9339 MILL LN",
         "line2": null,
-        "city": "BIRMINGHAM",
-        "state": "AL",
-        "zip": "35203"
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95823"
       },
-      "phone": "(205) 555-0136",
-      "npi": "2676714662",
+      "phone": "(916) 555-0147",
+      "npi": "2790382628",
       "other_id": null
     }
   },
   "metadata": {
-    "scenario": "well_child",
-    "specialty": "Pediatrics",
+    "scenario": "wrist_fracture",
+    "specialty": "Orthopedic Surgery",
     "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "UHC NAVIGATE HMO",
-    "secondary_payer": "OSCAR HEALTH",
-    "secondary_payer_category": "commercial",
-    "patient_age": 5,
+    "payer_plan": "CIGNA OPEN ACCESS PLUS",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 42,
     "rendering_provider": {
-      "name": "MALIK CLARK DO",
-      "npi": "1330654181",
-      "taxonomy": "208000000X"
+      "name": "LUCAS K HALL MD",
+      "npi": "1645484662",
+      "taxonomy": "207X00000X"
     },
-    "difficulty": "hard",
+    "difficulty": "easy",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99393": "Preventive visit, established, age 5-11",
-        "90713": "Poliovirus vaccine, inactivated (IPV)",
-        "90700": "DTaP vaccine, younger than 7 years, IM",
-        "90716": "Varicella vaccine, live, subcutaneous",
-        "90744": "Hepatitis B vaccine, pediatric/adolescent, IM",
-        "90460": "Immunization admin through age 18 w/ counseling, first component",
-        "90461": "Immunization admin through age 18 w/ counseling, each addl component"
-      },
       "icd10cm": {
-        "Z00.129": "Routine child health exam without abnormal findings",
-        "Z23": "Encounter for immunization"
+        "S52.501A": "Unspecified fracture of lower end of right radius, initial, closed",
+        "W01.0XXA": "Fall on same level from slipping/tripping w/o striking object, initial"
+      },
+      "cpt_hcpcs": {
+        "25600": "Closed treatment distal radial fracture, without manipulation",
+        "73110": "Wrist X-ray, 3 or more views"
       }
     },
-    "rng_key": "20261204:176:6",
+    "rng_key": "20261204:176:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

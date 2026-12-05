@@ -5,68 +5,48 @@
     "form_version": "02/12",
     "page_count": 2,
     "payer": {
-      "name": "OSCAR HEALTH",
+      "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
       "address": {
-        "line1": "PO BOX 90340",
+        "line1": "PO BOX 402420",
         "line2": null,
-        "city": "SAN ANTONIO",
-        "state": "TX",
-        "zip": "78265"
+        "city": "COLUMBIA",
+        "state": "SC",
+        "zip": "29202"
       }
     },
-    "insurance_type": "GROUP HEALTH PLAN",
+    "insurance_type": "MEDICARE",
     "insured": {
-      "id": "OSC48209643",
-      "name": {
-        "last": "DEL ROSARIO",
-        "first": "JUAN",
-        "middle_initial": "H",
-        "suffix": null
-      },
-      "address": {
-        "line1": "6369 CHESTNUT LN",
-        "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68134"
-      },
+      "id": "2M62W65DF47",
+      "name": null,
+      "address": null,
       "phone": null,
-      "policy_group_or_feca_number": "841727",
-      "date_of_birth": "2000-04-17",
-      "sex": "M",
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
       "other_claim_id": null,
-      "insurance_plan_name": "OSCAR SILVER EPO"
+      "insurance_plan_name": null
     },
     "patient": {
       "name": {
-        "last": "DEL ROSARIO",
-        "first": "JUAN",
-        "middle_initial": "H",
+        "last": "PETERSON",
+        "first": "DONALD",
+        "middle_initial": null,
         "suffix": null
       },
-      "date_of_birth": "2000-04-17",
+      "date_of_birth": "1946-12-02",
       "sex": "M",
       "address": {
-        "line1": "6369 CHESTNUT LN",
+        "line1": "2397 MONROE RD",
         "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68134"
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "PT319048939"
+      "phone": "(404) 555-0163",
+      "relationship_to_insured": null,
+      "account_number": "A21177880"
     },
-    "other_insured": {
-      "insured_name": {
-        "last": "DEL ROSARIO",
-        "first": "PATRICIA",
-        "middle_initial": "J",
-        "suffix": null
-      },
-      "policy_or_group_number": "1591680",
-      "insurance_plan_name": "CIGNA LOCALPLUS"
-    },
+    "other_insured": null,
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
@@ -76,7 +56,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": "2026-04-13"
+      "date": null
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -84,8 +64,8 @@
     "unable_to_work": null,
     "referring_provider": {
       "qualifier": "DN",
-      "name": "ETHAN NOWAK MD",
-      "npi": "1856042753"
+      "name": "MATTHEW D RIVERA PA-C",
+      "npi": "1627319985"
     },
     "hospitalization_dates": null,
     "additional_claim_information": null,
@@ -99,30 +79,32 @@
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-03-31",
-        "date_to": "2026-03-31",
+        "date_from": "2026-04-02",
+        "date_to": "2026-04-02",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "97162",
+        "procedure_code": "97161",
         "modifiers": [
           "GP"
         ],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 287.0,
+        "charges": 255.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1984722318",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1763269408",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-03-31",
-        "date_to": "2026-03-31",
+        "date_from": "2026-04-02",
+        "date_to": "2026-04-02",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "97110",
@@ -132,73 +114,38 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 111.0,
+        "charges": 110.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1984722318",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1763269408",
         "supplemental_info": null
       },
       {
         "line_number": 3,
-        "date_from": "2026-03-31",
-        "date_to": "2026-03-31",
+        "date_from": "2026-04-02",
+        "date_to": "2026-04-02",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "97140",
         "modifiers": [
+          "59",
           "GP"
         ],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 106.0,
+        "charges": 104.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1984722318",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1763269408",
         "supplemental_info": null
       },
       {
         "line_number": 4,
-        "date_from": "2026-04-04",
-        "date_to": "2026-04-04",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 222.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1984722318",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 5,
-        "date_from": "2026-04-04",
-        "date_to": "2026-04-04",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 106.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1984722318",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 6,
-        "date_from": "2026-04-04",
-        "date_to": "2026-04-04",
+        "date_from": "2026-04-02",
+        "date_to": "2026-04-02",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "97530",
@@ -208,10 +155,51 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 120.0,
+        "charges": 236.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1763269408",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-04-06",
+        "date_to": "2026-04-06",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 110.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1984722318",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1763269408",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-04-06",
+        "date_to": "2026-04-06",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 104.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1763269408",
         "supplemental_info": null
       },
       {
@@ -220,165 +208,91 @@
         "date_to": "2026-04-06",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "97110",
+        "procedure_code": "97112",
         "modifiers": [
           "GP"
         ],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 111.0,
+        "charges": 113.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1984722318",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 8,
-        "date_from": "2026-04-06",
-        "date_to": "2026-04-06",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 106.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1984722318",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 9,
-        "date_from": "2026-04-06",
-        "date_to": "2026-04-06",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97530",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 120.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1984722318",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 10,
-        "date_from": "2026-04-08",
-        "date_to": "2026-04-08",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97110",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 333.0,
-        "units": 3,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1984722318",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 11,
-        "date_from": "2026-04-08",
-        "date_to": "2026-04-08",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "97140",
-        "modifiers": [
-          "GP"
-        ],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 212.0,
-        "units": 2,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1984722318",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1763269408",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "71-0812703",
+      "number": "271669928",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": true,
-    "total_charge": 1834.0,
-    "amount_paid": 25.0,
+    "has_other_health_plan": null,
+    "total_charge": 1032.0,
+    "amount_paid": null,
     "physician_signature": {
-      "name": "GEORGE E CRUZ PT, DPT",
-      "date": "2026-04-13"
+      "name": "LIN G BROOKS PT, DPT",
+      "date": "2026-04-12"
     },
     "service_facility": {
-      "name": "HARBOR POINT PHYSICAL THERAPY",
+      "name": "STONEBRIDGE PHYSICAL THERAPY INC",
       "address": {
-        "line1": "6133 MEADOWBROOK LN",
+        "line1": "3785 S ELM TRL",
         "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68114"
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
       },
-      "npi": "2166486334"
+      "npi": null
     },
     "billing_provider": {
-      "name": "HARBOR POINT PHYSICAL THERAPY",
+      "name": "STONEBRIDGE PHYSICAL THERAPY INC",
       "address": {
-        "line1": "6133 MEADOWBROOK LN",
+        "line1": "3785 S ELM TRL",
         "line2": null,
-        "city": "OMAHA",
-        "state": "NE",
-        "zip": "68114"
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
       },
-      "phone": "(402) 555-0110",
-      "npi": "2166486334",
-      "other_id": "ZZ225100000X"
+      "phone": "(404) 555-0101",
+      "npi": "2058602832",
+      "other_id": null
     }
   },
   "metadata": {
     "scenario": "physical_therapy_series",
     "specialty": "Physical Therapy",
     "setting": "professional",
-    "payer_category": "commercial",
+    "payer_category": "medicare",
     "payer_subtype": null,
-    "payer_plan": "OSCAR SILVER EPO",
-    "secondary_payer": "CIGNA HEALTHCARE",
-    "secondary_payer_category": "commercial",
-    "patient_age": 25,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 79,
     "rendering_provider": {
-      "name": "GEORGE E CRUZ PT, DPT",
-      "npi": "1984722318",
+      "name": "LIN G BROOKS PT, DPT",
+      "npi": "1763269408",
       "taxonomy": "225100000X"
     },
-    "difficulty": "hard",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "97162": "PT evaluation, moderate complexity",
-        "97110": "Therapeutic exercise, each 15 minutes",
-        "97140": "Manual therapy techniques, each 15 minutes",
-        "97530": "Therapeutic activities, each 15 minutes"
-      },
       "icd10cm": {
         "M17.12": "Unilateral primary osteoarthritis, left knee"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97112": "Neuromuscular re-education, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97161": "PT evaluation, low complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
       }
     },
-    "rng_key": "20261204:104:1",
+    "rng_key": "20261204:104:0",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

@@ -1,205 +1,320 @@
 {
   "fields": {
     "claim_id": "claim_0011",
-    "form_type": "CMS-1500",
-    "form_version": "02/12",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
     "page_count": 1,
-    "payer": {
-      "name": "BLUE CROSS AND BLUE SHIELD OF ALABAMA",
+    "billing_provider": {
+      "name": "EASTWOOD MEMORIAL HOSPITAL",
       "address": {
-        "line1": "PO BOX 489492",
-        "line2": null,
-        "city": "BIRMINGHAM",
-        "state": "AL",
-        "zip": "35203"
-      }
-    },
-    "insurance_type": "GROUP HEALTH PLAN",
-    "insured": {
-      "id": "DEW751174042",
-      "name": {
-        "last": "GUTIERREZ",
-        "first": "EMMA",
-        "middle_initial": "B",
-        "suffix": null
-      },
-      "address": {
-        "line1": "9546 RIDGE DR",
+        "line1": "2929 HOSPITAL DR",
         "line2": null,
         "city": "BIRMINGHAM",
         "state": "AL",
         "zip": "35216"
       },
-      "phone": "(205) 555-0104",
-      "policy_group_or_feca_number": "YW689337",
-      "date_of_birth": "2005-09-04",
-      "sex": "F",
-      "other_claim_id": null,
-      "insurance_plan_name": "BLUE CROSS AND BLUE SHIELD BLUE CHOICE HMO"
+      "phone": "(205) 555-0123",
+      "npi": "2104968526"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "12787980397",
+    "medical_record_number": "29351620",
+    "type_of_bill": "0111",
+    "federal_tax_id": "61-7499986",
+    "statement_period": {
+      "from": "2026-01-24",
+      "through": "2026-01-28"
     },
     "patient": {
+      "id": null,
       "name": {
-        "last": "GUTIERREZ",
-        "first": "EMMA",
-        "middle_initial": "B",
+        "last": "GARCIA",
+        "first": "TERRELL",
+        "middle_initial": "G",
         "suffix": null
       },
-      "date_of_birth": "2005-09-04",
-      "sex": "F",
       "address": {
-        "line1": "9546 RIDGE DR",
+        "line1": "8384 CEDAR AVE",
         "line2": null,
         "city": "BIRMINGHAM",
         "state": "AL",
-        "zip": "35216"
+        "zip": "35209"
       },
-      "phone": null,
-      "relationship_to_insured": "self",
-      "account_number": "A36127879"
+      "date_of_birth": "1969-11-24",
+      "sex": "M"
     },
-    "other_insured": null,
-    "condition_related_to": {
-      "employment": false,
-      "auto_accident": false,
-      "auto_accident_state": null,
-      "other_accident": false
+    "admission": {
+      "date": "2026-01-24",
+      "hour": "09",
+      "type": "1",
+      "point_of_origin": "1"
     },
-    "claim_codes": null,
-    "patient_signature": {
-      "text": "SIGNATURE ON FILE",
-      "date": null
-    },
-    "insured_signature": "SIGNATURE ON FILE",
-    "date_of_current_illness": null,
-    "other_date": null,
-    "unable_to_work": null,
-    "referring_provider": null,
-    "hospitalization_dates": null,
-    "additional_claim_information": null,
-    "outside_lab": {
-      "yes": false,
-      "charges": null
-    },
-    "icd_indicator": "0",
-    "diagnosis_codes": [
-      "Z00.00",
-      "Z68.30"
-    ],
-    "resubmission": null,
-    "prior_authorization_number": null,
-    "service_lines": [
-      {
-        "line_number": 1,
-        "date_from": "2026-05-24",
-        "date_to": "2026-05-24",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "99395",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 293.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1400409466",
-        "supplemental_info": null
+    "discharge_hour": "10",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "GARCIA",
+        "first": "TERRELL",
+        "middle_initial": "G",
+        "suffix": null
       },
+      "address": {
+        "line1": "8384 CEDAR AVE",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35209"
+      }
+    },
+    "value_codes": [
       {
-        "line_number": 2,
-        "date_from": "2026-05-24",
-        "date_to": "2026-05-24",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "80061",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 79.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1400409466",
-        "supplemental_info": null
+        "code": "80",
+        "amount": 4.0
       }
     ],
-    "federal_tax_id": {
-      "number": "95-7150546",
-      "type": "EIN"
-    },
-    "accept_assignment": true,
-    "has_other_health_plan": false,
-    "total_charge": 472.0,
-    "amount_paid": null,
-    "physician_signature": {
-      "name": "FRANCES K WANG DO",
-      "date": "2026-06-04"
-    },
-    "service_facility": {
-      "name": "MAPLEWOOD PRIMARY CARE INC",
-      "address": {
-        "line1": "6728 N UNION WAY",
-        "line2": null,
-        "city": "BIRMINGHAM",
-        "state": "AL",
-        "zip": "35209"
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2299.0,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 9196.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
       },
-      "npi": "2487743660"
-    },
-    "billing_provider": {
-      "name": "MAPLEWOOD PRIMARY CARE INC",
-      "address": {
-        "line1": "6728 N UNION WAY",
-        "line2": null,
-        "city": "BIRMINGHAM",
-        "state": "AL",
-        "zip": "35209"
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 40,
+        "total_charges": 4883.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
       },
-      "phone": "(205) 555-0132",
-      "npi": "2487743660",
-      "other_id": null
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 720.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 18,
+        "total_charges": 2507.04,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 14,
+        "total_charges": 696.64,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 848.34,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 674.38,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 17,
+        "total_charges": 2071.11,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2736.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      }
+    ],
+    "total_charges": 24888.64,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-02-03",
+    "payers": [
+      {
+        "name": "ALABAMA MEDICAID",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "GARCIA",
+          "first": "TERRELL",
+          "middle_initial": "G",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "751174042968",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "J44.1",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "F17.210",
+        "poa": "Y"
+      },
+      {
+        "code": "E66.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "J44.1",
+    "patient_reason_diagnoses": [],
+    "pps_code": "192",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1915363141",
+      "last": "WRIGHT",
+      "first": "WALTER"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
     }
   },
   "metadata": {
-    "scenario": "preventive_adult",
-    "specialty": "Family Medicine",
-    "setting": "professional",
-    "payer_category": "commercial",
-    "payer_subtype": null,
-    "payer_plan": "BLUE CROSS AND BLUE SHIELD BLUE CHOICE HMO",
+    "scenario": "ip_copd_exacerbation",
+    "setting": "inpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "ALABAMA MEDICAID",
     "secondary_payer": null,
     "secondary_payer_category": null,
-    "patient_age": 20,
-    "rendering_provider": {
-      "name": "FRANCES K WANG DO",
-      "npi": "1400409466",
-      "taxonomy": "207Q00000X"
-    },
-    "difficulty": "easy",
+    "patient_age": 56,
+    "length_of_stay": 4,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99395": "Preventive visit, established, age 18-39",
-        "80061": "Lipid panel"
-      },
       "icd10cm": {
-        "Z00.00": "General adult medical exam without abnormal findings",
-        "Z68.30": "Body mass index [BMI] 30.0-30.9, adult"
+        "E66.9": "Obesity, unspecified",
+        "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
+        "I10": "Essential (primary) hypertension",
+        "J44.1": "COPD with (acute) exacerbation"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0410": "RESPIRATORY SVC",
+        "0450": "EMERG ROOM",
+        "0730": "EKG/ECG"
       }
     },
     "rng_key": "20261204:11:0",
-    "planted_issues": [
-      {
-        "type": "total_charge_mismatch",
-        "location": "Box 28",
-        "field_path": "total_charge",
-        "printed_value": 472.0,
-        "expected_value": 372.0,
-        "description": "Total charge does not equal the sum of the line charges in 24F."
-      }
-    ],
-    "has_planted_issues": true,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

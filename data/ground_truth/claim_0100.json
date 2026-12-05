@@ -1,263 +1,388 @@
 {
   "fields": {
     "claim_id": "claim_0100",
-    "form_type": "UB-04",
-    "form_version": "CMS-1450",
-    "page_count": 1,
-    "billing_provider": {
-      "name": "STONEBRIDGE MEMORIAL HOSPITAL",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "AETNA",
       "address": {
-        "line1": "1128 HEALTH PKWY",
+        "line1": "PO BOX 27373",
         "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30303"
-      },
-      "phone": "(404) 555-0140",
-      "npi": "2934877699"
+        "city": "EL PASO",
+        "state": "TX",
+        "zip": "79998"
+      }
     },
-    "pay_to_provider": null,
-    "patient_control_number": "27639332",
-    "medical_record_number": "M70915385",
-    "type_of_bill": "0131",
-    "federal_tax_id": "46-2387148",
-    "statement_period": {
-      "from": "2026-02-09",
-      "through": "2026-02-09"
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W126570217",
+      "name": {
+        "last": "O'BRIEN",
+        "first": "RICHARD",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2562 CHESTNUT PL",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33612"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": "136131765846013",
+      "date_of_birth": "1968-07-09",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "AETNA HMO"
     },
     "patient": {
-      "id": null,
       "name": {
-        "last": "O'BRIEN",
-        "first": "TERRELL",
-        "middle_initial": "G",
+        "last": "WILLIAMS",
+        "first": "KEVIN",
+        "middle_initial": null,
         "suffix": null
       },
+      "date_of_birth": "2008-02-26",
+      "sex": "M",
       "address": {
-        "line1": "5161 VALLEY ST",
+        "line1": "8190 HICKORY TRL",
         "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30309"
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33612"
       },
-      "date_of_birth": "1971-02-26",
-      "sex": "M"
+      "phone": "(813) 555-0156",
+      "relationship_to_insured": "child",
+      "account_number": "PT828429695"
     },
-    "admission": {
-      "date": "2026-02-09",
-      "hour": "19",
-      "type": "1",
-      "point_of_origin": "1"
-    },
-    "discharge_hour": null,
-    "patient_discharge_status": "01",
-    "condition_codes": [],
-    "accident_state": null,
-    "occurrence_codes": [],
-    "occurrence_spans": [],
-    "responsible_party": {
-      "name": {
-        "last": "O'BRIEN",
-        "first": "TERRELL",
-        "middle_initial": "G",
+    "other_insured": {
+      "insured_name": {
+        "last": "WILLIAMS",
+        "first": "MELISSA",
+        "middle_initial": "H",
         "suffix": null
       },
-      "address": {
-        "line1": "5161 VALLEY ST",
-        "line2": null,
-        "city": "ATLANTA",
-        "state": "GA",
-        "zip": "30309"
-      }
+      "policy_or_group_number": "268615",
+      "insurance_plan_name": "AMBETTER BALANCED CARE"
     },
-    "value_codes": [],
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "SANDRA BENNETT DO",
+      "npi": "1160663690"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M75.101"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
     "service_lines": [
       {
-        "revenue_code": "0250",
-        "description": "PHARMACY",
-        "hcpcs": null,
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-02-09",
-        "units": 6,
-        "total_charges": 288.42,
-        "non_covered_charges": null,
-        "line_number": 1
-      },
-      {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": "80053",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-02-09",
+        "line_number": 1,
+        "date_from": "2026-04-02",
+        "date_to": "2026-04-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 219.0,
         "units": 1,
-        "total_charges": 214.42,
-        "non_covered_charges": null,
-        "line_number": 2
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1311043420",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0301",
-        "description": "LAB/CHEMISTRY",
-        "hcpcs": "84484",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-02-09",
+        "line_number": 2,
+        "date_from": "2026-04-02",
+        "date_to": "2026-04-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 170.0,
         "units": 2,
-        "total_charges": 582.0,
-        "non_covered_charges": null,
-        "line_number": 3
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1311043420",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0305",
-        "description": "LAB/HEMATOLOGY",
-        "hcpcs": "85025",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-02-09",
+        "line_number": 3,
+        "date_from": "2026-04-02",
+        "date_to": "2026-04-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 162.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1311043420",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-04-06",
+        "date_to": "2026-04-06",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 85.0,
         "units": 1,
-        "total_charges": 122.53,
-        "non_covered_charges": null,
-        "line_number": 4
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1311043420",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0450",
-        "description": "EMERG ROOM",
-        "hcpcs": "99285",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-02-09",
+        "line_number": 5,
+        "date_from": "2026-04-06",
+        "date_to": "2026-04-06",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 162.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1311043420",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-04-10",
+        "date_to": "2026-04-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 85.0,
         "units": 1,
-        "total_charges": 3931.09,
-        "non_covered_charges": null,
-        "line_number": 5
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1311043420",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0730",
-        "description": "EKG/ECG",
-        "hcpcs": "93005",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-02-09",
+        "line_number": 7,
+        "date_from": "2026-04-10",
+        "date_to": "2026-04-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 162.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1311043420",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-04-10",
+        "date_to": "2026-04-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 91.0,
         "units": 1,
-        "total_charges": 188.9,
-        "non_covered_charges": null,
-        "line_number": 6
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1311043420",
+        "supplemental_info": null
       },
       {
-        "revenue_code": "0762",
-        "description": "OBSERVATION ROOM",
-        "hcpcs": "G0378",
-        "modifiers": [],
-        "rate": null,
-        "service_date": "2026-02-09",
-        "units": 19,
-        "total_charges": 1202.89,
-        "non_covered_charges": null,
-        "line_number": 7
+        "line_number": 9,
+        "date_from": "2026-04-13",
+        "date_to": "2026-04-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 170.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1311043420",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-04-13",
+        "date_to": "2026-04-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 162.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1311043420",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 11,
+        "date_from": "2026-04-13",
+        "date_to": "2026-04-13",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 88.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1311043420",
+        "supplemental_info": null
       }
     ],
-    "total_charges": 6530.25,
-    "total_non_covered_charges": null,
-    "creation_date": "2026-02-22",
-    "payers": [
-      {
-        "name": "PEACH STATE HEALTH PLAN",
-        "health_plan_id": "86830",
-        "release_of_information": "Y",
-        "assignment_of_benefits": "Y",
-        "prior_payments": null,
-        "estimated_amount_due": null
-      }
-    ],
-    "insureds": [
-      {
-        "name": {
-          "last": "O'BRIEN",
-          "first": "TERRELL",
-          "middle_initial": "G",
-          "suffix": null
-        },
-        "relationship_code": "18",
-        "unique_id": "5364583301",
-        "group_name": null,
-        "group_number": null
-      }
-    ],
-    "treatment_authorization_codes": [],
-    "document_control_number": null,
-    "employer_names": [],
-    "dx_version_qualifier": "0",
-    "principal_diagnosis": {
-      "code": "R07.89",
-      "poa": null
+    "federal_tax_id": {
+      "number": "936731961",
+      "type": "EIN"
     },
-    "other_diagnoses": [
-      {
-        "code": "E11.9",
-        "poa": null
-      }
-    ],
-    "admitting_diagnosis": null,
-    "patient_reason_diagnoses": [
-      "R07.89"
-    ],
-    "pps_code": null,
-    "external_cause_codes": [],
-    "principal_procedure": null,
-    "other_procedures": [],
-    "attending_provider": {
-      "npi": "1238690717",
-      "last": "THOMPSON",
-      "first": "AIDEN"
+    "accept_assignment": true,
+    "has_other_health_plan": true,
+    "total_charge": 1556.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "JOSE JACKSON PT, DPT",
+      "date": "2026-04-24"
     },
-    "operating_provider": null,
-    "other_providers": [],
-    "remarks": null,
-    "code_code": {
-      "qualifier": "B3",
-      "code": "282N00000X"
+    "service_facility": null,
+    "billing_provider": {
+      "name": "HIGHLAND PARK PHYSICAL THERAPY",
+      "address": {
+        "line1": "6643 HIGH DR",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33606"
+      },
+      "phone": "(813) 555-0146",
+      "npi": "2430477465",
+      "other_id": "ZZ225100000X"
     }
   },
   "metadata": {
-    "scenario": "op_observation",
-    "setting": "outpatient",
-    "payer_category": "medicaid",
-    "payer_subtype": "medicaid_managed_care",
-    "payer_plan": "PEACH STATE HEALTH PLAN MEDICAID",
-    "secondary_payer": null,
-    "secondary_payer_category": null,
-    "patient_age": 54,
-    "length_of_stay": null,
-    "drg_note": null,
-    "difficulty": "moderate",
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "AETNA HMO",
+    "secondary_payer": "AMBETTER FROM CENTENE",
+    "secondary_payer_category": "commercial",
+    "patient_age": 18,
+    "rendering_provider": {
+      "name": "JOSE JACKSON PT, DPT",
+      "npi": "1311043420",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "hard",
     "code_descriptions": {
-      "revenue": {
-        "0450": "EMERG ROOM",
-        "0762": "OBSERVATION ROOM",
-        "0301": "LAB/CHEMISTRY",
-        "0305": "LAB/HEMATOLOGY",
-        "0730": "EKG/ECG",
-        "0250": "PHARMACY"
+      "icd10cm": {
+        "M75.101": "Unspecified rotator cuff tear, right shoulder, not traumatic"
       },
       "cpt_hcpcs": {
-        "99285": "ED visit, high complexity",
-        "G0378": "Hospital observation service, per hour",
-        "80053": "Comprehensive metabolic panel",
-        "84484": "Troponin, quantitative",
-        "85025": "Complete blood count with automated differential",
-        "93005": "ECG, routine 12-lead, tracing only"
-      },
-      "icd10cm": {
-        "R07.89": "Other chest pain",
-        "E11.9": "Type 2 diabetes mellitus without complications"
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97112": "Neuromuscular re-education, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97162": "PT evaluation, moderate complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
       }
     },
-    "rng_key": "20261204:100:0",
+    "rng_key": "20261204:100:1",
     "planted_issues": [],
     "has_planted_issues": false,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }

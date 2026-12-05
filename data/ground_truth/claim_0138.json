@@ -5,68 +5,59 @@
     "form_version": "02/12",
     "page_count": 1,
     "payer": {
-      "name": "AMBETTER FROM CENTENE",
+      "name": "BLUE CROSS AND BLUE SHIELD OF TEXAS",
       "address": {
-        "line1": "PO BOX 635932",
+        "line1": "PO BOX 93213",
         "line2": null,
-        "city": "FARMINGTON",
-        "state": "MO",
-        "zip": "63640"
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78701"
       }
     },
     "insurance_type": "GROUP HEALTH PLAN",
     "insured": {
-      "id": "U718268762",
+      "id": "CZF502471321",
       "name": {
-        "last": "MACKENZIE",
-        "first": "ANTHONY",
-        "middle_initial": "K",
-        "suffix": null
+        "last": "MENSAH",
+        "first": "JUAN",
+        "middle_initial": "A",
+        "suffix": "II"
       },
       "address": {
-        "line1": "492 BIRCH LN",
+        "line1": "5188 HIGHLAND AVE",
         "line2": null,
         "city": "AUSTIN",
         "state": "TX",
         "zip": "78701"
       },
-      "phone": "(512) 555-0129",
-      "policy_group_or_feca_number": "176138",
-      "date_of_birth": "1990-03-10",
+      "phone": "(512) 555-0168",
+      "policy_group_or_feca_number": "BG396478",
+      "date_of_birth": "1999-09-23",
       "sex": "M",
       "other_claim_id": null,
-      "insurance_plan_name": "AMBETTER BALANCED CARE"
+      "insurance_plan_name": "BLUE CROSS AND BLUE SHIELD EPO"
     },
     "patient": {
       "name": {
-        "last": "KIM",
-        "first": "FRANK",
-        "middle_initial": "S",
-        "suffix": "JR"
+        "last": "MENSAH",
+        "first": "JUAN",
+        "middle_initial": "A",
+        "suffix": "II"
       },
-      "date_of_birth": "1994-07-03",
+      "date_of_birth": "1999-09-23",
       "sex": "M",
       "address": {
-        "line1": "492 BIRCH LN",
+        "line1": "5188 HIGHLAND AVE",
         "line2": null,
         "city": "AUSTIN",
         "state": "TX",
         "zip": "78701"
       },
-      "phone": "(512) 555-0129",
-      "relationship_to_insured": "spouse",
-      "account_number": "PT7522330"
+      "phone": "(512) 555-0168",
+      "relationship_to_insured": "self",
+      "account_number": "0155361"
     },
-    "other_insured": {
-      "insured_name": {
-        "last": "KIM",
-        "first": "FRANK",
-        "middle_initial": "S",
-        "suffix": "JR"
-      },
-      "policy_or_group_number": "334436",
-      "insurance_plan_name": "OSCAR SILVER EPO"
-    },
+    "other_insured": null,
     "condition_related_to": {
       "employment": false,
       "auto_accident": false,
@@ -76,7 +67,7 @@
     "claim_codes": null,
     "patient_signature": {
       "text": "SIGNATURE ON FILE",
-      "date": null
+      "date": "2026-04-28"
     },
     "insured_signature": "SIGNATURE ON FILE",
     "date_of_current_illness": null,
@@ -91,16 +82,17 @@
     },
     "icd_indicator": "0",
     "diagnosis_codes": [
-      "Z00.00",
-      "Z68.30"
+      "Z00.01",
+      "E78.5"
     ],
     "resubmission": null,
     "prior_authorization_number": null,
+    "clia_number": "86D3702482",
     "service_lines": [
       {
         "line_number": 1,
-        "date_from": "2026-05-06",
-        "date_to": "2026-05-06",
+        "date_from": "2026-04-24",
+        "date_to": "2026-04-24",
         "place_of_service": "11",
         "emergency": null,
         "procedure_code": "99395",
@@ -108,71 +100,66 @@
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 296.0,
+        "charges": 307.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1246054708",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1703265755",
         "supplemental_info": null
       },
       {
         "line_number": 2,
-        "date_from": "2026-05-06",
-        "date_to": "2026-05-06",
+        "date_from": "2026-04-24",
+        "date_to": "2026-04-24",
         "place_of_service": "11",
         "emergency": null,
-        "procedure_code": "80061",
+        "procedure_code": "85025",
         "modifiers": [],
         "diagnosis_pointers": [
           "A"
         ],
-        "charges": 80.0,
+        "charges": 53.0,
         "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1246054708",
-        "supplemental_info": null
-      },
-      {
-        "line_number": 3,
-        "date_from": "2026-05-06",
-        "date_to": "2026-05-06",
-        "place_of_service": "11",
-        "emergency": null,
-        "procedure_code": "36415",
-        "modifiers": [],
-        "diagnosis_pointers": [
-          "A"
-        ],
-        "charges": 23.0,
-        "units": 1,
-        "epsdt_family_plan": null,
-        "rendering_provider_npi": "1246054708",
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1703265755",
         "supplemental_info": null
       }
     ],
     "federal_tax_id": {
-      "number": "56-3342612",
+      "number": "260088624",
       "type": "EIN"
     },
     "accept_assignment": true,
-    "has_other_health_plan": true,
-    "total_charge": 399.0,
-    "amount_paid": null,
+    "has_other_health_plan": false,
+    "total_charge": 360.0,
+    "amount_paid": 25.0,
     "physician_signature": {
-      "name": "WALTER D LARSON DO",
-      "date": "2026-05-02"
+      "name": "HIEU B BROOKS PA-C",
+      "date": "2026-04-28"
     },
-    "service_facility": null,
-    "billing_provider": {
-      "name": "AUSTIN FAMILY MEDICINE PLLC",
+    "service_facility": {
+      "name": "AUSTIN FAMILY MEDICINE",
       "address": {
-        "line1": "1869 SUNSET AVE",
+        "line1": "8303 ADAMS PL",
         "line2": null,
         "city": "AUSTIN",
         "state": "TX",
         "zip": "78701"
       },
-      "phone": "(512) 555-0158",
-      "npi": "2802614901",
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "AUSTIN FAMILY MEDICINE",
+      "address": {
+        "line1": "8303 ADAMS PL",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78701"
+      },
+      "phone": "(512) 555-0141",
+      "npi": "2069706450",
       "other_id": null
     }
   },
@@ -182,41 +169,40 @@
     "setting": "professional",
     "payer_category": "commercial",
     "payer_subtype": null,
-    "payer_plan": "AMBETTER BALANCED CARE",
-    "secondary_payer": "OSCAR HEALTH",
-    "secondary_payer_category": "commercial",
-    "patient_age": 31,
+    "payer_plan": "BLUE CROSS AND BLUE SHIELD EPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 26,
     "rendering_provider": {
-      "name": "WALTER D LARSON DO",
-      "npi": "1246054708",
+      "name": "HIEU B BROOKS PA-C",
+      "npi": "1703265755",
       "taxonomy": "207Q00000X"
     },
     "difficulty": "moderate",
     "code_descriptions": {
-      "cpt_hcpcs": {
-        "99395": "Preventive visit, established, age 18-39",
-        "80061": "Lipid panel",
-        "36415": "Routine venipuncture"
-      },
       "icd10cm": {
-        "Z00.00": "General adult medical exam without abnormal findings",
-        "Z68.30": "Body mass index [BMI] 30.0-30.9, adult"
+        "E78.5": "Hyperlipidemia, unspecified",
+        "Z00.01": "General adult medical exam with abnormal findings"
+      },
+      "cpt_hcpcs": {
+        "85025": "Complete blood count with automated differential",
+        "99395": "Preventive visit, established, age 18-39"
       }
     },
     "rng_key": "20261204:138:0",
     "planted_issues": [
       {
-        "type": "signature_date_before_service",
-        "location": "Box 31",
-        "field_path": "physician_signature.date",
-        "printed_value": "2026-05-02",
-        "expected_value": "2026-05-17",
-        "description": "Claim is signed/dated before the last date of service (services billed before they were rendered)."
+        "type": "invalid_npi_check_digit",
+        "location": "Box 33a",
+        "field_path": "billing_provider.npi",
+        "printed_value": "2069706450",
+        "expected_value": "2069706457",
+        "description": "Billing provider NPI fails the NPI Luhn check-digit validation."
       }
     ],
     "has_planted_issues": true,
-    "generator_version": "1.0.0",
-    "schema_version": "1.0",
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
     "synthetic": true
   }
 }
