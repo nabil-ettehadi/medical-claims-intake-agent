@@ -15,6 +15,9 @@ insurers and hospital revenue-cycle teams process every day.
 |---|---|
 | ![CMS-1500 sample](docs/images/sample_cms1500.png) | ![UB-04 sample](docs/images/sample_ub04.png) |
 
+**Roadmap:** three agentic AI projects will be built on this dataset (claim intake, claim
+scrubbing, claims Q&A). See **[docs/PROJECTS.md](docs/PROJECTS.md)**.
+
 ---
 
 ## Dataset at a glance
@@ -118,6 +121,7 @@ generator/
 tests/test_dataset.py       <- PDF-vs-answer-key (two-way), coding-rule, consistency and reproducibility tests
 tools/render_previews.py    <- PDF -> PNG previews
 docs/SCHEMA.md              <- answer-key schema, box/FL mapping, X12 837 mapping, issue types
+docs/PROJECTS.md            <- the three agent projects built on this dataset
 data/
   pdfs/claim_0001.pdf ...   <- the documents (selectable text, no OCR needed)
   ground_truth/claim_0001.json ...
