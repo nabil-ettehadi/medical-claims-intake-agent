@@ -1,12 +1,16 @@
 """Consistency tests for the generated dataset.
 
-Run with:  python -m pytest -q
+Run with:  python -m pytest -q          (add  -m "not slow"  to skip the rebuild test)
 
 These tests check that
   * the committed data is exactly what the generator produces (reproducibility),
-  * every PDF actually shows the values stored in its answer key,
+  * every PDF shows every value of its answer key, and prints nothing that is
+    not in the answer key (two-way check on the typed text),
   * the data is internally consistent (totals, dates, codes, NPIs, ages ...)
     EXCEPT where a problem was deliberately planted and documented,
+  * the claims follow real-world coding and billing rules (ICD-10-CM
+    combination codes, business days, coordination of benefits, Medicare /
+    Medicaid conventions, ESRD billing, stable provider identities ...),
   * the dev/eval split is balanced.
 """
 
@@ -15,15 +19,20 @@ import datetime as dt
 import hashlib
 import json
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 import pytest
 from pypdf import PdfReader
 
+from generator.builder import (UNSCHEDULED_PROF, apply_coding_rules, federal_holidays, is_business_day,
+                               pick_dob, age_on)
 from generator.dataset import build_dataset, load_config
 from generator.identity import is_valid_npi
+from generator.issues import ISSUE_TYPES, resolve_path
 from generator.reference import codes as C
+from generator.reference.scenarios import SCENARIOS
+from generator.render.common import name_lfm, phone_parts, split_money
 from generator.split import assign_split
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -40,6 +49,8 @@ def load_all():
 
 
 CLAIMS = load_all()
+CMS = [c for c in CLAIMS if c[0]["form_type"] == "CMS-1500"]
+UB = [c for c in CLAIMS if c[0]["form_type"] == "UB-04"]
 MANIFEST = list(csv.DictReader(open(DATA / "manifest.csv", newline="", encoding="utf-8")))
 
 
@@ -51,6 +62,16 @@ def ids(claims):
     return [f["claim_id"] for f, _ in claims]
 
 
+def d(s):
+    return dt.date.fromisoformat(s)
+
+
+def all_dx(fields):
+    if fields["form_type"] == "CMS-1500":
+        return list(fields["diagnosis_codes"])
+    return [fields["principal_diagnosis"]["code"]] + [x["code"] for x in fields["other_diagnoses"]]
+
+
 # ---------------------------------------------------------------------------
 # counts, split, reproducibility
 # ---------------------------------------------------------------------------
@@ -60,6 +81,13 @@ def test_counts_match_config():
     assert forms["UB-04"] == CFG["dataset"]["n_ub04"]
     assert len(MANIFEST) == len(CLAIMS)
     assert len(list((DATA / "pdfs").glob("claim_*.pdf"))) == len(CLAIMS)
+
+
+def test_every_scenario_and_issue_type_appears():
+    assert {m["scenario"] for _, m in CLAIMS} == set(SCENARIOS)
+    for form in ISSUE_TYPES:
+        seen = {i["type"] for f, m in CLAIMS if f["form_type"] == form for i in m["planted_issues"]}
+        assert seen == set(ISSUE_TYPES[form]), (form, set(ISSUE_TYPES[form]) - seen)
 
 
 def test_split_sizes_and_balance():
@@ -87,73 +115,128 @@ def test_resplit_is_exact_and_deterministic():
 
 def _hashes(folder):
     return {p.relative_to(folder).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
-            for p in sorted(folder.rglob("*")) if p.is_file() and p.name != "manifest.csv"}
+            for p in sorted(folder.rglob("*")) if p.is_file()}
 
 
 @pytest.mark.slow
 def test_committed_data_is_reproducible(tmp_path, monkeypatch):
-    """Rebuilding from config.toml must reproduce the committed files byte-for-byte."""
+    """Rebuilding from config.toml must reproduce every committed data file byte-for-byte."""
     cfg = load_config(ROOT / "config.toml")
-    cfg["dataset"]["output_dir"] = str(tmp_path / "data")
-    monkeypatch.chdir(ROOT)
+    monkeypatch.chdir(tmp_path)               # output_dir is relative, like in the committed build
     build_dataset(cfg, verbose=False)
-    fresh = _hashes(tmp_path / "data")
-    committed = {k: v for k, v in _hashes(DATA).items() if k in fresh}
-    assert fresh.keys() == committed.keys()
-    assert fresh == committed
+    assert _hashes(tmp_path / cfg["dataset"]["output_dir"]) == _hashes(DATA)
 
 
 # ---------------------------------------------------------------------------
-# PDF <-> answer key agreement
+# PDF <-> answer key agreement (two-way, on the typed Courier text)
 # ---------------------------------------------------------------------------
-def pdf_text(claim_id):
-    reader = PdfReader(DATA / "pdfs" / f"{claim_id}.pdf")
-    return reader, " ".join(page.extract_text() or "" for page in reader.pages)
+def courier_runs(claim_id):
+    """Typed (black Courier) text of each page, one string per drawString call."""
+    pages = []
+    for page in PdfReader(DATA / "pdfs" / f"{claim_id}.pdf").pages:
+        runs = []
+
+        def visit(text, cm, tm, font, size):
+            if font and "Courier" in str(font.get("/BaseFont", "")) and text.strip():
+                runs.append(text.strip())
+        page.extract_text(visitor_text=visit)
+        pages.append(runs)
+    return pages
 
 
-def norm(s):
-    return re.sub(r"\s+", " ", s)
+MONEY_KEYS = {"charges", "total_charge", "amount_paid", "total_charges", "non_covered_charges", "amount",
+              "prior_payments", "estimated_amount_due", "total_non_covered_charges"}
+# shown as check boxes (or not printed), not as typed text
+CHECKBOX_KEYS = {"claim_id", "form_type", "form_version", "page_count", "line_number", "insurance_type",
+                 "relationship_to_insured", "type", "sex"}
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def printed_forms(key, value):
+    """The ways a normalized answer-key value can appear as typed text."""
+    if key in MONEY_KEYS:
+        dollars, cents = split_money(value)
+        return [dollars], [dollars, cents]
+    if isinstance(value, (int, float)):
+        forms = [f"{value:g}", f"{value:.2f}"]
+        return forms, forms
+    if DATE_RE.match(value):
+        x = d(value)
+        m, dd, yy, yyyy = f"{x.month:02d}", f"{x.day:02d}", f"{x.year % 100:02d}", str(x.year)
+        forms = [f"{m} {dd} {yy}", f"{m}{dd}{yy}", f"{m} {dd} {yyyy}", f"{m}{dd}{yyyy}", f"{m}/{dd}/{yy}"]
+        return forms, forms
+    forms = [value, value.replace(".", "")]
+    if re.fullmatch(r"\(\d{3}\) 555-\d{4}", value):
+        area, num = phone_parts(value)
+        forms.append(f"({area}) {num}")
+    return forms, forms
+
+
+def leaves(obj, key=None):
+    if isinstance(obj, dict):
+        if {"last", "first"} <= obj.keys() and "middle_initial" in obj:      # a person name
+            yield "name", name_lfm(obj)
+        for k, v in obj.items():
+            yield from leaves(v, k)
+    elif isinstance(obj, list):
+        if obj and all(isinstance(x, str) and len(x) == 1 for x in obj):     # 24E pointers "ABD"
+            yield key, "".join(obj)
+        for v in obj:
+            yield from leaves(v, key)
+    elif obj is not None and not isinstance(obj, bool):
+        yield key, obj
+
+
+def tokens(text):
+    return [t for t in re.split(r"[\s,]+", text) if t]
 
 
 @pytest.mark.parametrize("fields,meta", CLAIMS, ids=ids(CLAIMS))
-def test_pdf_shows_answer_key_values(fields, meta):
-    reader, text = pdf_text(fields["claim_id"])
-    text = norm(text)
-    assert len(reader.pages) == fields["page_count"]
-    cms = fields["form_type"] == "CMS-1500"
-    patient_last = fields["patient"]["name"]["last"]
-    assert patient_last in text
-    lines = fields["service_lines"]
-    if cms:
-        dx = fields["diagnosis_codes"]
-        member_id = fields["insured"]["id"]
-        total = fields["total_charge"]
-        for ln in lines:
-            assert ln["procedure_code"] in text
-    else:
-        dx = [fields["principal_diagnosis"]["code"]] + [d["code"] for d in fields["other_diagnoses"]]
-        member_id = fields["insureds"][0]["unique_id"]
-        total = fields["total_charges"]
-        for ln in lines:
-            assert ln["revenue_code"] in text
-            if ln["hcpcs"]:
-                assert ln["hcpcs"] in text
-        if fields["pps_code"]:
-            assert fields["pps_code"] in text
-        if fields["principal_procedure"]:
-            assert fields["principal_procedure"]["code"] in text
-    for code in dx:
-        assert code.replace(".", "") in text, code
-    if member_id:
-        assert member_id in text
-    assert fields["billing_provider"]["npi"] in text
-    dollars, cents = f"{total:.2f}".split(".")
-    assert f"{dollars} {cents}" in text or f"{dollars}{cents}" in text.replace(" ", "")
+def test_pdf_matches_answer_key(fields, meta):
+    pages = courier_runs(fields["claim_id"])
+    assert len(pages) == fields["page_count"]
+    runs = [r for p in pages for r in p]
+    allowed = {"X", "Y", "CONTINUED", "PAGE", "OF", "0001", "SIGNATURE", "ON", "FILE"}
+    allowed |= {str(i) for i in range(1, len(pages) + 1)}
+    for ln in fields["service_lines"]:          # UB-04 FL44 prints HCPCS + modifiers together
+        if ln.get("hcpcs"):
+            allowed.add(ln["hcpcs"] + "".join(ln["modifiers"]))
+    # forward: every answer-key value is printed
+    for key, value in leaves(fields):
+        exact, toks = printed_forms(key, value)
+        for t in toks:
+            allowed.update(tokens(str(t)))
+        if key in CHECKBOX_KEYS:
+            continue
+        if key in MONEY_KEYS:
+            assert any(r == exact[0] for r in runs), (key, value)
+        else:
+            assert any(f in r for f in exact for r in runs), (key, value)
+    # reverse: nothing is printed that is not in the answer key
+    stray = [t for r in runs for t in tokens(r) if t not in allowed]
+    assert not stray, stray
+
+
+@pytest.mark.parametrize("fields,meta", CMS, ids=ids(CMS))
+def test_cms_total_only_on_last_page(fields, meta):
+    pages = courier_runs(fields["claim_id"])
+    for p in pages[:-1]:
+        assert "CONTINUED" in p
+    assert "CONTINUED" not in pages[-1]
+    assert split_money(fields["total_charge"])[0] in pages[-1]
 
 
 # ---------------------------------------------------------------------------
 # internal consistency (unless a problem was planted on purpose)
 # ---------------------------------------------------------------------------
+@pytest.mark.parametrize("fields,meta", CLAIMS, ids=ids(CLAIMS))
+def test_planted_issue_records_resolve(fields, meta):
+    for issue in meta["planted_issues"]:
+        assert {"type", "location", "field_path", "printed_value", "expected_value", "description"} <= issue.keys()
+        assert resolve_path(fields, issue["field_path"]) == issue["printed_value"], issue
+        assert issue["printed_value"] != issue["expected_value"]
+
+
 @pytest.mark.parametrize("fields,meta", CLAIMS, ids=ids(CLAIMS))
 def test_totals(fields, meta):
     if planted(meta, "total_charge_mismatch"):
@@ -174,13 +257,35 @@ def test_npis(fields, meta):
         npis += [l["rendering_provider_npi"] for l in fields["service_lines"] if l["rendering_provider_npi"]]
         if fields["referring_provider"]:
             npis.append(fields["referring_provider"]["npi"])
+        if fields["service_facility"] and fields["service_facility"]["npi"]:
+            npis.append(fields["service_facility"]["npi"])
     else:
         npis.append(fields["attending_provider"]["npi"])
+        if fields["operating_provider"]:
+            npis.append(fields["operating_provider"]["npi"])
+        npis += [p["npi"] for p in fields["other_providers"]]
     bad = [n for n in npis if not is_valid_npi(n)]
     if planted(meta, "invalid_npi_check_digit"):
         assert bad == [fields["billing_provider"]["npi"]]
     else:
         assert not bad
+
+
+def test_same_provider_same_identifiers():
+    """An organization (name + city) always has the same NPI, tax ID and address."""
+    seen = defaultdict(set)
+    for f, m in CLAIMS:
+        bp = f["billing_provider"]
+        if not planted(m, "invalid_npi_check_digit"):
+            tax = f["federal_tax_id"]["number"] if f["form_type"] == "CMS-1500" else f["federal_tax_id"].replace("-", "")
+            seen[(bp["name"], bp["address"]["city"])].add((bp["npi"], tax, bp["address"]["line1"]))
+        sf = f.get("service_facility")
+        if sf and sf["npi"]:
+            seen[(sf["name"], sf["address"]["city"])].add((sf["npi"], None, sf["address"]["line1"]))
+    for key, vals in seen.items():
+        assert len({v[0] for v in vals}) == 1, key
+        assert len({v[2] for v in vals}) == 1, key
+        assert len({v[1] for v in vals if v[1]}) <= 1, key
 
 
 @pytest.mark.parametrize("fields,meta", CLAIMS, ids=ids(CLAIMS))
@@ -194,52 +299,67 @@ def test_codes_are_valid(fields, meta):
             letters = "ABCDEFGHIJKL"[:len(dx)]
             if not planted(meta, "diagnosis_pointer_out_of_range"):
                 assert all(p in letters for p in l["diagnosis_pointers"])
+                assert all(not dx[letters.index(p)][0] in "VWXY" for p in l["diagnosis_pointers"])
     else:
-        dx = [fields["principal_diagnosis"]["code"]] + [d["code"] for d in fields["other_diagnoses"]]
-        dx += [e["code"] for e in fields["external_cause_codes"]]
+        dx = all_dx(fields) + [e["code"] for e in fields["external_cause_codes"]]
         procs = [l["hcpcs"] for l in fields["service_lines"] if l["hcpcs"]]
         assert all(l["revenue_code"] in C.REVENUE_CODES for l in fields["service_lines"])
+        assert all(m in C.MODIFIERS for l in fields["service_lines"] for m in l["modifiers"])
         for p in [fields["principal_procedure"]] + fields["other_procedures"]:
             if p:
                 assert p["code"] in C.ICD10_PCS
         assert fields["type_of_bill"][:3] + "1" in C.TYPE_OF_BILL
+        assert all(c in C.CONDITION_CODES for c in fields["condition_codes"])
+        assert all(o["code"] in C.OCCURRENCE_CODES for o in fields["occurrence_codes"])
+        assert all(v["code"] in C.VALUE_CODES for v in fields["value_codes"])
     invalid = [c for c in dx if c not in C.ICD10_CM]
     if planted(meta, "invalid_diagnosis_code"):
         assert len(invalid) == 1
     else:
         assert not invalid, invalid
     assert all(p in C.CPT_HCPCS for p in procs)
+    for kind, table in meta["code_descriptions"].items():      # descriptions = what is printed
+        assert set(table) <= set(dx) | set(procs) | {fields.get("admitting_diagnosis")} | {
+            p["code"] for p in [fields.get("principal_procedure")] + fields.get("other_procedures", []) if p} | {
+            l.get("revenue_code") for l in fields["service_lines"]}, kind
 
 
 @pytest.mark.parametrize("fields,meta", CLAIMS, ids=ids(CLAIMS))
 def test_dates_and_ages(fields, meta):
-    start = dt.date.fromisoformat(CFG["dataset"]["service_date_start"])
-    latest = dt.date.fromisoformat(CFG["dataset"]["latest_claim_date"])
-    dob = dt.date.fromisoformat(fields["patient"]["date_of_birth"])
+    start = d(CFG["dataset"]["service_date_start"])
+    latest = d(CFG["dataset"]["latest_claim_date"])
+    dob = d(fields["patient"]["date_of_birth"])
     if fields["form_type"] == "CMS-1500":
-        dos = [dt.date.fromisoformat(l["date_from"]) for l in fields["service_lines"]]
-        signed = dt.date.fromisoformat(fields["physician_signature"]["date"])
+        dos = [d(l["date_from"]) for l in fields["service_lines"]]
+        signed = d(fields["physician_signature"]["date"])
         if not planted(meta, "signature_date_before_service"):
             assert signed >= max(dos)
+            hd = fields["hospitalization_dates"]
+            if hd:
+                assert d(hd["from"]) <= min(dos) and d(hd["to"]) >= max(dos)
+                assert signed >= d(hd["to"])
         assert signed <= latest
     else:
         sp = fields["statement_period"]
-        frm, thr = dt.date.fromisoformat(sp["from"]), dt.date.fromisoformat(sp["through"])
+        frm, thr = d(sp["from"]), d(sp["through"])
         dos = [frm, thr]
-        assert frm <= thr <= dt.date.fromisoformat(fields["creation_date"]) <= latest
+        assert frm <= thr < d(fields["creation_date"]) <= latest
         if not planted(meta, "line_date_outside_statement_period"):
             for l in fields["service_lines"]:
                 if l["service_date"]:
-                    assert frm <= dt.date.fromisoformat(l["service_date"]) <= thr
+                    assert frm <= d(l["service_date"]) <= thr
+        if planted(meta, "line_date_outside_statement_period"):
+            bad = [d(l["service_date"]) for l in fields["service_lines"]
+                   if l["service_date"] and not frm <= d(l["service_date"]) <= thr]
+            assert len(bad) == 1 and bad[0] < d(fields["creation_date"]) and bad[0].weekday() != 6
     assert min(dos) >= start
     assert dob < min(dos)
-    age = min(dos).year - dob.year - ((min(dos).month, min(dos).day) < (dob.month, dob.day))
-    assert age == meta["patient_age"]
+    assert age_on(dob, min(dos)) == meta["patient_age"]
     cat = meta["payer_category"]
     if cat in ("medicare", "medicare_advantage") and meta["scenario"] != "op_dialysis_month":
-        assert age >= 65
+        assert meta["patient_age"] >= 65
     if cat in ("commercial", "medicaid", "tricare"):
-        assert age < 65
+        assert meta["patient_age"] < 65
 
 
 @pytest.mark.parametrize("fields,meta",
@@ -248,7 +368,7 @@ def test_dates_and_ages(fields, meta):
 def test_inpatient_days(fields, meta):
     los = meta["length_of_stay"]
     sp = fields["statement_period"]
-    assert (dt.date.fromisoformat(sp["through"]) - dt.date.fromisoformat(sp["from"])).days == los
+    assert (d(sp["through"]) - d(sp["from"])).days == los
     room_days = sum(l["units"] for l in fields["service_lines"] if l["revenue_code"] in ("0120", "0122", "0200"))
     if not planted(meta, "room_units_los_mismatch"):
         assert room_days == los
@@ -256,7 +376,10 @@ def test_inpatient_days(fields, meta):
     if not planted(meta, "covered_days_mismatch"):
         assert covered == los
     if not planted(meta, "missing_drg"):
-        assert fields["pps_code"] and len(fields["pps_code"]) == 3
+        assert fields["pps_code"] in SCENARIOS[meta["scenario"]]["drg"]
+    assert fields["admission"]["date"] == sp["from"]
+    if fields["principal_procedure"]:
+        assert fields["operating_provider"] is not None
 
 
 def test_planted_issue_rate():
@@ -264,6 +387,208 @@ def test_planted_issue_rate():
     expected = (round(CFG["difficulty"]["planted_issue_rate"] * CFG["dataset"]["n_cms1500"])
                 + round(CFG["difficulty"]["planted_issue_rate"] * CFG["dataset"]["n_ub04"]))
     assert n_issue_docs == expected
-    for _, m in CLAIMS:
-        for issue in m["planted_issues"]:
-            assert {"type", "location", "field_path", "printed_value", "expected_value", "description"} <= issue.keys()
+
+
+# ---------------------------------------------------------------------------
+# real-world coding rules
+# ---------------------------------------------------------------------------
+@pytest.mark.parametrize("fields,meta", CLAIMS, ids=ids(CLAIMS))
+def test_diagnoses_follow_icd10cm_conventions(fields, meta):
+    """Re-applying the coding rules changes nothing (no E11.9 + CKD, I10 + heart failure, ...)."""
+    if planted(meta, "invalid_diagnosis_code"):
+        return
+    dx = all_dx(fields)
+    assert apply_coding_rules(dx, age=meta["patient_age"])[0] == dx
+    assert len(dx) == len(set(dx))
+    if "R65.20" in dx:
+        assert "A41.9" in dx and {"J96.01", "N17.9", "G93.41"} & set(dx)
+    if fields["form_type"] == "UB-04" and meta["setting"] == "inpatient":
+        poa = [fields["principal_diagnosis"]] + fields["other_diagnoses"] + fields["external_cause_codes"]
+        for x in poa:
+            exempt = "poa_exempt" in C.ICD10_CM.get(x["code"], ("", set()))[1]
+            assert (x["poa"] is None) == exempt, x
+
+
+def test_ndc_and_vaccine_rules():
+    for f, m in CMS:
+        cat = m["payer_category"]
+        for l in f["service_lines"]:
+            if l["supplemental_info"]:
+                assert re.fullmatch(r"N4\d{11} (ML|UN)\d+(\.\d+)?", l["supplemental_info"]), l
+                assert cat in ("medicaid", "commercial")
+            if cat == "medicaid" and (l["procedure_code"] in C.NDC_FOR_HCPCS or l["procedure_code"] == "90656"):
+                assert l["supplemental_info"], (f["claim_id"], l)
+            vfc = cat == "medicaid" and m["patient_age"] < 19 and l["procedure_code"] in C.VACCINE_PRODUCTS
+            assert ("SL" in l["modifiers"]) == vfc
+            if vfc:
+                assert l["charges"] == 0
+            assert (l["epsdt"] == "Y") == (cat == "medicaid" and l["procedure_code"] in ("99392", "99393", "99394"))
+    for f, m in UB:
+        for l in f["service_lines"]:
+            if l["supplemental_info"]:
+                assert m["payer_category"] == "medicaid"
+                assert re.fullmatch(r"N4\d{11} (ML|UN)\d+(\.\d+)?", l["supplemental_info"])
+
+
+@pytest.mark.parametrize("fields,meta", CMS, ids=ids(CMS))
+def test_cms1500_payer_conventions(fields, meta):
+    cat = meta["payer_category"]
+    ins, oi = fields["insured"], fields["other_insured"]
+    if cat == "medicare":       # CMS Pub. 100-04 ch. 26: items left blank for Medicare
+        assert fields["patient"]["relationship_to_insured"] is None
+        assert ins["name"] is None and ins["address"] is None and ins["policy_group_or_feca_number"] == "NONE"
+        assert fields["has_other_health_plan"] is None and fields["resubmission"] is None
+        assert all(l["emergency"] is None for l in fields["service_lines"])
+        if fields["date_of_current_illness"]:
+            assert fields["date_of_current_illness"]["qualifier"] is None
+    sec = meta["secondary_payer_category"]
+    if sec == "medigap":
+        assert oi["insured_name"] == "SAME" and oi["policy_or_group_number"].startswith("MEDIGAP ")
+        assert re.fullmatch(r"5[5-9]\d{3}", oi["insurance_plan_name"])
+    if cat == "medicare" and sec == "medicaid":
+        assert oi is None and fields["claim_codes"].startswith("MCD")
+    if not fields["accept_assignment"]:
+        assert cat in ("commercial", "medicare") and sec is None
+    has_lab = any(C.is_lab_test(l["procedure_code"]) for l in fields["service_lines"])
+    if fields["clia_number"]:
+        assert has_lab and re.fullmatch(r"\d{2}D\d{7}", fields["clia_number"])
+        assert fields["prior_authorization_number"] is None
+    if has_lab and cat in ("medicare", "medicare_advantage"):
+        assert fields["clia_number"]
+    if fields["federal_tax_id"]["type"] == "EIN":
+        assert re.fullmatch(r"\d{9}", fields["federal_tax_id"]["number"])
+    sf = fields["service_facility"]
+    if sf and sf["npi"]:
+        assert sf["npi"] != fields["billing_provider"]["npi"]
+    if cat in ("medicare", "medicare_advantage"):
+        assert sf is not None
+
+
+@pytest.mark.parametrize("fields,meta", CLAIMS, ids=ids(CLAIMS))
+def test_coverage_is_coherent(fields, meta):
+    """Coordination of benefits: one spouse per patient, parents older than the child, ..."""
+    pat = fields["patient"]["name"]
+    if fields["form_type"] == "CMS-1500":
+        rel = fields["patient"]["relationship_to_insured"]
+        ins = fields["insured"]
+        if rel == "self":
+            assert ins["name"] == pat and ins["date_of_birth"] in (None, fields["patient"]["date_of_birth"])
+            assert ins["phone"] == fields["patient"]["phone"]
+        if rel in ("spouse", "child"):
+            assert ins["name"] != pat
+        if rel == "child" and ins["date_of_birth"]:
+            assert age_on(d(ins["date_of_birth"]), d(fields["patient"]["date_of_birth"])) >= 18
+        oi = fields["other_insured"]
+        if rel == "spouse" and oi:     # the spouse's plan is primary only when it is the only plan
+            pytest.fail("spouse primary with a second plan")
+        if rel == "self" and oi and isinstance(oi["insured_name"], dict):
+            assert oi["insured_name"] != pat
+    else:
+        rows = fields["insureds"]
+        spouses = {json.dumps(r["name"], sort_keys=True) for r in rows if r["relationship_code"] == "01"}
+        assert len(spouses) <= 1
+        for r in rows:
+            assert (r["relationship_code"] == "18") == (r["name"] == pat)
+        if len(rows) == 2 and rows[0]["relationship_code"] == "01":
+            pytest.fail("spouse primary with a second plan")
+
+
+def test_spouses_and_names_look_like_a_population():
+    sexes = []
+    for f, m in CMS:
+        if f["patient"]["relationship_to_insured"] == "spouse" and f["insured"]["sex"]:
+            sexes.append(f["insured"]["sex"] != f["patient"]["sex"])
+    assert sexes and sum(sexes) / len(sexes) >= 0.85
+    lasts = Counter(f["patient"]["name"]["last"] for f, _ in CLAIMS)
+    assert lasts.most_common(1)[0][1] <= 8
+
+
+SCHEDULED_UB_EXEMPT = {"op_dialysis_month"}
+
+
+@pytest.mark.parametrize("fields,meta", CLAIMS, ids=ids(CLAIMS))
+def test_scheduled_care_on_business_days(fields, meta):
+    sc = SCENARIOS[meta["scenario"]]
+    if fields["form_type"] == "CMS-1500":
+        if sc["key"] in UNSCHEDULED_PROF or (sc["key"] == "wrist_fracture" and
+                                             fields["service_lines"][0]["place_of_service"] == "20"):
+            return
+        dates = {l["date_from"] for l in fields["service_lines"]}
+    elif sc["kind"] == "inpatient":
+        if fields["admission"]["type"] != "3":
+            return
+        dates = {fields["admission"]["date"]}
+    elif sc["key"] == "op_dialysis_month":
+        dates = {l["service_date"] for l in fields["service_lines"] if l["revenue_code"] == "0821"}
+        assert all(d(x).weekday() != 6 for x in dates)
+        assert len({d(x).month for x in dates}) == 1
+        return
+    elif sc.get("ed"):
+        return
+    else:
+        dates = {l["service_date"] for l in fields["service_lines"] if l["service_date"]}
+        if planted(meta, "line_date_outside_statement_period"):
+            dates &= {fields["statement_period"]["from"]}
+    assert all(is_business_day(d(x)) for x in dates), sorted(dates)
+
+
+@pytest.mark.parametrize("fields,meta", UB, ids=ids(UB))
+def test_ub04_billing_conventions(fields, meta):
+    revs = [l["revenue_code"] for l in fields["service_lines"]]
+    assert revs == sorted(revs)                          # ascending revenue codes (NUBC)
+    tob = fields["type_of_bill"]
+    if tob.endswith("7"):                                 # corrected claim: reason + original DCN
+        assert {"D1", "D2", "D9"} & set(fields["condition_codes"]) and fields["document_control_number"]
+    if meta["scenario"] == "op_dialysis_month":
+        months = {d(l["service_date"]).strftime("%Y-%m") for l in fields["service_lines"]}
+        assert len(months) == 1
+        assert "71" in fields["condition_codes"]
+        assert {"48", "A8", "A9", "D5"} <= {v["code"] for v in fields["value_codes"]}
+        assert "51" in {o["code"] for o in fields["occurrence_codes"]}
+        hd = [l for l in fields["service_lines"] if l["revenue_code"] == "0821"]
+        assert all({"G4", "G5"} & set(l["modifiers"]) for l in hd)
+        assert {"V5", "V6", "V7"} & set(hd[-1]["modifiers"])
+        for l in fields["service_lines"]:
+            if l["hcpcs"] == "Q4081":
+                assert l["revenue_code"] == ("0635" if l["units"] >= 100 else "0634") and "JA" in l["modifiers"]
+    if meta["scenario"] == "op_physical_therapy":
+        assert len({d(l["service_date"]).strftime("%Y-%m") for l in fields["service_lines"]
+                    if not planted(meta, "line_date_outside_statement_period")}) == 1
+    occ = {o["code"] for o in fields["occurrence_codes"]}
+    assert not ({"05", "11"} <= occ)
+    if meta["payer_category"] == "medicare":
+        assert fields["payers"][0]["name"] == ("MEDICARE PART A" if meta["setting"] == "inpatient" else "MEDICARE")
+
+
+# ---------------------------------------------------------------------------
+# unit tests of the building blocks
+# ---------------------------------------------------------------------------
+def test_coding_rules_examples():
+    assert apply_coding_rules(["E11.9", "N18.30"])[0] == ["E11.22", "N18.30"]
+    assert apply_coding_rules(["N18.6", "I10"])[0] == ["N18.6", "I12.0"]
+    assert apply_coding_rules(["I50.23", "I10"])[0] == ["I11.0", "I50.23"]
+    assert apply_coding_rules(["J44.1", "F17.210", "Z87.891"])[0] == ["J44.1", "F17.210"]
+    assert apply_coding_rules(["N39.0", "R30.0"])[0] == ["N39.0"]
+    assert apply_coding_rules(["A41.9", "R65.20", "I10"])[0] == ["A41.9", "I10"]
+    assert apply_coding_rules(["A41.9", "N17.9"])[0] == ["A41.9", "R65.20", "N17.9"]
+    assert apply_coding_rules(["Z00.00", "E78.5"])[0] == ["Z00.01", "E78.5"]
+    assert apply_coding_rules(["Z00.01"])[0] == ["Z00.00"]
+    assert apply_coding_rules(["Z00.00", "Z68.30"], age=30)[0] == ["Z00.01", "E66.9", "Z68.30"]
+    assert apply_coding_rules(["Z00.00", "Z68.30"], age=18)[0] == ["Z00.00"]
+
+
+def test_federal_holidays_2026():
+    assert federal_holidays(2026) == {dt.date(2026, 1, 1), dt.date(2026, 1, 19), dt.date(2026, 2, 16),
+                                      dt.date(2026, 5, 25), dt.date(2026, 6, 19), dt.date(2026, 7, 3),
+                                      dt.date(2026, 9, 7), dt.date(2026, 10, 12), dt.date(2026, 11, 11),
+                                      dt.date(2026, 11, 26), dt.date(2026, 12, 25)}
+
+
+@pytest.mark.parametrize("service", [dt.date(2028, 2, 29), dt.date(2026, 3, 1), dt.date(2026, 12, 31)])
+@pytest.mark.parametrize("age", [0, 1, 4, 65, 94])
+def test_pick_dob(service, age):
+    import random
+    rng = random.Random(1)
+    for _ in range(50):
+        dob = pick_dob(rng, age, service)
+        assert age_on(dob, service) == age and dob < service
