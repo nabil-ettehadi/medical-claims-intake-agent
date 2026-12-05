@@ -93,7 +93,8 @@ The X12 837P column gives the matching location in the electronic claim, for ori
 | `page_count` | number of pages | |
 
 `service_lines[].line_number` counts across pages (lines 7–12 are rows 1–6 of page 2).
-Payer conventions: when Original Medicare is primary, boxes 4, 6, 7, 11 (except `NONE`), 11a–d, 14
+Original Medicare drug lines from single-dose vials carry `JZ` (nothing discarded) or are followed by a
+`JW` line holding the discarded units (also on UB-04 claims). Payer conventions: when Original Medicare is primary, boxes 4, 6, 7, 11 (except `NONE`), 11a–d, 14
 qualifier and 24C are blank (`null`); Medicaid claims print `Y` in 24H for EPSDT visits and VFC
 vaccines at `$0.00` with modifier `SL`.
 

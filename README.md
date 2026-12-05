@@ -24,15 +24,15 @@ insurers and hospital revenue-cycle teams process every day.
 | Documents | 120 | 80 | **200** |
 | Dev / eval split | 36 / 84 | 24 / 56 | **60 / 140** |
 | Settings | physician offices, urgent care, telehealth, labs, hospital-based physicians | 50 inpatient stays, 30 outpatient (ED, imaging, endoscopy, chemo, observation, PT, dialysis, lab) | all 58 scenario templates used |
-| Payers: Medicare / Medicare Advantage / Medicaid / Commercial / TRICARE | 29 / 17 / 24 / 45 / 5 | 19 / 11 / 16 / 31 / 3 | 67 distinct payer names |
+| Payers: Medicare / Medicare Advantage / Medicaid / Commercial / TRICARE | 29 / 17 / 24 / 45 / 5 | 19 / 11 / 16 / 31 / 3 | 66 distinct payer names |
 | Difficulty: easy / moderate / hard | 48 / 54 / 18 | 32 / 36 / 12 | |
 | Multi-page claims | 18 | 8 | 26 |
-| With secondary insurance | 13 | 11 | 24 |
+| With secondary insurance | 13 | 10 | 23 |
 | With planted billing problems | 12 docs (14 problems) | 8 docs (10 problems) | 20 docs (10%), all 19 problem types |
 
 **What makes it realistic**
 - **Real, current code sets:** ICD-10-CM diagnoses, ICD-10-PCS inpatient procedures, CPT/HCPCS with
-  modifiers (25, 26, 33, 59, 95, GP, PT, QW, SL, JA, RT/LT, ESRD G/V modifiers), NUBC revenue codes,
+  modifiers (25, 26, 33, 59, 95, GP, PT, QW, SL, JA, JW/JZ, RT/LT, ESRD G/V modifiers), NUBC revenue codes,
   type-of-bill codes, place-of-service codes, present-on-admission indicators, MS-DRGs,
   value/occurrence/condition codes and **NDCs verified against the FDA NDC Directory, DailyMed and
   the CMS NDC-HCPCS crosswalk** (December 2026).
@@ -172,7 +172,10 @@ dataset, so commit the version you evaluate on. `config.toml` is validated befor
   vaccine schedules, NDCs and NDC quantities, coordination of benefits, Medicare/Medigap/Medicaid
   box rules, ESRD and repetitive billing, revenue-code order, corrected-claim codes, weekend and
   holiday visits, provider identities, planted-issue bookkeeping and several layout collisions.
-  Added two-way PDF-vs-answer-key tests and coding-rule tests.
+  Added two-way PDF-vs-answer-key tests and coding-rule tests. A second independent audit of the
+  regenerated data then led to further fixes: severe-sepsis POA, uncomplicated-delivery length of
+  stay, discharge status vs SNF/IRF rules, credential-specific provider taxonomies, Medicare JW/JZ
+  drug-waste modifiers, CLIA state codes, no copays on preventive visits.
 - **1.0.0**: first release.
 
 ## References
