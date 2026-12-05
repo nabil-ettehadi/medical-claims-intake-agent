@@ -100,12 +100,12 @@ def draw_page(c, f, page_lines, page_no, n_pages, is_last):
              (166, 18, "15 SRC", adm["point_of_origin"]),
              (184, 18, "16 DHR", f["discharge_hour"]),
              (202, 20, "17 STAT", f["patient_discharge_status"])]
-    s.label(92, t - 0.5, "ADMISSION", size=4.2)
+    s.label(92, t + 0.1, "ADMISSION", size=3.8)
     for x, w, lab, val in cells:
         s.box(x, t + 4, w, h - 4)
         s.label(x + 1, t + 5, lab, size=3.8)
         s.text(x + 2, _b(t + 4, h - 4), val, size=FS)
-    s.label(300, t - 0.5, "CONDITION CODES", size=4.2)
+    s.label(300, t + 0.1, "CONDITION CODES", size=3.8)
     cc = f["condition_codes"]
     for i in range(11):
         x = 222 + i * 24
@@ -194,7 +194,9 @@ def draw_page(c, f, page_lines, page_no, n_pages, is_last):
         if i < LINES_PER_PAGE and i < len(page_lines):
             ln = page_lines[i]
             s.text(X0 + 3, b, ln["revenue_code"], size=FS)
-            s.text_fit(53, b, ln["description"], 166, size=FS)
+            # FL43: Medicaid drug lines carry the NDC ("N4" + NDC + unit + quantity)
+            desc = f"{ln['supplemental_info']} {ln['description']}" if ln["supplemental_info"] else ln["description"]
+            s.text_fit(53, b, desc, 166, size=FS)
             s.text(225, b, _hcpcs_text(ln), size=FS)
             s.text(317, b, fmt_mmddyy(ln["service_date"], sep=""), size=FS)
             s.text_right(406, b, f"{ln['units']:g}", size=FS)
@@ -222,6 +224,7 @@ def draw_page(c, f, page_lines, page_no, n_pages, is_last):
              (464, X1 - 464, "56 NPI")]
     for x, w, lab in pcols:
         s.box(x, t, w, 9, lab, size=3.4 if w < 30 else 3.6)
+    s.text(490, _b(t, 9) + 0.6, bp["npi"], size=FS)        # FL56 NPI sits in the header row
     s.label(277.5, t + 4.6, "INFO", size=3.2)
     s.label(297.5, t + 4.6, "BEN.", size=3.2)
     payers = f["payers"]
@@ -232,10 +235,7 @@ def draw_page(c, f, page_lines, page_no, n_pages, is_last):
             s.rect(x, rt, w, 11, width=0.35)
         s.vline(374, rt, rt + 11, width=0.3, dash=(1, 1))
         s.vline(448, rt, rt + 11, width=0.3, dash=(1, 1))
-        if row == 0:
-            s.text(500, _b(rt, 11), bp["npi"], size=FS)
-        else:
-            s.label(466, rt + 2, "57 OTHER" if row == 1 else "PRV ID", size=3.6)
+        s.label(466, rt + 1.5, ["57", "OTHER", "PRV ID"][row], size=3.6)   # FL57 A-C (not used)
         if row < len(payers):
             p = payers[row]
             s.text_fit(X0 + 3, _b(rt, 11), p["name"], 168, size=FS)
@@ -355,13 +355,13 @@ def draw_page(c, f, page_lines, page_no, n_pages, is_last):
         rt = t + i * 18
         s.box(336, rt, X1 - 336, 18)
         s.label(338, rt + 1.5, lab, size=3.8)
-        s.label(392 if i < 2 else 370, rt + 1.5, "NPI", size=3.8)
-        if i >= 2:
-            s.rect(386, rt + 1, 14, 7)
+        s.label(392, rt + 1.5, "NPI", size=3.8)
+        if i >= 2:      # FL78/79 provider-type qualifier box sits before the NPI
+            s.rect(364, rt + 1, 16, 7.5)
         s.label(500, rt + 1.5, "QUAL", size=3.8)
         s.label(338, rt + 10.5, "LAST", size=3.8)
         s.label(470, rt + 10.5, "FIRST", size=3.8)
-        s.text(388, rt + 7.5, qual, size=6.5)
+        s.text(366, rt + 7.6, qual, size=6.5)
         if pv:
             s.text(408, rt + 7.8, pv["npi"], size=FS)
             s.text(352, rt + 16.5, pv["last"], size=FS)

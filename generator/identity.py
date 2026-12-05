@@ -3,7 +3,14 @@
 Everything here is fake. NPIs pass the official Luhn check-digit rule (so they
 look valid to a validator) but are randomly generated and are not intended to
 match any real provider.
+
+Organizations and clinicians are *stable entities*: their identifiers (NPI, EIN,
+address, phone, CLIA number, credential) are derived from a hash of the dataset
+seed, city and name, so the same hospital or practice always has the same NPI,
+tax ID and address on every claim it appears on.
 """
+
+import random
 
 from .reference.geography import STREET_NAMES, STREET_SUFFIXES, UNIT_PREFIXES
 
@@ -35,10 +42,13 @@ LAST_NAMES = [
     "OLSON", "LARSON", "MORALES", "REYES", "CRUZ", "ORTIZ", "GUTIERREZ", "CHAVEZ", "RUIZ",
     "WASHINGTON", "BUTLER", "BROOKS", "WATSON", "BENNETT", "GRAY", "JAMES", "WATTS",
 ]
-# Harder name shapes used at moderate/hard difficulty
+# Harder name shapes (apostrophes, hyphens, particles, spaces) - used occasionally
 TRICKY_LAST_NAMES = [
-    "O'BRIEN", "O'CONNOR", "MCDONALD", "DE LA CRUZ", "VAN DYKE", "SAINT-JOHN",
-    "GARCIA-LOPEZ", "SMITH-JONES", "D'ANGELO", "MACKENZIE", "DEL ROSARIO", "AL-RASHID",
+    "O'BRIEN", "O'CONNOR", "O'NEILL", "O'DONNELL", "MCDONALD", "MCCARTHY", "MACKENZIE",
+    "MACDONALD", "DE LA CRUZ", "DE LEON", "DE LA ROSA", "DEL ROSARIO", "VAN DYKE", "VAN BUREN",
+    "VON ESSEN", "SAINT-JOHN", "GARCIA-LOPEZ", "SMITH-JONES", "PEREZ-RIVERA", "WILLIAMS-BROWN",
+    "NGUYEN-TRAN", "D'ANGELO", "D'SOUZA", "AL-RASHID", "AL-SAYED", "EL-AMIN", "LA FONTAINE",
+    "LE BLANC", "DU PONT", "DOS SANTOS",
 ]
 SUFFIXES = ["JR", "SR", "II", "III"]
 
@@ -76,9 +86,21 @@ def make_ein(rng) -> str:
     return prefix + "-" + "".join(rng.choice("0123456789") for _ in range(7))
 
 
-def phone(rng, area_code) -> str:
-    # 555-0100..0199 is reserved for fictional use
-    return f"({area_code}) 555-01{rng.randint(0, 99):02d}"
+def phone(rng, area_code, kind="person") -> str:
+    # 555-0100..0199 is reserved for fictional use: organizations use 0100-0149,
+    # people 0150-0199, so a patient never shares a number with a provider.
+    lo = 0 if kind == "org" else 50
+    return f"({area_code}) 555-01{rng.randint(lo, lo + 49):02d}"
+
+
+def make_clia(rng) -> str:
+    """CLIA certificate number: 2 digits, the letter D, 7 digits."""
+    return f"{rng.randint(1, 99):02d}D{rng.randint(0, 9999999):07d}"
+
+
+def entity_rng(key, *parts):
+    """Deterministic RNG for a named entity (same key + parts -> same identifiers)."""
+    return random.Random("|".join([str(key), *[str(p) for p in parts]]))
 
 
 def street_address(rng, allow_unit=True):
@@ -97,12 +119,13 @@ def address_in(rng, city_info, allow_unit=True):
             "city": city, "state": state, "zip": rng.choice(zips)}
 
 
-def person_name(rng, sex, tricky=False, last=None):
+def person_name(rng, sex, tricky_rate=0.0, last=None):
+    """Random person name. tricky_rate = chance of a hard surname (O'BRIEN, DE LA CRUZ ...)."""
     first = rng.choice(FIRST_NAMES_F if sex == "F" else FIRST_NAMES_M)
     if last is None:
-        last = rng.choice(TRICKY_LAST_NAMES) if (tricky and rng.random() < 0.5) else rng.choice(LAST_NAMES)
+        last = rng.choice(TRICKY_LAST_NAMES) if rng.random() < tricky_rate else rng.choice(LAST_NAMES)
     mi = rng.choice("ABCDEFGHJKLMNPRSTW") if rng.random() < 0.7 else None
-    suffix = rng.choice(SUFFIXES) if (sex == "M" and rng.random() < (0.12 if tricky else 0.04)) else None
+    suffix = rng.choice(SUFFIXES) if (sex == "M" and rng.random() < 0.05 + tricky_rate / 2) else None
     return {"last": last, "first": first, "middle_initial": mi, "suffix": suffix}
 
 
@@ -158,6 +181,8 @@ SPECIALTIES = {
                    ["{place} KIDNEY CARE", "{city} NEPHROLOGY ASSOCIATES"]),
     "Urgent Care": (["MD", "DO", "NP", "PA-C"], "261QU0200X",
                     ["{place} URGENT CARE", "{city} WALK-IN CLINIC"]),
+    "Obstetrics Gynecology": (["MD", "DO"], "207V00000X",
+                              ["{place} WOMENS HEALTH", "{city} OB GYN ASSOCIATES"]),
 }
 PLACE_WORDS = ["RIVERSIDE", "LAKEVIEW", "NORTHGATE", "SUMMIT", "PINECREST", "WESTSIDE", "EASTWOOD",
                "MAPLEWOOD", "STONEBRIDGE", "CEDAR HILLS", "GREENVALLEY", "HARBOR POINT", "OAK PARK",
@@ -169,28 +194,45 @@ SAINTS = ["ANNE", "BRENDAN", "CLARE", "DOMINIC", "ELIAS", "GABRIEL", "HELENA", "
           "MATTHIAS", "RAPHAEL", "SEBASTIAN", "TERESA", "VINCENT"]
 HOSPITAL_TAXONOMY = "282N00000X"   # General acute care hospital
 RENAL_TAXONOMY = "261QE0700X"      # End-stage renal disease treatment clinic
+ASC_TAXONOMY = "261QA1903X"        # Ambulatory surgical clinic/center
 
 
-def clinician(rng, specialty, city_info):
+def clinician(rng, specialty, city_info, key):
+    """A clinician: the name comes from `rng`, the identifiers from the stable entity RNG."""
     creds, taxonomy, _ = SPECIALTIES[specialty]
     sex = rng.choice("MF")
     name = person_name(rng, sex)
     name["suffix"] = None
-    return {"name": name, "credential": rng.choice(creds) if creds else None,
-            "npi": make_npi(rng, 1), "taxonomy": taxonomy, "specialty": specialty}
+    e = entity_rng(key, "clinician", city_info[0], specialty, name["first"], name["middle_initial"], name["last"])
+    return {"name": name, "credential": e.choice(creds) if creds else None,
+            "npi": make_npi(e, 1), "taxonomy": taxonomy, "specialty": specialty}
 
 
-def provider_org(rng, specialty, city_info, area_code):
+def _org_identity(e, city_info, taxonomy):
+    return {"address": address_in(e, city_info, allow_unit=False), "phone": phone(e, city_info[3], "org"),
+            "npi": make_npi(e, 2), "ein": make_ein(e), "taxonomy": taxonomy, "clia": make_clia(e)}
+
+
+def provider_org(rng, specialty, city_info, key):
+    """A physician group / clinic / lab (Type 2 NPI)."""
     _, taxonomy, templates = SPECIALTIES[specialty]
-    name = rng.choice(templates).format(city=city_info[0], place=rng.choice(PLACE_WORDS),
+    base = rng.choice(templates).format(city=city_info[0], place=rng.choice(PLACE_WORDS),
                                         last=rng.choice(LAST_NAMES))
-    suffix = rng.choice(["", " LLC", " PC", " PA", " PLLC", " INC"])
-    return {"name": (name + suffix).strip(), "address": address_in(rng, city_info, allow_unit=False),
-            "phone": phone(rng, area_code), "npi": make_npi(rng, 2), "ein": make_ein(rng),
-            "taxonomy": taxonomy}
+    e = entity_rng(key, "org", city_info[0], city_info[1], base)
+    name = (base + e.choice(["", " LLC", " PC", " PA", " PLLC", " INC"])).strip()
+    return {"name": name, **_org_identity(e, city_info, taxonomy)}
 
 
-def hospital(rng, city_info, area_code, renal=False):
+def solo_practice(doc, city_info, key):
+    """A solo practitioner billing under their own (Type 1) NPI."""
+    name = f"{doc['name']['first']} {doc['name']['last']} {doc['credential']}".replace(",", "")
+    e = entity_rng(key, "solo", city_info[0], doc["npi"])
+    ident = _org_identity(e, city_info, doc["taxonomy"])
+    ident["npi"] = doc["npi"]
+    return {"name": name, **ident}
+
+
+def hospital(rng, city_info, key, renal=False):
     if renal:
         name = f"{rng.choice(PLACE_WORDS)} DIALYSIS CENTER"
         taxonomy = RENAL_TAXONOMY
@@ -198,8 +240,16 @@ def hospital(rng, city_info, area_code, renal=False):
         name = rng.choice(HOSPITAL_TEMPLATES).format(city=city_info[0], place=rng.choice(PLACE_WORDS),
                                                      saint=rng.choice(SAINTS))
         taxonomy = HOSPITAL_TAXONOMY
-    addr = address_in(rng, city_info, allow_unit=False)
-    if not renal and rng.random() < 0.5:
-        addr["line1"] = f"{rng.randint(100, 4999)} {rng.choice(['MEDICAL CENTER DR', 'HOSPITAL DR', 'HEALTH PKWY', 'WELLNESS WAY'])}"
-    return {"name": name, "address": addr, "phone": phone(rng, area_code), "npi": make_npi(rng, 2),
-            "ein": make_ein(rng), "taxonomy": taxonomy}
+    e = entity_rng(key, "facility", city_info[0], city_info[1], name)
+    ident = _org_identity(e, city_info, taxonomy)
+    if not renal and e.random() < 0.5:
+        ident["address"]["line1"] = (f"{e.randint(100, 4999)} "
+                                     f"{e.choice(['MEDICAL CENTER DR', 'HOSPITAL DR', 'HEALTH PKWY', 'WELLNESS WAY'])}")
+    return {"name": name, **ident}
+
+
+def asc(rng, city_info, key):
+    """Ambulatory surgery / endoscopy center."""
+    name = f"{rng.choice(PLACE_WORDS)} {rng.choice(['ENDOSCOPY CENTER', 'SURGERY CENTER'])}"
+    e = entity_rng(key, "facility", city_info[0], city_info[1], name)
+    return {"name": name, **_org_identity(e, city_info, ASC_TAXONOMY)}

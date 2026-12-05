@@ -22,6 +22,18 @@ MAC_BY_STATE = {
     "MN": ("National Government Services", "J6"), "WI": ("National Government Services", "J6"),
 }
 
+# Part B claims office (city, state, ZIP) of each MAC, for the CMS-1500 carrier block
+# (the PO box numbers on the claims are synthetic)
+MAC_CLAIMS_OFFICE = {
+    "CGS Administrators": ("NASHVILLE", "TN", "37202"),
+    "Novitas Solutions": ("MECHANICSBURG", "PA", "17055"),
+    "Noridian Healthcare Solutions": ("FARGO", "ND", "58108"),
+    "Palmetto GBA": ("COLUMBIA", "SC", "29202"),
+    "First Coast Service Options": ("JACKSONVILLE", "FL", "32231"),
+    "Wisconsin Physicians Service": ("MADISON", "WI", "53708"),
+    "National Government Services": ("INDIANAPOLIS", "IN", "46206"),
+}
+
 # TRICARE region by state
 TRICARE_WEST = {"AZ", "CA", "CO", "ID", "NE", "NM", "OR", "MN", "MO", "TX"}
 

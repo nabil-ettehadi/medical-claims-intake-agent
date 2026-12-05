@@ -67,7 +67,7 @@ def draw_page(c, f, page_lines, page_no, n_pages):
         y += 10
     s.text(332, y, f"{a['city']} {a['state']} {a['zip']}", size=8.5)
     if n_pages > 1:
-        s.text(200, 22, f"PAGE {page_no} OF {n_pages}", size=8)
+        s.text(332, 66, f"PAGE {page_no} OF {n_pages}", size=8)
     s.vertical_label(X1 + 10, 440, "PATIENT AND INSURED INFORMATION")
 
     # ------------------------------------------------------------------ box 1 / 1a
@@ -86,7 +86,7 @@ def draw_page(c, f, page_lines, page_no, n_pages):
     s.box(X0, t, XL - X0, R, "2. PATIENT'S NAME (Last Name, First Name, Middle Initial)")
     s.text_fit(X0 + 3, _v(t), name_lfm(f["patient"]["name"]), XL - X0 - 5)
     s.box(XL, t, XM - XL, R, "3. PATIENT'S BIRTH DATE              SEX")
-    s.label(XL + 6, t + 7, "MM   |  DD  |    YY", size=4.2)
+    s.label(XL + 6, t + 7.5, "MM  |  DD  |  YY", size=3.8)
     s.text(XL + 4, _v(t), fmt_mmddyyyy(f["patient"]["date_of_birth"]), size=8.5)
     s.checkbox(XL + 88, t + 12, checked=f["patient"]["sex"] == "M")
     s.label(XL + 82, t + 12.5, "M", size=5)
@@ -255,7 +255,8 @@ def draw_page(c, f, page_lines, page_no, n_pages):
         s.text(XM + 6, _v(t), rs["code"])
         s.text(XM + 90, _v(t), rs["original_ref_no"])
     s.box(XM, t + R, X1 - XM, R, "23. PRIOR AUTHORIZATION NUMBER")
-    s.text(XM + 4, _v(t + R), f["prior_authorization_number"])
+    # item 23 holds either a prior authorization number or the CLIA number
+    s.text(XM + 4, _v(t + R), f["clia_number"] or f["prior_authorization_number"])
 
     # ------------------------------------------------------------------ 24 header
     t += h21
@@ -269,8 +270,8 @@ def draw_page(c, f, page_lines, page_no, n_pages):
     s.label(cols["A1"] + 2, t + 15, "MM   DD   YY", size=4.5)
     s.label(cols["A2"] + 2, t + 15, "MM   DD   YY", size=4.5)
     s.label(cols["B"] + 1, t + 6, "B.", size=4.5)
-    s.label(cols["B"] + 1, t + 11, "PLACE OF", size=3.6)
-    s.label(cols["B"] + 1, t + 15, "SERVICE", size=3.6)
+    s.label(cols["B"] + 1, t + 11, "PLACE OF", size=3.1)
+    s.label(cols["B"] + 1, t + 15, "SERVICE", size=3.1)
     s.label(cols["C"] + 2, t + 6, "C.", size=4.5)
     s.label(cols["C"] + 2, t + 13, "EMG", size=4.5)
     s.label(cols["D"] + 2, t + 1, "D. PROCEDURES, SERVICES, OR SUPPLIES", size=4.1)
@@ -286,8 +287,9 @@ def draw_page(c, f, page_lines, page_no, n_pages):
     s.label(cols["G"] + 1, t + 11, "DAYS OR", size=3.6)
     s.label(cols["G"] + 1, t + 15, "UNITS", size=3.6)
     s.label(cols["H"] + 1, t + 6, "H.", size=4.5)
-    s.label(cols["H"] + 1, t + 11, "EPSDT", size=3.6)
-    s.label(cols["H"] + 1, t + 15, "Family Plan", size=3.0)
+    s.label(cols["H"] + 1, t + 10, "EPSDT", size=3.4)
+    s.label(cols["H"] + 1, t + 14, "Family", size=3.4)
+    s.label(cols["H"] + 1, t + 18, "Plan", size=3.4)
     s.label(cols["I"] + 1, t + 6, "I.", size=4.5)
     s.label(cols["I"] + 1, t + 13, "ID. QUAL.", size=3.8)
     s.label(cols["J"] + 2, t + 6, "J.", size=4.5)
@@ -314,8 +316,8 @@ def draw_page(c, f, page_lines, page_no, n_pages):
             continue
         ln = page_lines[i]
         b = lt + LINE_H - 3.5
-        if ln["supplemental_info"]:
-            s.text_fit(cols["A1"] + 3, lt + 7.5, ln["supplemental_info"], cols["J"] - cols["A1"] - 6, size=7.5)
+        if ln["supplemental_info"]:   # shaded area, kept clear of the 24H EPSDT field
+            s.text_fit(cols["A1"] + 3, lt + 7.5, ln["supplemental_info"], cols["H"] - cols["A1"] - 6, size=7.5)
         s.text(cols["A1"] + 3, b, fmt_mmddyy(ln["date_from"]), size=8)
         s.text(cols["A2"] + 3, b, fmt_mmddyy(ln["date_to"]), size=8)
         s.text(cols["B"] + 3, b, ln["place_of_service"], size=8)
@@ -327,8 +329,9 @@ def draw_page(c, f, page_lines, page_no, n_pages):
         dollars, cents = split_money(ln["charges"])
         s.text_right(cols["Fc"] - 2, b, dollars, size=8.5)
         s.text(cols["Fc"] + 1.5, b, cents, size=8.5)
-        s.text_right(cols["H"] - 3, b, f"{ln['units']:g}", size=8.5)
-        s.text(cols["H"] + 3, b, ln["epsdt_family_plan"], size=8)
+        s.text(cols["G"] + 3, b, f"{ln['units']:g}", size=8.5)       # 24G: left justified
+        s.text_right(cols["I"] - 2, lt + 7.5, ln["epsdt"], size=7.5)  # 24H shaded: EPSDT
+        s.text(cols["H"] + 3, b, ln["family_planning"], size=8)       # 24H unshaded: family plan
         s.text(cols["J"] + 4, b, ln["rendering_provider_npi"], size=8.5)
 
     # ------------------------------------------------------------------ 25-30

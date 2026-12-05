@@ -21,6 +21,7 @@ ICD10_CM = {
     "E11.9": ("Type 2 diabetes mellitus without complications", set()),
     "E11.65": ("Type 2 diabetes mellitus with hyperglycemia", set()),
     "E11.40": ("Type 2 diabetes mellitus with diabetic neuropathy, unspecified", set()),
+    "E11.22": ("Type 2 diabetes mellitus with diabetic chronic kidney disease", set()),
     "E78.5": ("Hyperlipidemia, unspecified", set()),
     "E78.00": ("Pure hypercholesterolemia, unspecified", set()),
     "E03.9": ("Hypothyroidism, unspecified", set()),
@@ -30,6 +31,7 @@ ICD10_CM = {
     "E43": ("Unspecified severe protein-calorie malnutrition", {"mcc"}),
     "D64.9": ("Anemia, unspecified", set()),
     "D62": ("Acute posthemorrhagic anemia", {"cc"}),
+    "D63.1": ("Anemia in chronic kidney disease", set()),
     # Infection / sepsis
     "A41.9": ("Sepsis, unspecified organism", set()),
     "R65.20": ("Severe sepsis without septic shock", {"mcc"}),
@@ -38,6 +40,7 @@ ICD10_CM = {
     "I10": ("Essential (primary) hypertension", set()),
     "I12.9": ("Hypertensive CKD with stage 1-4 or unspecified CKD", set()),
     "I11.0": ("Hypertensive heart disease with heart failure", set()),
+    "I13.0": ("Hypertensive heart and CKD with heart failure and stage 1-4/unsp CKD", set()),
     "I50.22": ("Chronic systolic (congestive) heart failure", {"cc"}),
     "I50.23": ("Acute on chronic systolic (congestive) heart failure", {"mcc"}),
     "I48.91": ("Unspecified atrial fibrillation", set()),
@@ -50,8 +53,9 @@ ICD10_CM = {
     "R55": ("Syncope and collapse", set()),
     # Respiratory
     "J18.9": ("Pneumonia, unspecified organism", set()),
-    "J12.82": ("Pneumonia due to coronavirus disease 2019", set()),
+    "J12.82": ("Pneumonia due to coronavirus disease 2019", {"mcc"}),
     "U07.1": ("COVID-19", set()),
+    "J44.0": ("COPD with (acute) lower respiratory infection", {"cc"}),
     "J44.1": ("COPD with (acute) exacerbation", {"cc"}),
     "J44.9": ("Chronic obstructive pulmonary disease, unspecified", set()),
     "J45.909": ("Unspecified asthma, uncomplicated", set()),
@@ -65,6 +69,8 @@ ICD10_CM = {
     # Digestive
     "K21.9": ("Gastro-esophageal reflux disease without esophagitis", set()),
     "K80.10": ("Calculus of gallbladder with chronic cholecystitis w/o obstruction", set()),
+    "K80.00": ("Calculus of gallbladder with acute cholecystitis w/o obstruction", set()),
+    "K80.12": ("Calculus of gallbladder w/ acute and chronic cholecystitis w/o obstruction", set()),
     "K35.80": ("Unspecified acute appendicitis", set()),
     "K92.2": ("Gastrointestinal hemorrhage, unspecified", set()),
     "K63.5": ("Polyp of colon", set()),
@@ -72,9 +78,11 @@ ICD10_CM = {
     "A08.4": ("Viral intestinal infection, unspecified", set()),
     "R10.9": ("Unspecified abdominal pain", set()),
     "R10.31": ("Right lower quadrant pain", set()),
+    "R10.11": ("Right upper quadrant pain", set()),
     # Genitourinary / renal
     "N39.0": ("Urinary tract infection, site not specified", set()),
     "R30.0": ("Dysuria", set()),
+    "Z87.440": ("Personal history of urinary (tract) infections", set()),
     "N17.9": ("Acute kidney failure, unspecified", {"cc"}),
     "N18.30": ("Chronic kidney disease, stage 3 unspecified", set()),
     "N18.4": ("Chronic kidney disease, stage 4 (severe)", {"cc"}),
@@ -97,9 +105,9 @@ ICD10_CM = {
     "S72.001A": ("Fracture of unspecified part of neck of right femur, initial, closed", set()),
     "S72.002A": ("Fracture of unspecified part of neck of left femur, initial, closed", set()),
     "S01.81XA": ("Laceration w/o foreign body of other part of head, initial", set()),
-    "W19.XXXA": ("Unspecified fall, initial encounter", {"poa_exempt"}),
-    "W01.0XXA": ("Fall on same level from slipping/tripping w/o striking object, initial", {"poa_exempt"}),
-    "W22.8XXA": ("Striking against or struck by other objects, initial", {"poa_exempt"}),
+    "W19.XXXA": ("Unspecified fall, initial encounter", set()),
+    "W01.0XXA": ("Fall on same level from slipping/tripping w/o striking object, initial", set()),
+    "W22.8XXA": ("Striking against or struck by other objects, initial", set()),
     # Nervous / mental
     "G43.909": ("Migraine, unspecified, not intractable, without status migrainosus", set()),
     "R51.9": ("Headache, unspecified", set()),
@@ -123,8 +131,9 @@ ICD10_CM = {
     "H52.4": ("Presbyopia", set()),
     "C34.90": ("Malignant neoplasm of unsp part of unsp bronchus or lung", set()),
     "Z51.11": ("Encounter for antineoplastic chemotherapy", set()),
+    "Z51.12": ("Encounter for antineoplastic immunotherapy", set()),
     # Pregnancy
-    "O80": ("Encounter for full-term uncomplicated delivery", set()),
+    "O80": ("Encounter for full-term uncomplicated delivery", {"poa_exempt"}),
     "Z37.0": ("Single live birth", {"poa_exempt"}),
     "Z3A.39": ("39 weeks gestation of pregnancy", {"poa_exempt"}),
     # Z codes / status
@@ -138,14 +147,14 @@ ICD10_CM = {
     "Z79.01": ("Long term (current) use of anticoagulants", {"poa_exempt"}),
     "Z87.891": ("Personal history of nicotine dependence", {"poa_exempt"}),
     "Z68.30": ("Body mass index [BMI] 30.0-30.9, adult", {"poa_exempt"}),
-    "Z96.651": ("Presence of right artificial knee joint", {"poa_exempt"}),
+    "Z96.651": ("Presence of right artificial knee joint", set()),
     "Y92.009": ("Unspecified place in unspecified non-institutional residence", {"poa_exempt"}),
 }
 
 # Codes that are commonly (and wrongly) submitted: deleted or non-billable
 # "header" codes. Used to plant realistic "invalid diagnosis code" problems.
 INVALID_ICD10_EXAMPLES = {
-    "M54.5": "Deleted 10/01/2021 - must use M54.50/M54.51/M54.59",
+    "M54.5": "Non-billable header since 10/01/2021 - must use M54.50/M54.51/M54.59",
     "R05": "Non-billable since 10/01/2021 - must use R05.1-R05.9",
     "E11.6": "Non-billable category - requires 5th/6th character",
     "I50.2": "Non-billable category - requires 5th character",
@@ -191,9 +200,9 @@ CPT_HCPCS = {
     "99214": ("Office visit, established, moderate complexity", 270, None),
     "99215": ("Office visit, established, high complexity", 380, None),
     # Emergency department
-    "99283": ("ED visit, moderate complexity", 285, 1450),
-    "99284": ("ED visit, moderately high complexity", 465, 2350),
-    "99285": ("ED visit, high complexity", 690, 3850),
+    "99283": ("ED visit, low medical decision making", 285, 1450),
+    "99284": ("ED visit, moderate medical decision making", 465, 2350),
+    "99285": ("ED visit, high medical decision making", 690, 3850),
     # Hospital inpatient E/M
     "99222": ("Initial hospital care, moderate complexity", 330, None),
     "99223": ("Initial hospital care, high complexity", 455, None),
@@ -217,11 +226,16 @@ CPT_HCPCS = {
     "90472": ("Immunization administration, each additional vaccine", 26, None),
     "G0008": ("Administration of influenza virus vaccine", 38, None),
     "90656": ("Influenza vaccine, trivalent, preservative free, IM", 48, None),
+    "90662": ("Influenza vaccine, high-dose (enhanced immunogenicity), IM", 95, None),
+    "90653": ("Influenza vaccine, adjuvanted, IM", 88, None),
     "90707": ("MMR vaccine, live, subcutaneous", 115, None),
     "90700": ("DTaP vaccine, younger than 7 years, IM", 62, None),
     "90713": ("Poliovirus vaccine, inactivated (IPV)", 64, None),
     "90716": ("Varicella vaccine, live, subcutaneous", 195, None),
     "90744": ("Hepatitis B vaccine, pediatric/adolescent, IM", 48, None),
+    "90633": ("Hepatitis A vaccine, pediatric/adolescent, 2 dose, IM", 72, None),
+    "90734": ("Meningococcal conjugate vaccine (MenACWY), IM", 185, None),
+    "90651": ("HPV vaccine, 9-valent, IM", 305, None),
     "90715": ("Tdap vaccine, 7 years or older, IM", 78, None),
     "90750": ("Zoster (shingles) vaccine, recombinant, IM", 245, None),
     # Laboratory
@@ -286,13 +300,17 @@ CPT_HCPCS = {
     "92014": ("Eye exam, established patient, comprehensive", 240, None),
     # Facility-only services (UB-04)
     "96360": ("IV infusion, hydration, initial 31 min to 1 hour", None, 420),
+    "96361": ("IV infusion, hydration, each additional hour", None, 185),
     "96374": ("IV push, single or initial substance/drug", None, 465),
     "96375": ("IV push, each additional sequential new drug", None, 185),
     "96413": ("Chemotherapy IV infusion, up to 1 hour, single/initial drug", None, 980),
     "96415": ("Chemotherapy IV infusion, each additional hour", None, 210),
+    "96417": ("Chemotherapy IV infusion, each additional sequential infusion, up to 1 hour", None, 420),
     "G0378": ("Hospital observation service, per hour", None, 62),
     "90999": ("Unlisted dialysis procedure, inpatient or outpatient", None, 465),
     "J9271": ("Injection, pembrolizumab, 1 mg", None, 112),
+    "J9305": ("Injection, pemetrexed, not otherwise specified, 10 mg", None, 85),
+    "J9045": ("Injection, carboplatin, 50 mg", None, 45),
     "J2405": ("Injection, ondansetron HCl, per 1 mg", None, 6),
     "J1885": ("Injection, ketorolac tromethamine, per 15 mg", None, 32),
     "J7030": ("Infusion, normal saline solution, 1000 cc", None, 48),
@@ -300,15 +318,52 @@ CPT_HCPCS = {
     "Q4081": ("Injection, epoetin alfa, 100 units (ESRD on dialysis)", None, 19),
 }
 
-# National Drug Codes (11-digit, 5-4-2 format) for drugs that are reported with
-# an NDC in the CMS-1500 shaded supplemental area (box 24, "N4" qualifier).
+# National Drug Codes (11-digit 5-4-2 billing format) reported with drug and
+# vaccine lines as "N4<NDC> <unit qualifier><quantity>" (CMS-1500 box 24 shaded
+# area / UB-04 FL43). Every NDC below was verified against the FDA NDC Directory,
+# DailyMed and the CMS ASP NDC-HCPCS crosswalk (or the CDC vaccine NDC tables)
+# in December 2026. Values: (NDC, unit qualifier, quantity per HCPCS/CPT unit).
+#   ML = milliliters, UN = units (vials of powder are reported as whole vials).
 NDC_FOR_HCPCS = {
-    "J3301": ("00003029305", "ML", 1),     # triamcinolone 40 mg/mL, 1 mL vial
-    "90656": ("49281012488", "ML", 0.5),
-    "90707": ("00006468100", "UN", 1),
-    "90700": ("49281028610", "ML", 0.5),
-    "90716": ("00006482700", "UN", 1),
+    "J3301": ("00003029305", "ML", 0.25),    # Kenalog-40, 40 mg/mL 1 mL vial; 10 mg = 0.25 mL
+    "90707": ("00006468100", "ML", 0.5),     # M-M-R II, 10 single-dose vials
+    "90716": ("00006482700", "ML", 0.5),     # Varivax, 10 single-dose vials
+    "90700": ("49281028610", "ML", 0.5),     # Daptacel, 10 single-dose vials
+    "90713": ("49281086010", "ML", 0.5),     # IPOL, 5 mL multi-dose vial
+    "90744": ("00006409302", "ML", 0.5),     # Recombivax HB pediatric, 10 syringes
+    "90633": ("58160082552", "ML", 0.5),     # Havrix pediatric, 10 syringes
+    "90715": ("58160084252", "ML", 0.5),     # Boostrix, 10 syringes
+    "90734": ("58160082730", "ML", 0.5),     # Menveo (MenACWY-CRM), 10 vials
+    "90651": ("00006412102", "ML", 0.5),     # Gardasil 9, 10 syringes
+    "90750": ("58160084952", "ML", 0.5),     # Shingrix, 10 syringes
+    "J2405": ("00409475503", "ML", 0.5),     # ondansetron 4 mg/2 mL vials (Hospira); 1 mg = 0.5 mL
+    "J1885": ("25021070101", "ML", 0.5),     # ketorolac 30 mg/mL (Sagent); 15 mg = 0.5 mL
+    "J1100": ("63323016501", "ML", 0.25),    # dexamethasone 4 mg/mL (Fresenius Kabi); 1 mg = 0.25 mL
+    "J7030": ("00338004904", "ML", 1000),    # 0.9% NaCl 1000 mL bag (Baxter)
+    "J9271": ("00006302602", "ML", 0.04),    # Keytruda 100 mg/4 mL; 1 mg = 0.04 mL
+    "J9305": ("00002762301", "UN", 0.02),    # Alimta 500 mg vial (powder); 10 mg = 1/50 vial
+    "J9045": ("00703424801", "ML", 5),       # carboplatin 10 mg/mL 45 mL vial (Teva); 50 mg = 5 mL
+    "Q4081": ("55513014410", "ML", 0.01),    # Epogen 10,000 U/mL vials; 100 U = 0.01 mL
 }
+# Seasonal influenza vaccine (CPT 90656, Fluzone trivalent 0.5 mL syringes, carton
+# of 10): the NDC changes every season (July-June). Key = first year of the season.
+FLU_90656_NDC = {2025: "49281042550", 2026: "49281042650"}
+
+
+def ndc_for(code, units, service_date):
+    """Return the NDC supplemental string for a drug/vaccine line, or None."""
+    import math
+    if code == "90656":
+        season = service_date.year if service_date.month >= 7 else service_date.year - 1
+        ndc = FLU_90656_NDC.get(season)
+        return f"N4{ndc} ML{0.5 * units:g}" if ndc else None
+    if code not in NDC_FOR_HCPCS:
+        return None
+    ndc, unit, per = NDC_FOR_HCPCS[code]
+    qty = per * units
+    qty = math.ceil(qty - 1e-9) if unit == "UN" else round(qty, 3)
+    return f"N4{ndc} {unit}{qty:g}"
+
 
 # ---------------------------------------------------------------------------
 # UB-04 revenue codes (NUBC) with the standard abbreviated descriptions that
@@ -321,15 +376,20 @@ REVENUE_CODES = {
     "0200": ("ICU", 5400),
     "0206": ("ICU/INTERMEDIATE", 3600),
     "0250": ("PHARMACY", 0),
+    "0251": ("DRUGS/GENERIC", 0),
+    "0252": ("DRUGS/NONGENERIC", 0),
     "0258": ("IV SOLUTIONS", 0),
     "0260": ("IV THERAPY", 0),
     "0270": ("MED-SUR SUPPLIES", 0),
+    "0271": ("NONSTERILE SUPPLY", 0),
     "0272": ("STERILE SUPPLY", 0),
     "0278": ("SUPPLY/IMPLANTS", 0),
     "0300": ("LABORATORY", 0),
     "0301": ("LAB/CHEMISTRY", 0),
+    "0302": ("LAB/IMMUNOLOGY", 0),
     "0305": ("LAB/HEMATOLOGY", 0),
     "0306": ("LAB/BACT-MICRO", 0),
+    "0307": ("LAB/UROLOGY", 0),
     "0310": ("PATHOLOGY LAB", 0),
     "0320": ("DX X-RAY", 0),
     "0324": ("DX X-RAY/CHEST", 0),
@@ -339,22 +399,35 @@ REVENUE_CODES = {
     "0352": ("CT SCAN/BODY", 0),
     "0360": ("OR SERVICES", 0),
     "0370": ("ANESTHESIA", 0),
-    "0390": ("BLOOD STORAGE-PROC", 0),
+    "0381": ("BLOOD/PKD RED", 0),
+    "0391": ("BLOOD/ADMIN", 0),
     "0402": ("ULTRASOUND", 0),
     "0410": ("RESPIRATORY SVC", 0),
+    "0412": ("INHALATION SVC", 0),
     "0420": ("PHYSICAL THERP", 0),
     "0424": ("PHYS THERP/EVAL", 0),
+    "0430": ("OCCUPATION THER", 0),
+    "0434": ("OCCUP THERP/EVAL", 0),
+    "0440": ("SPEECH PATHOLOGY", 0),
+    "0444": ("SPEECH PATH/EVAL", 0),
+    "0460": ("PULMONARY FUNC", 0),
     "0450": ("EMERG ROOM", 0),
     "0480": ("CARDIOLOGY", 0),
     "0481": ("CARDIAC CATH LAB", 0),
+    "0483": ("ECHOCARDIOLOGY", 0),
     "0610": ("MRI", 0),
+    "0634": ("EPO/<10,000 UNITS", 0),
+    "0635": ("EPO/10,000+ UNITS", 0),
     "0636": ("DRUGS/DETAIL CODE", 0),
     "0710": ("RECOVERY ROOM", 0),
     "0720": ("LABOR ROOM/DELIVERY", 0),
     "0730": ("EKG/ECG", 0),
+    "0731": ("TELEMETRY", 0),
     "0750": ("GASTR-INTS SVS", 0),
     "0762": ("OBSERVATION ROOM", 0),
     "0821": ("HEMO/COMPOSITE", 0),
+    "0921": ("PERI VASCUL LAB", 0),
+    "0942": ("EDUC/TRAINING", 0),
 }
 
 # ---------------------------------------------------------------------------
@@ -384,10 +457,19 @@ MODIFIERS = {
     "RT": "Right side",
     "LT": "Left side",
     "XS": "Separate structure",
+    "QW": "CLIA-waived test",
+    "SL": "State-supplied vaccine (Vaccines for Children program)",
+    "JA": "Administered intravenously",
+    "G4": "Most recent URR reading of 70 to 74.9",
+    "G5": "Most recent URR reading of 75 or greater",
+    "V5": "Vascular access: any vascular catheter",
+    "V6": "Vascular access: arteriovenous graft",
+    "V7": "Vascular access: arteriovenous fistula",
 }
 
 # UB-04 code sets (subset)
-ADMISSION_TYPE = {"1": "Emergency", "2": "Urgent", "3": "Elective", "4": "Newborn"}
+ADMISSION_TYPE = {"1": "Emergency", "2": "Urgent", "3": "Elective", "4": "Newborn",
+                  "9": "Information not available"}
 POINT_OF_ORIGIN = {
     "1": "Non-health care facility point of origin",
     "2": "Clinic or physician's office",
@@ -405,9 +487,24 @@ TYPE_OF_BILL = {
     "0141": "Hospital non-patient (referenced diagnostic services)",
     "0721": "Clinic - hospital-based or independent renal dialysis facility",
 }
-VALUE_CODES = {"80": "Covered days", "81": "Non-covered days"}
-OCCURRENCE_CODES = {"11": "Onset of symptoms/illness", "05": "Accident/no medical or liability coverage"}
-CONDITION_CODES = {"39": "Private room medically necessary"}
+VALUE_CODES = {"48": "Hemoglobin reading", "80": "Covered days", "A8": "Patient weight (kg)",
+               "A9": "Patient height (cm)", "D5": "Result of last Kt/V reading"}
+OCCURRENCE_CODES = {"05": "Accident/no medical or liability coverage", "11": "Onset of symptoms/illness",
+                    "35": "Date treatment started for physical therapy", "51": "Date of last Kt/V reading"}
+CONDITION_CODES = {"71": "Full care in unit (hemodialysis)", "D1": "Claim change: changes to charges",
+                   "D2": "Claim change: revenue codes/HCPCS", "D9": "Claim change: any other change"}
+
+# Vaccine product codes (billed at $0.00 with modifier SL when state-supplied
+# through the Vaccines for Children program, i.e. Medicaid patients under 19)
+VACCINE_PRODUCTS = {"90633", "90651", "90653", "90656", "90662", "90700", "90707", "90713", "90715",
+                    "90716", "90734", "90744", "90750"}
+# Laboratory tests performed with CLIA-waived kits in an office (modifier QW for Medicare)
+CLIA_WAIVED = {"87880", "87804"}
+
+
+def is_lab_test(code):
+    """Pathology/laboratory CPT range 80047-89398 (needs a CLIA number on the claim)."""
+    return code.isdigit() and 80047 <= int(code) <= 89398
 
 
 def icd_description(code: str) -> str:

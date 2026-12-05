@@ -151,6 +151,8 @@ def name_lfm(name, commas=True):
     """LAST SUFFIX, FIRST, MI (NUCC convention)."""
     if not name:
         return None
+    if isinstance(name, str):      # e.g. "SAME" in CMS-1500 item 9 (Medigap)
+        return name
     last = name["last"] + (f" {name['suffix']}" if name.get("suffix") else "")
     parts = [last, name["first"]]
     if name.get("middle_initial"):

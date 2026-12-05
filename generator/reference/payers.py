@@ -6,7 +6,7 @@ synthetic. Electronic payer IDs listed here are the commonly published ones,
 used only for realism.
 """
 
-from .geography import MAC_BY_STATE, TRICARE_WEST
+from .geography import MAC_BY_STATE, MAC_CLAIMS_OFFICE, TRICARE_WEST
 
 # name, claims city/state/zip for the (synthetic) PO box, EDI payer id,
 # member-id format key, typical plan names
@@ -27,20 +27,23 @@ COMMERCIAL_WEIGHTS = [3.0, 3.5, 2.5, 0.8, 0.9]
 BCBS_PLANS = ["PPO", "BLUE CHOICE HMO", "BLUECARD PPO", "EPO"]
 
 MEDICARE_ADVANTAGE = [
-    ("HUMANA", ("LOUISVILLE", "KY", "40512"), "61101", "humana",
+    ("HUMANA MEDICARE", ("LOUISVILLE", "KY", "40512"), "61101", "humana",
      ["HUMANA GOLD PLUS HMO", "HUMANA CHOICE PPO"]),
-    ("UNITEDHEALTHCARE", ("SALT LAKE CITY", "UT", "84130"), "87726", "uhc_ma",
+    ("UNITEDHEALTHCARE MEDICARE", ("SALT LAKE CITY", "UT", "84130"), "87726", "uhc_ma",
      ["AARP MEDICARE ADVANTAGE CHOICE PPO", "AARP MEDICARE ADVANTAGE HMO"]),
     ("AETNA MEDICARE", ("LEXINGTON", "KY", "40512"), "60054", "aetna",
      ["AETNA MEDICARE PREMIER PPO", "AETNA MEDICARE ELITE HMO"]),
-    ("WELLCARE", ("TAMPA", "FL", "33631"), "14163", "wellcare",
+    ("WELLCARE MEDICARE", ("TAMPA", "FL", "33631"), "14163", "wellcare",
      ["WELLCARE NO PREMIUM HMO", "WELLCARE GIVEBACK PPO"]),
 ]
 
+# Medigap (Medicare supplement) insurers: name, plan, COBA Medigap claim-based ID.
+# Box 9d of a Medicare claim carries the 5-digit COBA ID (range 55000-59999); the
+# IDs below are synthetic values in that range.
 MEDIGAP = [
-    ("AARP MEDICARE SUPPLEMENT (UNITEDHEALTHCARE)", "AARP MEDICARE SUPPLEMENT PLAN G"),
-    ("MUTUAL OF OMAHA", "MEDICARE SUPPLEMENT PLAN G"),
-    ("CIGNA HEALTHCARE", "CIGNA MEDICARE SUPPLEMENT PLAN N"),
+    ("AARP MEDICARE SUPPLEMENT", "AARP MEDICARE SUPPLEMENT PLAN G", "55891"),
+    ("MUTUAL OF OMAHA", "MEDICARE SUPPLEMENT PLAN G", "56157"),
+    ("CIGNA MEDICARE SUPPLEMENT", "CIGNA MEDICARE SUPPLEMENT PLAN N", "57106"),
 ]
 
 EMPLOYERS = [
@@ -102,8 +105,8 @@ def member_id(rng, fmt):
 
 
 def group_number(rng, fmt):
-    if fmt == "aetna":
-        return _digits(rng, 7) + "-" + _digits(rng, 3) + "-" + _digits(rng, 5)
+    if fmt == "aetna":   # NUCC: no hyphens or spaces in group numbers
+        return _digits(rng, 7) + _digits(rng, 3) + _digits(rng, 5)
     if fmt == "uhc":
         return _digits(rng, 6)
     if fmt == "cigna":
@@ -128,10 +131,7 @@ def build_payer(rng, category, city_info):
             "display_name": f"MEDICARE PART B - {mac.upper()} ({jur})",
             "plan_name": "MEDICARE", "payer_id": None, "id_format": "mbi",
             "insurance_type": "MEDICARE",
-            "address": po_box_address(rng, *rng.choice([
-                ("NASHVILLE", "TN", "37202"), ("MECHANICSBURG", "PA", "17055"),
-                ("FARGO", "ND", "58108"), ("AUGUSTA", "GA", "30903"),
-                ("MADISON", "WI", "53708"), ("INDIANAPOLIS", "IN", "46206")])),
+            "address": po_box_address(rng, *MAC_CLAIMS_OFFICE[mac]),
             "mac": mac, "jurisdiction": jur,
         }
     if category == "medicare_advantage":
@@ -181,14 +181,12 @@ def build_secondary(rng, primary, city_info):
     """Pick a realistic secondary payer for a given primary, or None."""
     cat = primary["category"]
     if cat == "medicare":
-        if rng.random() < 0.3 and city_info[6] is not None:
+        if rng.random() < 0.3:
             # dual eligible: Medicaid is always the payer of last resort
-            sec = build_payer(rng, "medicaid", city_info)
-            sec["category"] = "medicaid"
-            return sec
-        name, plan = rng.choice(MEDIGAP)
+            return build_payer(rng, "medicaid", city_info)
+        name, plan, coba = rng.choice(MEDIGAP)
         return {"category": "medigap", "name": name, "display_name": name, "plan_name": plan,
-                "payer_id": None, "id_format": "uhc", "insurance_type": "OTHER",
+                "coba_id": coba, "payer_id": None, "id_format": "uhc", "insurance_type": "OTHER",
                 "address": po_box_address(rng, "OMAHA", "NE", "68175")}
     if cat == "commercial":
         # a second commercial plan (e.g. the spouse's employer plan) - from a different insurer

@@ -61,7 +61,8 @@ def write_split(data_dir, records):
     (data_dir / "splits").mkdir(parents=True, exist_ok=True)
     for name in ("dev", "eval"):
         ids = sorted(r["claim_id"] for r in records if r["split"] == name)
-        (data_dir / "splits" / f"{name}.txt").write_text("\n".join(ids) + "\n", encoding="utf-8", newline="\n")
+        (data_dir / "splits" / f"{name}.txt").write_text("".join(i + "\n" for i in ids),
+                                                         encoding="utf-8", newline="\n")
     write_manifest(data_dir / "manifest.csv", records)
 
 

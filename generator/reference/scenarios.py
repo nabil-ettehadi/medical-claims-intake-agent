@@ -17,9 +17,14 @@ Line ptr  : "all" -> point to the first (up to) 4 diagnoses, otherwise a list
             line is skipped if that code is not on the claim when
             requires=True).
 Special codes (resolved by the builder): "PREV" (age-specific preventive
-visit), "FLU" (flu vaccine + admin), "PEDS_VAX" (childhood vaccines),
+visit), "FLU" (flu vaccine + admin, age/payer specific), "PEDS_VAX" (childhood
+vaccines by age, ACIP schedule), "ADULT_VAX" (adult vaccines by age),
 "COLO" (screening vs diagnostic colonoscopy), "HOSPITAL_COURSE"
 (hospitalist daily visits).
+
+Diagnosis lists are post-processed by builder.apply_coding_rules() (ICD-10-CM
+combination codes, Excludes1 pairs, integral symptoms), so e.g. E11.9 + N18.x
+becomes E11.22 + N18.x on the claim.
 """
 
 ADULT_PAYERS = None  # None = any payer category whose age range fits
@@ -66,10 +71,10 @@ PROFESSIONAL = [
     P("well_child", "Pediatrics", ["11"], (1, 11), payers=NON_MEDICARE,
       dx=[("Z00.129",), ("Z23",)], lines=[L("PREV", [0]), L("PEDS_VAX")], weight=5),
     P("urgent_care_uti", "Urgent Care", ["20"], (18, 85), sex="F",
-      dx=[("N39.0",)], opt_dx=["R30.0", "R50.9"], opt_k=(0, 2),
+      dx=[("N39.0",)], opt_dx=["R50.9", "Z87.440"], opt_k=(0, 1),
       lines=[L(("99203", "99213", "99214")), L("81003", [0]), L("87086", [0], p=0.6)], weight=4),
     P("urgent_care_respiratory", "Urgent Care", ["20"], (2, 80),
-      dx=[("J02.0", "J02.9", "J06.9")], opt_dx=["R50.9", "R05.9"], opt_k=(0, 2),
+      dx=[("J02.0", "J02.9", "J06.9")], opt_dx=["J45.909", "F17.210"], opt_k=(0, 1),
       lines=[L(("99213", "99203", "99214")), L("87880", [0], p=0.6), L("87804", [0], p=0.3),
              L("87635", [0], p=0.3)], weight=4),
     P("telehealth_psychotherapy", "Psychology", ["10", "02"], (14, 75),
@@ -85,7 +90,7 @@ PROFESSIONAL = [
              L("97530", mods=["GP"], units=(1, 2), p=0.5), L("97112", mods=["GP"], p=0.3)],
       visits=(1, 4), visit_gap=(2, 4), referring="DN", weight=5),
     P("ortho_knee_injection", "Orthopedic Surgery", ["11"], (45, 90), side=True,
-      dx=[("M17.1{k}",)], opt_dx=["M25.56{k}", "E66.9"], opt_k=(0, 1),
+      dx=[("M17.1{k}",)], opt_dx=["E66.9", "I10"], opt_k=(0, 1),
       lines=[L(("99213", "99214"), mods=["25"]), L("20610", [0], mods=["{LR}"]),
              L("J3301", [0], units=(4, 4)), L("73562", [0], mods=["{LR}"], p=0.4)], weight=4),
     P("dermatology_lesions", "Dermatology", ["11"], (40, 90),
@@ -93,7 +98,7 @@ PROFESSIONAL = [
       lines=[L("99213", mods=["25"], p=0.5), L("17000", [0]), L("17003", [0], units=(2, 12), p=0.7),
              L("11102", ["D49.2"], mods=["59"], requires=True)], weight=3),
     P("cardiology_afib", "Cardiology", ["11"], (50, 92),
-      dx=[("I48.91",)], opt_dx=["I10", "Z79.01", "I25.10", "E78.5", "R00.2"], opt_k=(1, 3),
+      dx=[("I48.91",)], opt_dx=["I10", "Z79.01", "I25.10", "E78.5", "E66.9"], opt_k=(1, 3),
       lines=[L(("99214", "99215", "99204")), L("93000", [0]), L("93306", [0], p=0.35)], weight=3),
     P("ed_physician", "Emergency Medicine", ["23"], (18, 92), facility="hospital",
       dx=[("R07.9", "R07.89", "R10.9", "R55", "R51.9")], opt_dx=["I10", "E86.0"], opt_k=(0, 2),
@@ -132,9 +137,9 @@ PROFESSIONAL = [
       dx=[("S52.50{k}A",), ("W19.XXXA", "W01.0XXA")],
       lines=[L("25600", [0], mods=["{LR}"]), L("73110", [0], mods=["{LR}"])], weight=2),
     P("medicare_flu_shot", "Family Medicine", ["11"], (65, 95), payers=MEDICARE_ONLY,
-      dx=[("Z23",)], lines=[L("G0008", [0]), L("90656", [0])], weight=2),
+      dx=[("Z23",)], lines=[L("FLU")], weight=2),
     P("adult_vaccines", "Family Medicine", ["11"], (19, 64), payers=NON_MEDICARE,
-      dx=[("Z23",)], lines=[L("90471", [0]), L("90715", [0], p=0.6), L("90750", [0])], weight=1.5),
+      dx=[("Z23",)], lines=[L("ADULT_VAX")], weight=1.5),
     P("telehealth_followup", "Family Medicine", ["10", "02"], (18, 85),
       dx=[("I10", "E11.9", "J45.909", "K21.9", "G43.909", "E03.9")], opt_dx=["E78.5", "F41.1"],
       opt_k=(0, 2), lines=[L(("99213", "99214"), mods=["95"])], weight=2),
@@ -162,9 +167,19 @@ ANCILLARY_DEFAULTS = {
     "0450": ((1, 1), (2350, 3850)), "0480": ((1, 2), (600, 2900)), "0481": ((1, 1), (12000, 28000)),
     "0610": ((1, 1), (2650, 4200)), "0636": ((2, 15), (25, 400)), "0710": ((1, 1), (1200, 3200)),
     "0720": ((1, 1), (3500, 7800)), "0730": ((1, 3), (185, 185)),
+    "0251": ((4, 30), (12, 90)), "0252": ((1, 8), (60, 420)), "0260": ((1, 4), (180, 420)),
+    "0271": ((2, 12), (15, 95)), "0302": ((1, 3), (90, 260)), "0307": ((1, 2), (60, 180)),
+    "0381": ((1, 3), (450, 900)), "0391": ((1, 1), (350, 650)), "0412": ((2, 12), (75, 190)),
+    "0430": ((1, 4), (150, 260)), "0434": ((1, 1), (320, 420)), "0440": ((1, 3), (160, 280)),
+    "0444": ((1, 1), (330, 450)), "0460": ((1, 1), (280, 520)), "0731": ((1, 4), (240, 520)),
+    "0921": ((1, 1), (650, 1200)), "0942": ((1, 2), (90, 180)),
 }
 
 COMMON_ADMIT = [A("0250"), A("0258", p=0.8), A("0270", p=0.8), A("0301"), A("0305"), A("0730", p=0.5)]
+# Additional services seen on longer / more complex stays (one summary line per
+# revenue code; added to moderate and hard inpatient claims)
+EXTRA_ANCILLARIES = ["0251", "0252", "0260", "0271", "0302", "0306", "0307", "0402", "0412",
+                     "0430", "0434", "0440", "0444", "0460", "0636", "0731", "0921", "0942"]
 ED_ADMIT = [A("0450")]
 SURGICAL = [A("0360"), A("0370"), A("0710"), A("0272", p=0.7)]
 
@@ -172,22 +187,28 @@ SURGICAL = [A("0360"), A("0370"), A("0710"), A("0272", p=0.7)]
 def I(key, principal, drg, los, ancillaries, age, opt_dx=(), opt_k=(0, 2), req_dx=(), eci=(),
       procedures=(), sex=None, payers=None, weight=1.0, adm_type=("1",), origin=("1",),
       status=("01",), room="0120", icu=(0, 0), side=False, prior_auth_p=0.0, operating=False,
-      occurrence=None):
-    """Inpatient (TOB 0111) scenario. drg = (no CC/MCC, with CC, with MCC)."""
+      occurrence=None, cc_excl=(), attending="Hospitalist", operating_specialty=None):
+    """Inpatient (TOB 0111) scenario.
+
+    drg = (no CC/MCC, with CC, with MCC) - MS-DRG v43 numbers.
+    cc_excl = secondary codes that do not count as CC/MCC with this principal
+              (MS-DRG CC exclusion list), e.g. R65.20 with principal A41.9.
+    """
     return dict(form="UB-04", kind="inpatient", tob="0111", key=key, principal=principal, drg=drg,
                 los=los, ancillaries=ancillaries, age=age, opt_dx=list(opt_dx), opt_k=opt_k,
                 req_dx=list(req_dx), eci=list(eci), procedures=list(procedures), sex=sex,
                 payers=payers, weight=weight, adm_type=adm_type, origin=origin, status=status,
                 room=room, icu=icu, side=side, prior_auth_p=prior_auth_p, operating=operating,
-                occurrence=occurrence)
+                occurrence=occurrence, cc_excl=set(cc_excl), attending=attending,
+                operating_specialty=operating_specialty)
 
 
 INPATIENT = [
     I("ip_sepsis", ("A41.9",), ("872", "872", "871"), (3, 7), ED_ADMIT + COMMON_ADMIT + [A("0306"), A("0324", p=0.7)],
-      (40, 95), opt_dx=["R65.20", "N17.9", "E87.1", "E86.0", "I10", "E11.9", "N39.0", "G93.41"],
-      opt_k=(1, 4), icu=(0, 2), status=("01", "06", "03"), weight=3),
+      (40, 95), opt_dx=["N17.9", "J96.01", "E87.1", "E86.0", "I10", "E11.9", "N39.0", "G93.41"],
+      opt_k=(1, 4), icu=(0, 2), status=("01", "06", "03"), cc_excl=("R65.20",), weight=3),
     I("ip_pneumonia", ("J18.9",), ("195", "194", "193"), (2, 5), ED_ADMIT + COMMON_ADMIT + [A("0324"), A("0410")],
-      (30, 95), opt_dx=["J96.01", "E87.1", "J44.9", "I10", "E11.9", "F17.210", "E86.0"],
+      (30, 95), opt_dx=["J96.01", "E87.1", "J44.0", "I10", "E11.9", "F17.210", "E86.0"],
       opt_k=(0, 3), status=("01", "06"), weight=3),
     I("ip_heart_failure", ("I11.0",), ("291", "291", "291"), (3, 6),
       ED_ADMIT + COMMON_ADMIT + [A("0480"), A("0324", p=0.7)], (50, 95), req_dx=["I50.23"],
@@ -197,27 +218,29 @@ INPATIENT = [
     I("ip_nstemi_pci", ("I21.4",), ("322", "322", "321"), (2, 4),
       ED_ADMIT + COMMON_ADMIT + [A("0481"), A("0278", units=(1, 2), unit_charge=(2500, 6500))],
       (45, 90), opt_dx=["I25.10", "E78.5", "I10", "E11.9", "Z87.891", "N17.9"], opt_k=(1, 3),
-      procedures=["4A023N7", "027034Z"], icu=(1, 1), operating=True, weight=2),
+      procedures=["027034Z", "4A023N7"], icu=(1, 1), operating=True, attending="Cardiology", weight=2),
     I("ip_total_knee", ("M17.1{k}",), ("470", "470", "469"), (1, 3),
       COMMON_ADMIT + SURGICAL + [A("0278", units=(1, 1), unit_charge=(9000, 18000)), A("0424"), A("0420"), A("0320")],
       (55, 85), opt_dx=["E66.9", "I10", "E78.5", "Z68.30"], opt_k=(0, 2), procedures=["0SR{K}0J9"],
       side=True, adm_type=("3",), origin=("2",), status=("01", "06", "62"), prior_auth_p=0.8,
-      operating=True, weight=2.5),
+      operating=True, attending="Orthopedic Surgery", weight=2.5),
     I("ip_total_hip", ("M16.1{k}",), ("470", "470", "469"), (1, 3),
       COMMON_ADMIT + SURGICAL + [A("0278", units=(1, 1), unit_charge=(9000, 18000)), A("0424"), A("0420"), A("0320")],
       (55, 85), opt_dx=["E66.9", "I10", "E78.5"], opt_k=(0, 2), procedures=["0SR{H}0J9"],
       side=True, adm_type=("3",), origin=("2",), status=("01", "06", "62"), prior_auth_p=0.8,
-      operating=True, weight=1.5),
-    I("ip_lap_chole", ("K80.10",), ("419", "418", "417"), (1, 3),
+      operating=True, attending="Orthopedic Surgery", weight=1.5),
+    I("ip_lap_chole", ("K80.00", "K80.12"), ("419", "418", "417"), (1, 3),
       ED_ADMIT + COMMON_ADMIT + SURGICAL + [A("0402")], (25, 80), opt_dx=["E66.9", "I10", "E87.1"],
-      opt_k=(0, 2), procedures=["0FT44ZZ"], adm_type=("1", "2"), operating=True, weight=1.5),
-    I("ip_appendectomy", ("K35.80",), ("343", "342", "341"), (1, 3),
+      opt_k=(0, 2), procedures=["0FT44ZZ"], adm_type=("1", "2"), operating=True,
+      attending="General Surgery", weight=1.5),
+    I("ip_appendectomy", ("K35.80",), ("399", "398", "397"), (1, 3),
       ED_ADMIT + COMMON_ADMIT + SURGICAL + [A("0352")], (8, 70), opt_dx=["E86.0"], opt_k=(0, 1),
-      procedures=["0DTJ4ZZ"], operating=True, weight=1.5),
+      procedures=["0DTJ4ZZ"], operating=True, attending="General Surgery", weight=1.5),
     I("ip_vaginal_delivery", ("O80",), ("807", "807", "807"), (1, 3),
       [A("0250"), A("0258", p=0.8), A("0270"), A("0300"), A("0720"), A("0370", p=0.7)],
       (18, 42), sex="F", req_dx=["Z37.0", "Z3A.39"], procedures=["10E0XZZ"],
-      payers={"medicaid", "commercial", "tricare"}, adm_type=("2",), room="0122", weight=2),
+      payers={"medicaid", "commercial", "tricare"}, adm_type=("2",), room="0122", operating=True,
+      attending="Obstetrics Gynecology", weight=2),
     I("ip_stroke", ("I63.9",), ("066", "065", "064"), (2, 5),
       ED_ADMIT + COMMON_ADMIT + [A("0351"), A("0610", p=0.7), A("0420"), A("0424")], (50, 95),
       opt_dx=["I10", "E78.5", "I48.91", "E11.9", "N17.9"], opt_k=(1, 3),
@@ -228,11 +251,12 @@ INPATIENT = [
       ED_ADMIT + COMMON_ADMIT + SURGICAL + [A("0278", units=(1, 1), unit_charge=(4000, 9000)), A("0320"), A("0424"), A("0420")],
       (65, 95), opt_dx=["D62", "E87.1", "I10", "D64.9"], opt_k=(1, 3), eci=["W19.XXXA", "Y92.009"],
       procedures=["0QS{F}04Z"], side=True, status=("03", "62"), operating=True,
-      occurrence="05", weight=1.5),
+      operating_specialty="Orthopedic Surgery", occurrence="05", weight=1.5),
     I("ip_gi_bleed", ("K92.2",), ("379", "378", "377"), (2, 4),
-      ED_ADMIT + COMMON_ADMIT + [A("0750", units=(1, 1), unit_charge=(2800, 4200)), A("0310"), A("0390", p=0.6)],
+      ED_ADMIT + COMMON_ADMIT + [A("0750", units=(1, 1), unit_charge=(2800, 4200)), A("0310")],
       (40, 92), opt_dx=["D62", "I10", "Z79.01", "K21.9", "E86.0"], opt_k=(1, 3),
-      procedures=["0DB68ZX", "30233N1"], weight=1.5),
+      procedures=["0DB68ZX", "30233N1"], operating=True, operating_specialty="Gastroenterology",
+      weight=1.5),
     I("ip_gastroenteritis", ("A08.4",), ("392", "392", "391"), (1, 3), ED_ADMIT + COMMON_ADMIT,
       (18, 90), req_dx=["E86.0"], opt_dx=["E87.1", "N17.9", "I10"], opt_k=(0, 2), weight=1.5),
     I("ip_covid_pneumonia", ("U07.1",), ("179", "178", "177"), (3, 8),
@@ -243,13 +267,17 @@ INPATIENT = [
 
 def O(key, tob, dx, lines, age, opt_dx=(), opt_k=(0, 2), sex=None, payers=None, weight=1.0,
       visits=(1, 1), visit_gap=(7, 7), side=False, ed=False, eci=(), prior_auth_p=0.0,
-      medicare_under_65=False, value_codes=None, referring=False):
-    """Outpatient UB-04 scenario. Lines are L() specs whose code is (rev, hcpcs)."""
+      medicare_under_65=False, referring=False, monthly=False, attending="Family Medicine"):
+    """Outpatient UB-04 scenario. Lines are L() specs whose code is (rev, hcpcs).
+
+    monthly = repetitive service billed once per calendar month (PT, chemotherapy,
+              dialysis): every visit on the claim falls in the same month.
+    """
     return dict(form="UB-04", kind="outpatient", tob=tob, key=key, dx=dx, lines=lines, age=age,
                 opt_dx=list(opt_dx), opt_k=opt_k, sex=sex, payers=payers, weight=weight,
                 visits=visits, visit_gap=visit_gap, side=side, ed=ed, eci=list(eci),
                 prior_auth_p=prior_auth_p, medicare_under_65=medicare_under_65,
-                value_codes=value_codes, referring=referring)
+                referring=referring, monthly=monthly, attending=attending)
 
 
 OUTPATIENT = [
@@ -259,16 +287,17 @@ OUTPATIENT = [
         L(("0250", None), units=(1, 4), p=0.5)],
       (25, 90), opt_dx=["I10", "E78.5", "R00.2"], opt_k=(0, 2), ed=True, weight=3),
     O("op_ed_laceration", "0131", [("S01.81XA",)], [
-        L(("0450", "99283")), L(("0450", "12002")), L(("0270", None), units=(1, 3))],
+        L(("0450", "99283"), mods=["25"]), L(("0450", "12002")), L(("0270", None), units=(1, 3))],
       (5, 85), ed=True, eci=["W22.8XXA"], weight=1.5),
     O("op_ed_abdominal_pain", "0131", [("R10.31", "R10.9")], [
         L(("0450", ("99284", "99285"))), L(("0301", "80053")), L(("0305", "85025")),
-        L(("0300", "81003")), L(("0352", "74177")), L(("0260", "96374")), L(("0260", "96360"), p=0.6),
-        L(("0636", "J2405"), units=(4, 4)), L(("0636", "J1885"), p=0.6), L(("0258", "J7030"))],
+        L(("0300", "81003")), L(("0352", "74177")), L(("0260", "96374")), L(("0260", "96375")),
+        L(("0260", "96361")), L(("0636", "J2405"), units=(4, 4)), L(("0636", "J1885")),
+        L(("0258", "J7030"))],
       (18, 80), opt_dx=["K57.30", "E86.0"], opt_k=(0, 1), ed=True, weight=2),
     O("op_ed_uti", "0131", [("N39.0",)], [
         L(("0450", "99283")), L(("0300", "81003")), L(("0306", "87086"))],
-      (18, 90), opt_dx=["R30.0", "R50.9"], opt_k=(0, 2), sex="F", ed=True, weight=1.5),
+      (18, 90), opt_dx=["R50.9", "Z87.440"], opt_k=(0, 1), sex="F", ed=True, weight=1.5),
     O("op_mri_knee", "0131", [("M25.56{k}",)], [L(("0610", "73721"), mods=["{LR}"])],
       (18, 85), side=True, prior_auth_p=0.7, referring=True, weight=1.5),
     O("op_ct_head", "0131", [("R51.9", "G43.909")], [L(("0351", "70450"))], (18, 90),
@@ -276,33 +305,42 @@ OUTPATIENT = [
     O("op_colonoscopy", "0131", [("Z12.11",)], [
         L(("0750", "COLO")), L(("0310", "88305"), ["K63.5"], requires=True),
         L(("0370", None)), L(("0710", None)), L(("0250", None), units=(1, 3)), L(("0272", None), units=(1, 2))],
-      (45, 80), opt_dx=["K63.5", "K57.30"], opt_k=(0, 2), referring=True, weight=2),
-    O("op_chemotherapy", "0131", [("Z51.11",), ("C34.90",)], [
-        L(("0335", "96413")), L(("0335", "96415"), p=0.4), L(("0260", "96375")),
-        L(("0636", "J9271"), units=(200, 200)), L(("0636", "J2405"), units=(8, 8)),
+      (45, 80), opt_dx=["K63.5", "K57.30"], opt_k=(0, 2), referring=True,
+      attending="Gastroenterology", weight=2),
+    # Carboplatin + pemetrexed + pembrolizumab every 21 days (non-squamous NSCLC):
+    # one initial infusion (96413), two sequential infusions (96417), two IV-push
+    # pre-medications (96375 x2). Chemotherapy + immunotherapy -> Z51.11 and Z51.12.
+    O("op_chemotherapy", "0131", [("Z51.11",), ("Z51.12",), ("C34.90",)], [
+        L(("0335", "96413")), L(("0335", "96417"), units=(2, 2)), L(("0260", "96375"), units=(2, 2)),
+        L(("0636", "J9271"), units=(200, 200)), L(("0636", "J9305"), units=(80, 100)),
+        L(("0636", "J9045"), units=(10, 14)), L(("0636", "J2405"), units=(8, 8)),
         L(("0636", "J1100"), units=(12, 12)), L(("0258", "J7030"))],
-      (40, 85), opt_dx=["D64.9", "F17.210"], opt_k=(0, 1), visits=(1, 2), visit_gap=(21, 21),
-      prior_auth_p=0.8, weight=1.5),
+      (40, 85), opt_dx=["D64.9", "F17.210", "Z87.891", "I10"], opt_k=(0, 1), visits=(1, 2),
+      visit_gap=(21, 21), prior_auth_p=0.8, monthly=True, attending="Hematology Oncology", weight=1.5),
     O("op_observation", "0131", [("R07.89", "R55")], [
         L(("0450", "99285"), per_visit=False), L(("0762", "G0378"), units=(18, 40), per_visit=False),
         L(("0301", "80053"), per_visit=False), L(("0301", "84484"), units=(2, 3), per_visit=False),
         L(("0305", "85025"), per_visit=False), L(("0730", "93005"), per_visit=False),
-        L(("0480", "93306"), p=0.6, per_visit=False), L(("0250", None), units=(2, 6), per_visit=False)],
+        L(("0483", "93306"), p=0.6, per_visit=False), L(("0250", None), units=(2, 6), per_visit=False)],
       (40, 90), opt_dx=["I10", "E78.5", "E11.9"], opt_k=(1, 2), ed=True, weight=1.5),
     O("op_physical_therapy", "0131", [("M54.50", "M17.1{k}", "M75.101", "M25.56{k}")], [
         L(("0424", "97162"), mods=["GP"], first_only=True), L(("0420", "97110"), mods=["GP"], units=(1, 3)),
         L(("0420", "97140"), mods=["GP"], units=(1, 2), p=0.8), L(("0420", "97530"), mods=["GP"], p=0.5)],
-      (18, 85), side=True, visits=(2, 6), visit_gap=(2, 4), referring=True, weight=1.5),
+      (18, 85), side=True, visits=(2, 6), visit_gap=(2, 4), referring=True, monthly=True, weight=1.5),
+    # Non-patient specimen (TOB 014x): the hospital lab only receives a specimen, so
+    # no venipuncture; the ordering physician is reported as attending (FL76).
     O("op_reference_lab", "0141", [("E78.5", "E11.9", "E03.9")], [
         L(("0301", "80053"), p=0.8), L(("0301", "80061"), p=0.7), L(("0305", "85025"), p=0.6),
-        L(("0301", "84443"), p=0.5), L(("0301", "83036"), ["E11.9"], requires=True),
-        L(("0300", "36415"))],
-      (18, 90), opt_dx=["I10", "Z79.84"], opt_k=(0, 1), referring=True, weight=1),
+        L(("0301", "84443"), p=0.5), L(("0301", "83036"), ["E11.9"], requires=True)],
+      (18, 90), opt_dx=["I10", "Z79.84"], opt_k=(0, 1), weight=1),
+    # Monthly in-center hemodialysis (TOB 072x); sessions, ESA, labs and the ESRD
+    # value/occurrence/condition codes are generated by the builder.
     O("op_dialysis_month", "0721", [("I12.0",), ("N18.6",), ("Z99.2",)], [
         L(("0821", "90999"))], (30, 85), opt_dx=["E11.9", "D64.9"], opt_k=(0, 1),
-      visits=(11, 13), visit_gap=(2, 3), medicare_under_65=True,
-      payers={"medicare", "medicare_advantage", "medicaid", "commercial"},
-      value_codes=["A8", "A9"], weight=1.5),
+      medicare_under_65=True, payers={"medicare", "medicare_advantage", "medicaid", "commercial"},
+      monthly=True, attending="Nephrology", weight=1.5),
 ]
 
 INSTITUTIONAL = INPATIENT + OUTPATIENT
+SCENARIOS = {sc["key"]: sc for sc in PROFESSIONAL + INSTITUTIONAL}
+assert len(SCENARIOS) == len(PROFESSIONAL) + len(INSTITUTIONAL), "scenario keys must be unique"

@@ -30,7 +30,7 @@ def main(argv=None):
         cfg["split"]["seed"] = args.seed
 
     if args.command == "build":
-        build_dataset(cfg, args.config)
+        build_dataset(cfg)
         return 0
 
     out = Path(cfg["dataset"]["output_dir"])

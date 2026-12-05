@@ -31,10 +31,11 @@ stratify_on = ["form_type", "payer_category", "difficulty", "has_planted_issues"
 
 [difficulty]
 # Share of documents at each difficulty level (applied per form type).
-#   easy     - single page, few lines, one payer, clean data
+#   easy     - single page, few lines/diagnoses, one payer, mostly plain names
 #   moderate - more diagnoses / modifiers, sometimes secondary insurance,
-#              dependents, prior authorizations, resubmissions
+#              dependents, prior authorizations, corrected claims
 #   hard     - multi-page claims, secondary insurance, many lines/diagnoses
+# Planted billing problems (below) can occur at any difficulty level.
 easy = 0.40
 moderate = 0.45
 hard = 0.15
