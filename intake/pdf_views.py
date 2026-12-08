@@ -1,0 +1,95 @@
+"""Building block 1: the loader.
+
+Turns a claim PDF into the "views" a language model can read:
+
+    View             What the model gets                Function
+    ---------------  ---------------------------------  ----------------------
+    text, plain      the characters, in drawing order   extract_text_pages(..., "plain")
+    text, layout     the characters, spaced like page   extract_text_pages(..., "layout")
+    page images      a picture of each page (PNG)       render_page_images(...)
+    the PDF itself   the raw file; Claude reads both    read_pdf_bytes(...)
+                     its text and an image of each page
+
+Nothing here calls the model. This is plain, deterministic code: the same
+PDF always gives the same output.
+"""
+
+import io
+import logging
+from pathlib import Path
+
+import pypdfium2 as pdfium  # renders PDF pages to images (Google's PDFium engine)
+from pypdf import PdfReader  # reads the text stored inside a PDF
+
+# pypdf logs a warning when it meets rotated text. The CMS-1500 has two
+# vertical labels in its right margin ("PATIENT AND INSURED INFORMATION"...),
+# so the warning appears on every claim. We silence it to keep output readable.
+logging.getLogger("pypdf").setLevel(logging.ERROR)
+
+
+# =============================================================================
+# 1. The raw file
+# =============================================================================
+
+
+def read_pdf_bytes(pdf_path: Path) -> bytes:
+    """The PDF file exactly as stored on disk.
+
+    Used when we send the whole PDF to Claude and let the API do the
+    reading (Claude's PDF support extracts the text AND renders each page
+    to an image on Anthropic's side).
+    """
+    return Path(pdf_path).read_bytes()
+
+
+# =============================================================================
+# 2. Text extraction
+# =============================================================================
+
+
+def extract_text_pages(pdf_path: Path, mode: str = "plain") -> list[str]:
+    """The text of each page, one string per page.
+
+    A "text-based" PDF (like ours) stores every character together with its
+    x/y position on the page. pypdf reads those characters back. The mode
+    decides how they are put back together:
+
+    - "plain":  in the order they were drawn. Fast, but text from different
+                boxes on the same line gets glued together, and a checkbox
+                "X" ends up next to whichever label was drawn near it.
+    - "layout": pypdf places characters on a grid using their x/y position,
+                so columns and gaps survive. Closer to what a person sees.
+
+    A scanned paper claim has NO stored text (it's just a photo of a page),
+    so this view would come back empty. Real insurers then need OCR first.
+    """
+    if mode not in ("plain", "layout"):
+        raise ValueError(f"mode must be 'plain' or 'layout', got {mode!r}")
+    reader = PdfReader(pdf_path)
+    return [page.extract_text(extraction_mode=mode) for page in reader.pages]
+
+
+# =============================================================================
+# 3. Page images
+# =============================================================================
+
+
+def render_page_images(pdf_path: Path, dpi: int = 144) -> list[bytes]:
+    """A PNG picture of each page, one bytes object per page.
+
+    This is what a fax or a scanner would give us, minus the blur and the
+    skew. dpi = dots (pixels) per inch: our pages are 8.5 x 11 inches, so
+    144 dpi gives about 1224 x 1584 pixels. Higher dpi = sharper small print,
+    but more image tokens (cost). Very large images are scaled down by the
+    API anyway, so there is no point going much higher.
+    """
+    pdf = pdfium.PdfDocument(str(pdf_path))
+    scale = dpi / 72  # PDF coordinates are in points: 72 points = 1 inch
+    images = []
+    for page in pdf:
+        pil_image = page.render(scale=scale).to_pil()  # a Pillow image object
+        buffer = io.BytesIO()                          # an in-memory "file"
+        pil_image.save(buffer, format="PNG")
+        images.append(buffer.getvalue())
+    pdf.close()
+    return images
