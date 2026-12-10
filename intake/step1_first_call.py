@@ -17,7 +17,6 @@ What to look for:
 """
 
 import argparse
-import base64
 import json
 import sys
 import time
@@ -31,10 +30,10 @@ from intake.config import (
     pdf_path,
 )
 from intake.llm import cost_in_dollars, get_client
-from intake.pdf_views import extract_text_pages, read_pdf_bytes, render_page_images
+from intake.pdf_views import VIEWS, content_blocks
 from intake.step1_views import DEFAULT_CLAIMS
 
-ALL_VIEWS = ["plain", "layout", "image", "pdf"]
+ALL_VIEWS = VIEWS
 
 # =============================================================================
 # 1. The prompt
@@ -83,52 +82,12 @@ def expected_answers(claim_id: str) -> list[str]:
 # =============================================================================
 # 2. Building the message for each view
 # =============================================================================
-# A user message is a list of "content blocks". Text goes in a "text" block,
-# a picture in an "image" block, a PDF in a "document" block. Binary files
-# (PNG, PDF) are sent as base64: a way of writing bytes as plain letters so
-# they fit inside JSON.
-
-
-def to_base64(data: bytes) -> str:
-    return base64.standard_b64encode(data).decode("ascii")
+# The claim's content blocks (text, image or document) come from
+# pdf_views.content_blocks(); the questions follow as a text block.
 
 
 def build_content(claim_id: str, view: str) -> list[dict]:
-    pdf = pdf_path(claim_id)
-
-    if view in ("plain", "layout"):
-        pages = extract_text_pages(pdf, mode=view)
-        text = "\n\n".join(f"=== Page {i} ===\n{p}" for i, p in enumerate(pages, start=1))
-        # XML-style tags tell the model clearly where the claim starts and ends.
-        claim_blocks = [{"type": "text", "text": f"<claim>\n{text}\n</claim>"}]
-
-    elif view == "image":
-        claim_blocks = [
-            {
-                "type": "image",
-                "source": {"type": "base64", "media_type": "image/png", "data": to_base64(png)},
-            }
-            for png in render_page_images(pdf)  # one image block per page
-        ]
-
-    elif view == "pdf":
-        # Claude's PDF support: the API extracts the text AND an image of
-        # every page, so the model gets both views at once.
-        claim_blocks = [
-            {
-                "type": "document",
-                "source": {
-                    "type": "base64",
-                    "media_type": "application/pdf",
-                    "data": to_base64(read_pdf_bytes(pdf)),
-                },
-            }
-        ]
-
-    else:
-        raise ValueError(f"unknown view {view!r}")
-
-    return claim_blocks + [{"type": "text", "text": QUESTIONS}]
+    return content_blocks(pdf_path(claim_id), view) + [{"type": "text", "text": QUESTIONS}]
 
 
 # =============================================================================

@@ -10,10 +10,12 @@ Turns a claim PDF into the "views" a language model can read:
     the PDF itself   the raw file; Claude reads both    read_pdf_bytes(...)
                      its text and an image of each page
 
+Section 4 packs a view into "content blocks", the format the API expects.
 Nothing here calls the model. This is plain, deterministic code: the same
 PDF always gives the same output.
 """
 
+import base64
 import io
 import logging
 from pathlib import Path
@@ -93,3 +95,45 @@ def render_page_images(pdf_path: Path, dpi: int = 144) -> list[bytes]:
         images.append(buffer.getvalue())
     pdf.close()
     return images
+
+
+# =============================================================================
+# 4. Packing a view into content blocks for the API
+# =============================================================================
+# A user message is a list of "content blocks". Text goes in a "text" block,
+# a picture in an "image" block, a PDF in a "document" block. Binary files
+# (PNG, PDF) are sent as base64: a way of writing bytes as plain letters so
+# they fit inside JSON. (Used by Step 1b and by the extractor.)
+
+VIEWS = ["plain", "layout", "image", "pdf"]
+
+
+def to_base64(data: bytes) -> str:
+    return base64.standard_b64encode(data).decode("ascii")
+
+
+def content_blocks(pdf_path: Path, view: str) -> list[dict]:
+    """The claim as API content blocks, in the chosen view."""
+    if view in ("plain", "layout"):
+        pages = extract_text_pages(pdf_path, mode=view)
+        text = "\n\n".join(f"=== Page {i} ===\n{p}" for i, p in enumerate(pages, start=1))
+        # XML-style tags tell the LLM model clearly where the claim starts and ends.
+        return [{"type": "text", "text": f"<claim>\n{text}\n</claim>"}]
+
+    if view == "image":
+        return [
+            {"type": "image",
+             "source": {"type": "base64", "media_type": "image/png", "data": to_base64(png)}}
+            for png in render_page_images(pdf_path)  # one image block per page
+        ]
+
+    if view == "pdf":
+        # The API's PDF support extracts the text AND an image of every page,
+        # so the LLM model gets both views at once.
+        return [
+            {"type": "document",
+             "source": {"type": "base64", "media_type": "application/pdf",
+                        "data": to_base64(read_pdf_bytes(pdf_path))}}
+        ]
+
+    raise ValueError(f"unknown view {view!r}; choose one of {VIEWS}")

@@ -44,9 +44,10 @@ def cost_in_dollars(usage) -> float:
     """What one API call cost, from the `usage` object on the response.
 
     usage.input_tokens   tokens we sent (instructions + the claim)
-    usage.output_tokens  tokens Claude wrote, INCLUDING its hidden thinking.
-                         Claude Opus 5.5 always thinks before answering, and
-                         thinking is billed as output.
+    usage.output_tokens  tokens the LLM model wrote, INCLUDING any hidden
+                         thinking, which is billed as output. With adaptive
+                         thinking the LLM model decides how much to think,
+                         sometimes not at all.
     """
     return (
         usage.input_tokens * PRICE_PER_MTOK_INPUT

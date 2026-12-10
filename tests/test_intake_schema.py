@@ -69,3 +69,13 @@ def test_blank_boxes_written_as_empty_strings_become_none():
 def test_checkbox_rejects_a_value_the_form_does_not_offer():
     with pytest.raises(ValueError):
         schema.FederalTaxId.model_validate_json('{"number": "123456789", "type": "ITIN"}')
+
+
+def test_raw_schema_stays_within_api_limits():
+    """The raw schema (what the LLM model fills in) is what is actually sent to the API."""
+    from intake.extractor import RAW_JSON_SCHEMA
+    from intake.step2_schema import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS, count_limited_fields
+
+    unions, optionals = count_limited_fields(RAW_JSON_SCHEMA)
+    assert len(unions) <= MAX_UNION_FIELDS, unions
+    assert len(optionals) <= MAX_OPTIONAL_FIELDS, optionals

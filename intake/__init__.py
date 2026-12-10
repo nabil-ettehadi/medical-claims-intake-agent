@@ -11,4 +11,8 @@ Modules so far:
     step1_first_call.py - Step 1b: ask Claude the same questions with each view
     schema.py           - building block 2: the output schema for a CMS-1500 claim
     step2_schema.py     - Step 2: check the schema against the answer keys (no API)
+    raw_schema.py       - building block 3a: what the LLM model returns (values as printed)
+    normalize.py        - building block 3b: printed values -> final formats (plain Python)
+    extractor.py        - building block 3c: one claim in, one structured claim out
+    step3_extract_one.py - Step 3: extract one claim and compare it with the answer key
 """
