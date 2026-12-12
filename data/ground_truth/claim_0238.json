@@ -1,0 +1,451 @@
+{
+  "fields": {
+    "claim_id": "claim_0238",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "LAKEVIEW DIALYSIS CENTER",
+      "address": {
+        "line1": "5846 CHURCH ST",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016"
+      },
+      "phone": "(602) 555-0123",
+      "npi": "2839981109"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "72926275151",
+    "medical_record_number": "884849839",
+    "type_of_bill": "0721",
+    "federal_tax_id": "88-4055108",
+    "statement_period": {
+      "from": "2026-10-01",
+      "through": "2026-10-31"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "SMITH",
+        "first": "JOSE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8298 W MEADOW TRL",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016"
+      },
+      "date_of_birth": "1971-10-05",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [
+      "71"
+    ],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "51",
+        "date": "2026-10-10"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "SMITH",
+        "first": "JOSE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8298 W MEADOW TRL",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "48",
+        "amount": 10.5
+      },
+      {
+        "code": "A8",
+        "amount": 91.54
+      },
+      {
+        "code": "A9",
+        "amount": 180.0
+      },
+      {
+        "code": "D5",
+        "amount": 1.81
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-10-01",
+        "units": 1,
+        "total_charges": 254.72,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-10-01",
+        "units": 1,
+        "total_charges": 145.55,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-01",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-03",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-06",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-08",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-10",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-13",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-15",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-17",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-20",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-22",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-24",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-27",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-29",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5",
+          "V5"
+        ],
+        "rate": null,
+        "service_date": "2026-10-31",
+        "units": 1,
+        "total_charges": 564.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      }
+    ],
+    "total_charges": 8296.55,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-11-10",
+    "payers": [
+      {
+        "name": "AHCCCS (ARIZONA MEDICAID)",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "SMITH",
+          "first": "JOSE",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "014478717",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "I12.0",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "N18.6",
+        "poa": null
+      },
+      {
+        "code": "Z99.2",
+        "poa": null
+      },
+      {
+        "code": "E11.22",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1980420123",
+      "last": "WALKER",
+      "first": "EMILY"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "261QE0700X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_dialysis_month",
+    "setting": "outpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "AHCCCS (ARIZONA MEDICAID)",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 54,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "E11.22": "Type 2 diabetes mellitus with diabetic chronic kidney disease",
+        "I12.0": "Hypertensive CKD with stage 5 CKD or end stage renal disease",
+        "N18.6": "End stage renal disease",
+        "Z99.2": "Dependence on renal dialysis"
+      },
+      "cpt_hcpcs": {
+        "80053": "Comprehensive metabolic panel",
+        "85025": "Complete blood count with automated differential",
+        "90999": "Unlisted dialysis procedure, inpatient or outpatient"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0821": "HEMO/COMPOSITE"
+      }
+    },
+    "rng_key": "20261204:238:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "heavy",
+      "dpi": [
+        204,
+        98
+      ]
+    }
+  }
+}

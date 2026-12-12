@@ -1,0 +1,425 @@
+{
+  "fields": {
+    "claim_id": "claim_0222",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "EASTWOOD COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "4671 WELLNESS WAY",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46220"
+      },
+      "phone": "(317) 555-0101",
+      "npi": "2062436284"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "10799520",
+    "medical_record_number": "38918731",
+    "type_of_bill": "0111",
+    "federal_tax_id": "82-7247387",
+    "statement_period": {
+      "from": "2026-07-27",
+      "through": "2026-07-30"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "MACKENZIE",
+        "first": "YESENIA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8444 HIGHLAND RD",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      },
+      "date_of_birth": "1966-03-20",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-07-27",
+      "hour": "06",
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": "15",
+    "patient_discharge_status": "03",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "MACKENZIE",
+        "first": "YESENIA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8444 HIGHLAND RD",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2763.0,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 8289.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 58,
+        "total_charges": 4479.92,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 534.32,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 18,
+        "total_charges": 2117.16,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0272",
+        "description": "STERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 629.46,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0278",
+        "description": "SUPPLY/IMPLANTS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 9039.41,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 20,
+        "total_charges": 2843.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 1365.4,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0320",
+        "description": "DX X-RAY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 380.45,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 6233.46,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3527.41,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 963.04,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 410.63,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0434",
+        "description": "OCCUP THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 354.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1391.93,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0942",
+        "description": "EDUC/TRAINING",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 310.82,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      }
+    ],
+    "total_charges": 42870.41,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-08-10",
+    "payers": [
+      {
+        "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "MACKENZIE",
+          "first": "YESENIA",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "LDB163597988",
+        "group_name": "SILVERLINE TELECOM",
+        "group_number": "GS593516"
+      }
+    ],
+    "treatment_authorization_codes": [
+      "PA2554322438"
+    ],
+    "document_control_number": null,
+    "employer_names": [
+      "SILVERLINE TELECOM"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "M17.12",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "E66.9",
+        "poa": "Y"
+      },
+      {
+        "code": "F32.A",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "M17.12",
+    "patient_reason_diagnoses": [],
+    "pps_code": "470",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "0SRD0J9",
+      "date": "2026-07-27"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1763606393",
+      "last": "JAMES",
+      "first": "MICHELLE"
+    },
+    "operating_provider": {
+      "npi": "1763606393",
+      "last": "JAMES",
+      "first": "MICHELLE"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_total_knee",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS BLUECARD PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 60,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "E66.9": "Obesity, unspecified",
+        "F32.A": "Depression, unspecified",
+        "I10": "Essential (primary) hypertension",
+        "M17.12": "Unilateral primary osteoarthritis, left knee"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "0SRD0J9": "Replacement of left knee joint with synthetic substitute, cemented, open"
+      },
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0272": "STERILE SUPPLY",
+        "0278": "SUPPLY/IMPLANTS",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0320": "DX X-RAY",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0420": "PHYSICAL THERP",
+        "0424": "PHYS THERP/EVAL",
+        "0434": "OCCUP THERP/EVAL",
+        "0710": "RECOVERY ROOM",
+        "0942": "EDUC/TRAINING"
+      }
+    },
+    "rng_key": "20261204:222:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "mild",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

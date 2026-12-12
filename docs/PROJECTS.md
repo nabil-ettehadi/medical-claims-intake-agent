@@ -7,7 +7,7 @@ results table.
 
 ## 1. Claim Intake Agent (reads a claim PDF and turns it into structured data)
 
-- **Builds:** reads a PDF into checked JSON; a check, re-read and retry loop; per-field confidence
+- **Builds:** reads a PDF (digital, scanned or faxed) into checked JSON; a check, re-read and retry loop; per-field confidence
   scores; low-confidence fields sent to a person.
 - **Skills:** structured outputs, tool use, self-correction, and an evaluation harness measuring
   per-field accuracy, the share of claims that need no human touch, and cost and time per claim.
@@ -17,6 +17,24 @@ results table.
   what was done, where/when/by whom, how much, plus the service lines. Expand to every answer-key field
   once v1 is validated.
 - **Rule:** the extractor records what is printed and does not fix it. Fixing errors is Project 2's job.
+
+### Configuration chosen on the dev set
+
+The model, the input view and the effort level were chosen on the 50 dev CMS-1500 claims (36 digital,
+14 scanned or faxed), with one run per model, view and effort and the same prompt for every model.
+Accuracy of the values printed on the forms, pooled over each model's pdf and image runs:
+
+| Model (4 runs each) | Scanned or faxed (14 claims) | Digital PDFs (36 claims) | All 50 claims | Avg cost / claim |
+|---|---|---|---|---|
+| Opus 5.5 | 99.95% (2 wrong) | 100.00% (0 wrong) | 99.99% (2 wrong) | $0.0588 |
+| Sonnet 5.5 | 99.72% (12 wrong) | 99.96% (4 wrong) | 99.89% (16 wrong) | $0.0293 |
+| Haiku 5.5 | 99.63% (16 wrong) | 99.60% (43 wrong) | 99.61% (59 wrong) | $0.0019 |
+
+Rule: accuracy first, then cost, then latency, with the model chosen on its pooled accuracy so that one
+lucky run cannot decide. **Chosen: Opus 5.5, pdf view, low effort**: every value right on all 50 claims,
+$0.061 and 7.6 s per claim. The page-image view was 7% cheaper but misread one diagnosis code on a heavy
+fax. Full tables (scanned, digital and all claims, per run): [results/step4_dev_summary.md](../results/step4_dev_summary.md).
+These are dev numbers, used for the choice only; the final results come from the held-out eval split.
 
 ## 2. Claim Scrubber Agent (finds problems before the claim is submitted)
 

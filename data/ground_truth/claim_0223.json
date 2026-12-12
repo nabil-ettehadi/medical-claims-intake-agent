@@ -1,0 +1,366 @@
+{
+  "fields": {
+    "claim_id": "claim_0223",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "IDAHO MEDICAID",
+      "address": {
+        "line1": "PO BOX 352597",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "065603981108",
+      "name": {
+        "last": "COHEN",
+        "first": "EMILY",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "1837 MAPLE TRL",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83706"
+      },
+      "phone": "(208) 555-0174",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "IDAHO MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "COHEN",
+        "first": "EMILY",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1962-03-18",
+      "sex": "F",
+      "address": {
+        "line1": "1837 MAPLE TRL",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83706"
+      },
+      "phone": "(208) 555-0174",
+      "relationship_to_insured": "self",
+      "account_number": "PT479292"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-03-28"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "MASON THOMAS NP",
+      "npi": "1493143295"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M54.16"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-17",
+        "date_to": "2026-03-17",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 254.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323041602",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-03-17",
+        "date_to": "2026-03-17",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 99.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323041602",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-03-17",
+        "date_to": "2026-03-17",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 186.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323041602",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-03-17",
+        "date_to": "2026-03-17",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 212.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323041602",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-03-19",
+        "date_to": "2026-03-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 99.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323041602",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-03-19",
+        "date_to": "2026-03-19",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 93.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323041602",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-03-23",
+        "date_to": "2026-03-23",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 198.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323041602",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-03-23",
+        "date_to": "2026-03-23",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 186.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323041602",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-03-25",
+        "date_to": "2026-03-25",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 297.0,
+        "units": 3,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323041602",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-03-25",
+        "date_to": "2026-03-25",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 186.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1323041602",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "864573491",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1810.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MARK JAMES PT, DPT",
+      "date": "2026-03-28"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "CEDAR HILLS PHYSICAL THERAPY INC",
+      "address": {
+        "line1": "6599 FRANKLIN RD",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83706"
+      },
+      "phone": "(208) 555-0105",
+      "npi": "2139584819",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "IDAHO MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 63,
+    "rendering_provider": {
+      "name": "MARK JAMES PT, DPT",
+      "npi": "1323041602",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "hard",
+    "code_descriptions": {
+      "icd10cm": {
+        "M54.16": "Radiculopathy, lumbar region"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97162": "PT evaluation, moderate complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
+      }
+    },
+    "rng_key": "20261204:223:4",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "heavy",
+      "dpi": [
+        204,
+        98
+      ]
+    }
+  }
+}

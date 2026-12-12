@@ -15,4 +15,6 @@ Modules so far:
     normalize.py        - building block 3b: printed values -> final formats (plain Python)
     extractor.py        - building block 3c: one claim in, one structured claim out
     step3_extract_one.py - Step 3: extract one claim and compare it with the answer key
+    evaluate.py         - building block 4: the scorer (compare with the answer keys, break down)
+    step4_run_eval.py   - Step 4: the evaluation harness (run / score / compare whole runs)
 """

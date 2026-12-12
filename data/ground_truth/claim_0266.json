@@ -1,0 +1,262 @@
+{
+  "fields": {
+    "claim_id": "claim_0266",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "STONEBRIDGE HEALTH SYSTEM",
+      "address": {
+        "line1": "7036 MAPLE ST",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419"
+      },
+      "phone": "(612) 555-0108",
+      "npi": "2744774532"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "927381664",
+    "medical_record_number": "M84015060",
+    "type_of_bill": "0111",
+    "federal_tax_id": "58-2973657",
+    "statement_period": {
+      "from": "2026-06-08",
+      "through": "2026-06-10"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "YOUNG",
+        "first": "LISA",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6303 MARKET ST",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      },
+      "date_of_birth": "1990-02-21",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-06-08",
+      "hour": "20",
+      "type": "2",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "19",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0122",
+        "description": "OB/2BED",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2003.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4006.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 45,
+        "total_charges": 2745.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 772.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 762.84,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0300",
+        "description": "LABORATORY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 4405.15,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0720",
+        "description": "LABOR ROOM/DELIVERY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 6219.51,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      }
+    ],
+    "total_charges": 18912.2,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-06-24",
+    "payers": [
+      {
+        "name": "MINNESOTA MEDICAL ASSISTANCE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "YOUNG",
+          "first": "LISA",
+          "middle_initial": "H",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "753668714",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "O80",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z37.0",
+        "poa": null
+      },
+      {
+        "code": "Z3A.39",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "O80",
+    "patient_reason_diagnoses": [],
+    "pps_code": "807",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "10E0XZZ",
+      "date": "2026-06-09"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1074853387",
+      "last": "ROBINSON",
+      "first": "ROBERT"
+    },
+    "operating_provider": {
+      "npi": "1074853387",
+      "last": "ROBINSON",
+      "first": "ROBERT"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_vaginal_delivery",
+    "setting": "inpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "MINNESOTA MEDICAL ASSISTANCE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 36,
+    "length_of_stay": 2,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "O80": "Encounter for full-term uncomplicated delivery",
+        "Z37.0": "Single live birth",
+        "Z3A.39": "39 weeks gestation of pregnancy"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "10E0XZZ": "Delivery of products of conception, external approach"
+      },
+      "revenue": {
+        "0122": "OB/2BED",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0300": "LABORATORY",
+        "0720": "LABOR ROOM/DELIVERY"
+      }
+    },
+    "rng_key": "20261204:266:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "heavy",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

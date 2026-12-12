@@ -1,0 +1,217 @@
+{
+  "fields": {
+    "claim_id": "claim_0250",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "UNITEDHEALTHCARE COMMUNITY PLAN",
+      "address": {
+        "line1": "PO BOX 91225",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "301086602225",
+      "name": {
+        "last": "PARK",
+        "first": "MATEO",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6212 PINE ST",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      },
+      "phone": "(615) 555-0180",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "UNITEDHEALTHCARE COMMUNITY PLAN MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "PARK",
+        "first": "MATEO",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "date_of_birth": "1963-05-24",
+      "sex": "M",
+      "address": {
+        "line1": "6212 PINE ST",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      },
+      "phone": "(615) 555-0180",
+      "relationship_to_insured": "self",
+      "account_number": "1736644"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-09-11"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "J06.9",
+      "F17.210"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-09-07",
+        "date_to": "2026-09-07",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 246.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1946828955",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-09-07",
+        "date_to": "2026-09-07",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "87880",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 41.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1946828955",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-09-07",
+        "date_to": "2026-09-07",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "87635",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 137.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1946828955",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "879873994",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 424.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "DANIEL F DAVIS PA-C",
+      "date": "2026-09-11"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "NASHVILLE WALK-IN CLINIC PC",
+      "address": {
+        "line1": "5494 WALNUT PL",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      },
+      "phone": "(615) 555-0113",
+      "npi": "2982985212",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "urgent_care_respiratory",
+    "specialty": "Urgent Care",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "UNITEDHEALTHCARE COMMUNITY PLAN MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 63,
+    "rendering_provider": {
+      "name": "DANIEL F DAVIS PA-C",
+      "npi": "1946828955",
+      "taxonomy": "363A00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
+        "J06.9": "Acute upper respiratory infection, unspecified"
+      },
+      "cpt_hcpcs": {
+        "87635": "SARS-CoV-2 amplified probe technique (PCR)",
+        "87880": "Strep A antigen, rapid immunoassay",
+        "99214": "Office visit, established, moderate complexity"
+      }
+    },
+    "rng_key": "20261204:250:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "moderate",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

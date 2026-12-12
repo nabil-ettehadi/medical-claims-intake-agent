@@ -1,0 +1,255 @@
+{
+  "fields": {
+    "claim_id": "claim_0295",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "SUMMIT REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "3885 E HICKORY LN",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "phone": "(704) 555-0146",
+      "npi": "2027328279"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "34717358",
+    "medical_record_number": "M40006808",
+    "type_of_bill": "0131",
+    "federal_tax_id": "86-7751260",
+    "statement_period": {
+      "from": "2026-04-03",
+      "through": "2026-04-03"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "RODRIGUEZ",
+        "first": "ASHLEY",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "address": {
+        "line1": "7602 RIVER RD",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "date_of_birth": "1954-07-13",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-03",
+        "units": 3,
+        "total_charges": 340.71,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0272",
+        "description": "STERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-03",
+        "units": 2,
+        "total_charges": 181.08,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0310",
+        "description": "PATHOLOGY LAB",
+        "hcpcs": "88305",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-03",
+        "units": 1,
+        "total_charges": 498.84,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-03",
+        "units": 1,
+        "total_charges": 4187.26,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-03",
+        "units": 1,
+        "total_charges": 1979.94,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0750",
+        "description": "GASTR-INTS SVS",
+        "hcpcs": "45380",
+        "modifiers": [
+          "PT"
+        ],
+        "rate": null,
+        "service_date": "2026-04-03",
+        "units": 1,
+        "total_charges": 4394.57,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      }
+    ],
+    "total_charges": 11582.4,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-13",
+    "payers": [
+      {
+        "name": "MEDICARE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "RODRIGUEZ",
+          "first": "ASHLEY",
+          "middle_initial": "G",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "5VH6R13AU42",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "Z12.11",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "K63.5",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1794213920",
+      "last": "FLORES",
+      "first": "LIAM"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1497280374",
+        "last": "ORTIZ",
+        "first": "DOROTHY"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_colonoscopy",
+    "setting": "outpatient",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 71,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "K63.5": "Polyp of colon",
+        "Z12.11": "Encounter for screening for malignant neoplasm of colon"
+      },
+      "cpt_hcpcs": {
+        "45380": "Colonoscopy with biopsy, single or multiple",
+        "88305": "Surgical pathology, gross and microscopic, level IV"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0250": "PHARMACY",
+        "0272": "STERILE SUPPLY",
+        "0310": "PATHOLOGY LAB",
+        "0370": "ANESTHESIA",
+        "0710": "RECOVERY ROOM",
+        "0750": "GASTR-INTS SVS"
+      }
+    },
+    "rng_key": "20261204:295:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "mild",
+      "dpi": [
+        200,
+        200
+      ]
+    }
+  }
+}

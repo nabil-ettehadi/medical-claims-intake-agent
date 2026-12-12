@@ -1,0 +1,214 @@
+{
+  "fields": {
+    "claim_id": "claim_0239",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "HIGHLAND PARK HEALTH SYSTEM",
+      "address": {
+        "line1": "1990 HOSPITAL DR",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      },
+      "phone": "(804) 555-0135",
+      "npi": "2892267560"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "10739770",
+    "medical_record_number": "MR7055869",
+    "type_of_bill": "0131",
+    "federal_tax_id": "46-7525234",
+    "statement_period": {
+      "from": "2026-04-28",
+      "through": "2026-04-28"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "DAVIS",
+        "first": "RAJ",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8914 CHESTNUT ST",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      },
+      "date_of_birth": "1968-06-28",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-04-28",
+      "hour": "00",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "05",
+        "date": "2026-04-28"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-28",
+        "units": 1,
+        "total_charges": 133.35,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99283",
+        "modifiers": [
+          "25"
+        ],
+        "rate": null,
+        "service_date": "2026-04-28",
+        "units": 1,
+        "total_charges": 1586.3,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "12002",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-28",
+        "units": 1,
+        "total_charges": 1072.12,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      }
+    ],
+    "total_charges": 2791.77,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-05-03",
+    "payers": [
+      {
+        "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "DAVIS",
+          "first": "CHLOE",
+          "middle_initial": "H",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "KEE597897938",
+        "group_name": "HARBORVIEW SCHOOL DISTRICT",
+        "group_number": "WU354057"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "HARBORVIEW SCHOOL DISTRICT"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "S01.81XA",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "S01.81XA"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [
+      {
+        "code": "W22.8XXA",
+        "poa": null
+      }
+    ],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1881296127",
+      "last": "NGUYEN",
+      "first": "AHMED"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_ed_laceration",
+    "setting": "outpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS BLUECARD PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 57,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "S01.81XA": "Laceration w/o foreign body of other part of head, initial",
+        "W22.8XXA": "Striking against or struck by other objects, initial"
+      },
+      "cpt_hcpcs": {
+        "12002": "Simple repair of superficial wound, 2.6-7.5 cm",
+        "99283": "ED visit, low medical decision making"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0270": "MED-SUR SUPPLIES",
+        "0450": "EMERG ROOM"
+      }
+    },
+    "rng_key": "20261204:239:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

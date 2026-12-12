@@ -1,0 +1,194 @@
+{
+  "fields": {
+    "claim_id": "claim_0245",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "DENVER GENERAL HOSPITAL",
+      "address": {
+        "line1": "2126 RIVER RD",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
+      },
+      "phone": "(303) 555-0135",
+      "npi": "2326104199"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "327697749",
+    "medical_record_number": "M968673",
+    "type_of_bill": "0131",
+    "federal_tax_id": "45-5078909",
+    "statement_period": {
+      "from": "2026-05-05",
+      "through": "2026-05-05"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "BAKER",
+        "first": "EVELYN",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8005 CENTER ST",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      },
+      "date_of_birth": "1958-10-01",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "BAKER",
+        "first": "EVELYN",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8005 CENTER ST",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0610",
+        "description": "MRI",
+        "hcpcs": "73721",
+        "modifiers": [
+          "RT"
+        ],
+        "rate": null,
+        "service_date": "2026-05-05",
+        "units": 1,
+        "total_charges": 3425.88,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      }
+    ],
+    "total_charges": 3425.88,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-05-15",
+    "payers": [
+      {
+        "name": "HUMANA MEDICARE",
+        "health_plan_id": "61101",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "BAKER",
+          "first": "EVELYN",
+          "middle_initial": "C",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "H12884251",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [
+      "PA80187587"
+    ],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "M25.561",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1363655238",
+      "last": "HERNANDEZ",
+      "first": "HIEU"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1502087541",
+        "last": "MITCHELL",
+        "first": "EVELYN"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_mri_knee",
+    "setting": "outpatient",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "HUMANA GOLD PLUS HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 67,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "M25.561": "Pain in right knee"
+      },
+      "cpt_hcpcs": {
+        "73721": "MRI lower extremity joint without contrast"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0610": "MRI"
+      }
+    },
+    "rng_key": "20261204:245:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

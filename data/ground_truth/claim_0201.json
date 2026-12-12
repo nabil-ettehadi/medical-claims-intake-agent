@@ -1,0 +1,574 @@
+{
+  "fields": {
+    "claim_id": "claim_0201",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 2,
+    "billing_provider": {
+      "name": "MINNEAPOLIS GENERAL HOSPITAL",
+      "address": {
+        "line1": "4892 MILL DR",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55407"
+      },
+      "phone": "(612) 555-0142",
+      "npi": "2977617440"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "9907452164",
+    "medical_record_number": "MR288336685",
+    "type_of_bill": "0111",
+    "federal_tax_id": "41-3192763",
+    "statement_period": {
+      "from": "2026-07-10",
+      "through": "2026-07-13"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "BENNETT",
+        "first": "RAJ",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2522 UNION ST",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419"
+      },
+      "date_of_birth": "1969-03-10",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-07-10",
+      "hour": "07",
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": "13",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "BENNETT",
+        "first": "RAJ",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2522 UNION ST",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 1938.0,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 5814.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 57,
+        "total_charges": 8209.71,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0251",
+        "description": "DRUGS/GENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 29,
+        "total_charges": 1947.64,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0252",
+        "description": "DRUGS/NONGENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 1111.56,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 14,
+        "total_charges": 1550.92,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0271",
+        "description": "NONSTERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 368.16,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0278",
+        "description": "SUPPLY/IMPLANTS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 9848.26,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 18,
+        "total_charges": 2190.06,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0302",
+        "description": "LAB/IMMUNOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 184.1,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 444.99,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 652.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 323.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0320",
+        "description": "DX X-RAY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 1114.74,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 9762.22,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 4085.58,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0412",
+        "description": "INHALATION SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 1286.4,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 1411.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 388.84,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0430",
+        "description": "OCCUPATION THER",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 606.45,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0434",
+        "description": "OCCUP THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 385.79,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0444",
+        "description": "SPEECH PATH/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 382.49,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0460",
+        "description": "PULMONARY FUNC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 473.21,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2631.43,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 23
+      },
+      {
+        "revenue_code": "0921",
+        "description": "PERI VASCUL LAB",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 834.67,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 24
+      },
+      {
+        "revenue_code": "0942",
+        "description": "EDUC/TRAINING",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 193.72,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 25
+      }
+    ],
+    "total_charges": 56202.66,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-07-23",
+    "payers": [
+      {
+        "name": "MINNESOTA MEDICAL ASSISTANCE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "BENNETT",
+          "first": "RAJ",
+          "middle_initial": "P",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "9082314774",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [
+      "364375296"
+    ],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "M16.12",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E66.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
+      },
+      {
+        "code": "F32.A",
+        "poa": "Y"
+      },
+      {
+        "code": "E03.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "M16.12",
+    "patient_reason_diagnoses": [],
+    "pps_code": "470",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "0SRB0J9",
+      "date": "2026-07-10"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1996206870",
+      "last": "MARTIN",
+      "first": "LINDA"
+    },
+    "operating_provider": {
+      "npi": "1996206870",
+      "last": "MARTIN",
+      "first": "LINDA"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_total_hip",
+    "setting": "inpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "MINNESOTA MEDICAL ASSISTANCE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 57,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "hard",
+    "code_descriptions": {
+      "icd10cm": {
+        "E03.9": "Hypothyroidism, unspecified",
+        "E66.9": "Obesity, unspecified",
+        "E78.5": "Hyperlipidemia, unspecified",
+        "F32.A": "Depression, unspecified",
+        "G47.33": "Obstructive sleep apnea (adult) (pediatric)",
+        "I10": "Essential (primary) hypertension",
+        "M16.12": "Unilateral primary osteoarthritis, left hip",
+        "Z79.01": "Long term (current) use of anticoagulants",
+        "Z87.891": "Personal history of nicotine dependence"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "0SRB0J9": "Replacement of left hip joint with synthetic substitute, cemented, open"
+      },
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0251": "DRUGS/GENERIC",
+        "0252": "DRUGS/NONGENERIC",
+        "0270": "MED-SUR SUPPLIES",
+        "0271": "NONSTERILE SUPPLY",
+        "0278": "SUPPLY/IMPLANTS",
+        "0301": "LAB/CHEMISTRY",
+        "0302": "LAB/IMMUNOLOGY",
+        "0305": "LAB/HEMATOLOGY",
+        "0306": "LAB/BACT-MICRO",
+        "0307": "LAB/UROLOGY",
+        "0320": "DX X-RAY",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0412": "INHALATION SVC",
+        "0420": "PHYSICAL THERP",
+        "0424": "PHYS THERP/EVAL",
+        "0430": "OCCUPATION THER",
+        "0434": "OCCUP THERP/EVAL",
+        "0444": "SPEECH PATH/EVAL",
+        "0460": "PULMONARY FUNC",
+        "0710": "RECOVERY ROOM",
+        "0921": "PERI VASCUL LAB",
+        "0942": "EDUC/TRAINING"
+      }
+    },
+    "rng_key": "20261204:201:7",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "heavy",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

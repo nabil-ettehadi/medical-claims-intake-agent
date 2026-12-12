@@ -1,0 +1,204 @@
+{
+  "fields": {
+    "claim_id": "claim_0246",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "address": {
+        "line1": "PO BOX 565652",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "GKF860762304",
+      "name": {
+        "last": "JOHNSON",
+        "first": "ANA",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9474 COLLEGE PL",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46220"
+      },
+      "phone": "(317) 555-0189",
+      "policy_group_or_feca_number": "EK989280",
+      "date_of_birth": "1992-11-29",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "BCBS BLUECARD PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "JOHNSON",
+        "first": "ANA",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "date_of_birth": "1992-11-29",
+      "sex": "F",
+      "address": {
+        "line1": "9474 COLLEGE PL",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46220"
+      },
+      "phone": "(317) 555-0189",
+      "relationship_to_insured": "self",
+      "account_number": "488894"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": true
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-02-18"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": {
+      "date": "2026-02-15",
+      "qualifier": "431"
+    },
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "S52.501A",
+      "W01.0XXA"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-17",
+        "date_to": "2026-02-17",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "25600",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 683.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1542815109",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-17",
+        "date_to": "2026-02-17",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "73110",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 198.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1542815109",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "202334767",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 881.0,
+    "amount_paid": 50.0,
+    "physician_signature": {
+      "name": "OMAR ROBERTS DO",
+      "date": "2026-02-18"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "EASTWOOD ORTHOPEDIC GROUP PA",
+      "address": {
+        "line1": "4244 S WASHINGTON CT",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      },
+      "phone": "(317) 555-0139",
+      "npi": "2864346772",
+      "other_id": "ZZ207X00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "wrist_fracture",
+    "specialty": "Orthopedic Surgery",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS BLUECARD PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 33,
+    "rendering_provider": {
+      "name": "OMAR ROBERTS DO",
+      "npi": "1542815109",
+      "taxonomy": "207X00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "S52.501A": "Unspecified fracture of lower end of right radius, initial, closed",
+        "W01.0XXA": "Fall on same level from slipping/tripping w/o striking object, initial"
+      },
+      "cpt_hcpcs": {
+        "25600": "Closed treatment distal radial fracture, without manipulation",
+        "73110": "Wrist X-ray, 3 or more views"
+      }
+    },
+    "rng_key": "20261204:246:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

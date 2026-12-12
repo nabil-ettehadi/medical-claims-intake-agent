@@ -1,0 +1,377 @@
+{
+  "fields": {
+    "claim_id": "claim_0241",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "PORTLAND GENERAL HOSPITAL",
+      "address": {
+        "line1": "8061 GROVE TRL",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97204"
+      },
+      "phone": "(503) 555-0128",
+      "npi": "2386364741"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "289777332159",
+    "medical_record_number": "MR6322412",
+    "type_of_bill": "0111",
+    "federal_tax_id": "93-8019104",
+    "statement_period": {
+      "from": "2026-09-24",
+      "through": "2026-09-26"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "PEREZ",
+        "first": "LIN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8220 MAIN ST",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97214"
+      },
+      "date_of_birth": "1981-01-06",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-09-24",
+      "hour": "02",
+      "type": "2",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "19",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "PEREZ",
+        "first": "LIN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8220 MAIN ST",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97214"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 1995.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 3990.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 41,
+        "total_charges": 2831.46,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 413.28,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 1356.08,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0272",
+        "description": "STERILE SUPPLY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 734.16,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 786.5,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 951.36,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0360",
+        "description": "OR SERVICES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 9298.69,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0370",
+        "description": "ANESTHESIA",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3988.39,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 884.21,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3019.53,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0710",
+        "description": "RECOVERY ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1456.99,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      }
+    ],
+    "total_charges": 30265.65,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-10-08",
+    "payers": [
+      {
+        "name": "AMBETTER FROM CENTENE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "PEREZ",
+          "first": "LIN",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "U776614082",
+        "group_name": "COPPERLEAF HOSPITALITY",
+        "group_number": "665636"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "COPPERLEAF HOSPITALITY"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "K80.12",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E87.1",
+        "poa": "Y"
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.11",
+    "patient_reason_diagnoses": [],
+    "pps_code": "418",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "0FT44ZZ",
+      "date": "2026-09-24"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1082207907",
+      "last": "RIVERA",
+      "first": "WILLIAM"
+    },
+    "operating_provider": {
+      "npi": "1082207907",
+      "last": "RIVERA",
+      "first": "WILLIAM"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_lap_chole",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "AMBETTER BALANCED CARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 45,
+    "length_of_stay": 2,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "E87.1": "Hypo-osmolality and hyponatremia",
+        "G47.33": "Obstructive sleep apnea (adult) (pediatric)",
+        "K80.12": "Calculus of gallbladder w/ acute and chronic cholecystitis w/o obstruction",
+        "R10.11": "Right upper quadrant pain"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "0FT44ZZ": "Resection of gallbladder, percutaneous endoscopic approach"
+      },
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0272": "STERILE SUPPLY",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0360": "OR SERVICES",
+        "0370": "ANESTHESIA",
+        "0402": "ULTRASOUND",
+        "0450": "EMERG ROOM",
+        "0710": "RECOVERY ROOM",
+        "0730": "EKG/ECG"
+      }
+    },
+    "rng_key": "20261204:241:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "moderate",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

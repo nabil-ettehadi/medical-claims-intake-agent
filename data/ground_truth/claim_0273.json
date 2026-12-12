@@ -1,0 +1,301 @@
+{
+  "fields": {
+    "claim_id": "claim_0273",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "MAPLEWOOD REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "404 HOSPITAL DR",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35209"
+      },
+      "phone": "(205) 555-0140",
+      "npi": "2331450819"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "5606598167",
+    "medical_record_number": "MR53296674",
+    "type_of_bill": "0111",
+    "federal_tax_id": "88-0172658",
+    "statement_period": {
+      "from": "2026-06-09",
+      "through": "2026-06-12"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "RAMIREZ",
+        "first": "FATIMA",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2066 PINE PL",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35203"
+      },
+      "date_of_birth": "1970-08-27",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-06-09",
+      "hour": "10",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "09",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2641.0,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 7923.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 53,
+        "total_charges": 3113.75,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 939.7,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 17,
+        "total_charges": 673.37,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 2029.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 519.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 829.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 1552.64,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3341.99,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      }
+    ],
+    "total_charges": 21477.57,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-06-16",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "RAMIREZ",
+          "first": "FATIMA",
+          "middle_initial": "A",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "451280065",
+        "group_name": "SUMMIT RIDGE ENGINEERING",
+        "group_number": "282755"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "SUMMIT RIDGE ENGINEERING"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "J18.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": "R05.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "195",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1561354378",
+      "last": "WILSON",
+      "first": "ARJUN"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_pneumonia",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "UHC OPTIONS PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 55,
+    "length_of_stay": 3,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "J18.9": "Pneumonia, unspecified organism",
+        "R05.9": "Cough, unspecified"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0410": "RESPIRATORY SVC",
+        "0450": "EMERG ROOM",
+        "0730": "EKG/ECG"
+      }
+    },
+    "rng_key": "20261204:273:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

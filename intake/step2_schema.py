@@ -11,7 +11,7 @@ It does four things:
      the SCHEMA is wrong (the answer keys are the reference), so we fix it.
   3. Checks nothing is lost on the way: each value that comes out of the
      schema must equal the value in the answer key.
-  4. Counts the values per claim (the "fields" we will grade in Step 4) and
+  4. Counts the values per claim (the "fields" that evaluate.py grades) and
      prints one claim, flattened, so you can see what we'll compare.
 """
 
@@ -20,6 +20,7 @@ import json
 from anthropic import transform_schema
 
 from intake.config import OUTPUT_DIR, dev_claim_ids, ground_truth_path
+from intake.evaluate import flatten
 from intake.schema import Cms1500Claim, load_answer_key
 
 EXAMPLE_CLAIM = "claim_0006"
@@ -30,25 +31,7 @@ EXAMPLE_CLAIM = "claim_0006"
 # Comparing two nested JSON objects is easiest when both are flattened into
 # one level of "path -> value" pairs:
 #     {"patient": {"name": {"last": "HUSSAIN"}}}  ->  {"patient.name.last": "HUSSAIN"}
-# A list of objects gets an index:   service_lines[0].charges
-# A list of plain values (modifiers, pointers, diagnosis codes) stays ONE value,
-# because ["RT", "59"] vs ["59", "RT"] is a single right-or-wrong answer.
-# Step 4 will grade exactly these paths, one by one.
-
-
-def flatten(value, path: str = "") -> dict:
-    if isinstance(value, dict):
-        result = {}
-        for key, child in value.items():
-            result.update(flatten(child, f"{path}.{key}" if path else key))
-        return result
-    if isinstance(value, list) and value and all(isinstance(v, dict) for v in value):
-        result = {}
-        for i, child in enumerate(value):
-            result.update(flatten(child, f"{path}[{i}]"))
-        return result
-    return {path: value}  # a plain value, None, or a list of plain values
-
+# flatten() now lives in evaluate.py (Step 4), the module that grades these paths.
 
 # =============================================================================
 # 2. Save the schema (what Claude will see) and check the API limits

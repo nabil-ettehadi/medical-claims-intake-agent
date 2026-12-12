@@ -1,0 +1,352 @@
+{
+  "fields": {
+    "claim_id": "claim_0255",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "PRAIRIE VIEW MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "9219 WASHINGTON ST",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21218"
+      },
+      "phone": "(410) 555-0141",
+      "npi": "2454894504"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "490911839",
+    "medical_record_number": "MR295921385",
+    "type_of_bill": "0111",
+    "federal_tax_id": "84-4961764",
+    "statement_period": {
+      "from": "2026-05-13",
+      "through": "2026-05-18"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "DOS SANTOS",
+        "first": "CHRISTOPHER",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "7197 MADISON CT",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "date_of_birth": "1948-03-14",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-05-13",
+      "hour": "04",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "10",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-05-12"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 5.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2629.0,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 13145.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 31,
+        "total_charges": 1845.12,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0251",
+        "description": "DRUGS/GENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 903.45,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0252",
+        "description": "DRUGS/NONGENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 843.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 547.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 20,
+        "total_charges": 1521.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 661.04,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 472.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 774.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 1158.92,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0440",
+        "description": "SPEECH PATHOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 392.34,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2910.42,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      }
+    ],
+    "total_charges": 25175.59,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-05-20",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE MEDICARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "DOS SANTOS",
+          "first": "CHRISTOPHER",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "910198296",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "J44.1",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "J96.01",
+        "poa": "N"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "Z86.73",
+        "poa": null
+      },
+      {
+        "code": "M19.90",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "J44.1",
+    "patient_reason_diagnoses": [],
+    "pps_code": "190",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1863844159",
+      "last": "WRIGHT",
+      "first": "MASON"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_copd_exacerbation",
+    "setting": "inpatient",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "AARP MEDICARE ADVANTAGE HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 78,
+    "length_of_stay": 5,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "I10": "Essential (primary) hypertension",
+        "J44.1": "COPD with (acute) exacerbation",
+        "J96.01": "Acute respiratory failure with hypoxia",
+        "M19.90": "Unspecified osteoarthritis, unspecified site",
+        "Z86.73": "Personal history of TIA and cerebral infarction w/o residual deficits"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0251": "DRUGS/GENERIC",
+        "0252": "DRUGS/NONGENERIC",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0410": "RESPIRATORY SVC",
+        "0440": "SPEECH PATHOLOGY",
+        "0450": "EMERG ROOM"
+      }
+    },
+    "rng_key": "20261204:255:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

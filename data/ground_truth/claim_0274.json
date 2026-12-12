@@ -1,0 +1,216 @@
+{
+  "fields": {
+    "claim_id": "claim_0274",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JL)",
+      "address": {
+        "line1": "PO BOX 47724",
+        "line2": null,
+        "city": "MECHANICSBURG",
+        "state": "PA",
+        "zip": "17055"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "9Q84K42JJ11",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "ROBERTS",
+        "first": "KAREN",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "date_of_birth": "1947-09-21",
+      "sex": "F",
+      "address": {
+        "line1": "4867 GROVE CT",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15213"
+      },
+      "phone": "(412) 555-0155",
+      "relationship_to_insured": null,
+      "account_number": "070076"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-10-08"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "I48.91",
+      "Z79.01"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-06",
+        "date_to": "2026-10-06",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99204",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 432.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675971000",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-10-06",
+        "date_to": "2026-10-06",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "93000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 98.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675971000",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-10-06",
+        "date_to": "2026-10-06",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "93306",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 1672.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1675971000",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "832909781",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 2202.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MINH ABDULLAH DO",
+      "date": "2026-10-08"
+    },
+    "service_facility": {
+      "name": "PITTSBURGH HEART AND VASCULAR PLLC",
+      "address": {
+        "line1": "3094 WILLOW PL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "PITTSBURGH HEART AND VASCULAR PLLC",
+      "address": {
+        "line1": "3094 WILLOW PL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237"
+      },
+      "phone": "(412) 555-0102",
+      "npi": "2182985111",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "cardiology_afib",
+    "specialty": "Cardiology",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 79,
+    "rendering_provider": {
+      "name": "MINH ABDULLAH DO",
+      "npi": "1675971000",
+      "taxonomy": "207RC0000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "I48.91": "Unspecified atrial fibrillation",
+        "Z79.01": "Long term (current) use of anticoagulants"
+      },
+      "cpt_hcpcs": {
+        "93000": "ECG, routine 12-lead, with interpretation and report",
+        "93306": "Echocardiography, transthoracic, complete with Doppler",
+        "99204": "Office visit, new patient, moderate complexity"
+      }
+    },
+    "rng_key": "20261204:274:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "heavy",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

@@ -1,7 +1,7 @@
 """Step 3: extract ONE claim and compare it with the answer key, value by value.
 
 Run from the repo root:
-    python -m intake.step3_extract_one                       # claim_0006, PDF view
+    python -m intake.step3_extract_one                       # claim_0006, default view and effort
     python -m intake.step3_extract_one claim_0038            # the 2-page claim
     python -m intake.step3_extract_one claim_0038 --effort high --mismatches-only
 
@@ -23,35 +23,18 @@ import json
 import sys
 from dataclasses import asdict
 
-from intake.config import OUTPUT_DIR, check_is_dev_claim
+from intake.config import DEFAULT_EFFORT, DEFAULT_VIEW, MODEL, MODELS, OUTPUT_DIR, check_is_dev_claim
 from intake.extractor import extract_claim
 from intake.llm import get_client
 from intake.pdf_views import VIEWS
 from intake.schema import load_answer_key
-from intake.step2_schema import flatten
-
-MISSING = "<missing>"  # a path present on one side only
+from intake.evaluate import score_claim
 
 # =============================================================================
 # 1. Comparing the extraction with the answer key
 # =============================================================================
-
-
-def compare(claim_id: str, extracted) -> list[tuple[str, object, object, bool]]:
-    """Rows of (path, answer key value, extracted value, match?).
-
-    Both sides are flattened into path -> value pairs (Step 2). We walk the
-    union of their paths, so a value the extractor missed AND a value it
-    invented both show up.
-    """
-    truth = flatten(load_answer_key(claim_id).model_dump())
-    ours = flatten(extracted.model_dump())
-    paths = list(truth) + [p for p in ours if p not in truth]  # answer-key order first
-    rows = []
-    for path in paths:
-        expected, got = truth.get(path, MISSING), ours.get(path, MISSING)
-        rows.append((path, expected, got, expected == got))
-    return rows
+# The comparison itself lives in evaluate.py (Step 4), so one claim here and
+# claims in Step 4 are graded by exactly the same code.
 
 
 def short(value, width: int) -> str:
@@ -65,8 +48,8 @@ def short(value, width: int) -> str:
 # =============================================================================
 
 
-def print_report(result, rows, mismatches_only: bool) -> None:
-    print(f"\n{result.claim_id} | view {result.view} | stop_reason {result.stop_reason} | "
+def print_report(result, values, mismatches_only: bool) -> None:
+    print(f"\n{result.claim_id} | {result.model} | view {result.view} | stop_reason {result.stop_reason} | "
           f"{result.input_tokens:,} in / {result.output_tokens:,} out tokens | "
           f"{result.seconds:.1f} s | ${result.cost:.4f}")
 
@@ -78,14 +61,14 @@ def print_report(result, rows, mismatches_only: bool) -> None:
         print("\nEvery printed value converted cleanly (no problems).")
 
     print(f"\n    {'field':<42} {'answer key':<28} {'extracted':<28} ok?")
-    for path, expected, got, match in rows:
-        if mismatches_only and match:
+    for v in values:
+        if mismatches_only and v.correct:
             continue
-        mark = "ok" if match else "WRONG"
-        print(f"    {short(path, 42):<42} {short(expected, 28):<28} {short(got, 28):<28} {mark}")
+        mark = "ok" if v.correct else "WRONG"
+        print(f"    {short(v.path, 42):<42} {short(v.expected, 28):<28} {short(v.got, 28):<28} {mark}")
 
-    correct = sum(match for *_, match in rows)
-    print(f"\n{correct} of {len(rows)} values match the answer key ({correct / len(rows):.1%}).")
+    correct = sum(v.correct for v in values)
+    print(f"\n{correct} of {len(values)} values match the answer key ({correct / len(values):.1%}).")
 
 
 def save_outputs(result) -> None:
@@ -111,21 +94,24 @@ def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser(description="Extract one CMS-1500 claim and compare it.")
     parser.add_argument("claim", nargs="?", default="claim_0006", help="a dev CMS-1500 claim id")
-    parser.add_argument("--view", default="pdf", choices=VIEWS)
-    parser.add_argument("--effort", default="medium", choices=["low", "medium", "high", "xhigh", "max"])
+    parser.add_argument("--model", default=MODEL, choices=MODELS)
+    parser.add_argument("--view", default=DEFAULT_VIEW, choices=VIEWS)
+    parser.add_argument("--effort", default=DEFAULT_EFFORT, choices=["low", "medium", "high", "xhigh", "max"])
     parser.add_argument("--mismatches-only", action="store_true", help="hide the matching rows")
     args = parser.parse_args()
 
     check_is_dev_claim(args.claim)
     load_answer_key(args.claim)  # fails early if this is not a CMS-1500 claim
 
-    result = extract_claim(get_client(), args.claim, view=args.view, effort=args.effort)
+    result = extract_claim(get_client(), args.claim, view=args.view, effort=args.effort, model=args.model)
     if not result.ok:
         print(f"\nExtraction FAILED for {args.claim}: {result.error}")
         save_outputs(result)
         return
 
-    print_report(result, compare(args.claim, result.claim), args.mismatches_only)
+    truth = load_answer_key(args.claim).model_dump(mode="json")
+    score = score_claim(args.claim, truth, result.claim.model_dump(mode="json"), result.raw.model_dump())
+    print_report(result, score.values, args.mismatches_only)
     save_outputs(result)
 
 

@@ -1,0 +1,231 @@
+{
+  "fields": {
+    "claim_id": "claim_0289",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "NEBRASKA TOTAL CARE",
+      "address": {
+        "line1": "PO BOX 52837",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "257172991209",
+      "name": {
+        "last": "MARTINEZ",
+        "first": "ARTHUR",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "4672 MAGNOLIA TRL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "NEBRASKA TOTAL CARE MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "MARTINEZ",
+        "first": "ARTHUR",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "date_of_birth": "1999-10-31",
+      "sex": "M",
+      "address": {
+        "line1": "4672 MAGNOLIA TRL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
+      },
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "ACCT701409421"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-05-08"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": {
+      "date": "2026-04-27",
+      "qualifier": "431"
+    },
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "R55",
+      "E86.0",
+      "I10"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-29",
+        "date_to": "2026-04-29",
+        "place_of_service": "23",
+        "emergency": true,
+        "procedure_code": "99283",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "E"
+        ],
+        "charges": 334.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1026407191",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-04-29",
+        "date_to": "2026-04-29",
+        "place_of_service": "23",
+        "emergency": true,
+        "procedure_code": "93010",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 37.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1026407191",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "932163657",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 371.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MARGARET P KING DO",
+      "date": "2026-05-08"
+    },
+    "service_facility": {
+      "name": "CEDAR HILLS COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "3279 MONROE AVE",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102"
+      },
+      "npi": "2195571825"
+    },
+    "billing_provider": {
+      "name": "OMAHA EMERGENCY MEDICINE GROUP LLC",
+      "address": {
+        "line1": "4369 JEFFERSON TRL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68114"
+      },
+      "phone": "(402) 555-0103",
+      "npi": "2568405544",
+      "other_id": "ZZ207P00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ed_physician",
+    "specialty": "Emergency Medicine",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "NEBRASKA TOTAL CARE MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 26,
+    "rendering_provider": {
+      "name": "MARGARET P KING DO",
+      "npi": "1026407191",
+      "taxonomy": "207P00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "E86.0": "Dehydration",
+        "I10": "Essential (primary) hypertension",
+        "R55": "Syncope and collapse"
+      },
+      "cpt_hcpcs": {
+        "93010": "ECG, routine 12-lead, interpretation and report only",
+        "99283": "ED visit, low medical decision making"
+      }
+    },
+    "rng_key": "20261204:289:0",
+    "planted_issues": [
+      {
+        "type": "diagnosis_pointer_out_of_range",
+        "location": "Box 24E line 1",
+        "field_path": "service_lines[0].diagnosis_pointers",
+        "printed_value": [
+          "A",
+          "B",
+          "E"
+        ],
+        "expected_value": [
+          "A",
+          "B",
+          "C"
+        ],
+        "description": "Diagnosis pointer 'E' refers to a diagnosis that is not listed in box 21."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "mild",
+      "dpi": [
+        200,
+        200
+      ]
+    }
+  }
+}

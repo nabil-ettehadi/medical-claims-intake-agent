@@ -1,0 +1,256 @@
+{
+  "fields": {
+    "claim_id": "claim_0299",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "UNITEDHEALTHCARE MEDICARE",
+      "address": {
+        "line1": "PO BOX 50031",
+        "line2": null,
+        "city": "SALT LAKE CITY",
+        "state": "UT",
+        "zip": "84130"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "928976788",
+      "name": {
+        "last": "GREEN",
+        "first": "LUCAS",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2349 GROVE CT",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016"
+      },
+      "phone": "(602) 555-0170",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1953-05-02",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "AARP MEDICARE ADVANTAGE CHOICE PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "GREEN",
+        "first": "LUCAS",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "date_of_birth": "1953-05-02",
+      "sex": "M",
+      "address": {
+        "line1": "2349 GROVE CT",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016"
+      },
+      "phone": "(602) 555-0170",
+      "relationship_to_insured": "self",
+      "account_number": "ACCT480476261"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-11-16"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "EVELYN M SCOTT PA-C",
+      "npi": "1604943005"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M25.562"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-11-10",
+        "date_to": "2026-11-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 299.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1938786641",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-11-10",
+        "date_to": "2026-11-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 348.0,
+        "units": 3,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1938786641",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-11-10",
+        "date_to": "2026-11-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 110.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1938786641",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-11-10",
+        "date_to": "2026-11-10",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 124.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1938786641",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "410281735",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 881.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "FRANK MARTIN PT, DPT",
+      "date": "2026-11-16"
+    },
+    "service_facility": {
+      "name": "LAKEVIEW PHYSICAL THERAPY INC",
+      "address": {
+        "line1": "5554 MONROE DR",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85032"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "LAKEVIEW PHYSICAL THERAPY INC",
+      "address": {
+        "line1": "5554 MONROE DR",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85032"
+      },
+      "phone": "(602) 555-0115",
+      "npi": "2717072617",
+      "other_id": "ZZ225100000X"
+    }
+  },
+  "metadata": {
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "AARP MEDICARE ADVANTAGE CHOICE PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 73,
+    "rendering_provider": {
+      "name": "FRANK MARTIN PT, DPT",
+      "npi": "1938786641",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "M25.562": "Pain in left knee"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97162": "PT evaluation, moderate complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
+      }
+    },
+    "rng_key": "20261204:299:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

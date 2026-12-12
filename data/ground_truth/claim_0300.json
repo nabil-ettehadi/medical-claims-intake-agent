@@ -1,0 +1,316 @@
+{
+  "fields": {
+    "claim_id": "claim_0300",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "SUMMIT HEALTH SYSTEM",
+      "address": {
+        "line1": "3655 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27601"
+      },
+      "phone": "(919) 555-0106",
+      "npi": "2386904215"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "31791904213",
+    "medical_record_number": "MR325973",
+    "type_of_bill": "0111",
+    "federal_tax_id": "61-1175043",
+    "statement_period": {
+      "from": "2026-04-24",
+      "through": "2026-04-28"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "HALL",
+        "first": "WALTER",
+        "middle_initial": "T",
+        "suffix": "II"
+      },
+      "address": {
+        "line1": "7249 N ORCHARD AVE",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27615"
+      },
+      "date_of_birth": "1970-02-01",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-04-24",
+      "hour": "01",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "09",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 4.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2398.0,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2398.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0200",
+        "description": "ICU",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 6022.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 12044.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 710.48,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 516.15,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 2344.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 639.08,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 215.49,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 551.88,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 388.35,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3014.29,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      }
+    ],
+    "total_charges": 22822.32,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-30",
+    "payers": [
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "HALL",
+          "first": "WALTER",
+          "middle_initial": "T",
+          "suffix": "II"
+        },
+        "relationship_code": "18",
+        "unique_id": "W663114600",
+        "group_name": "LAKESHORE RETAIL GROUP",
+        "group_number": "610033340731856"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "LAKESHORE RETAIL GROUP"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "A41.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R50.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "872",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1735933800",
+      "last": "JONES",
+      "first": "AVA"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_sepsis",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "AETNA CHOICE POS II",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 56,
+    "length_of_stay": 4,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "A41.9": "Sepsis, unspecified organism",
+        "I10": "Essential (primary) hypertension",
+        "R50.9": "Fever, unspecified"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0200": "ICU",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0306": "LAB/BACT-MICRO",
+        "0324": "DX X-RAY/CHEST",
+        "0450": "EMERG ROOM"
+      }
+    },
+    "rng_key": "20261204:300:0",
+    "planted_issues": [
+      {
+        "type": "room_units_los_mismatch",
+        "location": "FL46 line 1",
+        "field_path": "service_lines[0].units",
+        "printed_value": 1,
+        "expected_value": 2,
+        "description": "Room & board units do not match the number of days between admission and discharge (minus ICU days)."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "mild",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

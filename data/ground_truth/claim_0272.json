@@ -1,0 +1,338 @@
+{
+  "fields": {
+    "claim_id": "claim_0272",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "HIGHLAND PARK COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "1417 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23233"
+      },
+      "phone": "(804) 555-0103",
+      "npi": "2876220882"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "33891242",
+    "medical_record_number": "MR209098713",
+    "type_of_bill": "0131",
+    "federal_tax_id": "82-7795208",
+    "statement_period": {
+      "from": "2026-04-04",
+      "through": "2026-04-04"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "THOMAS",
+        "first": "TERRELL",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9041 S GROVE PL",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23225"
+      },
+      "date_of_birth": "1959-11-27",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-04-04",
+      "hour": "11",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": "J7030",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-04",
+        "units": 1,
+        "total_charges": 58.51,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": "96374",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-04",
+        "units": 1,
+        "total_charges": 566.86,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": "96375",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-04",
+        "units": 1,
+        "total_charges": 225.52,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0260",
+        "description": "IV THERAPY",
+        "hcpcs": "96361",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-04",
+        "units": 1,
+        "total_charges": 225.52,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0300",
+        "description": "LABORATORY",
+        "hcpcs": "81003",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-04",
+        "units": 1,
+        "total_charges": 67.05,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-04",
+        "units": 1,
+        "total_charges": 256.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-04",
+        "units": 1,
+        "total_charges": 146.29,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0352",
+        "description": "CT SCAN/BODY",
+        "hcpcs": "74177",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-04",
+        "units": 1,
+        "total_charges": 4754.29,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99285",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-04",
+        "units": 1,
+        "total_charges": 4693.33,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J2405",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-04",
+        "units": 4,
+        "total_charges": 29.24,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0636",
+        "description": "DRUGS/DETAIL CODE",
+        "hcpcs": "J1885",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-04",
+        "units": 1,
+        "total_charges": 39.01,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      }
+    ],
+    "total_charges": 11061.62,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-15",
+    "payers": [
+      {
+        "name": "MEDICARE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "VIRGINIA CARDINAL CARE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "THOMAS",
+          "first": "TERRELL",
+          "middle_initial": "L",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "2NF3GM1XV53",
+        "group_name": null,
+        "group_number": null
+      },
+      {
+        "name": {
+          "last": "THOMAS",
+          "first": "TERRELL",
+          "middle_initial": "L",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "1050424523",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "R10.31",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "R10.31"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1252897503",
+      "last": "MILLER",
+      "first": "WALTER"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_ed_abdominal_pain",
+    "setting": "outpatient",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": "VIRGINIA CARDINAL CARE",
+    "secondary_payer_category": "medicaid",
+    "patient_age": 66,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "R10.31": "Right lower quadrant pain"
+      },
+      "cpt_hcpcs": {
+        "74177": "CT abdomen and pelvis with contrast",
+        "80053": "Comprehensive metabolic panel",
+        "81003": "Urinalysis, automated, without microscopy",
+        "85025": "Complete blood count with automated differential",
+        "96361": "IV infusion, hydration, each additional hour",
+        "96374": "IV push, single or initial substance/drug",
+        "96375": "IV push, each additional sequential new drug",
+        "99285": "ED visit, high medical decision making",
+        "J1885": "Injection, ketorolac tromethamine, per 15 mg",
+        "J2405": "Injection, ondansetron HCl, per 1 mg",
+        "J7030": "Infusion, normal saline solution, 1000 cc"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0258": "IV SOLUTIONS",
+        "0260": "IV THERAPY",
+        "0300": "LABORATORY",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0352": "CT SCAN/BODY",
+        "0450": "EMERG ROOM",
+        "0636": "DRUGS/DETAIL CODE"
+      }
+    },
+    "rng_key": "20261204:272:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "mild",
+      "dpi": [
+        200,
+        200
+      ]
+    }
+  }
+}

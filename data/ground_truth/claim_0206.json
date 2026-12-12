@@ -1,0 +1,550 @@
+{
+  "fields": {
+    "claim_id": "claim_0206",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 2,
+    "billing_provider": {
+      "name": "ATLANTA GENERAL HOSPITAL",
+      "address": {
+        "line1": "7173 CEDAR BLVD",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
+      },
+      "phone": "(404) 555-0101",
+      "npi": "2000971871"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "080838295703",
+    "medical_record_number": "83282833",
+    "type_of_bill": "0117",
+    "federal_tax_id": "36-7999190",
+    "statement_period": {
+      "from": "2026-03-06",
+      "through": "2026-03-12"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "O'CONNOR",
+        "first": "STEPHANIE",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6204 GROVE DR",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      },
+      "date_of_birth": "1974-10-22",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-03-06",
+      "hour": "19",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "13",
+    "patient_discharge_status": "01",
+    "condition_codes": [
+      "D9"
+    ],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 6.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2147.0,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 12882.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 33,
+        "total_charges": 3382.83,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0251",
+        "description": "DRUGS/GENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 22,
+        "total_charges": 801.68,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0252",
+        "description": "DRUGS/NONGENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 201.36,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 632.32,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 23,
+        "total_charges": 2380.73,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 15,
+        "total_charges": 3237.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0302",
+        "description": "LAB/IMMUNOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 359.82,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 746.13,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 760.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 131.68,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0351",
+        "description": "CT SCAN/HEAD",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2120.19,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0412",
+        "description": "INHALATION SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 721.26,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0420",
+        "description": "PHYSICAL THERP",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 947.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0424",
+        "description": "PHYS THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 348.21,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0430",
+        "description": "OCCUPATION THER",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 178.61,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0440",
+        "description": "SPEECH PATHOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 268.85,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0444",
+        "description": "SPEECH PATH/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 350.57,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3346.96,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0460",
+        "description": "PULMONARY FUNC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 442.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0731",
+        "description": "TELEMETRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 240.62,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0921",
+        "description": "PERI VASCUL LAB",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 849.17,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0942",
+        "description": "EDUC/TRAINING",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 172.84,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 23
+      }
+    ],
+    "total_charges": 35504.53,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-03-27",
+    "payers": [
+      {
+        "name": "OSCAR HEALTH",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "AMBETTER FROM CENTENE",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "O'CONNOR",
+          "first": "STEPHANIE",
+          "middle_initial": "N",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "OSC46137452",
+        "group_name": "LAKESHORE RETAIL GROUP",
+        "group_number": "001886"
+      },
+      {
+        "name": {
+          "last": "O'CONNOR",
+          "first": "DESHAWN",
+          "middle_initial": "T",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "U729754725",
+        "group_name": "SILVERLINE TELECOM",
+        "group_number": "913673"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": "70976762934030",
+    "employer_names": [
+      "LAKESHORE RETAIL GROUP"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "I63.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "I48.91",
+        "poa": "Y"
+      },
+      {
+        "code": "N17.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      },
+      {
+        "code": "D64.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      },
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "F32.A",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "I63.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "065",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1851028567",
+      "last": "MARTIN",
+      "first": "ISABELLA"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": "CORRECTED CLAIM - CORRECTED DIAGNOSIS CODES",
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_stroke",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "OSCAR BRONZE CLASSIC",
+    "secondary_payer": "AMBETTER FROM CENTENE",
+    "secondary_payer_category": "commercial",
+    "patient_age": 51,
+    "length_of_stay": 6,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "hard",
+    "code_descriptions": {
+      "icd10cm": {
+        "D64.9": "Anemia, unspecified",
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "E78.5": "Hyperlipidemia, unspecified",
+        "F32.A": "Depression, unspecified",
+        "G47.33": "Obstructive sleep apnea (adult) (pediatric)",
+        "I10": "Essential (primary) hypertension",
+        "I48.91": "Unspecified atrial fibrillation",
+        "I63.9": "Cerebral infarction, unspecified",
+        "N17.9": "Acute kidney failure, unspecified",
+        "Z87.891": "Personal history of nicotine dependence"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0251": "DRUGS/GENERIC",
+        "0252": "DRUGS/NONGENERIC",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0302": "LAB/IMMUNOLOGY",
+        "0305": "LAB/HEMATOLOGY",
+        "0306": "LAB/BACT-MICRO",
+        "0307": "LAB/UROLOGY",
+        "0351": "CT SCAN/HEAD",
+        "0412": "INHALATION SVC",
+        "0420": "PHYSICAL THERP",
+        "0424": "PHYS THERP/EVAL",
+        "0430": "OCCUPATION THER",
+        "0440": "SPEECH PATHOLOGY",
+        "0444": "SPEECH PATH/EVAL",
+        "0450": "EMERG ROOM",
+        "0460": "PULMONARY FUNC",
+        "0731": "TELEMETRY",
+        "0921": "PERI VASCUL LAB",
+        "0942": "EDUC/TRAINING"
+      }
+    },
+    "rng_key": "20261204:206:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "moderate",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

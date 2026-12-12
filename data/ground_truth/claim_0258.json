@@ -1,0 +1,193 @@
+{
+  "fields": {
+    "claim_id": "claim_0258",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "AETNA",
+      "address": {
+        "line1": "PO BOX 80107",
+        "line2": null,
+        "city": "EL PASO",
+        "state": "TX",
+        "zip": "79998"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W308200129",
+      "name": {
+        "last": "LARSON",
+        "first": "AISHA",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1011 W LAKE BLVD APT 60",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35209"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": "028917112957479",
+      "date_of_birth": "1973-11-20",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "AETNA CHOICE POS II"
+    },
+    "patient": {
+      "name": {
+        "last": "LARSON",
+        "first": "STEPHANIE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "2006-03-19",
+      "sex": "F",
+      "address": {
+        "line1": "1011 W LAKE BLVD APT 60",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35209"
+      },
+      "phone": null,
+      "relationship_to_insured": "child",
+      "account_number": "A251672"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-01-20"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "ETHAN JENSEN MD",
+      "npi": "1384559138"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M25.561"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-16",
+        "date_to": "2026-01-16",
+        "place_of_service": "22",
+        "emergency": null,
+        "procedure_code": "73721",
+        "modifiers": [
+          "26",
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 193.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1041016746",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "384081217",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 193.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "JAMES M NGUYEN DO",
+      "date": "2026-01-20"
+    },
+    "service_facility": {
+      "name": "BIRMINGHAM GENERAL HOSPITAL",
+      "address": {
+        "line1": "4602 WELLNESS WAY",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35209"
+      },
+      "npi": "2048845681"
+    },
+    "billing_provider": {
+      "name": "BIRMINGHAM IMAGING PHYSICIANS INC",
+      "address": {
+        "line1": "941 ADAMS RD",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35209"
+      },
+      "phone": "(205) 555-0112",
+      "npi": "2732847779",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "radiology_mri_knee_read",
+    "specialty": "Radiology",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "AETNA CHOICE POS II",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 19,
+    "rendering_provider": {
+      "name": "JAMES M NGUYEN DO",
+      "npi": "1041016746",
+      "taxonomy": "2085R0202X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "M25.561": "Pain in right knee"
+      },
+      "cpt_hcpcs": {
+        "73721": "MRI lower extremity joint without contrast"
+      }
+    },
+    "rng_key": "20261204:258:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "mild",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "fields": {
+    "claim_id": "claim_0203",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "PINECREST MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "4936 CEDAR BLVD",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709"
+      },
+      "phone": "(208) 555-0134",
+      "npi": "2783250063"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "5041037547",
+    "medical_record_number": "MR5748481",
+    "type_of_bill": "0111",
+    "federal_tax_id": "35-0316440",
+    "statement_period": {
+      "from": "2026-11-04",
+      "through": "2026-11-10"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "SULLIVAN",
+        "first": "LUIS",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3044 N PRAIRIE PL",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709"
+      },
+      "date_of_birth": "1935-01-12",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-11-04",
+      "hour": "09",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "11",
+    "patient_discharge_status": "06",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "SULLIVAN",
+        "first": "LUIS",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3044 N PRAIRIE PL",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 6.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2313.0,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 13878.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 36,
+        "total_charges": 1942.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 1550.52,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 462.69,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 1814.48,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 726.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 941.42,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2665.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0480",
+        "description": "CARDIOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 5559.24,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      }
+    ],
+    "total_charges": 29540.65,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-11-21",
+    "payers": [
+      {
+        "name": "MEDICARE PART A",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "SULLIVAN",
+          "first": "LUIS",
+          "middle_initial": "J",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "7A99EM4JC40",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "I13.0",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I50.23",
+        "poa": "Y"
+      },
+      {
+        "code": "N18.4",
+        "poa": "Y"
+      },
+      {
+        "code": "E55.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "I13.0",
+    "patient_reason_diagnoses": [],
+    "pps_code": "291",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1271957627",
+      "last": "PARK",
+      "first": "KEISHA"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_heart_failure",
+    "setting": "inpatient",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 91,
+    "length_of_stay": 6,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "E55.9": "Vitamin D deficiency, unspecified",
+        "I13.0": "Hypertensive heart and CKD with heart failure and stage 1-4/unsp CKD",
+        "I50.23": "Acute on chronic systolic (congestive) heart failure",
+        "N18.4": "Chronic kidney disease, stage 4 (severe)"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0450": "EMERG ROOM",
+        "0480": "CARDIOLOGY"
+      }
+    },
+    "rng_key": "20261204:203:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "moderate",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

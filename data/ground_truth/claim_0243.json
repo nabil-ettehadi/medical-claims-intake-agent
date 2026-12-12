@@ -1,0 +1,330 @@
+{
+  "fields": {
+    "claim_id": "claim_0243",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "BRIDGEWATER COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "4170 UNION WAY",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "phone": "(704) 555-0141",
+      "npi": "2020167989"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "624160372346",
+    "medical_record_number": "659683",
+    "type_of_bill": "0111",
+    "federal_tax_id": "58-8287404",
+    "statement_period": {
+      "from": "2026-06-30",
+      "through": "2026-07-08"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "WILLIAMS-BROWN",
+        "first": "YESENIA",
+        "middle_initial": "K",
+        "suffix": null
+      },
+      "address": {
+        "line1": "7845 PARK LN",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "date_of_birth": "1967-12-18",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-06-30",
+      "hour": "09",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "16",
+    "patient_discharge_status": "06",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-06-27"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "WILLIAMS-BROWN",
+        "first": "YESENIA",
+        "middle_initial": "K",
+        "suffix": null
+      },
+      "address": {
+        "line1": "7845 PARK LN",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 8.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2378.0,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 19024.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 31,
+        "total_charges": 3691.48,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 1275.23,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 623.84,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 1089.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 923.8,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 432.99,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 13,
+        "total_charges": 1390.87,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3298.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      }
+    ],
+    "total_charges": 31750.31,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-07-17",
+    "payers": [
+      {
+        "name": "NC MEDICAID",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WILLIAMS-BROWN",
+          "first": "YESENIA",
+          "middle_initial": "K",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "6903831147",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "U07.1",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "J12.82",
+        "poa": "Y"
+      },
+      {
+        "code": "J96.01",
+        "poa": "Y"
+      },
+      {
+        "code": "Z95.1",
+        "poa": null
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      },
+      {
+        "code": "I25.10",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R50.9",
+    "patient_reason_diagnoses": [],
+    "pps_code": "177",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1709542900",
+      "last": "ABDULLAH",
+      "first": "DAVID"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_covid_pneumonia",
+    "setting": "inpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "NC MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 58,
+    "length_of_stay": 8,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "I25.10": "Atherosclerotic heart disease of native coronary artery w/o angina",
+        "J12.82": "Pneumonia due to coronavirus disease 2019",
+        "J96.01": "Acute respiratory failure with hypoxia",
+        "R50.9": "Fever, unspecified",
+        "U07.1": "COVID-19",
+        "Z87.891": "Personal history of nicotine dependence",
+        "Z95.1": "Presence of aortocoronary bypass graft"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0410": "RESPIRATORY SVC",
+        "0450": "EMERG ROOM"
+      }
+    },
+    "rng_key": "20261204:243:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

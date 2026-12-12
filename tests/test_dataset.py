@@ -1,6 +1,6 @@
 """Consistency tests for the generated dataset.
 
-Run with:  python -m pytest -q          (add  -m "not slow"  to skip the rebuild test)
+Run with:  python -m pytest -q          (add  -m "not slow"  to skip the two rebuild tests)
 
 These tests check that
   * the committed data is exactly what the generator produces (reproducibility),
@@ -11,9 +11,12 @@ These tests check that
   * the claims follow real-world coding and billing rules (ICD-10-CM
     combination codes, business days, coordination of benefits, Medicare /
     Medicaid conventions, ESRD billing, stable provider identities ...),
-  * the dev/eval split is balanced.
+  * the dev/eval split is balanced,
+  * scanned and faxed claims are image-only PDFs, reproducible, and never
+    change the digital claims or their split.
 """
 
+import copy
 import csv
 import datetime as dt
 import hashlib
@@ -27,13 +30,16 @@ from pypdf import PdfReader
 
 from generator.builder import (UNSCHEDULED_PROF, apply_coding_rules, federal_holidays, is_business_day,
                                pick_dob, age_on)
-from generator.dataset import build_dataset, load_config
+from generator.dataset import build_dataset, load_config, plan_documents
 from generator.identity import CMS_STATE_CODES, CREDENTIAL_TAXONOMY, is_valid_npi
 from generator.issues import ISSUE_TYPES, resolve_path
 from generator.reference import codes as C
 from generator.reference.scenarios import SCENARIOS
+from generator.render.cms1500 import render_cms1500
 from generator.render.common import name_lfm, phone_parts, split_money
-from generator.split import assign_split
+from generator.render.scan import HEADER_IN, MARGIN_IN, PROFILES, WORK_DPI, _rng, degrade_pdf, placement
+from generator.render.ub04 import render_ub04
+from generator.split import assign_split, scanned_counts, split_records
 
 ROOT = Path(__file__).resolve().parents[1]
 CFG = load_config(ROOT / "config.toml")
@@ -51,7 +57,10 @@ def load_all():
 CLAIMS = load_all()
 CMS = [c for c in CLAIMS if c[0]["form_type"] == "CMS-1500"]
 UB = [c for c in CLAIMS if c[0]["form_type"] == "UB-04"]
+SCANNED = [c for c in CLAIMS if "capture" in c[1]]
 MANIFEST = list(csv.DictReader(open(DATA / "manifest.csv", newline="", encoding="utf-8")))
+DIGITAL_ROWS = [r for r in MANIFEST if r["source"] == "digital"]
+SCANNED_ROWS = [r for r in MANIFEST if r["source"] != "digital"]
 
 
 def planted(meta, kind):
@@ -76,9 +85,12 @@ def all_dx(fields):
 # counts, split, reproducibility
 # ---------------------------------------------------------------------------
 def test_counts_match_config():
-    forms = Counter(f["form_type"] for f, _ in CLAIMS)
-    assert forms["CMS-1500"] == CFG["dataset"]["n_cms1500"]
-    assert forms["UB-04"] == CFG["dataset"]["n_ub04"]
+    scanned = scanned_counts(CFG)
+    digital = Counter(r["form_type"] for r in DIGITAL_ROWS)
+    assert digital["CMS-1500"] == CFG["dataset"]["n_cms1500"]
+    assert digital["UB-04"] == CFG["dataset"]["n_ub04"]
+    assert Counter(r["form_type"] for r in SCANNED_ROWS) == {f: sum(n) for f, n in scanned.items()}
+    assert len(SCANNED) == len(SCANNED_ROWS)
     assert len(MANIFEST) == len(CLAIMS)
     assert len(list((DATA / "pdfs").glob("claim_*.pdf"))) == len(CLAIMS)
 
@@ -92,17 +104,46 @@ def test_every_scenario_and_issue_type_appears():
 
 def test_split_sizes_and_balance():
     n_dev = CFG["split"]["n_dev"]
-    dev = [r for r in MANIFEST if r["split"] == "dev"]
+    dev = [r for r in DIGITAL_ROWS if r["split"] == "dev"]
     assert len(dev) == n_dev
-    frac = n_dev / len(MANIFEST)
+    frac = n_dev / len(DIGITAL_ROWS)
     for key in CFG["split"]["stratify_on"]:
-        total, in_dev = Counter(r[key] for r in MANIFEST), Counter(r[key] for r in dev)
+        total, in_dev = Counter(r[key] for r in DIGITAL_ROWS), Counter(r[key] for r in dev)
         for value, n in total.items():
             # each stratum's dev share is within 1-2 documents of proportional
             assert abs(in_dev[value] - n * frac) <= 2, (key, value, in_dev[value], n * frac)
     split_files = {name: (DATA / "splits" / f"{name}.txt").read_text().split() for name in ("dev", "eval")}
-    assert set(split_files["dev"]) == {r["claim_id"] for r in dev}
+    assert set(split_files["dev"]) == {r["claim_id"] for r in MANIFEST if r["split"] == "dev"}
+    assert set(split_files["dev"]) | set(split_files["eval"]) == {r["claim_id"] for r in MANIFEST}
     assert not set(split_files["dev"]) & set(split_files["eval"])
+
+
+def test_scanned_share_is_the_same_in_dev_and_eval():
+    for form, (n_dev, n_eval) in scanned_counts(CFG).items():
+        rows = [r for r in SCANNED_ROWS if r["form_type"] == form]
+        dev = [r for r in rows if r["split"] == "dev"]
+        assert (len(dev), len(rows) - len(dev)) == (n_dev, n_eval)
+        all_dev = sum(r["split"] == "dev" for r in MANIFEST if r["form_type"] == form)
+        all_eval = sum(r["split"] == "eval" for r in MANIFEST if r["form_type"] == form)
+        assert abs(n_dev / all_dev - n_eval / all_eval) <= 1 / min(all_dev, all_eval), form
+        for key in ("source", "degradation"):        # capture type and severity are balanced too
+            for value, n in Counter(r[key] for r in rows).items():
+                in_dev = sum(r[key] == value for r in dev)
+                assert abs(in_dev - n * n_dev / len(rows)) <= 1.5, (form, key, value, in_dev)
+
+
+def test_scanned_section_never_changes_the_digital_plan_or_split():
+    """Removing or resizing [scanned] leaves the digital plan and the digital split exactly as they are.
+    (The digital FILES are checked byte for byte by the slow test below.)"""
+    without, bigger = copy.deepcopy(CFG), copy.deepcopy(CFG)
+    del without["scanned"]
+    bigger["scanned"].update(seed=1, n_cms1500_dev=20, n_ub04_eval=50)
+    assert plan_documents(without) == plan_documents(CFG) == plan_documents(bigger)
+    alone = split_records([dict(r) for r in DIGITAL_ROWS], without)
+    assert {r["claim_id"]: r["split"] for r in alone} == {r["claim_id"]: r["split"] for r in DIGITAL_ROWS}
+    # and re-splitting everything reproduces the committed split
+    again = split_records([dict(r) for r in MANIFEST], CFG)
+    assert [r["split"] for r in again] == [r["split"] for r in MANIFEST]
 
 
 def test_resplit_is_exact_and_deterministic():
@@ -127,13 +168,40 @@ def test_committed_data_is_reproducible(tmp_path, monkeypatch):
     assert _hashes(tmp_path / cfg["dataset"]["output_dir"]) == _hashes(DATA)
 
 
+@pytest.mark.slow
+def test_digital_claims_are_byte_identical_without_the_scanned_section(tmp_path, monkeypatch):
+    """A build without [scanned] writes exactly the committed digital PDFs and answer keys."""
+    cfg = load_config(ROOT / "config.toml")
+    del cfg["scanned"]
+    monkeypatch.chdir(tmp_path)
+    build_dataset(cfg, verbose=False)
+    built = _hashes(tmp_path / cfg["dataset"]["output_dir"])
+    digital = {r["claim_id"] for r in DIGITAL_ROWS}
+    committed = {path: h for path, h in _hashes(DATA).items()
+                 if path.startswith(("pdfs/", "ground_truth/")) and path.split("/")[1].split(".")[0] in digital}
+    assert len(committed) == 2 * len(digital)
+    assert {path: built.get(path) for path in committed} == committed
+    assert not any(path.split("/")[1].split(".")[0] not in digital for path in built
+                   if path.startswith(("pdfs/", "ground_truth/")))      # and no scanned claim at all
+
+
 # ---------------------------------------------------------------------------
 # PDF <-> answer key agreement (two-way, on the typed Courier text)
 # ---------------------------------------------------------------------------
-def courier_runs(claim_id):
+def typed_pdf(fields, meta, tmp_path):
+    """The PDF whose typed text to check: the claim's own, or for a scanned claim the
+    clean render it was captured from (the stored file has no text layer)."""
+    if "capture" not in meta:
+        return DATA / "pdfs" / f"{fields['claim_id']}.pdf"
+    path = tmp_path / f"{fields['claim_id']}_clean.pdf"
+    (render_cms1500 if fields["form_type"] == "CMS-1500" else render_ub04)(fields, path)
+    return path
+
+
+def courier_runs(pdf_path):
     """Typed (black Courier) text of each page, one string per drawString call."""
     pages = []
-    for page in PdfReader(DATA / "pdfs" / f"{claim_id}.pdf").pages:
+    for page in PdfReader(pdf_path).pages:
         runs = []
 
         def visit(text, cm, tm, font, size):
@@ -192,8 +260,8 @@ def tokens(text):
 
 
 @pytest.mark.parametrize("fields,meta", CLAIMS, ids=ids(CLAIMS))
-def test_pdf_matches_answer_key(fields, meta):
-    pages = courier_runs(fields["claim_id"])
+def test_pdf_matches_answer_key(fields, meta, tmp_path):
+    pages = courier_runs(typed_pdf(fields, meta, tmp_path))
     assert len(pages) == fields["page_count"]
     runs = [r for p in pages for r in p]
     allowed = {"X", "Y", "CONTINUED", "PAGE", "OF", "0001", "SIGNATURE", "ON", "FILE"}
@@ -218,8 +286,8 @@ def test_pdf_matches_answer_key(fields, meta):
 
 
 @pytest.mark.parametrize("fields,meta", CMS, ids=ids(CMS))
-def test_cms_total_only_on_last_page(fields, meta):
-    pages = courier_runs(fields["claim_id"])
+def test_cms_total_only_on_last_page(fields, meta, tmp_path):
+    pages = courier_runs(typed_pdf(fields, meta, tmp_path))
     for p in pages[:-1]:
         assert "CONTINUED" in p
     assert "CONTINUED" not in pages[-1]
@@ -383,10 +451,59 @@ def test_inpatient_days(fields, meta):
 
 
 def test_planted_issue_rate():
+    rate = CFG["difficulty"]["planted_issue_rate"]
     n_issue_docs = sum(1 for _, m in CLAIMS if m["planted_issues"])
-    expected = (round(CFG["difficulty"]["planted_issue_rate"] * CFG["dataset"]["n_cms1500"])
-                + round(CFG["difficulty"]["planted_issue_rate"] * CFG["dataset"]["n_ub04"]))
+    expected = round(rate * CFG["dataset"]["n_cms1500"]) + round(rate * CFG["dataset"]["n_ub04"])
+    expected += sum(round(rate * sum(n)) for n in scanned_counts(CFG).values())
     assert n_issue_docs == expected
+
+
+# ---------------------------------------------------------------------------
+# scanned and faxed claims
+# ---------------------------------------------------------------------------
+@pytest.mark.parametrize("fields,meta", SCANNED, ids=ids(SCANNED))
+def test_scanned_pdf_is_image_only(fields, meta):
+    row = next(r for r in MANIFEST if r["claim_id"] == fields["claim_id"])
+    capture = meta["capture"]
+    assert (row["source"], row["degradation"]) == (capture["source"], capture["severity"])
+    assert capture["dpi"] == list(PROFILES[(capture["source"], capture["severity"])]["dpi"])
+    reader = PdfReader(DATA / "pdfs" / f"{fields['claim_id']}.pdf")
+    assert len(reader.pages) == fields["page_count"]
+    for page in reader.pages:
+        assert not page.extract_text().strip()                           # no text layer
+        assert [round(float(v)) for v in page.mediabox[2:]] == [612, 792]  # US Letter
+        images = list(page["/Resources"]["/XObject"].values())
+        assert len(images) == 1
+        image = images[0].get_object()
+        assert image["/Filter"] == ("/DCTDecode" if capture["source"] == "scan" else ["/CCITTFaxDecode"])
+        assert image["/Width"] == round(8.5 * capture["dpi"][0])
+        assert image["/Height"] == round(11 * capture["dpi"][1])
+
+
+@pytest.mark.parametrize("claim_id", ["claim_0006", "claim_0002"])     # a CMS-1500 and a UB-04
+def test_skew_and_shift_never_push_a_mark_off_the_page_or_under_the_fax_header(claim_id):
+    import pypdfium2 as pdfium
+    pdf = pdfium.PdfDocument(DATA / "pdfs" / f"{claim_id}.pdf")
+    page = pdf[0].render(scale=WORK_DPI / 72, grayscale=True).to_pil().convert("L")
+    pdf.close()
+    marks = page.point(lambda v: 255 if v < 200 else 0)
+    margin = MARGIN_IN * WORK_DPI - 2                                    # 2 px for rounding
+    for top_in in (MARGIN_IN, HEADER_IN + 0.04):                         # scan, fax
+        for i in range(6):
+            angle, shift = placement(page, 2.0, 0.15, _rng(f"test:{i}"), top_in)   # the heaviest settings
+            left, top, right, bottom = marks.rotate(angle, translate=shift).getbbox()
+            assert left >= margin and right <= page.width - margin and bottom <= page.height - margin
+            assert top >= top_in * WORK_DPI - 2
+
+
+def test_capture_is_reproducible_and_seeded():
+    clean = (DATA / "pdfs" / "claim_0001.pdf").read_bytes()
+    for source in ("scan", "fax"):
+        a, _ = degrade_pdf(clean, source, "moderate", "key", sent="01/02/2026 09:00", sender="X", phone="1")
+        b, _ = degrade_pdf(clean, source, "moderate", "key", sent="01/02/2026 09:00", sender="X", phone="1")
+        c, _ = degrade_pdf(clean, source, "moderate", "other", sent="01/02/2026 09:00", sender="X", phone="1")
+        assert a == b and a != c
+        assert b"CreationDate" not in a and b"ModDate" not in a                  # no timestamps
 
 
 # ---------------------------------------------------------------------------

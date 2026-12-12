@@ -1,0 +1,192 @@
+{
+  "fields": {
+    "claim_id": "claim_0228",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "STONEBRIDGE REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "4146 HEALTH PKWY",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23233"
+      },
+      "phone": "(804) 555-0136",
+      "npi": "2842154462"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "768542412017",
+    "medical_record_number": "MR40983290",
+    "type_of_bill": "0131",
+    "federal_tax_id": "47-4001246",
+    "statement_period": {
+      "from": "2026-11-13",
+      "through": "2026-11-13"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "PARK",
+        "first": "HIEU",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8876 VALLEY PL",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23233"
+      },
+      "date_of_birth": "1997-04-18",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "PARK",
+        "first": "HIEU",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8876 VALLEY PL",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23233"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0351",
+        "description": "CT SCAN/HEAD",
+        "hcpcs": "70450",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-11-13",
+        "units": 1,
+        "total_charges": 2244.35,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      }
+    ],
+    "total_charges": 2244.35,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-11-20",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "PARK",
+          "first": "HIEU",
+          "middle_initial": "D",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "883665775",
+        "group_name": "CITY OF RIVERTON",
+        "group_number": "364402"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "CITY OF RIVERTON"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "R51.9",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1810539654",
+      "last": "RIVERA",
+      "first": "ANA"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1068102304",
+        "last": "LOPEZ",
+        "first": "GLORIA"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_ct_head",
+    "setting": "outpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "UHC CHOICE PLUS",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 29,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "R51.9": "Headache, unspecified"
+      },
+      "cpt_hcpcs": {
+        "70450": "CT head/brain without contrast"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0351": "CT SCAN/HEAD"
+      }
+    },
+    "rng_key": "20261204:228:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "heavy",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

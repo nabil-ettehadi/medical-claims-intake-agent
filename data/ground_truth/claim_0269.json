@@ -1,0 +1,278 @@
+{
+  "fields": {
+    "claim_id": "claim_0269",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "ST SEBASTIAN HOSPITAL",
+      "address": {
+        "line1": "2495 FOREST TRL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
+      },
+      "phone": "(412) 555-0121",
+      "npi": "2049697966"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "15399480",
+    "medical_record_number": "MR89291167",
+    "type_of_bill": "0111",
+    "federal_tax_id": "61-1814069",
+    "statement_period": {
+      "from": "2026-02-17",
+      "through": "2026-02-19"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "COHEN",
+        "first": "KAREN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8307 HICKORY PL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
+      },
+      "date_of_birth": "1988-05-10",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-02-17",
+      "hour": "02",
+      "type": "2",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "16",
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "COHEN",
+        "first": "ARTHUR",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8307 HICKORY PL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0122",
+        "description": "OB/2BED",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2753.0,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 5506.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 46,
+        "total_charges": 9614.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 92.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 759.64,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0300",
+        "description": "LABORATORY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 17,
+        "total_charges": 1660.22,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0720",
+        "description": "LABOR ROOM/DELIVERY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3518.93,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      }
+    ],
+    "total_charges": 21150.79,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-03-01",
+    "payers": [
+      {
+        "name": "HIGHMARK BLUE CROSS BLUE SHIELD",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "COHEN",
+          "first": "ARTHUR",
+          "middle_initial": "N",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "LUJ081129988",
+        "group_name": "CITY OF RIVERTON",
+        "group_number": "DN776467"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [
+      "CITY OF RIVERTON"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "O80",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z37.0",
+        "poa": null
+      },
+      {
+        "code": "Z3A.39",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "O80",
+    "patient_reason_diagnoses": [],
+    "pps_code": "807",
+    "external_cause_codes": [],
+    "principal_procedure": {
+      "code": "10E0XZZ",
+      "date": "2026-02-17"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1895804478",
+      "last": "SULLIVAN",
+      "first": "JOAN"
+    },
+    "operating_provider": {
+      "npi": "1895804478",
+      "last": "SULLIVAN",
+      "first": "JOAN"
+    },
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_vaginal_delivery",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS BLUECARD PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 37,
+    "length_of_stay": 2,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "O80": "Encounter for full-term uncomplicated delivery",
+        "Z37.0": "Single live birth",
+        "Z3A.39": "39 weeks gestation of pregnancy"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {
+        "10E0XZZ": "Delivery of products of conception, external approach"
+      },
+      "revenue": {
+        "0122": "OB/2BED",
+        "0250": "PHARMACY",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0300": "LABORATORY",
+        "0720": "LABOR ROOM/DELIVERY"
+      }
+    },
+    "rng_key": "20261204:269:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "moderate",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

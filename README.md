@@ -1,7 +1,8 @@
 # Synthetic US Medical Claims Dataset (CMS-1500 & UB-04)
 
-A reproducible generator and a ready-made dataset of **200 synthetic, realistic US medical
-insurance claims** as text-based PDFs, each with a JSON answer key. It is built for developing
+A reproducible generator and a ready-made dataset of **300 synthetic, realistic US medical
+insurance claims**, each with a JSON answer key: 200 digital PDFs and 100 scanned or faxed
+copies that are images only, as paper claims arrive in practice. It is built for developing
 and evaluating **document-extraction / agentic AI systems** on the kind of documents that health
 insurers and hospital revenue-cycle teams process every day.
 
@@ -15,6 +16,10 @@ insurers and hospital revenue-cycle teams process every day.
 |---|---|
 | ![CMS-1500 sample](docs/images/sample_cms1500.png) | ![UB-04 sample](docs/images/sample_ub04.png) |
 
+Scanned (left) and faxed (right) claims, top of the page:
+
+![A scanned and a faxed CMS-1500](docs/images/sample_scan_fax.png)
+
 **Roadmap:** three agentic AI projects will be built on this dataset (claim intake, claim
 scrubbing, claims Q&A). See **[docs/PROJECTS.md](docs/PROJECTS.md)**.
 
@@ -24,14 +29,18 @@ scrubbing, claims Q&A). See **[docs/PROJECTS.md](docs/PROJECTS.md)**.
 
 | | CMS-1500 | UB-04 | Total |
 |---|---:|---:|---:|
-| Documents | 120 | 80 | **200** |
-| Dev / eval split | 36 / 84 | 24 / 56 | **60 / 140** |
-| Settings | physician offices, urgent care, telehealth, labs, hospital-based physicians | 50 inpatient stays, 30 outpatient (ED, imaging, endoscopy, chemo, observation, PT, dialysis, lab) | all 58 scenario templates used |
-| Payers: Medicare / Medicare Advantage / Medicaid / Commercial / TRICARE | 29 / 17 / 24 / 45 / 5 | 19 / 11 / 16 / 31 / 3 | 66 distinct payer names |
-| Difficulty: easy / moderate / hard | 48 / 54 / 18 | 32 / 36 / 12 | |
-| Multi-page claims | 18 | 8 | 26 |
-| With secondary insurance | 13 | 10 | 23 |
-| With planted billing problems | 12 docs (14 problems) | 8 docs (10 problems) | 20 docs (10%), all 19 problem types |
+| Documents | 167 | 133 | **300** |
+| Digital PDFs (text layer) | 120 | 80 | 200 |
+| Scanned or faxed (images only) | 47 | 53 | 100 |
+| Dev / eval split | 50 / 117 | 40 / 93 | **90 / 210** |
+| Scanned or faxed share, dev / eval | 28% / 28% | 40% / 40% | |
+| Scans / faxes, mild-moderate-heavy | 8-9-6 / 8-10-6 | 9-11-7 / 9-10-7 | 17-20-13 / 17-20-13 |
+| Settings | physician offices, urgent care, telehealth, labs, hospital-based physicians | 79 inpatient stays, 54 outpatient (ED, imaging, endoscopy, chemo, observation, PT, dialysis, lab) | all 58 scenario templates used |
+| Payers: Medicare / Medicare Advantage / Medicaid / Commercial / TRICARE | 40 / 24 / 33 / 63 / 7 | 32 / 18 / 27 / 51 / 5 | 75 distinct payer names |
+| Difficulty: easy / moderate / hard | 67 / 75 / 25 | 53 / 60 / 20 | |
+| Multi-page claims | 26 | 17 | 43 |
+| With secondary insurance | 19 | 15 | 34 |
+| With planted billing problems | 17 docs (19 problems) | 13 docs (15 problems) | 30 docs (10%), all 19 problem types |
 
 **What makes it realistic**
 - **Real, current code sets:** ICD-10-CM diagnoses, ICD-10-PCS inpatient procedures, CPT/HCPCS with
@@ -60,6 +69,12 @@ scrubbing, claims Q&A). See **[docs/PROJECTS.md](docs/PROJECTS.md)**.
 - **Realistic payer mix:** Original Medicare (with the right regional contractor, the MAC, for each
   state, and Part A vs Part B), Medicare Advantage, state Medicaid programs and Medicaid managed-care
   plans, commercial insurers (UnitedHealthcare, Aetna, Cigna, local BCBS plans, marketplace plans) and TRICARE.
+- **Scanned and faxed copies:** a third of the claims are image-only PDFs with no text layer.
+  Scans are grayscale at 150-200 dpi with JPEG compression, lens blur, sensor noise, uneven
+  lighting, faded toner, skew and shift. Faxes are black and white at 204 x 196 dpi ("fine") or
+  204 x 98 dpi ("standard"), with speckle, broken strokes, noisy scan lines and the sending
+  machine's header line. Each comes at three severities; even "heavy" keeps every value legible,
+  so the answer keys stay exact.
 - **Planted problems** like those a claims-review team catches: wrong totals, deleted or non-billable ICD-10
   codes, bad NPI check digits, missing member IDs, duplicate lines, laterality conflicts,
   room-days vs length-of-stay mismatches, missing DRGs and more.
@@ -81,8 +96,8 @@ pip install -r requirements.txt          # exact versions: requirements-lock.txt
 The dataset is already committed in `data/`. To regenerate it:
 
 ```bash
-python -m generator build                # builds data/ from config.toml (about 2 s)
-python -m pytest -q                      # 2,000+ checks, incl. byte-for-byte reproducibility
+python -m generator build                # builds data/ from config.toml (about 40 s, mostly the scans)
+python -m pytest -q                      # 3,000+ checks, incl. byte-for-byte reproducibility
 ```
 
 Change the dev/eval split without touching any document:
@@ -90,6 +105,9 @@ Change the dev/eval split without touching any document:
 ```bash
 python -m generator split --n-dev 80 --seed 3   # or edit [split] in config.toml and run `split`
 ```
+
+`--n-dev` sets the number of digital dev documents. Scanned and faxed documents are split by the
+exact dev counts in `[scanned]`, so that dev and eval get the same scanned share.
 
 Render pages to PNG for a quick look (written to the git-ignored `previews/`):
 
@@ -102,13 +120,13 @@ python tools/render_previews.py claim_0001 claim_0002
 ## Repository layout
 
 ```
-config.toml                 <- every knob: counts, seeds, difficulty mix, payer mix, error rate, split
+config.toml                 <- every knob: counts, seeds, difficulty mix, payer mix, error rate, split, scans
 generator/
   __main__.py               <- CLI: `python -m generator build | split`
   dataset.py                <- plans quotas, builds every claim, writes PDFs/JSON/manifest
   builder.py                <- turns a scenario into a structured claim (the answer key)
   issues.py                 <- plants realistic billing problems and records them
-  split.py                  <- stratified dev/eval split
+  split.py                  <- stratified dev/eval split (digital and scanned documents separately)
   identity.py               <- synthetic people, addresses, providers, NPIs (Luhn), EINs
   reference/
     codes.py                <- ICD-10-CM/PCS, CPT/HCPCS, revenue, POS, modifiers, NDCs, charges
@@ -118,14 +136,16 @@ generator/
   render/
     cms1500.py, ub04.py     <- draw the official form layouts (reportlab)
     common.py               <- drawing + print-formatting helpers
+    scan.py                 <- scanner and fax models: clean PDF -> image-only PDF
 tests/test_dataset.py       <- PDF-vs-answer-key (two-way), coding-rule, consistency and reproducibility tests
 tools/render_previews.py    <- PDF -> PNG previews
 docs/SCHEMA.md              <- answer-key schema, box/FL mapping, X12 837 mapping, issue types
 docs/PROJECTS.md            <- the three agent projects built on this dataset
 data/
-  pdfs/claim_0001.pdf ...   <- the documents (selectable text, no OCR needed)
+  pdfs/claim_0001.pdf ...   <- the documents: 0001-0200 digital (selectable text), 0201-0300 scanned or faxed
   ground_truth/claim_0001.json ...
-  manifest.csv              <- one row per document: split, form, scenario, payer, difficulty, issues ...
+  manifest.csv              <- one row per document: split, form, source (digital/scan/fax), degradation,
+                               scenario, payer, difficulty, issues ...
   splits/dev.txt, eval.txt
 ```
 
@@ -137,21 +157,26 @@ Each `data/ground_truth/claim_XXXX.json` has:
   for money, structured names). This is what an extraction agent should output.
 - **`metadata`**: what is *not* on the form: scenario, difficulty, payer category, descriptions of
   every printed code and **`planted_issues`** (location, `field_path` into `fields`, printed value,
-  correct value, explanation).
+  correct value, explanation). Scanned and faxed claims also have **`capture`** (source, severity,
+  resolution in dpi).
 
 Full field reference, form-box mapping and X12 837P/837I mapping: **[docs/SCHEMA.md](docs/SCHEMA.md)**.
 
 Suggested evaluation: compare an agent's JSON output to `fields` field-by-field (exact match after
 normalization for codes, IDs and dates; numeric tolerance for money). Report accuracy per field group
-(patient, payer, diagnoses, service lines, totals) and per difficulty. Separately, measure how many
+(patient, payer, diagnoses, service lines, totals), per difficulty and for digital vs scanned or faxed
+claims. Separately, measure how many
 `planted_issues` the agent flags.
 
 ## Configuration and reproducibility
 
 Everything is driven by `config.toml`: document counts, the service-date window, difficulty mix,
-payer mix, planted-issue rate and the split. The same config always produces **byte-identical**
-files, including the manifest and split files (tested). Changing counts or mixes re-plans the
-dataset, so commit the version you evaluate on. `config.toml` is validated before a build.
+payer mix, planted-issue rate, the split and the scanned claims. The same config always produces
+**byte-identical** files, including the manifest and split files (tested, with the library versions
+pinned in `requirements-lock.txt`: image encoding and rendering can differ between versions). Changing counts or mixes
+re-plans the dataset, so commit the version you evaluate on. The scanned claims are planned from
+their own seed, so changing `[scanned]` never alters a digital claim or its split (tested).
+`config.toml` is validated before a build.
 
 ## Limitations (by design or scope)
 
@@ -163,13 +188,18 @@ dataset, so commit the version you evaluate on. `config.toml` is validated befor
   code pairs that appear (e.g. 97140 + 97530 -> modifier 59).
 - UB-04 FL51 (health plan ID) is filled for commercial and Medicare Advantage payers only, and
   FL57 (other provider ID) is left blank.
-- PDFs are clean, digitally generated forms. There are no scans, faxes, skew or handwriting (an OCR layer
-  could be added later by rasterizing and degrading the PDFs).
+- Scans and faxes are simulated from the clean render (blur, noise, skew, compression, black-and-white
+  conversion), not captured from paper. There is no handwriting, stamps, staples, folds or stains,
+  and the form is not printed in drop-out red ink as real CMS-1500 stock is.
 - Forms are faithful re-drawings of the CMS-1500 (02/12) and UB-04 layouts, not the official
   printed stock.
 
 ## Version history
 
+- **1.2.0**: adds 100 scanned and faxed claims (claim_0201 to claim_0300) to dev and eval, with the
+  same scanned share in both, and the `source` and `degradation` manifest columns. The claim
+  generator itself is unchanged, so every answer key still records `generator_version` 1.1.0 and
+  the 200 digital documents and their split are byte-identical to 1.1.0.
 - **1.1.0**: full data-quality review by independent reviewers (form layout, CMS-1500 and UB-04
   billing conventions, medical coding, data audit, code review) and NDC verification. Fixed:
   ICD-10-CM combination codes and Excludes1 pairs, DRG numbers and CC/MCC flags, POA flags,

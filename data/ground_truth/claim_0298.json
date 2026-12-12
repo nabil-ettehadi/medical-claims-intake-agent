@@ -1,0 +1,289 @@
+{
+  "fields": {
+    "claim_id": "claim_0298",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "ST ANNE HOSPITAL",
+      "address": {
+        "line1": "4328 WELLNESS WAY",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "phone": "(505) 555-0135",
+      "npi": "2260598927"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "678116553",
+    "medical_record_number": "M912435",
+    "type_of_bill": "0131",
+    "federal_tax_id": "54-4289776",
+    "statement_period": {
+      "from": "2026-04-07",
+      "through": "2026-04-07"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "MILLER",
+        "first": "HANNAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "6931 ADAMS PL",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "date_of_birth": "1956-08-08",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-04-07",
+      "hour": "04",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-04-06"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "MILLER",
+        "first": "HANNAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "6931 ADAMS PL",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-07",
+        "units": 2,
+        "total_charges": 175.74,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-07",
+        "units": 1,
+        "total_charges": 255.21,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "84484",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-07",
+        "units": 1,
+        "total_charges": 346.35,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-07",
+        "units": 1,
+        "total_charges": 145.83,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": "71046",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-07",
+        "units": 1,
+        "total_charges": 510.41,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": "99284",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-07",
+        "units": 1,
+        "total_charges": 2855.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": "93005",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-07",
+        "units": 1,
+        "total_charges": 224.83,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      }
+    ],
+    "total_charges": 4514.26,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-04-09",
+    "payers": [
+      {
+        "name": "AETNA MEDICARE",
+        "health_plan_id": "60054",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "MILLER",
+          "first": "HANNAH",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "W960821662",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "R07.89",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "R00.2",
+        "poa": null
+      },
+      {
+        "code": "E78.5",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [
+      "R07.89"
+    ],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1762510281",
+      "last": "WASHINGTON",
+      "first": "SAMUEL"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_ed_chest_pain",
+    "setting": "outpatient",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "AETNA MEDICARE PREMIER PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 69,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "E78.5": "Hyperlipidemia, unspecified",
+        "R00.2": "Palpitations",
+        "R07.89": "Other chest pain"
+      },
+      "cpt_hcpcs": {
+        "71046": "Chest X-ray, 2 views",
+        "80053": "Comprehensive metabolic panel",
+        "84484": "Troponin, quantitative",
+        "85025": "Complete blood count with automated differential",
+        "93005": "ECG, routine 12-lead, tracing only",
+        "99284": "ED visit, moderate medical decision making"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0250": "PHARMACY",
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0450": "EMERG ROOM",
+        "0730": "EKG/ECG"
+      }
+    },
+    "rng_key": "20261204:298:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "mild",
+      "dpi": [
+        200,
+        200
+      ]
+    }
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "fields": {
+    "claim_id": "claim_0231",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 2,
+    "billing_provider": {
+      "name": "DENVER GENERAL HOSPITAL",
+      "address": {
+        "line1": "2126 RIVER RD",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
+      },
+      "phone": "(303) 555-0135",
+      "npi": "2326104199"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "7874459039",
+    "medical_record_number": "1102742",
+    "type_of_bill": "0117",
+    "federal_tax_id": "45-5078909",
+    "statement_period": {
+      "from": "2026-01-23",
+      "through": "2026-01-28"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "VAN BUREN",
+        "first": "RUTH",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9340 GROVE WAY",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
+      },
+      "date_of_birth": "1979-07-01",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-01-23",
+      "hour": "21",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "09",
+    "patient_discharge_status": "01",
+    "condition_codes": [
+      "D2"
+    ],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "11",
+        "date": "2026-01-20"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": null,
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 5.0
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0120",
+        "description": "ROOM-BOARD/SEMI",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": 2599.0,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 12995.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0250",
+        "description": "PHARMACY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 28,
+        "total_charges": 5753.16,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0251",
+        "description": "DRUGS/GENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 194.16,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0252",
+        "description": "DRUGS/NONGENERIC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 878.22,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0258",
+        "description": "IV SOLUTIONS",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 1088.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0270",
+        "description": "MED-SUR SUPPLIES",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 13,
+        "total_charges": 380.51,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 493.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0302",
+        "description": "LAB/IMMUNOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 562.65,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 836.1,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0306",
+        "description": "LAB/BACT-MICRO",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 779.48,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0307",
+        "description": "LAB/UROLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 123.9,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0324",
+        "description": "DX X-RAY/CHEST",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 1466.01,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0402",
+        "description": "ULTRASOUND",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1020.72,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0410",
+        "description": "RESPIRATORY SVC",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 2086.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0430",
+        "description": "OCCUPATION THER",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 366.58,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0434",
+        "description": "OCCUP THERP/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 410.56,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0440",
+        "description": "SPEECH PATHOLOGY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 229.02,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0444",
+        "description": "SPEECH PATH/EVAL",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 361.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0450",
+        "description": "EMERG ROOM",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2448.55,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0730",
+        "description": "EKG/ECG",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 370.0,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0731",
+        "description": "TELEMETRY",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 338.93,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0921",
+        "description": "PERI VASCUL LAB",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 947.86,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0942",
+        "description": "EDUC/TRAINING",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 131.59,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 23
+      }
+    ],
+    "total_charges": 34261.6,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-02-09",
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE",
+        "health_plan_id": "87726",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      },
+      {
+        "name": "CIGNA HEALTHCARE",
+        "health_plan_id": "62308",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "VAN BUREN",
+          "first": "RUTH",
+          "middle_initial": "F",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "515101462",
+        "group_name": "SILVERLINE TELECOM",
+        "group_number": "918410"
+      },
+      {
+        "name": {
+          "last": "VAN BUREN",
+          "first": "STEVEN",
+          "middle_initial": "T",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "U8531126001",
+        "group_name": "PIONEER FREIGHT SYSTEMS",
+        "group_number": "9643897"
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": "30074975778518",
+    "employer_names": [
+      "SILVERLINE TELECOM"
+    ],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "J44.1",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "F17.210",
+        "poa": "Y"
+      },
+      {
+        "code": "E03.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
+      },
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z86.73",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "J44.1",
+    "patient_reason_diagnoses": [],
+    "pps_code": "192",
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1194105866",
+      "last": "OLSON",
+      "first": "PAUL"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": "CORRECTED CLAIM - REVISED HCPCS/REV CODES",
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "ip_copd_exacerbation",
+    "setting": "inpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "UHC OPTIONS PPO",
+    "secondary_payer": "CIGNA HEALTHCARE",
+    "secondary_payer_category": "commercial",
+    "patient_age": 46,
+    "length_of_stay": 5,
+    "drg_note": "MS-DRG v43 family; severity from a simplified CC/MCC rule, not a certified grouper",
+    "difficulty": "hard",
+    "code_descriptions": {
+      "icd10cm": {
+        "E03.9": "Hypothyroidism, unspecified",
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
+        "J44.1": "COPD with (acute) exacerbation",
+        "Z79.01": "Long term (current) use of anticoagulants",
+        "Z86.73": "Personal history of TIA and cerebral infarction w/o residual deficits"
+      },
+      "cpt_hcpcs": {},
+      "icd10pcs": {},
+      "revenue": {
+        "0120": "ROOM-BOARD/SEMI",
+        "0250": "PHARMACY",
+        "0251": "DRUGS/GENERIC",
+        "0252": "DRUGS/NONGENERIC",
+        "0258": "IV SOLUTIONS",
+        "0270": "MED-SUR SUPPLIES",
+        "0301": "LAB/CHEMISTRY",
+        "0302": "LAB/IMMUNOLOGY",
+        "0305": "LAB/HEMATOLOGY",
+        "0306": "LAB/BACT-MICRO",
+        "0307": "LAB/UROLOGY",
+        "0324": "DX X-RAY/CHEST",
+        "0402": "ULTRASOUND",
+        "0410": "RESPIRATORY SVC",
+        "0430": "OCCUPATION THER",
+        "0434": "OCCUP THERP/EVAL",
+        "0440": "SPEECH PATHOLOGY",
+        "0444": "SPEECH PATH/EVAL",
+        "0450": "EMERG ROOM",
+        "0730": "EKG/ECG",
+        "0731": "TELEMETRY",
+        "0921": "PERI VASCUL LAB",
+        "0942": "EDUC/TRAINING"
+      }
+    },
+    "rng_key": "20261204:231:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

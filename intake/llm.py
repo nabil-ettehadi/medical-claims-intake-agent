@@ -9,7 +9,7 @@ import os
 import anthropic
 from dotenv import load_dotenv
 
-from intake.config import PRICE_PER_MTOK_INPUT, PRICE_PER_MTOK_OUTPUT, REPO_ROOT
+from intake.config import MODEL, PRICES_PER_MTOK, REPO_ROOT
 
 # =============================================================================
 # 1. The client
@@ -40,8 +40,8 @@ def get_client() -> anthropic.Anthropic:
 # =============================================================================
 
 
-def cost_in_dollars(usage) -> float:
-    """What one API call cost, from the `usage` object on the response.
+def cost_in_dollars(usage, model: str = MODEL) -> float:
+    """What one API call to `model` cost, from the `usage` object on the response.
 
     usage.input_tokens   tokens we sent (instructions + the claim)
     usage.output_tokens  tokens the LLM model wrote, INCLUDING any hidden
@@ -49,7 +49,5 @@ def cost_in_dollars(usage) -> float:
                          thinking the LLM model decides how much to think,
                          sometimes not at all.
     """
-    return (
-        usage.input_tokens * PRICE_PER_MTOK_INPUT
-        + usage.output_tokens * PRICE_PER_MTOK_OUTPUT
-    ) / 1_000_000
+    price_input, price_output = PRICES_PER_MTOK[model]
+    return (usage.input_tokens * price_input + usage.output_tokens * price_output) / 1_000_000

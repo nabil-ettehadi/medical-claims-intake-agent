@@ -1,0 +1,194 @@
+{
+  "fields": {
+    "claim_id": "claim_0275",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 1,
+    "billing_provider": {
+      "name": "RIVERSIDE REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "7521 N ADAMS TRL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
+      },
+      "phone": "(410) 555-0148",
+      "npi": "2769739790"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "321680220",
+    "medical_record_number": "MR5095963",
+    "type_of_bill": "0131",
+    "federal_tax_id": "36-2981609",
+    "statement_period": {
+      "from": "2026-06-12",
+      "through": "2026-06-12"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "WILSON",
+        "first": "ELIJAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8594 UNION TRL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
+      },
+      "date_of_birth": "1995-03-06",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [],
+    "accident_state": null,
+    "occurrence_codes": [],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "WILSON",
+        "first": "ELIJAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8594 UNION TRL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
+      }
+    },
+    "value_codes": [],
+    "service_lines": [
+      {
+        "revenue_code": "0610",
+        "description": "MRI",
+        "hcpcs": "73721",
+        "modifiers": [
+          "RT"
+        ],
+        "rate": null,
+        "service_date": "2026-06-12",
+        "units": 1,
+        "total_charges": 2869.88,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      }
+    ],
+    "total_charges": 2869.88,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-06-23",
+    "payers": [
+      {
+        "name": "CAREFIRST BLUECROSS BLUESHIELD",
+        "health_plan_id": null,
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WILSON",
+          "first": "ELIJAH",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "ZWF088219278",
+        "group_name": null,
+        "group_number": "BH507035"
+      }
+    ],
+    "treatment_authorization_codes": [
+      "PA11888752900"
+    ],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "M25.561",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1942662994",
+      "last": "SULLIVAN",
+      "first": "MELISSA"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1203521475",
+        "last": "THOMPSON",
+        "first": "KEVIN"
+      }
+    ],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "282N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_mri_knee",
+    "setting": "outpatient",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS EPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 31,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "M25.561": "Pain in right knee"
+      },
+      "cpt_hcpcs": {
+        "73721": "MRI lower extremity joint without contrast"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0610": "MRI"
+      }
+    },
+    "rng_key": "20261204:275:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "mild",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

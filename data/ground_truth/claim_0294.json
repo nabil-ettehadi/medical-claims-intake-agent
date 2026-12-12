@@ -1,0 +1,227 @@
+{
+  "fields": {
+    "claim_id": "claim_0294",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "WELLCARE MEDICARE",
+      "address": {
+        "line1": "PO BOX 82847",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33631"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "90692944",
+      "name": {
+        "last": "WHITE",
+        "first": "YESENIA",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6865 ORCHARD CT",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      },
+      "phone": "(612) 555-0174",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1942-04-06",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "WELLCARE NO PREMIUM HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "WHITE",
+        "first": "YESENIA",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "date_of_birth": "1942-04-06",
+      "sex": "F",
+      "address": {
+        "line1": "6865 ORCHARD CT",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      },
+      "phone": "(612) 555-0174",
+      "relationship_to_insured": "self",
+      "account_number": "A57857643"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-01-24"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "E11.9",
+      "I10"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": "24D3290050",
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 331.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1363448501",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "83036",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 67.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1363448501",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 25.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1363448501",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "865125225",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 423.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "THOMAS SANCHEZ DO",
+      "date": "2026-01-24"
+    },
+    "service_facility": {
+      "name": "MINNEAPOLIS FAMILY MEDICINE",
+      "address": {
+        "line1": "4232 PRAIRIE LN",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "MINNEAPOLIS FAMILY MEDICINE",
+      "address": {
+        "line1": "4232 PRAIRIE LN",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419"
+      },
+      "phone": "(612) 555-0133",
+      "npi": "2780486314",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "pcp_diabetes_followup",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "WELLCARE NO PREMIUM HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 83,
+    "rendering_provider": {
+      "name": "THOMAS SANCHEZ DO",
+      "npi": "1363448501",
+      "taxonomy": "207Q00000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "E11.9": "Type 2 diabetes mellitus without complications",
+        "I10": "Essential (primary) hypertension"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "83036": "Hemoglobin A1c",
+        "99214": "Office visit, established, moderate complexity"
+      }
+    },
+    "rng_key": "20261204:294:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "moderate",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

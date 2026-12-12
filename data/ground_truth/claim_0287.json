@@ -1,0 +1,176 @@
+{
+  "fields": {
+    "claim_id": "claim_0287",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "WISCONSIN BADGERCARE PLUS",
+      "address": {
+        "line1": "PO BOX 96672",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "206988945061",
+      "name": {
+        "last": "GARCIA",
+        "first": "ETHAN",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2847 GROVE BLVD",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222"
+      },
+      "phone": "(414) 555-0187",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "WISCONSIN BADGERCARE PLUS"
+    },
+    "patient": {
+      "name": {
+        "last": "GARCIA",
+        "first": "ETHAN",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "date_of_birth": "1986-02-25",
+      "sex": "M",
+      "address": {
+        "line1": "2847 GROVE BLVD",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222"
+      },
+      "phone": "(414) 555-0187",
+      "relationship_to_insured": "self",
+      "account_number": "A80608168"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "L57.0"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "17000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 154.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1843446372",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "205770493",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 154.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MICHELLE W LARSON MD",
+      "date": "2026-03-12"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "MILWAUKEE SKIN AND CANCER CENTER PLLC",
+      "address": {
+        "line1": "2247 SPRING WAY",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222"
+      },
+      "phone": "(414) 555-0108",
+      "npi": "2588189201",
+      "other_id": "ZZ207N00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "dermatology_lesions",
+    "specialty": "Dermatology",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_ffs",
+    "payer_plan": "WISCONSIN BADGERCARE PLUS",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 40,
+    "rendering_provider": {
+      "name": "MICHELLE W LARSON MD",
+      "npi": "1843446372",
+      "taxonomy": "207N00000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "L57.0": "Actinic keratosis"
+      },
+      "cpt_hcpcs": {
+        "17000": "Destruction of premalignant lesion, first lesion"
+      }
+    },
+    "rng_key": "20261204:287:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

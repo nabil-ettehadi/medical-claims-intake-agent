@@ -18,6 +18,7 @@ PDF always gives the same output.
 import base64
 import io
 import logging
+import threading
 from pathlib import Path
 
 import pypdfium2 as pdfium  # renders PDF pages to images (Google's PDFium engine)
@@ -76,6 +77,13 @@ def extract_text_pages(pdf_path: Path, mode: str = "plain") -> list[str]:
 # =============================================================================
 
 
+# PDFium (the C library inside pypdfium2) is NOT thread-safe: two threads
+# rendering at the same time can crash the whole program, silently (found in
+# Step 4, which extracts 4 claims at once). So rendering takes turns: one PDF
+# at a time. It takes milliseconds, so the API calls still run in parallel.
+_PDFIUM_LOCK = threading.Lock()
+
+
 def render_page_images(pdf_path: Path, dpi: int = 144) -> list[bytes]:
     """A PNG picture of each page, one bytes object per page.
 
@@ -85,15 +93,16 @@ def render_page_images(pdf_path: Path, dpi: int = 144) -> list[bytes]:
     but more image tokens (cost). Very large images are scaled down by the
     API anyway, so there is no point going much higher.
     """
-    pdf = pdfium.PdfDocument(str(pdf_path))
     scale = dpi / 72  # PDF coordinates are in points: 72 points = 1 inch
     images = []
-    for page in pdf:
-        pil_image = page.render(scale=scale).to_pil()  # a Pillow image object
-        buffer = io.BytesIO()                          # an in-memory "file"
-        pil_image.save(buffer, format="PNG")
-        images.append(buffer.getvalue())
-    pdf.close()
+    with _PDFIUM_LOCK:  # one thread at a time inside PDFium (see above)
+        pdf = pdfium.PdfDocument(str(pdf_path))
+        for page in pdf:
+            pil_image = page.render(scale=scale).to_pil()  # a Pillow image object
+            buffer = io.BytesIO()                          # an in-memory "file"
+            pil_image.save(buffer, format="PNG")
+            images.append(buffer.getvalue())
+        pdf.close()
     return images
 
 
@@ -106,6 +115,7 @@ def render_page_images(pdf_path: Path, dpi: int = 144) -> list[bytes]:
 # they fit inside JSON. (Used by Step 1b and by the extractor.)
 
 VIEWS = ["plain", "layout", "image", "pdf"]
+TEXT_VIEWS = ("plain", "layout")  # these need a text layer: not for scanned or faxed claims
 
 
 def to_base64(data: bytes) -> str:
@@ -114,8 +124,11 @@ def to_base64(data: bytes) -> str:
 
 def content_blocks(pdf_path: Path, view: str) -> list[dict]:
     """The claim as API content blocks, in the chosen view."""
-    if view in ("plain", "layout"):
+    if view in TEXT_VIEWS:
         pages = extract_text_pages(pdf_path, mode=view)
+        if not any(page.strip() for page in pages):
+            raise ValueError(f"{pdf_path.name} has no text layer (a scanned or faxed claim): "
+                             "use the image or pdf view")
         text = "\n\n".join(f"=== Page {i} ===\n{p}" for i, p in enumerate(pages, start=1))
         # XML-style tags tell the LLM model clearly where the claim starts and ends.
         return [{"type": "text", "text": f"<claim>\n{text}\n</claim>"}]

@@ -4,6 +4,7 @@ Every other module imports from here, so changing the model or a folder
 means editing one line instead of hunting through the code.
 """
 
+import csv
 from pathlib import Path
 
 # =============================================================================
@@ -16,22 +17,46 @@ DATA_DIR = REPO_ROOT / "data"
 PDF_DIR = DATA_DIR / "pdfs"                  # the claim documents
 GROUND_TRUTH_DIR = DATA_DIR / "ground_truth"  # the answer keys
 SPLITS_DIR = DATA_DIR / "splits"              # dev.txt / eval.txt
+MANIFEST_PATH = DATA_DIR / "manifest.csv"     # one row per claim: form, difficulty, pages, ...
 
 # Everything our scripts write goes here. It is git-ignored: outputs can be
 # regenerated, and they would clutter the repo.
 OUTPUT_DIR = REPO_ROOT / "outputs"
 
 # =============================================================================
-# 2. The model
+# 2. The models
 # =============================================================================
-# Claude Opus 5.5: Anthropic's current default model.
+# Claude Opus 5.5: Anthropic's current default model, and our default.
 MODEL = "claude-opus-5-5"
 
-# Price per 1 million tokens, in US dollars (Anthropic price list, Dec 2026).
-# Used only to report what each run cost. Check the pricing page if this
-# project runs much later: https://www.anthropic.com/pricing
-PRICE_PER_MTOK_INPUT = 4.00
-PRICE_PER_MTOK_OUTPUT = 20.00
+# The input view and effort level the extractor uses by default. Chosen in
+# Step 4 on the 50 dev CMS-1500 claims, digital and scanned or faxed
+# (results/step4_dev_summary.md): Opus 5.5 had the highest accuracy pooled over
+# its runs; within it, the native PDF view read every value right in both of
+# its runs (low and medium effort), including the scans and faxes, and low
+# effort was the cheaper and faster ($0.061 and 7.6 s per claim). The page-image
+# view was 7% cheaper but misread one value on a heavy fax (Z79.84 as 27984) in
+# both of its runs; it re-renders pages at 144 dpi, below the fax's 204 dpi.
+# Text views (plain, layout) cannot read scans: they need a text layer.
+DEFAULT_VIEW = "pdf"
+DEFAULT_EFFORT = "low"
+
+# Price per 1 million tokens (input, output), in US dollars (Anthropic price
+# list, Dec 2026). Used only to report what each call cost. Check the pricing
+# page if this project runs much later: https://www.anthropic.com/pricing
+PRICES_PER_MTOK = {
+    "claude-opus-5-5": (4.00, 20.00),
+    "claude-sonnet-5-5": (2.00, 10.00),
+    "claude-haiku-5-5": (0.10, 0.50),  # for prompts up to 100K tokens (ours: ~10-20K)
+}
+MODELS = list(PRICES_PER_MTOK)
+
+# The models that accept the API's server-side refusal fallback ("fallbacks").
+# Claude Haiku 5.5 has none: the docs say not to send the parameter to it.
+SERVER_FALLBACK_MODELS = {"claude-opus-5-5", "claude-sonnet-5-5"}
+
+# The default model's prices (Step 1 uses these).
+PRICE_PER_MTOK_INPUT, PRICE_PER_MTOK_OUTPUT = PRICES_PER_MTOK[MODEL]
 
 # =============================================================================
 # 3. Helpers for finding claims
@@ -49,9 +74,9 @@ def ground_truth_path(claim_id: str) -> Path:
 
 
 def dev_claim_ids() -> list[str]:
-    """The 60 claims we are allowed to look at while developing.
+    """The claims we are allowed to look at while developing (data/splits/dev.txt).
 
-    The other 140 (eval.txt) stay untouched until the final run. If we
+    The eval claims (eval.txt) stay untouched until the final run. If we
     tuned our prompts while looking at them, the final score would be
     too optimistic: we would be grading ourselves on questions we had
     already seen.
@@ -67,3 +92,27 @@ def check_is_dev_claim(claim_id: str) -> None:
             f"{claim_id} is not in the dev split. While developing, use only "
             f"claims listed in data/splits/dev.txt."
         )
+
+
+def manifest() -> dict[str, dict]:
+    """Every claim's row from data/manifest.csv, by claim id.
+
+    Columns used by Step 4: form_type, source (digital / scan / fax),
+    degradation (none / mild / moderate / heavy), difficulty (easy /
+    moderate / hard), page_count, n_service_lines, has_planted_issues (the
+    claim contains known printed errors). All values are text, as read
+    from the CSV.
+    """
+    with MANIFEST_PATH.open(newline="", encoding="utf-8") as f:
+        return {row["claim_id"]: row for row in csv.DictReader(f)}
+
+
+def dev_cms1500_claim_ids() -> list[str]:
+    """The dev claims that are CMS-1500 forms, digital and scanned or faxed (UB-04 comes in Step 8)."""
+    rows = manifest()
+    return [c for c in dev_claim_ids() if rows[c]["form_type"] == "CMS-1500"]
+
+
+def has_text_layer(claim_id: str) -> bool:
+    """True for a digital PDF. Scanned and faxed claims are page images only."""
+    return manifest()[claim_id]["source"] == "digital"

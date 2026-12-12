@@ -169,6 +169,7 @@ Exempt codes have `"poa": null` (blank on the form).
 | `rendering_provider` | CMS-1500: name/NPI/taxonomy of the clinician (name is not printed in box 24) |
 | `code_descriptions` | Short descriptions of every code printed on the claim (ICD-10-CM, ICD-10-PCS, CPT/HCPCS, revenue codes); a planted invalid code is described as `INVALID CODE - …` |
 | `planted_issues` | List of deliberately planted problems (below) |
+| `capture` | Scanned and faxed claims only: `source` (`scan` or `fax`), `severity` (`mild`, `moderate`, `heavy`) and `dpi` (horizontal, vertical) of the image-only PDF |
 | `has_planted_issues`, `generator_version`, `schema_version`, `synthetic`, `rng_key` | Bookkeeping |
 
 ## Planted issues

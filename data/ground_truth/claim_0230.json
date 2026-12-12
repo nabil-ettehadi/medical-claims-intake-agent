@@ -1,0 +1,638 @@
+{
+  "fields": {
+    "claim_id": "claim_0230",
+    "form_type": "UB-04",
+    "form_version": "CMS-1450",
+    "page_count": 2,
+    "billing_provider": {
+      "name": "LAKEVIEW DIALYSIS CENTER",
+      "address": {
+        "line1": "4447 WASHINGTON RD",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15213"
+      },
+      "phone": "(412) 555-0102",
+      "npi": "2266772823"
+    },
+    "pay_to_provider": null,
+    "patient_control_number": "9621591244",
+    "medical_record_number": "MR67415466",
+    "type_of_bill": "0721",
+    "federal_tax_id": "56-1534924",
+    "statement_period": {
+      "from": "2026-09-01",
+      "through": "2026-09-29"
+    },
+    "patient": {
+      "id": null,
+      "name": {
+        "last": "HARRIS",
+        "first": "LUCAS",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3140 ORCHARD RD",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237"
+      },
+      "date_of_birth": "1966-07-11",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "condition_codes": [
+      "71"
+    ],
+    "accident_state": null,
+    "occurrence_codes": [
+      {
+        "code": "51",
+        "date": "2026-09-05"
+      }
+    ],
+    "occurrence_spans": [],
+    "responsible_party": {
+      "name": {
+        "last": "HARRIS",
+        "first": "LUCAS",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3140 ORCHARD RD",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237"
+      }
+    },
+    "value_codes": [
+      {
+        "code": "48",
+        "amount": 10.2
+      },
+      {
+        "code": "A8",
+        "amount": 69.43
+      },
+      {
+        "code": "A9",
+        "amount": 174.0
+      },
+      {
+        "code": "D5",
+        "amount": 1.77
+      }
+    ],
+    "service_lines": [
+      {
+        "revenue_code": "0301",
+        "description": "LAB/CHEMISTRY",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-09-01",
+        "units": 1,
+        "total_charges": 264.6,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 1
+      },
+      {
+        "revenue_code": "0305",
+        "description": "LAB/HEMATOLOGY",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-09-01",
+        "units": 1,
+        "total_charges": 151.2,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 2
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-01",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 3
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-03",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 4
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-05",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 5
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-08",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 6
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-10",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 7
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-12",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 8
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-15",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 9
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-17",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 10
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-19",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 11
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-22",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 12
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-24",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 13
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-26",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 14
+      },
+      {
+        "revenue_code": "0634",
+        "description": "EPO/<10,000 UNITS",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-09-29",
+        "units": 60,
+        "total_charges": 1436.4,
+        "non_covered_charges": null,
+        "supplemental_info": "N455513014410 ML0.6",
+        "line_number": 15
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-01",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 16
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-03",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 17
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-05",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 18
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-08",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 19
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-10",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 20
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-12",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 21
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-15",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 22
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-17",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 23
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-19",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 24
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-22",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 25
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-24",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 26
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5"
+        ],
+        "rate": null,
+        "service_date": "2026-09-26",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 27
+      },
+      {
+        "revenue_code": "0821",
+        "description": "HEMO/COMPOSITE",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G5",
+          "V7"
+        ],
+        "rate": null,
+        "service_date": "2026-09-29",
+        "units": 1,
+        "total_charges": 585.89,
+        "non_covered_charges": null,
+        "supplemental_info": null,
+        "line_number": 28
+      }
+    ],
+    "total_charges": 26705.57,
+    "total_non_covered_charges": null,
+    "creation_date": "2026-10-13",
+    "payers": [
+      {
+        "name": "UPMC FOR YOU",
+        "health_plan_id": "49073",
+        "release_of_information": "Y",
+        "assignment_of_benefits": "Y",
+        "prior_payments": null,
+        "estimated_amount_due": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "HARRIS",
+          "first": "LUCAS",
+          "middle_initial": "N",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "917508722",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "treatment_authorization_codes": [],
+    "document_control_number": null,
+    "employer_names": [],
+    "dx_version_qualifier": "0",
+    "principal_diagnosis": {
+      "code": "I12.0",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "N18.6",
+        "poa": null
+      },
+      {
+        "code": "D63.1",
+        "poa": null
+      },
+      {
+        "code": "Z99.2",
+        "poa": null
+      },
+      {
+        "code": "E11.22",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "patient_reason_diagnoses": [],
+    "pps_code": null,
+    "external_cause_codes": [],
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1206699260",
+      "last": "WATTS",
+      "first": "RAJ"
+    },
+    "operating_provider": null,
+    "other_providers": [],
+    "remarks": null,
+    "code_code": {
+      "qualifier": "B3",
+      "code": "261QE0700X"
+    }
+  },
+  "metadata": {
+    "scenario": "op_dialysis_month",
+    "setting": "outpatient",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "UPMC FOR YOU MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 60,
+    "length_of_stay": null,
+    "drg_note": null,
+    "difficulty": "hard",
+    "code_descriptions": {
+      "icd10cm": {
+        "D63.1": "Anemia in chronic kidney disease",
+        "E11.22": "Type 2 diabetes mellitus with diabetic chronic kidney disease",
+        "I12.0": "Hypertensive CKD with stage 5 CKD or end stage renal disease",
+        "N18.6": "End stage renal disease",
+        "Z99.2": "Dependence on renal dialysis"
+      },
+      "cpt_hcpcs": {
+        "80053": "Comprehensive metabolic panel",
+        "85025": "Complete blood count with automated differential",
+        "90999": "Unlisted dialysis procedure, inpatient or outpatient",
+        "Q4081": "Injection, epoetin alfa, 100 units (ESRD on dialysis)"
+      },
+      "icd10pcs": {},
+      "revenue": {
+        "0301": "LAB/CHEMISTRY",
+        "0305": "LAB/HEMATOLOGY",
+        "0634": "EPO/<10,000 UNITS",
+        "0821": "HEMO/COMPOSITE"
+      }
+    },
+    "rng_key": "20261204:230:2",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

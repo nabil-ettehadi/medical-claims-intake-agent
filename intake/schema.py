@@ -22,7 +22,7 @@ Design rules, each with a reason:
 
   A. Shape, not correctness. The schema checks types and structure, never
      whether a value is valid. The extractor records what is PRINTED, and
-     some claims are printed wrong on purpose (an NPI with a bad check digit,
+     real claims are sometimes printed wrong (an NPI with a bad check digit,
      a deleted ICD-10 code, a missing member ID). If the schema rejected
      those, the model would be forced to "fix" them. Catching them is the
      job of the checks (Step 5) and of Project 2.

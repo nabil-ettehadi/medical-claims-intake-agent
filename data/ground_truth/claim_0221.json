@@ -1,0 +1,315 @@
+{
+  "fields": {
+    "claim_id": "claim_0221",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "MOLINA HEALTHCARE OF OHIO",
+      "address": {
+        "line1": "PO BOX 62034",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "818023492",
+      "name": {
+        "last": "O'CONNOR",
+        "first": "HANNAH",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8327 BROAD TRL",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "MOLINA HEALTHCARE OF OHIO MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "O'CONNOR",
+        "first": "HANNAH",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "date_of_birth": "1993-06-25",
+      "sex": "F",
+      "address": {
+        "line1": "8327 BROAD TRL",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "PT4296934"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-09-29"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "JOHN D WATSON PA-C",
+      "npi": "1127825044"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M54.16"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97161",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 192.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1302012475",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 166.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1302012475",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 79.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1302012475",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-09-18",
+        "date_to": "2026-09-18",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 83.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1302012475",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-09-18",
+        "date_to": "2026-09-18",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 79.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1302012475",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-09-18",
+        "date_to": "2026-09-18",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 89.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1302012475",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-09-21",
+        "date_to": "2026-09-21",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 249.0,
+        "units": 3,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1302012475",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "816219778",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 1037.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "KEVIN A PHAM PT, DPT",
+      "date": "2026-09-29"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "COLUMBUS SPORTS AND SPINE REHAB INC",
+      "address": {
+        "line1": "7639 HILL RD",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "phone": "(614) 555-0117",
+      "npi": "2087111987",
+      "other_id": "ZZ225100000X"
+    }
+  },
+  "metadata": {
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "MOLINA HEALTHCARE OF OHIO MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 33,
+    "rendering_provider": {
+      "name": "KEVIN A PHAM PT, DPT",
+      "npi": "1302012475",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "M54.16": "Radiculopathy, lumbar region"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97161": "PT evaluation, low complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
+      }
+    },
+    "rng_key": "20261204:221:0",
+    "planted_issues": [
+      {
+        "type": "total_charge_mismatch",
+        "location": "Box 28",
+        "field_path": "total_charge",
+        "printed_value": 1037.0,
+        "expected_value": 937.0,
+        "description": "Total charge does not equal the sum of the line charges in 24F."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

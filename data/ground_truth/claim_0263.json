@@ -1,0 +1,216 @@
+{
+  "fields": {
+    "claim_id": "claim_0263",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J8)",
+      "address": {
+        "line1": "PO BOX 64135",
+        "line2": null,
+        "city": "MADISON",
+        "state": "WI",
+        "zip": "53708"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "1RE7HP2PH27",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "WILLIAMS",
+        "first": "LIN",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1950-03-20",
+      "sex": "F",
+      "address": {
+        "line1": "5184 LINCOLN DR",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      },
+      "phone": "(317) 555-0179",
+      "relationship_to_insured": null,
+      "account_number": "60881554"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-02-25"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": {
+      "date": "2026-02-12",
+      "qualifier": null
+    },
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "N39.0"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": "15D3594289",
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-16",
+        "date_to": "2026-02-16",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 315.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1769627211",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-16",
+        "date_to": "2026-02-16",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "81003",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 21.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1769627211",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-16",
+        "date_to": "2026-02-16",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "87086",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 70.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1769627211",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "394687792",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 406.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "CARLOS ORTIZ NP",
+      "date": "2026-02-25"
+    },
+    "service_facility": {
+      "name": "FAIRMONT URGENT CARE INC",
+      "address": {
+        "line1": "6292 CHESTNUT WAY",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46227"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "FAIRMONT URGENT CARE INC",
+      "address": {
+        "line1": "6292 CHESTNUT WAY",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46227"
+      },
+      "phone": "(317) 555-0145",
+      "npi": "2406799959",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "urgent_care_uti",
+    "specialty": "Urgent Care",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 75,
+    "rendering_provider": {
+      "name": "CARLOS ORTIZ NP",
+      "npi": "1769627211",
+      "taxonomy": "363L00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "N39.0": "Urinary tract infection, site not specified"
+      },
+      "cpt_hcpcs": {
+        "81003": "Urinalysis, automated, without microscopy",
+        "87086": "Urine culture, quantitative colony count",
+        "99214": "Office visit, established, moderate complexity"
+      }
+    },
+    "rng_key": "20261204:263:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "mild",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

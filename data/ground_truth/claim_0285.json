@@ -1,0 +1,235 @@
+{
+  "fields": {
+    "claim_id": "claim_0285",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "AETNA",
+      "address": {
+        "line1": "PO BOX 740118",
+        "line2": null,
+        "city": "EL PASO",
+        "state": "TX",
+        "zip": "79998"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W902776658",
+      "name": {
+        "last": "RODRIGUEZ",
+        "first": "EMMA",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5303 FRANKLIN TRL",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": "686660785320241",
+      "date_of_birth": "1991-05-21",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "AETNA OPEN ACCESS MANAGED CHOICE"
+    },
+    "patient": {
+      "name": {
+        "last": "RODRIGUEZ",
+        "first": "DONALD",
+        "middle_initial": "K",
+        "suffix": null
+      },
+      "date_of_birth": "2023-09-17",
+      "sex": "M",
+      "address": {
+        "line1": "5303 FRANKLIN TRL",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709"
+      },
+      "phone": null,
+      "relationship_to_insured": "child",
+      "account_number": "ACCT58531795"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z00.129",
+      "Z23"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-09-02",
+        "date_to": "2026-09-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99394",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 259.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1372514921",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-09-02",
+        "date_to": "2026-09-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90633",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 87.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1372514921",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-09-02",
+        "date_to": "2026-09-02",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90460",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 51.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1372514921",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "261267568",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 397.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "JOSE K NELSON NP",
+      "date": "2026-09-14"
+    },
+    "service_facility": {
+      "name": "SUMMIT PEDIATRICS PLLC",
+      "address": {
+        "line1": "7024 WOODLAND LN",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "SUMMIT PEDIATRICS PLLC",
+      "address": {
+        "line1": "7024 WOODLAND LN",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709"
+      },
+      "phone": "(208) 555-0131",
+      "npi": "2020034338",
+      "other_id": "ZZ208000000X"
+    }
+  },
+  "metadata": {
+    "scenario": "well_child",
+    "specialty": "Pediatrics",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "AETNA OPEN ACCESS MANAGED CHOICE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 2,
+    "rendering_provider": {
+      "name": "JOSE K NELSON NP",
+      "npi": "1372514921",
+      "taxonomy": "363L00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "Z00.129": "Routine child health exam without abnormal findings",
+        "Z23": "Encounter for immunization"
+      },
+      "cpt_hcpcs": {
+        "90460": "Immunization admin through age 18 w/ counseling, first component",
+        "90633": "Hepatitis A vaccine, pediatric/adolescent, 2 dose, IM",
+        "99394": "Preventive visit, established, age 12-17"
+      }
+    },
+    "rng_key": "20261204:285:0",
+    "planted_issues": [
+      {
+        "type": "preventive_code_age_mismatch",
+        "location": "Box 24D line 1",
+        "field_path": "service_lines[0].procedure_code",
+        "printed_value": "99394",
+        "expected_value": "99392",
+        "description": "Preventive visit code is for a different age band than the patient's age."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "moderate",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

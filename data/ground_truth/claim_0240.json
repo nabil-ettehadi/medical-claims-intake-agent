@@ -1,0 +1,263 @@
+{
+  "fields": {
+    "claim_id": "claim_0240",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JH)",
+      "address": {
+        "line1": "PO BOX 304724",
+        "line2": null,
+        "city": "MECHANICSBURG",
+        "state": "PA",
+        "zip": "17055"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": null,
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "HUSSAIN",
+        "first": "YESENIA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1936-01-22",
+      "sex": "F",
+      "address": {
+        "line1": "7953 WALNUT ST",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205"
+      },
+      "phone": "(303) 555-0179",
+      "relationship_to_insured": null,
+      "account_number": "PT523305084"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-05-20"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "E11.65",
+      "E78.5"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": "06D0395861",
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-12",
+        "date_to": "2026-05-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 210.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1119129132",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-12",
+        "date_to": "2026-05-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "83036",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 62.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1119129132",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-05-12",
+        "date_to": "2026-05-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 85.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1119129132",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-05-12",
+        "date_to": "2026-05-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "80061",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 79.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1119129132",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-05-12",
+        "date_to": "2026-05-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 23.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1119129132",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "915638774",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 459.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MICHAEL J WHITE PA-C",
+      "date": "2026-05-20"
+    },
+    "service_facility": {
+      "name": "THOMPSON FAMILY PRACTICE INC",
+      "address": {
+        "line1": "654 OAK AVE",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "THOMPSON FAMILY PRACTICE INC",
+      "address": {
+        "line1": "654 OAK AVE",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205"
+      },
+      "phone": "(303) 555-0107",
+      "npi": "2201071349",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "pcp_diabetes_followup",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 90,
+    "rendering_provider": {
+      "name": "MICHAEL J WHITE PA-C",
+      "npi": "1119129132",
+      "taxonomy": "363A00000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "E11.65": "Type 2 diabetes mellitus with hyperglycemia",
+        "E78.5": "Hyperlipidemia, unspecified"
+      },
+      "cpt_hcpcs": {
+        "36415": "Routine venipuncture",
+        "80053": "Comprehensive metabolic panel",
+        "80061": "Lipid panel",
+        "83036": "Hemoglobin A1c",
+        "99213": "Office visit, established, low complexity"
+      }
+    },
+    "rng_key": "20261204:240:0",
+    "planted_issues": [
+      {
+        "type": "missing_insured_id",
+        "location": "Box 1a",
+        "field_path": "insured.id",
+        "printed_value": null,
+        "expected_value": "2RD1N74WP44",
+        "description": "Insured's ID number (required) is missing."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

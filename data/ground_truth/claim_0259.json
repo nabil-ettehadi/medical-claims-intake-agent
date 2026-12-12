@@ -1,0 +1,194 @@
+{
+  "fields": {
+    "claim_id": "claim_0259",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "CARESOURCE GEORGIA",
+      "address": {
+        "line1": "PO BOX 525270",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "206287402",
+      "name": {
+        "last": "O'DONNELL",
+        "first": "DOROTHY",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "address": {
+        "line1": "915 GROVE TRL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": null,
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": "CARESOURCE GEORGIA MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "O'DONNELL",
+        "first": "DOROTHY",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "date_of_birth": "1977-01-31",
+      "sex": "F",
+      "address": {
+        "line1": "915 GROVE TRL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
+      },
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "PT5295976"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-08-03"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "JESSICA P HARRIS MD",
+      "npi": "1279300572"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "R05.9",
+      "R50.9"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-30",
+        "date_to": "2026-07-30",
+        "place_of_service": "23",
+        "emergency": true,
+        "procedure_code": "71046",
+        "modifiers": [
+          "26"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 74.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1396922621",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "719865293",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 74.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "BETTY KOWALSKI DO",
+      "date": "2026-08-03"
+    },
+    "service_facility": {
+      "name": "NORTHGATE COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "2766 HOSPITAL DR",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      },
+      "npi": "2675758652"
+    },
+    "billing_provider": {
+      "name": "ATLANTA IMAGING PHYSICIANS PC",
+      "address": {
+        "line1": "1712 FAIRVIEW BLVD",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "phone": "(404) 555-0117",
+      "npi": "2052918879",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "radiology_chest_read",
+    "specialty": "Radiology",
+    "setting": "professional",
+    "payer_category": "medicaid",
+    "payer_subtype": "medicaid_managed_care",
+    "payer_plan": "CARESOURCE GEORGIA MEDICAID",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 49,
+    "rendering_provider": {
+      "name": "BETTY KOWALSKI DO",
+      "npi": "1396922621",
+      "taxonomy": "2085R0202X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "R05.9": "Cough, unspecified",
+        "R50.9": "Fever, unspecified"
+      },
+      "cpt_hcpcs": {
+        "71046": "Chest X-ray, 2 views"
+      }
+    },
+    "rng_key": "20261204:259:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "mild",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

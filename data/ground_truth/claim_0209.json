@@ -1,0 +1,220 @@
+{
+  "fields": {
+    "claim_id": "claim_0209",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "address": {
+        "line1": "PO BOX 05034",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "DTR993704666",
+      "name": {
+        "last": "KIM",
+        "first": "MARGARET",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5059 UNION LN",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53215"
+      },
+      "phone": "(414) 555-0163",
+      "policy_group_or_feca_number": "YY508064",
+      "date_of_birth": "1966-12-11",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "BCBS PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "KIM",
+        "first": "MARGARET",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1966-12-11",
+      "sex": "F",
+      "address": {
+        "line1": "5059 UNION LN",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53215"
+      },
+      "phone": "(414) 555-0163",
+      "relationship_to_insured": "self",
+      "account_number": "A491029"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": {
+      "date": "2026-10-20",
+      "qualifier": "431"
+    },
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "J02.0",
+      "J45.909"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": "52D5654820",
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-22",
+        "date_to": "2026-10-22",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 214.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1193697939",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-10-22",
+        "date_to": "2026-10-22",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "87880",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 52.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1193697939",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-10-22",
+        "date_to": "2026-10-22",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "87804",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 58.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1193697939",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "759013996",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 324.0,
+    "amount_paid": 75.0,
+    "physician_signature": {
+      "name": "MELISSA B CHEN NP",
+      "date": "2026-10-29"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "SILVER CREEK URGENT CARE LLC",
+      "address": {
+        "line1": "6764 WASHINGTON TRL",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      },
+      "phone": "(414) 555-0112",
+      "npi": "2632486363",
+      "other_id": "ZZ261QU0200X"
+    }
+  },
+  "metadata": {
+    "scenario": "urgent_care_respiratory",
+    "specialty": "Urgent Care",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS PPO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 59,
+    "rendering_provider": {
+      "name": "MELISSA B CHEN NP",
+      "npi": "1193697939",
+      "taxonomy": "363L00000X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "J02.0": "Streptococcal pharyngitis",
+        "J45.909": "Unspecified asthma, uncomplicated"
+      },
+      "cpt_hcpcs": {
+        "87804": "Influenza antigen, rapid immunoassay",
+        "87880": "Strep A antigen, rapid immunoassay",
+        "99213": "Office visit, established, low complexity"
+      }
+    },
+    "rng_key": "20261204:209:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "mild",
+      "dpi": [
+        200,
+        200
+      ]
+    }
+  }
+}

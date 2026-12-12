@@ -1,0 +1,472 @@
+{
+  "fields": {
+    "claim_id": "claim_0283",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 3,
+    "payer": {
+      "name": "MEDICARE PART B - PALMETTO GBA (JM)",
+      "address": {
+        "line1": "PO BOX 072587",
+        "line2": null,
+        "city": "COLUMBIA",
+        "state": "SC",
+        "zip": "29202"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "7QR0WC9MT97",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "DE LA ROSA",
+        "first": "JOSEPH",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1947-01-24",
+      "sex": "M",
+      "address": {
+        "line1": "2877 PRAIRIE RD",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23233"
+      },
+      "phone": "(804) 555-0167",
+      "relationship_to_insured": null,
+      "account_number": "ACCT4186054"
+    },
+    "other_insured": {
+      "insured_name": "SAME",
+      "policy_or_group_number": "MEDIGAP 424998974",
+      "insurance_plan_name": "55891"
+    },
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "MASON R RAMIREZ DO",
+      "npi": "1419440890"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M54.16"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-12",
+        "date_to": "2026-01-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 255.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-01-12",
+        "date_to": "2026-01-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 297.0,
+        "units": 3,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-01-12",
+        "date_to": "2026-01-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 102.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-01-15",
+        "date_to": "2026-01-15",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 198.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-01-15",
+        "date_to": "2026-01-15",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 94.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-01-15",
+        "date_to": "2026-01-15",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 106.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-01-15",
+        "date_to": "2026-01-15",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 102.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-01-20",
+        "date_to": "2026-01-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 198.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-01-20",
+        "date_to": "2026-01-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 188.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-01-20",
+        "date_to": "2026-01-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 106.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 11,
+        "date_from": "2026-01-20",
+        "date_to": "2026-01-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 102.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 12,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 198.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 13,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 188.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 14,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 212.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 15,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 102.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1919215024",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "582061937",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 2448.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MARGARET G HALL PT, DPT",
+      "date": "2026-01-25"
+    },
+    "service_facility": {
+      "name": "STONEBRIDGE PHYSICAL THERAPY PC",
+      "address": {
+        "line1": "8199 HICKORY PL",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "STONEBRIDGE PHYSICAL THERAPY PC",
+      "address": {
+        "line1": "8199 HICKORY PL",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      },
+      "phone": "(804) 555-0138",
+      "npi": "2445603097",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": "AARP MEDICARE SUPPLEMENT",
+    "secondary_payer_category": "medigap",
+    "patient_age": 78,
+    "rendering_provider": {
+      "name": "MARGARET G HALL PT, DPT",
+      "npi": "1919215024",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "hard",
+    "code_descriptions": {
+      "icd10cm": {
+        "M54.16": "Radiculopathy, lumbar region"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97112": "Neuromuscular re-education, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97162": "PT evaluation, moderate complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
+      }
+    },
+    "rng_key": "20261204:283:4",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "mild",
+      "dpi": [
+        200,
+        200
+      ]
+    }
+  }
+}

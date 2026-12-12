@@ -1,0 +1,181 @@
+{
+  "fields": {
+    "claim_id": "claim_0226",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF)",
+      "address": {
+        "line1": "PO BOX 05959",
+        "line2": null,
+        "city": "FARGO",
+        "state": "ND",
+        "zip": "58108"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "7EV5DX6XV71",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "RODRIGUEZ",
+        "first": "PRIYA",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1936-02-03",
+      "sex": "F",
+      "address": {
+        "line1": "4162 HIGHLAND RD",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85032"
+      },
+      "phone": "(602) 555-0197",
+      "relationship_to_insured": null,
+      "account_number": "A37338152"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "I10",
+      "E66.9",
+      "F17.210"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-15",
+        "date_to": "2026-10-15",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "charges": 225.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1439678735",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "821825451",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 225.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "OLIVIA W WILLIAMS MD",
+      "date": "2026-10-26"
+    },
+    "service_facility": {
+      "name": "PRAIRIE VIEW INTERNAL MEDICINE LLC",
+      "address": {
+        "line1": "5582 GROVE BLVD",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "PRAIRIE VIEW INTERNAL MEDICINE LLC",
+      "address": {
+        "line1": "5582 GROVE BLVD",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016"
+      },
+      "phone": "(602) 555-0103",
+      "npi": "2673745297",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "pcp_hypertension",
+    "specialty": "Internal Medicine",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 90,
+    "rendering_provider": {
+      "name": "OLIVIA W WILLIAMS MD",
+      "npi": "1439678735",
+      "taxonomy": "207R00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "E66.9": "Obesity, unspecified",
+        "F17.210": "Nicotine dependence, cigarettes, uncomplicated",
+        "I10": "Essential (primary) hypertension"
+      },
+      "cpt_hcpcs": {
+        "99213": "Office visit, established, low complexity"
+      }
+    },
+    "rng_key": "20261204:226:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "mild",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

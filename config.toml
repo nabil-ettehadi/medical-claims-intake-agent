@@ -51,3 +51,27 @@ medicare_advantage = 0.14    # Medicare Advantage plans run by private insurers
 medicaid = 0.20              # State Medicaid fee-for-service and managed care
 commercial = 0.38            # Aetna, UnitedHealthcare, Cigna, BCBS, Humana ...
 tricare = 0.04               # Military health plan
+
+[scanned]
+# Claims that reach the billing office on paper and arrive as images: scanned
+# or faxed. Each is an image-only PDF (no text layer), made by rendering the
+# claim and passing the page images through a scanner or fax model
+# (generator/render/scan.py). Their answer keys are as exact as for the
+# documents above: every value stays legible.
+#
+# These claims are planned with their own seed and numbered after the
+# documents above (claim_0201, ...). Changing this section never alters
+# the documents above or their split. Dev and eval get the same scanned share
+# within each form type. Difficulty, payer mix and the planted-issue rate
+# follow the sections above.
+seed = 20261211
+n_cms1500_dev = 14       # CMS-1500 dev  36 -> 50 (28% scanned)
+n_cms1500_eval = 33      # CMS-1500 eval 84 -> 117 (28% scanned)
+n_ub04_dev = 16          # UB-04 dev  24 -> 40 (40% scanned)
+n_ub04_eval = 37         # UB-04 eval 56 -> 93 (40% scanned)
+
+# Capture type and defect severity, as shares (applied per form type).
+fax = 0.5                # the rest are scanned
+mild = 0.35
+moderate = 0.40
+heavy = 0.25

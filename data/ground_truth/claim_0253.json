@@ -1,0 +1,395 @@
+{
+  "fields": {
+    "claim_id": "claim_0253",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 2,
+    "payer": {
+      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "address": {
+        "line1": "PO BOX 944308",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "FGL273641100",
+      "name": {
+        "last": "MITCHELL",
+        "first": "EMMA",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5911 HICKORY LN",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      },
+      "phone": "(303) 555-0160",
+      "policy_group_or_feca_number": "RK440820",
+      "date_of_birth": "1970-12-21",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "BCBS BLUE CHOICE HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "MITCHELL",
+        "first": "EMMA",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1970-12-21",
+      "sex": "F",
+      "address": {
+        "line1": "5911 HICKORY LN",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      },
+      "phone": "(303) 555-0160",
+      "relationship_to_insured": "self",
+      "account_number": "PT329242"
+    },
+    "other_insured": {
+      "insured_name": {
+        "last": "MITCHELL",
+        "first": "MINH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "policy_or_group_number": "1662274",
+      "insurance_plan_name": "CIGNA CONNECT"
+    },
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-04-11"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "CHARLES B YOUNG DO",
+      "npi": "1317210072"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M17.12"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-20",
+        "date_to": "2026-03-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 214.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1903477093",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-03-20",
+        "date_to": "2026-03-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 83.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1903477093",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-03-20",
+        "date_to": "2026-03-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 178.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1903477093",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-03-20",
+        "date_to": "2026-03-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 85.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1903477093",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-03-24",
+        "date_to": "2026-03-24",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 166.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1903477093",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-03-24",
+        "date_to": "2026-03-24",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 156.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1903477093",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-03-24",
+        "date_to": "2026-03-24",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 85.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1903477093",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-03-26",
+        "date_to": "2026-03-26",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 83.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1903477093",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-03-26",
+        "date_to": "2026-03-26",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 89.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1903477093",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-03-30",
+        "date_to": "2026-03-30",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 166.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1903477093",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 11,
+        "date_from": "2026-03-30",
+        "date_to": "2026-03-30",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 156.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1903477093",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "469187731",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": true,
+    "total_charge": 1461.0,
+    "amount_paid": 25.0,
+    "physician_signature": {
+      "name": "JOHN R GARCIA PT, DPT",
+      "date": "2026-04-11"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "SILVER CREEK PHYSICAL THERAPY PC",
+      "address": {
+        "line1": "4664 FRANKLIN PL",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
+      },
+      "phone": "(303) 555-0117",
+      "npi": "2246011045",
+      "other_id": "ZZ225100000X"
+    }
+  },
+  "metadata": {
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "BCBS BLUE CHOICE HMO",
+    "secondary_payer": "CIGNA HEALTHCARE",
+    "secondary_payer_category": "commercial",
+    "patient_age": 55,
+    "rendering_provider": {
+      "name": "JOHN R GARCIA PT, DPT",
+      "npi": "1903477093",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "hard",
+    "code_descriptions": {
+      "icd10cm": {
+        "M17.12": "Unilateral primary osteoarthritis, left knee"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97112": "Neuromuscular re-education, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97162": "PT evaluation, moderate complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
+      }
+    },
+    "rng_key": "20261204:253:3",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "mild",
+      "dpi": [
+        200,
+        200
+      ]
+    }
+  }
+}

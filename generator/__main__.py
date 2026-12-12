@@ -2,7 +2,7 @@
 
     python -m generator build              # build all documents + split (uses config.toml)
     python -m generator split              # re-split only, using [split] in config.toml
-    python -m generator split --n-dev 80 --seed 3
+    python -m generator split --n-dev 80 --seed 3   # --n-dev: digital documents only
     python -m generator build --config my_config.toml
 """
 
@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 from .dataset import build_dataset, load_config
-from .split import assign_split, read_manifest, split_summary, write_split
+from .split import read_manifest, split_records, split_summary, write_split
 
 
 def main(argv=None):
@@ -19,7 +19,7 @@ def main(argv=None):
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=["build", "split"])
     ap.add_argument("--config", default="config.toml")
-    ap.add_argument("--n-dev", type=int, help="override [split] n_dev")
+    ap.add_argument("--n-dev", type=int, help="override [split] n_dev (digital documents)")
     ap.add_argument("--seed", type=int, help="override [split] seed")
     args = ap.parse_args(argv)
 
@@ -39,11 +39,11 @@ def main(argv=None):
         print("No manifest found - run `python -m generator build` first.", file=sys.stderr)
         return 1
     records = read_manifest(manifest)
-    sp = cfg["split"]
-    assign_split(records, sp["n_dev"], sp["seed"], sp["stratify_on"])
+    split_records(records, cfg)
     write_split(out, records)
-    print(f"Re-split {len(records)} documents: {sp['n_dev']} dev / {len(records) - sp['n_dev']} eval")
-    print(split_summary(records, sp["stratify_on"]))
+    n_dev = sum(r["split"] == "dev" for r in records)
+    print(f"Re-split {len(records)} documents: {n_dev} dev / {len(records) - n_dev} eval")
+    print(split_summary(records, cfg["split"]["stratify_on"] + ["source", "degradation"]))
     return 0
 
 

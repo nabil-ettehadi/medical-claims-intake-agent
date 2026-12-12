@@ -11,9 +11,10 @@ import json
 import pytest
 
 from intake import schema
-from intake.config import GROUND_TRUTH_DIR
+from generator.dataset import load_config
+from intake.config import GROUND_TRUTH_DIR, REPO_ROOT
 from intake.schema import Cms1500Claim, load_answer_key
-from intake.step2_schema import flatten
+from intake.evaluate import flatten
 
 CMS1500_IDS = sorted(
     p.stem for p in GROUND_TRUTH_DIR.glob("claim_*.json")
@@ -22,7 +23,9 @@ CMS1500_IDS = sorted(
 
 
 def test_all_cms1500_claims_found():
-    assert len(CMS1500_IDS) == 120
+    cfg = load_config(REPO_ROOT / "config.toml")
+    scanned = cfg["scanned"]["n_cms1500_dev"] + cfg["scanned"]["n_cms1500_eval"]
+    assert len(CMS1500_IDS) == cfg["dataset"]["n_cms1500"] + scanned
 
 
 @pytest.mark.parametrize("claim_id", CMS1500_IDS)

@@ -1,0 +1,181 @@
+{
+  "fields": {
+    "claim_id": "claim_0276",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J8)",
+      "address": {
+        "line1": "PO BOX 204055",
+        "line2": null,
+        "city": "MADISON",
+        "state": "WI",
+        "zip": "53708"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "6MG7C34YF82",
+      "name": null,
+      "address": null,
+      "phone": null,
+      "policy_group_or_feca_number": "NONE",
+      "date_of_birth": null,
+      "sex": null,
+      "other_claim_id": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "MORALES",
+        "first": "WILLIAM",
+        "middle_initial": "C",
+        "suffix": "SR"
+      },
+      "date_of_birth": "1951-08-14",
+      "sex": "M",
+      "address": {
+        "line1": "3392 MAGNOLIA WAY APT 234",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46227"
+      },
+      "phone": null,
+      "relationship_to_insured": null,
+      "account_number": "058068148"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "ANDREW H NGUYEN PA-C",
+      "npi": "1250410572"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "G43.909"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-06",
+        "date_to": "2026-01-06",
+        "place_of_service": "22",
+        "emergency": null,
+        "procedure_code": "70450",
+        "modifiers": [
+          "26"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 142.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1464595812",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "567462476",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": null,
+    "total_charge": 142.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "CAROL R REYES DO",
+      "date": "2026-01-16"
+    },
+    "service_facility": {
+      "name": "CEDAR HILLS COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "2982 SUNSET DR",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46220"
+      },
+      "npi": "2591718327"
+    },
+    "billing_provider": {
+      "name": "INDIANAPOLIS IMAGING PHYSICIANS INC",
+      "address": {
+        "line1": "3823 W HICKORY BLVD",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      },
+      "phone": "(317) 555-0127",
+      "npi": "2567357324",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "radiology_ct_head_read",
+    "specialty": "Radiology",
+    "setting": "professional",
+    "payer_category": "medicare",
+    "payer_subtype": null,
+    "payer_plan": "MEDICARE",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 74,
+    "rendering_provider": {
+      "name": "CAROL R REYES DO",
+      "npi": "1464595812",
+      "taxonomy": "2085R0202X"
+    },
+    "difficulty": "easy",
+    "code_descriptions": {
+      "icd10cm": {
+        "G43.909": "Migraine, unspecified, not intractable, without status migrainosus"
+      },
+      "cpt_hcpcs": {
+        "70450": "CT head/brain without contrast"
+      }
+    },
+    "rng_key": "20261204:276:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "fields": {
+    "claim_id": "claim_0271",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 3,
+    "payer": {
+      "name": "OSCAR HEALTH",
+      "address": {
+        "line1": "PO BOX 01028",
+        "line2": null,
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "zip": "78265"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "OSC55894863",
+      "name": {
+        "last": "TRAN",
+        "first": "MARIA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6794 LAKE WAY",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      },
+      "phone": null,
+      "policy_group_or_feca_number": "468991",
+      "date_of_birth": "1992-06-10",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "OSCAR BRONZE CLASSIC"
+    },
+    "patient": {
+      "name": {
+        "last": "TRAN",
+        "first": "MARIA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1992-06-10",
+      "sex": "F",
+      "address": {
+        "line1": "6794 LAKE WAY",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      },
+      "phone": null,
+      "relationship_to_insured": "self",
+      "account_number": "A38659882"
+    },
+    "other_insured": {
+      "insured_name": {
+        "last": "TRAN",
+        "first": "MIGUEL",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "policy_or_group_number": "181348623285155",
+      "insurance_plan_name": "AETNA HMO"
+    },
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-07-03"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "MARK CHAVEZ NP",
+      "npi": "1238549749"
+    },
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "M17.11"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-09",
+        "date_to": "2026-06-09",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97161",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 236.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-06-09",
+        "date_to": "2026-06-09",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 102.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-06-09",
+        "date_to": "2026-06-09",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 194.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-06-12",
+        "date_to": "2026-06-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 204.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-06-12",
+        "date_to": "2026-06-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 194.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-06-12",
+        "date_to": "2026-06-12",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 110.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-06-16",
+        "date_to": "2026-06-16",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 306.0,
+        "units": 3,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-06-16",
+        "date_to": "2026-06-16",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 97.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-06-16",
+        "date_to": "2026-06-16",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 220.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 204.0,
+        "units": 2,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 11,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 97.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 12,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 110.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 13,
+        "date_from": "2026-06-22",
+        "date_to": "2026-06-22",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 105.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1223935069",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "934832193",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": true,
+    "total_charge": 2179.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "LUIS SANCHEZ PT, DPT",
+      "date": "2026-07-03"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "WESTSIDE PHYSICAL THERAPY",
+      "address": {
+        "line1": "8131 WASHINGTON DR",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      },
+      "phone": "(303) 555-0128",
+      "npi": "2109014110",
+      "other_id": "ZZ225100000X"
+    }
+  },
+  "metadata": {
+    "scenario": "physical_therapy_series",
+    "specialty": "Physical Therapy",
+    "setting": "professional",
+    "payer_category": "commercial",
+    "payer_subtype": null,
+    "payer_plan": "OSCAR BRONZE CLASSIC",
+    "secondary_payer": "AETNA",
+    "secondary_payer_category": "commercial",
+    "patient_age": 33,
+    "rendering_provider": {
+      "name": "LUIS SANCHEZ PT, DPT",
+      "npi": "1223935069",
+      "taxonomy": "225100000X"
+    },
+    "difficulty": "hard",
+    "code_descriptions": {
+      "icd10cm": {
+        "M17.11": "Unilateral primary osteoarthritis, right knee"
+      },
+      "cpt_hcpcs": {
+        "97110": "Therapeutic exercise, each 15 minutes",
+        "97112": "Neuromuscular re-education, each 15 minutes",
+        "97140": "Manual therapy techniques, each 15 minutes",
+        "97161": "PT evaluation, low complexity",
+        "97530": "Therapeutic activities, each 15 minutes"
+      }
+    },
+    "rng_key": "20261204:271:1",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "moderate",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

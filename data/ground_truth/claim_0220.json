@@ -1,0 +1,214 @@
+{
+  "fields": {
+    "claim_id": "claim_0220",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "WELLCARE MEDICARE",
+      "address": {
+        "line1": "PO BOX 99381",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33631"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "22186577",
+      "name": {
+        "last": "MILLER",
+        "first": "DEBORAH",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "address": {
+        "line1": "4788 BROAD PL UNIT 279",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "phone": "(614) 555-0181",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1953-04-01",
+      "sex": "F",
+      "other_claim_id": null,
+      "insurance_plan_name": "WELLCARE NO PREMIUM HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "MILLER",
+        "first": "DEBORAH",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "date_of_birth": "1953-04-01",
+      "sex": "F",
+      "address": {
+        "line1": "4788 BROAD PL UNIT 279",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "phone": "(614) 555-0181",
+      "relationship_to_insured": "self",
+      "account_number": "A189376"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": true
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": "2026-06-14"
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": {
+      "date": "2026-06-03",
+      "qualifier": "431"
+    },
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "S52.502A",
+      "W01.0XXA"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-05",
+        "date_to": "2026-06-05",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "25600",
+        "modifiers": [
+          "LT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 606.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1553482336",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-06-05",
+        "date_to": "2026-06-05",
+        "place_of_service": "20",
+        "emergency": null,
+        "procedure_code": "73110",
+        "modifiers": [
+          "LT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 175.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1553482336",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "758691208",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 781.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "YESENIA M MARTIN MD",
+      "date": "2026-06-14"
+    },
+    "service_facility": {
+      "name": "CEDAR HILLS ORTHOPEDIC GROUP PLLC",
+      "address": {
+        "line1": "608 E MEADOW CT",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "CEDAR HILLS ORTHOPEDIC GROUP PLLC",
+      "address": {
+        "line1": "608 E MEADOW CT",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "phone": "(614) 555-0142",
+      "npi": "2472623653",
+      "other_id": null
+    }
+  },
+  "metadata": {
+    "scenario": "wrist_fracture",
+    "specialty": "Orthopedic Surgery",
+    "setting": "professional",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "WELLCARE NO PREMIUM HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 73,
+    "rendering_provider": {
+      "name": "YESENIA M MARTIN MD",
+      "npi": "1553482336",
+      "taxonomy": "207X00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "S52.502A": "Unspecified fracture of lower end of left radius, initial, closed",
+        "W01.0XXA": "Fall on same level from slipping/tripping w/o striking object, initial"
+      },
+      "cpt_hcpcs": {
+        "25600": "Closed treatment distal radial fracture, without manipulation",
+        "73110": "Wrist X-ray, 3 or more views"
+      }
+    },
+    "rng_key": "20261204:220:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "scan",
+      "severity": "heavy",
+      "dpi": [
+        150,
+        150
+      ]
+    }
+  }
+}

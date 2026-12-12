@@ -1,0 +1,205 @@
+{
+  "fields": {
+    "claim_id": "claim_0225",
+    "form_type": "CMS-1500",
+    "form_version": "02/12",
+    "page_count": 1,
+    "payer": {
+      "name": "HUMANA MEDICARE",
+      "address": {
+        "line1": "PO BOX 39145",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40512"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "H96632695",
+      "name": {
+        "last": "PATEL",
+        "first": "DESHAWN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "4050 PRAIRIE WAY",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "phone": "(505) 555-0161",
+      "policy_group_or_feca_number": null,
+      "date_of_birth": "1952-02-23",
+      "sex": "M",
+      "other_claim_id": null,
+      "insurance_plan_name": "HUMANA GOLD PLUS HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "PATEL",
+        "first": "DESHAWN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1952-02-23",
+      "sex": "M",
+      "address": {
+        "line1": "4050 PRAIRIE WAY",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "phone": "(505) 555-0161",
+      "relationship_to_insured": "self",
+      "account_number": "PT98424368"
+    },
+    "other_insured": null,
+    "condition_related_to": {
+      "employment": false,
+      "auto_accident": false,
+      "auto_accident_state": null,
+      "other_accident": false
+    },
+    "claim_codes": null,
+    "patient_signature": {
+      "text": "SIGNATURE ON FILE",
+      "date": null
+    },
+    "insured_signature": "SIGNATURE ON FILE",
+    "date_of_current_illness": null,
+    "other_date": null,
+    "unable_to_work": null,
+    "referring_provider": null,
+    "hospitalization_dates": null,
+    "additional_claim_information": null,
+    "outside_lab": {
+      "yes": false,
+      "charges": null
+    },
+    "icd_indicator": "0",
+    "diagnosis_codes": [
+      "Z23"
+    ],
+    "resubmission": null,
+    "prior_authorization_number": null,
+    "clia_number": null,
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-20",
+        "date_to": "2026-01-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "G0008",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 40.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1734570173",
+        "supplemental_info": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-01-20",
+        "date_to": "2026-01-20",
+        "place_of_service": "11",
+        "emergency": null,
+        "procedure_code": "90662",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 101.0,
+        "units": 1,
+        "epsdt": null,
+        "family_planning": null,
+        "rendering_provider_npi": "1734570173",
+        "supplemental_info": null
+      }
+    ],
+    "federal_tax_id": {
+      "number": "813458833",
+      "type": "EIN"
+    },
+    "accept_assignment": true,
+    "has_other_health_plan": false,
+    "total_charge": 141.0,
+    "amount_paid": null,
+    "physician_signature": {
+      "name": "MALIK GRAY NP",
+      "date": "2026-01-23"
+    },
+    "service_facility": {
+      "name": "CAMPBELL FAMILY PRACTICE PLLC",
+      "address": {
+        "line1": "9714 W CHURCH AVE",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "npi": null
+    },
+    "billing_provider": {
+      "name": "CAMPBELL FAMILY PRACTICE PLLC",
+      "address": {
+        "line1": "9714 W CHURCH AVE",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "phone": "(505) 555-0112",
+      "npi": "2505406266",
+      "other_id": "ZZ207Q00000X"
+    }
+  },
+  "metadata": {
+    "scenario": "medicare_flu_shot",
+    "specialty": "Family Medicine",
+    "setting": "professional",
+    "payer_category": "medicare_advantage",
+    "payer_subtype": null,
+    "payer_plan": "HUMANA GOLD PLUS HMO",
+    "secondary_payer": null,
+    "secondary_payer_category": null,
+    "patient_age": 73,
+    "rendering_provider": {
+      "name": "MALIK GRAY NP",
+      "npi": "1734570173",
+      "taxonomy": "363L00000X"
+    },
+    "difficulty": "moderate",
+    "code_descriptions": {
+      "icd10cm": {
+        "Z23": "Encounter for immunization"
+      },
+      "cpt_hcpcs": {
+        "90662": "Influenza vaccine, high-dose (enhanced immunogenicity), IM",
+        "G0008": "Administration of influenza virus vaccine"
+      }
+    },
+    "rng_key": "20261204:225:0",
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "schema_version": "1.1",
+    "synthetic": true,
+    "capture": {
+      "source": "fax",
+      "severity": "moderate",
+      "dpi": [
+        204,
+        196
+      ]
+    }
+  }
+}
