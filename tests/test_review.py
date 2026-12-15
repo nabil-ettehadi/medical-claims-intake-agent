@@ -245,6 +245,7 @@ def test_a_clean_digital_claim_is_accepted_with_no_extra_api_call(monkeypatch):
     assert result.decision == ACCEPT and client.requests == [] and result.claim == load_answer_key(CLEAN)
     out = pipeline.to_json(result)
     assert out["decision"] == ACCEPT and out["review_items"] == [] and out["cost"] == 0.06
+    assert out["form"] == "CMS-1500" and result.form.method == "title and picture"
 
 
 def test_a_misread_no_check_sees_sends_a_digital_claim_to_a_person(monkeypatch):

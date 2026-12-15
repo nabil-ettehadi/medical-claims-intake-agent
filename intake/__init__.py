@@ -27,6 +27,8 @@ Modules so far:
     verify.py           - building block 7a: an independent reading of every value
                           (the text layer, or a second blind reading of a scan)
     review.py           - building block 7b: confidence per value; accept, or send to a person
-    pipeline.py         - the whole agent for one claim: read, check, re-read, verify, decide
+    pipeline.py         - the whole agent for one claim: sort, read, check, re-read, verify, decide
     step7_run_review.py - Step 7: does confidence-based review stop silent errors? (dev set)
+    forms.py            - which form a claim is (CMS-1500 or UB-04), decided by code before any LLM call
+    form_templates.json - the reference picture of each form, for scans and faxes (made by forms.py)
 """

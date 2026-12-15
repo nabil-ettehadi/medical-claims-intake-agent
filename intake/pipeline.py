@@ -2,6 +2,8 @@
 
     process_claim(client, claim_id)  ->  IntakeResult
 
+    0. SORT     which form: CMS-1500 or UB-04; a page    forms.py
+                that is neither goes to a person
     1. READ     the whole claim                          extractor.py  (Step 3)
     2. CHECK    it against rules                         checks.py     (Step 5)
     3. RE-READ  the flagged boxes, blind; code decides   reread.py     (Step 6)
@@ -11,8 +13,8 @@
     5. DECIDE   confidence per value; accept the claim,  review.py     (Step 7)
                 or send it to a person with a short list
 
-The LLM model only reads (steps 1, 3 and, for scans, 4). Code checks and
-decides; a person approves anything in doubt.
+The LLM model only reads (steps 1, 3 and, for scans, 4). Code sorts, checks
+and decides; a person approves anything in doubt.
 """
 
 import json
@@ -24,6 +26,7 @@ from intake.config import AUDIT_RATE, DEFAULT_EFFORT, DEFAULT_VIEW, MODEL, pdf_p
 from intake.crops import crop_box, is_scanned
 from intake.extractor import ExtractionResult, extract_claim
 from intake.form_layout import BOXES, LAST_PAGE_BOXES, box24_column
+from intake.forms import CMS1500, FormGuess, detect_form
 from intake.reread import HEADER_ITEMS, RereadResult, _target, page_count, reread_claim
 from intake.review import LOW, READING_DOUBT, REVIEW, ClaimReview, ReviewItem, review_claim
 from intake.schema import Cms1500Claim
@@ -33,16 +36,19 @@ from intake.verify import Evidence, verify
 @dataclass
 class IntakeResult:
     claim_id: str
-    extraction: ExtractionResult
+    extraction: ExtractionResult | None  # None: the form was not recognized, so nothing was read
     first_flags: list[Flag]
     reread: RereadResult | None
     evidence: Evidence | None
     review: ClaimReview
+    form: FormGuess | None = None
 
     @property
     def claim(self) -> Cms1500Claim | None:
         """The claim we would submit: the first reading, with the values the re-read changed."""
-        return self.reread.claim if self.reread else self.extraction.claim
+        if self.reread:
+            return self.reread.claim
+        return self.extraction.claim if self.extraction else None
 
     @property
     def decision(self) -> str:
@@ -55,11 +61,19 @@ class IntakeResult:
 
 def process_claim(client, claim_id: str, *, view: str = DEFAULT_VIEW, effort: str = DEFAULT_EFFORT,
                   model: str = MODEL, audit_rate: float = AUDIT_RATE) -> IntakeResult:
-    """Read, check, re-read, verify and decide, for one claim."""
+    """Sort, read, check, re-read, verify and decide, for one claim."""
+    form = detect_form(pdf_path(claim_id))
+    if form.form is None:  # no guessing: a person looks at it
+        item = ReviewItem(READING_DOUBT, LOW, f"form not recognized: {form.reason}", [], {})
+        return IntakeResult(claim_id, None, [], None, None, ClaimReview(REVIEW, [item], {}), form)
+    if form.form != CMS1500:  # a person reads it until the agent reads this form too
+        item = ReviewItem(READING_DOUBT, LOW, f"a {form.form}: the agent does not read this form yet", [], {})
+        return IntakeResult(claim_id, None, [], None, None, ClaimReview(REVIEW, [item], {}), form)
+
     extraction = extract_claim(client, claim_id, view=view, effort=effort, model=model)
     if not extraction.ok:
         item = ReviewItem(READING_DOUBT, LOW, f"the claim could not be read: {extraction.error}", [], {})
-        return IntakeResult(claim_id, extraction, [], None, None, ClaimReview(REVIEW, [item], {}))
+        return IntakeResult(claim_id, extraction, [], None, None, ClaimReview(REVIEW, [item], {}), form)
 
     flags = run_checks(extraction.claim, extraction.problems)
     reread = None
@@ -70,7 +84,7 @@ def process_claim(client, claim_id: str, *, view: str = DEFAULT_VIEW, effort: st
     evidence = verify(client, claim_id, model=model, effort=effort)
     review = review_claim(claim, reread.flags if reread else flags, reread.outcomes if reread else [], evidence,
                           claim_id=claim_id, audit_rate=audit_rate)
-    return IntakeResult(claim_id, extraction, flags, reread, evidence, review)
+    return IntakeResult(claim_id, extraction, flags, reread, evidence, review, form)
 
 
 # =============================================================================
@@ -83,6 +97,7 @@ def to_json(result: IntakeResult) -> dict:
     review = result.review
     return {
         "claim_id": result.claim_id,
+        "form": result.form.form if result.form else None,
         "decision": review.decision,
         "claim": result.claim.model_dump(mode="json") if result.claim else None,
         "confidence": review.confidence,
