@@ -30,6 +30,8 @@ import hashlib
 import json
 import re
 import time
+import types
+import typing
 from dataclasses import dataclass, field
 
 import pypdfium2 as pdfium
@@ -40,7 +42,7 @@ from intake.checks import UNREADABLE, Flag, _problem_paths, run_checks, touches
 from intake.config import DEFAULT_EFFORT, MODEL, SERVER_FALLBACK_MODELS, pdf_path
 from intake.crops import Crop, crop_box, is_scanned
 from intake.form_layout import BOX24_COLUMNS, BOXES, LAST_PAGE_BOXES, LINES_PER_PAGE, Region, box24_column
-from intake.llm import cost_in_dollars
+from intake.llm import cost_in_dollars, request_fingerprint
 from intake.normalize import Problem, to_claim
 from intake.pdf_views import _PDFIUM_LOCK, to_base64
 from intake.raw_schema import (RawBillingProvider, RawCms1500Claim, RawFederalTaxId, RawPatientAddress,
@@ -301,6 +303,79 @@ def build_plan(claim_id: str, items: list[Item], *, model: str = MODEL, effort: 
         **fallback,
     )
     return RereadPlan(claim_id, items, crops, request, answer_model)
+
+
+def every_question_flags(n_pages: int) -> list[list[Flag]]:
+    """Made-up flags that make plan_reread ask every kind of question it can ask (two plans:
+    one with every header box, every single box 21 slot and every box 24 column on every page;
+    one with the whole of box 21, which replaces the single slots). For the setup fingerprint."""
+    header = [Flag("every question", [path], "") for path in HEADER_ITEMS]
+    slots = [Flag("every question", [f"diagnosis_codes[{i}]"], "") for i in range(len(LETTERS))]
+    columns = [Flag("every question", [f"service_lines[{line}].{name}"], "")
+               for line in range(n_pages * LINES_PER_PAGE) for name in BOX24_COLUMNS]
+    return [header + slots + columns, [Flag("every question", ["diagnosis_codes"], "")]]
+
+
+def _made_up_first_reading(claim_id: str) -> tuple[dict, int]:
+    """(a first reading, the page count) for the setup fingerprint: service lines on every
+    page, the last page one line short (so a column of fewer rows is asked too)."""
+    n_pages = page_count(str(pdf_path(claim_id)))
+    return {"service_lines": [{}] * (n_pages * LINES_PER_PAGE - 1)}, n_pages
+
+
+def every_question_plans(claim_id: str, *, model: str = MODEL, effort: str = DEFAULT_EFFORT) -> list[RereadPlan]:
+    """The re-reads of one claim that ask every kind of question, built by plan_reread, the
+    function reread_claim sends. For the setup fingerprint."""
+    first_raw, n_pages = _made_up_first_reading(claim_id)
+    return [plan_reread(claim_id, flags, first_raw, model=model, effort=effort)
+            for flags in every_question_flags(n_pages)]
+
+
+def _every_field(annotation):
+    """A value of this schema type with every field filled in (a list has one item), so that its
+    paths are all the paths a flag can name."""
+    if typing.get_origin(annotation) in (typing.Union, types.UnionType):  # X | None: the X
+        return _every_field(next(a for a in typing.get_args(annotation) if a is not type(None)))
+    if typing.get_origin(annotation) is list:
+        return [_every_field(typing.get_args(annotation)[0])]
+    if isinstance(annotation, type) and issubclass(annotation, BaseModel):
+        return {name: _every_field(info.annotation) for name, info in annotation.model_fields.items()}
+    return "value"
+
+
+def _paths(value, prefix: str = "") -> list[str]:
+    """Every path in a claim's JSON: each value, each group of values, each list."""
+    items = enumerate(value) if isinstance(value, list) else value.items()
+    paths = []
+    for key, item in items:
+        path = f"{prefix}[{key}]" if isinstance(value, list) else f"{prefix}.{key}" if prefix else key
+        paths.append(path)
+        if isinstance(item, (dict, list)):
+            paths += _paths(item, path)
+    return paths
+
+
+def question_routes(claim_id: str) -> list:
+    """Where a flag on each value sends the re-read of this claim: [path, [[box, page, target], ...]]
+    for every path of the final schema, with all 12 diagnosis slots and a service line in each row of
+    the made-up first reading. The rules that turn a flag into questions, for the setup fingerprint."""
+    first_raw, n_pages = _made_up_first_reading(claim_id)
+    claim = _every_field(Cms1500Claim)
+    claim["diagnosis_codes"] = claim["diagnosis_codes"] * len(LETTERS)
+    claim["service_lines"] = claim["service_lines"] * len(first_raw["service_lines"])
+    routes = []
+    for path in _paths(claim):
+        items = plan_items([Flag("route", [path], "")], first_raw, n_pages)
+        routes.append([path, [[item.box, item.page, list(item.target)] for item in items]])
+    return routes
+
+
+def fingerprint_plans(plans: list[RereadPlan], routes: list | None = None) -> str:
+    """The request fingerprint of re-read plans: their requests, where each close-up was cut,
+    and (for flag re-reads) the routes from flagged values to questions."""
+    close_ups = [[box, page, crop.dpi, [round(v, 4) for v in crop.rect]]
+                 for plan in plans for box, page, crop in plan.crops]
+    return request_fingerprint([plan.request for plan in plans], {"close_ups": close_ups, "routes": routes})
 
 
 # =============================================================================

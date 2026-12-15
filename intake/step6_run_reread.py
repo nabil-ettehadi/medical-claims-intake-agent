@@ -20,6 +20,9 @@ Two tests, with the success criteria fixed before running:
        - a value read correctly changed into a wrong one           must be 0
      If either is not 0, the re-read is demoted: it only proposes a value to
      a person, and never replaces one.
+
+Every command first checks that the saved results still describe today's
+code (the Step 4 runs, and the re-read setup), and refuses them otherwise.
 """
 
 import argparse
@@ -42,10 +45,10 @@ from intake.evaluate import score_claim
 from intake.form_layout import BOXES, box24_column
 from intake.llm import get_client
 from intake.normalize import Problem
-from intake.reread import (MISSING, SYSTEM_PROMPT, get_at, page_count, plan_items, plan_reread, prompt_fingerprint,
-                           reread_claim)
+from intake.reread import (MISSING, SYSTEM_PROMPT, every_question_plans, fingerprint_plans, get_at, page_count,
+                           plan_items, plan_reread, prompt_fingerprint, question_routes, reread_claim)
 from intake.schema import Cms1500Claim, load_answer_key
-from intake.step4_run_eval import RESULTS_DIR, STEP4_DIR, git_commit
+from intake.step4_run_eval import RESULTS_DIR, STEP4_DIR, check_run, check_setup, git_commit
 from intake.step5_run_checks import flags_of_record
 
 STEP6_DIR = OUTPUT_DIR / "step6"
@@ -54,8 +57,33 @@ CHOSEN_RUN = "opus_pdf_low"      # the chosen setup: Test A
 EFFORT = DEFAULT_EFFORT          # the re-read uses the chosen setup: Opus 5.5, low effort
 
 
+# The request fingerprint covers what the prompt fingerprint does not: the
+# close-ups (which part of the page, at what dpi, the pixels), max_tokens, the
+# fallback setting, and which box each flagged value sends the LLM model to. It
+# is taken on made-up flags that ask every kind of question the re-read can ask,
+# for a digital and a faxed claim (their close-ups have different margins),
+# through plan_reread: the function reread_claim sends.
+FINGERPRINT_CLAIMS = ("claim_0170", "claim_0252")  # digital, 3 pages; fax, 2 pages
+
+
 def setup() -> dict:
-    return {"model": MODEL, "effort": EFFORT, "prompt_fingerprint": prompt_fingerprint()}
+    plans = [plan for claim_id in FINGERPRINT_CLAIMS
+             for plan in every_question_plans(claim_id, model=MODEL, effort=EFFORT)]
+    routes = [route for claim_id in FINGERPRINT_CLAIMS for route in question_routes(claim_id)]
+    return {"model": MODEL, "effort": EFFORT, "prompt_fingerprint": prompt_fingerprint(),
+            "request_fingerprint": fingerprint_plans(plans, routes)}
+
+
+def check_saved() -> None:
+    """Stop if the saved re-reads were made with another re-read setup than today's,
+    or if there are saved re-reads but no record of the setup that made them."""
+    settings_path = STEP6_DIR / "settings.json"
+    if settings_path.exists():
+        check_setup("outputs/step6", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], setup(),
+                    "Its re-reads no longer describe this code: move the folder away and run them again.")
+    elif any(STEP6_DIR.glob("rereads/*/*.json")):
+        raise SystemExit("outputs/step6 has saved re-reads but no settings.json: nobody can tell which setup "
+                         "made them. Move the folder away and run them again.")
 
 
 # =============================================================================
@@ -75,23 +103,24 @@ class Job:
         return self.run.split("_")[0]
 
 
-def saved_runs() -> list[Path]:
+def saved_runs() -> dict[str, dict[str, dict]]:
+    """The saved Step 4 runs that read a picture of the page: run name -> its saved records by claim id.
+    The first readings must still describe today's code (check_run)."""
     runs = [d for d in sorted(STEP4_DIR.iterdir()) if d.is_dir() and d.name.split("_")[1] in REREAD_VIEWS]
     if not any(d.name == CHOSEN_RUN for d in runs):
         raise SystemExit(f"The Step 4 runs are missing from {STEP4_DIR}: run Step 4 first.")
-    return runs
+    return {run_dir.name: check_run(run_dir)[1] for run_dir in runs}
 
 
-def flagged_jobs() -> list[Job]:
+def flagged_jobs(runs: dict[str, dict[str, dict]] | None = None) -> list[Job]:
     dev = set(dev_cms1500_claim_ids())
     jobs = []
-    for run_dir in saved_runs():
-        for path in sorted((run_dir / "claims").glob("*.json")):
-            record = json.loads(path.read_text(encoding="utf-8"))
-            if path.stem in dev and record["status"] == "ok":
+    for run, records in (saved_runs() if runs is None else runs).items():
+        for claim_id, record in records.items():
+            if claim_id in dev and record["status"] == "ok":
                 flags = flags_of_record(record)
                 if flags:
-                    jobs.append(Job(run_dir.name, path.stem, record, flags))
+                    jobs.append(Job(run, claim_id, record, flags))
     return jobs
 
 
@@ -173,6 +202,7 @@ def estimate(jobs: list[Job]) -> tuple[int, int, int]:
 
 
 def cmd_estimate(_args) -> None:
+    check_saved()
     jobs = [j for j in flagged_jobs() if not up_to_date(j)]
     n, image_tokens, text_tokens = estimate(jobs)
     price_in, price_out = PRICES_PER_MTOK[MODEL]
@@ -231,21 +261,22 @@ def run_one(client, job: Job) -> str:
 
 def cmd_run(args) -> None:
     settings_path = STEP6_DIR / "settings.json"
+    now = setup()
     if settings_path.exists():  # resuming: same setup only
-        saved = json.loads(settings_path.read_text(encoding="utf-8"))
-        if saved["setup"] != setup():
-            raise SystemExit(f"outputs/step6 was made with a different re-read setup:\n  saved: {saved['setup']}\n"
-                             f"  now:   {setup()}\nMove it away to start over; never mix two setups in one result.")
+        check_setup("outputs/step6", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], now,
+                    "Move it away to start over; never mix two setups in one result.")
+    elif any(STEP6_DIR.glob("rereads/*/*.json")):
+        check_saved()  # saved re-reads without a settings.json: refuse
     else:
         STEP6_DIR.mkdir(parents=True, exist_ok=True)
-        settings_path.write_text(json.dumps({"setup": setup(), "git_commit": git_commit(),
+        settings_path.write_text(json.dumps({"setup": now, "git_commit": git_commit(),
                                              "started": datetime.now().isoformat(timespec="seconds")}, indent=2),
                                  encoding="utf-8")
     jobs = flagged_jobs()
     left = [j for j in jobs if not up_to_date(j)]
     stale = sum(saved_path(j).exists() for j in left)
     todo = left[: args.limit]  # [:None] = all of them
-    print(f"Re-read setup: {setup()}\n{len(jobs) - len(left)} of {len(jobs)} done"
+    print(f"Re-read setup: {now}\n{len(jobs) - len(left)} of {len(jobs)} done"
           + (f" ({stale} saved re-reads answer older flags and are redone)" if stale else "")
           + f", {len(todo)} to run now, {args.workers} at a time.\n")
 
@@ -285,6 +316,7 @@ def cmd_redecide(_args) -> None:
     Replaying the saved answers gives the decisions the current code makes,
     without a new API call (and without a new, different sample).
     """
+    check_saved()
     changed = 0
     for job in flagged_jobs():
         path = saved_path(job)
@@ -385,8 +417,10 @@ READERS = ["haiku", "sonnet", "opus"]
 
 
 def cmd_report(_args) -> None:
+    check_saved()
     settings = json.loads((STEP6_DIR / "settings.json").read_text(encoding="utf-8"))
-    jobs = flagged_jobs()
+    runs = saved_runs()
+    jobs = flagged_jobs(runs)
     saved = {(j.run, j.claim_id): current(j) for j in jobs if up_to_date(j)}  # decided by today's code
     missing = len(jobs) - len(saved)  # not re-read yet, or re-read for other questions
     graded = [g for s in saved.values() for g in grade(s)]
@@ -426,7 +460,7 @@ def cmd_report(_args) -> None:
     wrongly_fixed = sum(g.result == "wrongly fixed" for g in printed)
     correct_changed = sum(g.correct_changed for g in graded)
     lines += ["", "## Test B: every flagged claim read in the saved runs", "",
-              f"{len(saved)} flagged claim reads from the {len(saved_runs())} saved Step 4 runs that read a picture "
+              f"{len(saved)} flagged claim reads from the {len(runs)} saved Step 4 runs that read a picture "
               "of the page (pdf and image views; Haiku 5.5, Sonnet 5.5 and Opus 5.5; low and medium effort). The "
               f"first readings come from those runs; the re-read is always {settings['setup']['model']}. "
               f"{len(graded)} flags in all: {len(misreads)} on misread values, {len(printed)} on values read "

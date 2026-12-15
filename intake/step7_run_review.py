@@ -21,6 +21,10 @@ Success criteria, fixed before running:
   - the chosen setup (opus_pdf_low): no silent errors
   - the chosen setup: every claim with an error printed on it goes to a person
   - the text-layer reader agrees with every digital dev claim: no false alarms
+
+Every command first checks that the saved results still describe today's
+code (the Step 4 runs, the Step 6 re-reads, the second readings), and refuses
+them otherwise.
 """
 
 import argparse
@@ -40,12 +44,13 @@ from intake.crops import is_scanned
 from intake.evaluate import score_claim
 from intake.llm import get_client
 from intake.pipeline import write_review_sheet
-from intake.reread import FlagOutcome, SYSTEM_PROMPT, prompt_fingerprint
+from intake.reread import FlagOutcome, SYSTEM_PROMPT, fingerprint_plans, prompt_fingerprint
 from intake.review import ACCEPT, AUDIT, REVIEW, review_claim
 from intake.schema import Cms1500Claim, load_answer_key
-from intake.step4_run_eval import RESULTS_DIR, STEP4_DIR, git_commit
+from intake.step4_run_eval import RESULTS_DIR, STEP4_DIR, check_run, check_setup, git_commit
 from intake.step5_run_checks import flags_of_record
 from intake.step6_run_reread import CHOSEN_RUN, REREAD_VIEWS, Job, current, up_to_date
+from intake.step6_run_reread import check_saved as check_saved_rereads
 from intake.verify import Evidence, disagreements, plan_second_reading, second_reading, text_layer
 
 STEP7_DIR = OUTPUT_DIR / "step7"
@@ -53,8 +58,28 @@ READINGS_DIR = STEP7_DIR / "second_readings"
 EFFORT = DEFAULT_EFFORT
 
 
+# The request fingerprint covers the close-ups (which part of the page, at what
+# dpi, the pixels), max_tokens, the split into several requests and the fallback
+# setting (see step6_run_reread.setup).
+FINGERPRINT_CLAIM = "claim_0252"  # a faxed dev claim of 2 pages
+
+
 def setup() -> dict:
-    return {"model": MODEL, "effort": EFFORT, "prompt_fingerprint": prompt_fingerprint()}
+    plans = plan_second_reading(FINGERPRINT_CLAIM, model=MODEL, effort=EFFORT)
+    return {"model": MODEL, "effort": EFFORT, "prompt_fingerprint": prompt_fingerprint(),
+            "request_fingerprint": fingerprint_plans(plans)}
+
+
+def check_saved() -> None:
+    """Stop if the saved second readings were made with another setup than today's,
+    or if there are saved second readings but no record of the setup that made them."""
+    settings_path = STEP7_DIR / "settings.json"
+    if settings_path.exists():
+        check_setup("outputs/step7", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], setup(),
+                    "Its second readings no longer describe this code: move the folder away and run them again.")
+    elif any(STEP7_DIR.glob("second_readings/*.json")):
+        raise SystemExit("outputs/step7 has saved second readings but no settings.json: nobody can tell which "
+                         "setup made them. Move the folder away and run them again.")
 
 
 def scanned_dev_claims() -> list[str]:
@@ -67,6 +92,7 @@ def scanned_dev_claims() -> list[str]:
 
 
 def cmd_estimate(_args) -> None:
+    check_saved()
     todo = [c for c in scanned_dev_claims() if not (READINGS_DIR / f"{c}.json").exists()]
     price_in, price_out = PRICES_PER_MTOK[MODEL]
     image = text = 0
@@ -111,20 +137,21 @@ def run_one(client, claim_id: str) -> str:
 
 def cmd_run(args) -> None:
     settings_path = STEP7_DIR / "settings.json"
+    now = setup()
     if settings_path.exists():
-        saved = json.loads(settings_path.read_text(encoding="utf-8"))
-        if saved["setup"] != setup():
-            raise SystemExit(f"outputs/step7 was made with a different setup:\n  saved: {saved['setup']}\n"
-                             f"  now:   {setup()}\nMove it away to start over; never mix two setups.")
+        check_setup("outputs/step7", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], now,
+                    "Move it away to start over; never mix two setups.")
+    elif any(STEP7_DIR.glob("second_readings/*.json")):
+        check_saved()  # saved second readings without a settings.json: refuse
     else:
         STEP7_DIR.mkdir(parents=True, exist_ok=True)
-        settings_path.write_text(json.dumps({"setup": setup(), "git_commit": git_commit(),
+        settings_path.write_text(json.dumps({"setup": now, "git_commit": git_commit(),
                                              "started": datetime.now().isoformat(timespec="seconds")}, indent=2),
                                  encoding="utf-8")
     claims = scanned_dev_claims()
     left = [c for c in claims if not (READINGS_DIR / f"{c}.json").exists()]
     todo = left[: args.limit]
-    print(f"Setup: {setup()}\n{len(claims) - len(left)} of {len(claims)} done, {len(todo)} to run now.\n")
+    print(f"Setup: {now}\n{len(claims) - len(left)} of {len(claims)} done, {len(todo)} to run now.\n")
     client = get_client().with_options(max_retries=6)
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = [pool.submit(run_one, client, c) for c in todo]
@@ -201,13 +228,16 @@ def finished(run: str, claim_id: str, record: dict):
 
 
 def grade_all() -> list[dict]:
+    """Every first reading of the saved Step 4 runs, decided by today's code. The saved second
+    readings and re-reads must still describe today's code (and so must the Step 4 runs, below)."""
+    check_saved()
+    check_saved_rereads()
     dev, cache, rows = set(dev_cms1500_claim_ids()), {}, []
     for run_dir in sorted(STEP4_DIR.iterdir()):
         if not run_dir.is_dir() or run_dir.name.split("_")[1] not in REREAD_VIEWS:
             continue
-        for path in sorted((run_dir / "claims").glob("*.json")):
-            record = json.loads(path.read_text(encoding="utf-8"))
-            claim_id = path.stem
+        _, records = check_run(run_dir)  # the first readings must still describe today's code
+        for claim_id, record in records.items():
             if claim_id not in dev or record["status"] != "ok":
                 continue
             evidence = evidence_for(claim_id, cache)
@@ -249,8 +279,8 @@ def _pct(part, whole):
 
 
 def cmd_report(_args) -> None:
+    rows = grade_all()  # it first checks every saved result it uses
     settings = json.loads((STEP7_DIR / "settings.json").read_text(encoding="utf-8"))
-    rows = grade_all()
     readings = {c: json.loads((READINGS_DIR / f"{c}.json").read_text(encoding="utf-8"))
                 for c in scanned_dev_claims() if (READINGS_DIR / f"{c}.json").exists()}
     missing = len(scanned_dev_claims()) - len(readings)

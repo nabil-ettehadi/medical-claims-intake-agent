@@ -86,6 +86,41 @@ class ExtractionResult:
 # =============================================================================
 
 
+def extraction_request(
+    claim_id: str, *, view: str = DEFAULT_VIEW, effort: str = DEFAULT_EFFORT, model: str = MODEL
+) -> dict:
+    """The keyword arguments of the extraction call for one claim, built without calling the API.
+
+    Everything the LLM model receives is decided here; the runners fingerprint
+    this request (llm.request_fingerprint), so a saved result can be checked
+    against the code that made it.
+    """
+    # Safety net from Step 1: a wrongly declined request is retried on a
+    # fallback model inside the same call. Only some models accept it
+    # (Claude Haiku 5.5 doesn't), so it is added only for those.
+    fallback = {}
+    if model in SERVER_FALLBACK_MODELS:
+        fallback = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"}
+
+    content = content_blocks(pdf_path(claim_id), view) + [{"type": "text", "text": USER_INSTRUCTION}]
+    return dict(
+        model=model,
+        max_tokens=16000,  # thinking + the JSON; a 13-line claim needs a few thousand
+        system=SYSTEM_PROMPT,
+        messages=[{"role": "user", "content": content}],
+        output_config={
+            # How hard the LLM model thinks (low ... max). Chosen on the dev set:
+            # see results/step4_dev_summary.md.
+            "effort": effort,
+            # Structured outputs: the reply MUST be JSON matching this schema.
+            # The API turns the schema into a grammar that constrains every
+            # token the LLM model writes, so the JSON can't be malformed.
+            "format": {"type": "json_schema", "schema": RAW_JSON_SCHEMA},
+        },
+        **fallback,
+    )
+
+
 def extract_claim(
     client, claim_id: str, *, view: str = DEFAULT_VIEW, effort: str = DEFAULT_EFFORT, model: str = MODEL
 ) -> ExtractionResult:
@@ -101,32 +136,10 @@ def extract_claim(
 
 def _extract(client, result: ExtractionResult, effort: str) -> None:
     """The four steps, filling in `result` as they go."""
-    # Safety net from Step 1: a wrongly declined request is retried on a
-    # fallback model inside the same call. Only some models accept it
-    # (Claude Haiku 5.5 doesn't), so it is added only for those.
-    fallback = {}
-    if result.model in SERVER_FALLBACK_MODELS:
-        fallback = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"}
-
     # --- 1. CALL ----------------------------------------------------------
-    content = content_blocks(pdf_path(result.claim_id), result.view) + [{"type": "text", "text": USER_INSTRUCTION}]
+    request = extraction_request(result.claim_id, view=result.view, effort=effort, model=result.model)
     start = time.perf_counter()
-    response = client.beta.messages.create(
-        model=result.model,
-        max_tokens=16000,  # thinking + the JSON; a 13-line claim needs a few thousand
-        system=SYSTEM_PROMPT,
-        messages=[{"role": "user", "content": content}],
-        output_config={
-            # How hard the LLM model thinks (low ... max). Chosen on the dev set:
-            # see results/step4_dev_summary.md.
-            "effort": effort,
-            # Structured outputs: the reply MUST be JSON matching this schema.
-            # The API turns the schema into a grammar that constrains every
-            # token the LLM model writes, so the JSON can't be malformed.
-            "format": {"type": "json_schema", "schema": RAW_JSON_SCHEMA},
-        },
-        **fallback,
-    )
+    response = client.beta.messages.create(**request)
     result.seconds = time.perf_counter() - start
     result.response = response
     result.stop_reason = response.stop_reason

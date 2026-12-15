@@ -1,13 +1,19 @@
-"""Talking to Claude: the client, and turning token usage into dollars.
+"""Talking to the LLM model: the client, turning token usage into dollars, and
+a fingerprint of what we send.
 
-Every module that calls Claude gets its client from get_client(), so the
-API key handling lives in one place.
+Every module that calls the LLM model gets its client from get_client(), so
+the API key handling lives in one place.
 """
 
+import base64
+import hashlib
+import io
+import json
 import os
 
 import anthropic
 from dotenv import load_dotenv
+from PIL import Image
 
 from intake.config import MODEL, PRICES_PER_MTOK, REPO_ROOT
 
@@ -51,3 +57,45 @@ def cost_in_dollars(usage, model: str = MODEL) -> float:
     """
     price_input, price_output = PRICES_PER_MTOK[model]
     return (usage.input_tokens * price_input + usage.output_tokens * price_output) / 1_000_000
+
+
+# =============================================================================
+# 3. What we send: a fingerprint of the requests
+# =============================================================================
+# A saved result is only worth something while the code still sends the same
+# requests. Every run records this fingerprint; resuming a run, and every
+# report, compares it with what today's code would send.
+
+
+def _describe(value):
+    """A request with each picture replaced by its size, colour mode and a hash of its pixels,
+    and each PDF by a hash of its bytes.
+
+    The pixels are hashed after decoding the PNG, so how the PNG was compressed
+    does not count; what the LLM model would see does: the page or the part of
+    it, the dpi, the orientation.
+    """
+    if isinstance(value, dict):
+        source = value.get("source")
+        if isinstance(source, dict) and source.get("type") == "base64":
+            data = base64.b64decode(source["data"])
+            if value.get("type") == "image":
+                image = Image.open(io.BytesIO(data))
+                pixels = hashlib.sha256(image.tobytes()).hexdigest()[:16]
+                return {**value, "source": {**source, "data": f"{image.width}x{image.height} {image.mode} {pixels}"}}
+            if value.get("type") == "document":
+                return {**value, "source": {**source, "data": "sha256 " + hashlib.sha256(data).hexdigest()[:16]}}
+        return {key: _describe(item) for key, item in value.items()}
+    if isinstance(value, list):
+        return [_describe(item) for item in value]
+    return value
+
+
+def request_fingerprint(requests: list[dict], details=None) -> str:
+    """A short hash of every setting of the requests: the model, max_tokens, the effort,
+    the prompts, the output schema and every content block (see _describe for pictures).
+    details: anything else that decides what is asked (for the re-read: where each
+    close-up was cut, which box each flagged value sends the LLM model to), as plain
+    JSON values. Change any of them and the fingerprint changes."""
+    text = json.dumps({"requests": [_describe(request) for request in requests], "details": details}, sort_keys=True)
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:12]

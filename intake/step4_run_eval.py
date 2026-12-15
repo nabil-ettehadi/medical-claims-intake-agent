@@ -9,7 +9,8 @@ Three commands. Running costs money; scoring and comparing are free.
     python -m intake.step4_run_eval summary                          # free: every run, scanned / digital / all
 
 run      calls the API once per claim and saves EVERYTHING to outputs/step4/<run>/:
-           settings.json        model, view, effort, prompt fingerprint, git commit, date
+           settings.json        model, view, effort, prompt and request fingerprints,
+                                git commit, date
            claims/<id>.json     raw values, final claim, problems, tokens, cost, time
            responses/<id>.json  the full API response
            api_errors.jsonl     calls that failed on the API side (network, overload).
@@ -22,6 +23,10 @@ score    reads the saved results, compares them with the answer keys, prints the
 compare  compares two runs value by value on the same claims.
 summary  one row per run (accuracy, cost, latency), written to results/step4_dev_summary.md
          and .csv: the table that shows how the configuration was chosen.
+
+Every command first checks that a saved run still describes today's code: the
+same prompts and requests, and the same conversion of the saved readings
+(check_run). A run that fails the check is refused, never reported.
 """
 
 import argparse
@@ -45,9 +50,11 @@ from intake.evaluate import (
     GROUP_ORDER, ClaimScore, Tally, blank_reader_baseline, breakdown, compare_runs, field_group,
     field_type, score_claim,
 )
-from intake.extractor import RAW_JSON_SCHEMA, SYSTEM_PROMPT, USER_INSTRUCTION, extract_claim
-from intake.llm import get_client
+from intake.extractor import RAW_JSON_SCHEMA, SYSTEM_PROMPT, USER_INSTRUCTION, extract_claim, extraction_request
+from intake.llm import get_client, request_fingerprint
+from intake.normalize import to_claim
 from intake.pdf_views import TEXT_VIEWS, VIEWS
+from intake.raw_schema import RawCms1500Claim
 from intake.schema import load_answer_key
 
 STEP4_DIR = OUTPUT_DIR / "step4"
@@ -77,8 +84,34 @@ def git_commit() -> str:
     return commit + (" + uncommitted changes" if git("status", "--porcelain", "intake") else "")
 
 
+# The prompt fingerprint covers the words; the request fingerprint covers
+# everything else the request carries (max_tokens, the fallback setting, the
+# view: the PDF, or the page pictures with their size and pixels). It is taken
+# on a digital claim, and on a faxed one for the views that read scans too.
+FINGERPRINT_CLAIM = "claim_0170"  # a digital dev CMS-1500 claim of 3 pages
+FINGERPRINT_SCAN = "claim_0252"   # a faxed dev CMS-1500 claim of 2 pages
+
+
 def run_setup(view: str, effort: str, model: str = MODEL) -> dict:
-    return {"model": model, "view": view, "effort": effort, "prompt_fingerprint": prompt_fingerprint()}
+    claims = [FINGERPRINT_CLAIM] + ([] if view in TEXT_VIEWS else [FINGERPRINT_SCAN])
+    requests = [extraction_request(claim_id, view=view, effort=effort, model=model) for claim_id in claims]
+    return {"model": model, "view": view, "effort": effort, "prompt_fingerprint": prompt_fingerprint(),
+            "request_fingerprint": request_fingerprint(requests)}
+
+
+def setup_differences(saved: dict, now: dict) -> list[str]:
+    """What differs between a saved setup and the one today's code uses ([] if nothing).
+    A setting missing on one side counts as a difference."""
+    return [f"{key}: saved {saved.get(key)}, now {now.get(key)}" for key in sorted(set(saved) | set(now))
+            if saved.get(key) != now.get(key)]
+
+
+def check_setup(what: str, saved: dict, now: dict, advice: str) -> None:
+    """Stop when saved results were made with another setup than the one today's code uses."""
+    differences = setup_differences(saved, now)
+    if differences:
+        raise SystemExit(f"{what} was made with another setup than today's code uses:\n  "
+                         + "\n  ".join(differences) + f"\n{advice}")
 
 
 # =============================================================================
@@ -159,10 +192,12 @@ def cmd_run(args) -> None:
     settings_path = run_dir / "settings.json"
     if settings_path.exists():
         saved = json.loads(settings_path.read_text(encoding="utf-8"))
-        if saved["setup"] != setup:
-            raise SystemExit(f"Run '{args.run}' was started with a different setup:\n"
-                             f"  saved: {saved['setup']}\n  now:   {setup}\n"
-                             "Use a new run name instead of mixing two setups in one run.")
+        check_setup(f"Run '{args.run}'", saved["setup"], setup,
+                    "Use a new run name instead of mixing two setups in one run.")
+        check_run(run_dir)  # and today's code still converts its saved readings the same way
+    elif any((run_dir / "claims").glob("*.json")):
+        raise SystemExit(f"Run '{args.run}' has saved claims but no settings.json: nobody can tell which setup "
+                         "made them. Use a new run name.")
     else:
         (run_dir / "claims").mkdir(parents=True, exist_ok=True)
         (run_dir / "responses").mkdir(exist_ok=True)
@@ -204,12 +239,38 @@ def cmd_run(args) -> None:
 # =============================================================================
 
 
-def load_run(run_dir: Path) -> tuple[dict, dict[str, dict], dict[str, ClaimScore]]:
-    """(settings, saved records by claim id, scores of the claims that came back)."""
+def check_run(run_dir: Path) -> tuple[dict, dict[str, dict]]:
+    """(settings, saved records by claim id) of a run that still describes today's code.
+
+    Two free checks. The run's setup (prompts and requests) must be the one
+    today's code uses. And today's normalize.py must convert every saved reading
+    into exactly the final claim that was saved: the readings are what was
+    measured, the conversion is plain code that may have changed since.
+    """
     if not (run_dir / "settings.json").exists():
         raise SystemExit(f"No run found at {run_dir}")
     settings = json.loads((run_dir / "settings.json").read_text(encoding="utf-8"))
+    saved = settings["setup"]
+    check_setup(f"Run '{run_dir.name}'", saved, run_setup(saved["view"], saved["effort"], saved["model"]),
+                "Its results no longer describe this code: run it again under a new name, "
+                "or go back to the code that made it.")
     records = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted((run_dir / "claims").glob("*.json"))}
+    converted_otherwise = []
+    for claim_id, record in records.items():
+        if record["raw"] is not None:
+            claim, problems = to_claim(RawCms1500Claim.model_validate(record["raw"]))
+            if claim.model_dump(mode="json") != record["claim"] or [asdict(p) for p in problems] != record["problems"]:
+                converted_otherwise.append(claim_id)
+    if converted_otherwise:
+        raise SystemExit(f"Run '{run_dir.name}': today's normalize.py converts {len(converted_otherwise)} of its "
+                         f"saved readings differently ({', '.join(converted_otherwise[:5])}). "
+                         "Its results no longer describe this code.")
+    return settings, records
+
+
+def load_run(run_dir: Path) -> tuple[dict, dict[str, dict], dict[str, ClaimScore]]:
+    """(settings, saved records by claim id, scores of the claims that came back), once check_run passes."""
+    settings, records = check_run(run_dir)
     scores = {
         claim_id: score_claim(claim_id, load_answer_key(claim_id).model_dump(mode="json"), r["claim"], r["raw"])
         for claim_id, r in records.items() if r["status"] == "ok"
@@ -244,7 +305,8 @@ def build_report(run_name: str, settings: dict, records: dict, scores: dict[str,
 
     say(f"=== Step 4 evaluation: {run_name} ===")
     say(f"Setup: {setup['model']} | view {setup['view']} | effort {setup['effort']} | "
-        f"prompt {setup['prompt_fingerprint']} | code {settings['git_commit']} | started {settings['started']}")
+        f"prompt {setup['prompt_fingerprint']} | request {setup['request_fingerprint']} | "
+        f"code {settings['git_commit']} | started {settings['started']}")
     n_scanned = sum(not has_text_layer(c) for c in claim_ids)
     say(f"Claims: {len(claim_ids)} dev CMS-1500 ({len(claim_ids) - n_scanned} digital, {n_scanned} scanned or faxed)"
         f" | {len(scores)} extracted | {len(failed)} failed | {len(not_run)} not run yet")
