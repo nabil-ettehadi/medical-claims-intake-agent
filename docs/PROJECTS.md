@@ -36,6 +36,17 @@ $0.061 and 7.6 s per claim. The page-image view was 7% cheaper but misread one d
 fax. Full tables (scanned, digital and all claims, per run): [results/step4_dev_summary.md](../results/step4_dev_summary.md).
 These are dev numbers, used for the choice only; the final results come from the held-out eval split.
 
+### Checks on the extracted claim
+
+Twelve rule-based checks ([intake/checks.py](../intake/checks.py)) flag values to look at again: formats
+(ICD-10 shape, NPI check digit, ...), required boxes, and boxes that must agree (line charges and total,
+box 6 and the patient and insured, box 1 and the payer, ...). A flag never changes a value: the form may
+be misread or printed wrong. On the 50 dev answer keys the checks raise no false alarm and find all 5
+printed errors in the extracted boxes. When one character of a correct reading is changed into a
+look-alike, they flag every changed NPI, 98% of changed charges and 21% of changed diagnosis codes;
+names, addresses and most IDs cannot be checked by rules. Details:
+[results/step5_dev_checks.md](../results/step5_dev_checks.md).
+
 ## 2. Claim Scrubber Agent (finds problems before the claim is submitted)
 
 - **Builds:** finds problems on a claim, explains each one and suggests a fix. It labels each problem

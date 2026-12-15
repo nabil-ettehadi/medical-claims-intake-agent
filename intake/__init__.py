@@ -17,4 +17,6 @@ Modules so far:
     step3_extract_one.py - Step 3: extract one claim and compare it with the answer key
     evaluate.py         - building block 4: the scorer (compare with the answer keys, break down)
     step4_run_eval.py   - Step 4: the evaluation harness (run / score / compare whole runs)
+    checks.py           - building block 5: rule-based checks that flag suspicious values
+    step5_run_checks.py - Step 5: measure the checks on the dev claims (no API calls)
 """
