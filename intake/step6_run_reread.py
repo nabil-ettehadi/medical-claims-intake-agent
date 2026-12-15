@@ -42,7 +42,8 @@ from intake.evaluate import score_claim
 from intake.form_layout import BOXES, box24_column
 from intake.llm import get_client
 from intake.normalize import Problem
-from intake.reread import MISSING, SYSTEM_PROMPT, get_at, plan_reread, prompt_fingerprint, reread_claim
+from intake.reread import (MISSING, SYSTEM_PROMPT, get_at, page_count, plan_items, plan_reread, prompt_fingerprint,
+                           reread_claim)
 from intake.schema import Cms1500Claim, load_answer_key
 from intake.step4_run_eval import RESULTS_DIR, STEP4_DIR, git_commit
 from intake.step5_run_checks import flags_of_record
@@ -98,6 +99,37 @@ def saved_path(job: Job, folder: str = "rereads") -> Path:
     return STEP6_DIR / folder / job.run / f"{job.claim_id}.json"
 
 
+def up_to_date(job: Job) -> bool:
+    """A saved re-read counts only if its answers answer exactly the questions today's flags ask.
+
+    A new or changed check can give a claim read other flags; if they point at a
+    box the saved re-read never looked at, the claim read must be re-read again.
+    Same boxes in the same order: the answers are matched to the questions by number.
+    """
+    path = saved_path(job)
+    if not path.exists():
+        return False
+    saved_flags = [Flag(o["rule"], o["paths"], o["message"]) for o in json.loads(path.read_text(encoding="utf-8"))["outcomes"]]
+    n_pages = page_count(str(pdf_path(job.claim_id)))
+    return plan_items(saved_flags, job.record["raw"], n_pages) == plan_items(job.flags, job.record["raw"], n_pages)
+
+
+def current(job: Job) -> dict:
+    """A saved re-read, decided again by today's code: the saved answers are replayed, no API call.
+
+    The answers are what was measured; the decisions are plain code. Replaying
+    keeps them in step with the checks of today (a new check, or a new state code,
+    can change a decision), so no report ever grades a decision made by older code.
+    """
+    saved = json.loads(saved_path(job).read_text(encoding="utf-8"))
+    record = job.record
+    result = reread_claim(ReplayClient(saved), job.claim_id, record["raw"], Cms1500Claim.model_validate(record["claim"]),
+                          [Problem(**p) for p in record["problems"]], job.flags, model=MODEL, effort=EFFORT)
+    return {**saved, "outcomes": [outcome_json(o) for o in result.outcomes],
+            "claim": result.claim.model_dump(mode="json"),
+            "flags": [{"rule": f.rule, "paths": f.paths, "message": f.message} for f in result.flags]}
+
+
 # =============================================================================
 # 2. PREVIEWS and ESTIMATE (free)
 # =============================================================================
@@ -141,7 +173,7 @@ def estimate(jobs: list[Job]) -> tuple[int, int, int]:
 
 
 def cmd_estimate(_args) -> None:
-    jobs = [j for j in flagged_jobs() if not saved_path(j).exists()]
+    jobs = [j for j in flagged_jobs() if not up_to_date(j)]
     n, image_tokens, text_tokens = estimate(jobs)
     price_in, price_out = PRICES_PER_MTOK[MODEL]
     input_cost = (image_tokens + text_tokens) * price_in / 1e6
@@ -210,10 +242,12 @@ def cmd_run(args) -> None:
                                              "started": datetime.now().isoformat(timespec="seconds")}, indent=2),
                                  encoding="utf-8")
     jobs = flagged_jobs()
-    left = [j for j in jobs if not saved_path(j).exists()]
+    left = [j for j in jobs if not up_to_date(j)]
+    stale = sum(saved_path(j).exists() for j in left)
     todo = left[: args.limit]  # [:None] = all of them
-    print(f"Re-read setup: {setup()}\n{len(jobs) - len(left)} of {len(jobs)} done, {len(todo)} to run now, "
-          f"{args.workers} at a time.\n")
+    print(f"Re-read setup: {setup()}\n{len(jobs) - len(left)} of {len(jobs)} done"
+          + (f" ({stale} saved re-reads answer older flags and are redone)" if stale else "")
+          + f", {len(todo)} to run now, {args.workers} at a time.\n")
 
     client = get_client().with_options(max_retries=6)
     done = 0
@@ -231,7 +265,7 @@ def cmd_run(args) -> None:
 
 
 class ReplayClient:
-    """Answers with a saved reply instead of calling the API."""
+    """Answers with a saved reply instead of calling the API (a saved failure fails again)."""
 
     def __init__(self, saved: dict):
         self.saved = saved
@@ -239,7 +273,7 @@ class ReplayClient:
 
     def create(self, **request):
         s = self.saved
-        return SimpleNamespace(model=s["served_model"], stop_reason="end_turn",
+        return SimpleNamespace(model=s["served_model"], stop_reason="end_turn" if s["answers"] is not None else "error",
                                usage=SimpleNamespace(input_tokens=s["input_tokens"], output_tokens=s["output_tokens"]),
                                content=[SimpleNamespace(type="text", text=json.dumps(s["answers"]))])
 
@@ -256,15 +290,11 @@ def cmd_redecide(_args) -> None:
         path = saved_path(job)
         if not path.exists():
             continue
-        saved = json.loads(path.read_text(encoding="utf-8"))
-        if saved["answers"] is None:  # no usable answer: nothing to decide again
+        if not up_to_date(job):  # its answers are for other questions: only a new re-read can decide
+            print(f"{job.run}/{job.claim_id}: saved re-read asked other questions; run `run` to redo it")
             continue
-        record = job.record
-        result = reread_claim(ReplayClient(saved), job.claim_id, record["raw"],
-                              Cms1500Claim.model_validate(record["claim"]),
-                              [Problem(**p) for p in record["problems"]], job.flags, model=MODEL, effort=EFFORT)
-        new = {"outcomes": [outcome_json(o) for o in result.outcomes], "claim": result.claim.model_dump(mode="json"),
-               "flags": [{"rule": f.rule, "paths": f.paths, "message": f.message} for f in result.flags]}
+        saved = json.loads(path.read_text(encoding="utf-8"))
+        new = {k: v for k, v in current(job).items() if k in ("outcomes", "claim", "flags")}
         if any(saved[k] != v for k, v in new.items()):
             changed += 1
             before = [o["status"] for o in saved["outcomes"]]
@@ -357,9 +387,8 @@ READERS = ["haiku", "sonnet", "opus"]
 def cmd_report(_args) -> None:
     settings = json.loads((STEP6_DIR / "settings.json").read_text(encoding="utf-8"))
     jobs = flagged_jobs()
-    saved = {(j.run, j.claim_id): json.loads(saved_path(j).read_text(encoding="utf-8"))
-             for j in jobs if saved_path(j).exists()}
-    missing = len(jobs) - len(saved)
+    saved = {(j.run, j.claim_id): current(j) for j in jobs if up_to_date(j)}  # decided by today's code
+    missing = len(jobs) - len(saved)  # not re-read yet, or re-read for other questions
     graded = [g for s in saved.values() for g in grade(s)]
     errors = [s for s in saved.values() if s["error"]]
 

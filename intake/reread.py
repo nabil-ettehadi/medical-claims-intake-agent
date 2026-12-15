@@ -1,11 +1,12 @@
 """Building block 6c: re-read the flagged boxes, blind, and let code decide.
 
-    process_claim(client, claim_id)  ->  ProcessedClaim
-        1. READ     the whole claim (extractor.py, Step 3)
-        2. CHECK    it (checks.py, Step 5); no flags -> done
-        3. RE-READ  the flagged boxes: one extra API call with close-ups of
+    reread_claim(client, claim_id, first reading, flags)  ->  RereadResult
+        1. RE-READ  the flagged boxes: one extra API call with close-ups of
                     just those boxes (crops.py), asked BLIND
-        4. DECIDE   in code, flag by flag (decide_flag below)
+        2. DECIDE   in code, flag by flag (decide_flag below)
+
+The whole pipeline for one claim (read, check, re-read, verify, decide) is
+process_claim() in pipeline.py.
 
 Blind means the re-read is never told the first reading, the check that
 fired, or why. If it were ("the total should equal the lines"), the LLM model
@@ -36,9 +37,8 @@ from anthropic import transform_schema
 from pydantic import BaseModel, ConfigDict, Field, ValidationError, create_model
 
 from intake.checks import UNREADABLE, Flag, _problem_paths, run_checks, touches
-from intake.config import DEFAULT_EFFORT, DEFAULT_VIEW, MODEL, SERVER_FALLBACK_MODELS, pdf_path
+from intake.config import DEFAULT_EFFORT, MODEL, SERVER_FALLBACK_MODELS, pdf_path
 from intake.crops import Crop, crop_box, is_scanned
-from intake.extractor import ExtractionResult, extract_claim
 from intake.form_layout import BOX24_COLUMNS, BOXES, LAST_PAGE_BOXES, LINES_PER_PAGE, Region, box24_column
 from intake.llm import cost_in_dollars
 from intake.normalize import Problem, to_claim
@@ -196,9 +196,28 @@ def plan_items(flags: list[Flag], first_raw: dict, n_pages: int) -> list[Item]:
             rows = min(LINES_PER_PAGE, n_lines - page * LINES_PER_PAGE)
             if rows <= 0 or page >= n_pages:
                 continue  # the first reading has no line there: nothing to compare
-            answer = {"modifiers": list[list[str]], "charges": list[Money]}.get(name, list[str])
-            each = COLUMN_EACH.get(name, f"the value, {AS_PRINTED}")
-            items.append(Item(target, f"24:{name}", page, answer, COLUMN.format(n=LINES_PER_PAGE, each=each), rows))
+            items.append(_column_item(name, page, rows))
+    return items
+
+
+def _column_item(name: str, page: int, rows: int) -> Item:
+    answer = {"modifiers": list[list[str]], "charges": list[Money]}.get(name, list[str])
+    each = COLUMN_EACH.get(name, f"the value, {AS_PRINTED}")
+    return Item(("column", name, page), f"24:{name}", page, answer, COLUMN.format(n=LINES_PER_PAGE, each=each), rows)
+
+
+def all_items(n_pages: int) -> list[Item]:
+    """Questions for EVERY box of the claim: the second reading of a scanned claim (Step 7).
+
+    Nothing here depends on a first reading: the same claim always gets the
+    same questions, so the second reading is independent of the first.
+    """
+    items = []
+    for path, (box, _, kind, what) in HEADER_ITEMS.items():
+        items.append(Item(("header", path), box, n_pages - 1 if box in LAST_PAGE_BOXES else 0, kind, what))
+    items.append(Item(("diagnoses",), "21", 0, list[str], ALL_DIAGNOSES))
+    for page in range(n_pages):
+        items += [_column_item(name, page, LINES_PER_PAGE) for name in BOX24_COLUMNS]
     return items
 
 
@@ -243,9 +262,16 @@ class RereadPlan:
 
 def plan_reread(claim_id: str, flags: list[Flag], first_raw: dict, *, model: str = MODEL,
                 effort: str = DEFAULT_EFFORT) -> RereadPlan:
+    """The re-read of the flagged boxes of one claim."""
+    items = plan_items(flags, first_raw, page_count(str(pdf_path(claim_id))))
+    return build_plan(claim_id, items, model=model, effort=effort)
+
+
+def build_plan(claim_id: str, items: list[Item], *, model: str = MODEL, effort: str = DEFAULT_EFFORT,
+               max_tokens: int = 8000) -> RereadPlan:
+    """Close-ups of the boxes the items ask about, and one request that asks them all."""
     pdf = pdf_path(claim_id)
     scanned = is_scanned(pdf)
-    items = plan_items(flags, first_raw, page_count(str(pdf)))
     crops, index = [], {}
     for item in items:
         key = (item.box, item.page)
@@ -268,7 +294,7 @@ def plan_reread(claim_id: str, flags: list[Flag], first_raw: dict, *, model: str
     if model in SERVER_FALLBACK_MODELS:  # same safety net as the extractor
         fallback = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"}
     request = dict(
-        model=model, max_tokens=8000, system=SYSTEM_PROMPT,  # thinking + a short JSON
+        model=model, max_tokens=max_tokens, system=SYSTEM_PROMPT,  # thinking + a short JSON
         messages=[{"role": "user", "content": content}],
         output_config={"effort": effort,
                        "format": {"type": "json_schema", "schema": transform_schema(answer_model)}},
@@ -313,23 +339,29 @@ def set_at(data, path: str, value, source) -> None:
     data[tokens[-1]] = copy.deepcopy(value)
 
 
+def put_answer(raw: dict, item: Item, answer) -> None:
+    """Put the answer to a box question (outside box 24) where it belongs in a raw claim."""
+    if item.target[0] == "diagnoses":
+        raw["diagnosis_codes"] = list(answer)
+        return
+    location = HEADER_ITEMS[item.target[1]][1]
+    if location in (("total_charge",), ("amount_paid",)):
+        raw[f"{location[0]}_dollars"], raw[f"{location[0]}_cents"] = answer.dollars, answer.cents
+    else:
+        parent = raw
+        for key in location[:-1]:
+            parent = parent[key]
+        parent[location[-1]] = answer.model_dump() if isinstance(answer, BaseModel) else answer
+
+
 def apply_answers(first_raw: dict, items: list[Item], answers: BaseModel) -> tuple[dict, set]:
     """The raw claim with the re-read values put in, and the targets that could not be used."""
     raw, failed = copy.deepcopy(first_raw), set()
     for k, item in enumerate(items, start=1):
         answer = getattr(answers, f"item_{k}")
         kind = item.target[0]
-        if kind == "header":
-            location = HEADER_ITEMS[item.target[1]][1]
-            if location in (("total_charge",), ("amount_paid",)):
-                raw[f"{location[0]}_dollars"], raw[f"{location[0]}_cents"] = answer.dollars, answer.cents
-            else:
-                parent = raw
-                for key in location[:-1]:
-                    parent = parent[key]
-                parent[location[-1]] = answer.model_dump() if isinstance(answer, BaseModel) else answer
-        elif kind == "diagnoses":
-            raw["diagnosis_codes"] = list(answer)
+        if kind in ("header", "diagnoses"):
+            put_answer(raw, item, answer)
         elif kind == "diagnosis":
             codes = [c for c in raw["diagnosis_codes"] if c.strip()]
             if item.target[1] < len(codes):
@@ -457,36 +489,3 @@ def _covered(target: tuple, items: list[Item], failed: set) -> bool:
     if target[0] == "diagnosis" and ("diagnoses",) in asked:
         target = ("diagnoses",)
     return target in asked and target not in failed
-
-
-@dataclass
-class ProcessedClaim:
-    extraction: ExtractionResult
-    first_flags: list[Flag] = field(default_factory=list)
-    reread: RereadResult | None = None
-
-    @property
-    def claim(self) -> Cms1500Claim | None:
-        return self.reread.claim if self.reread else self.extraction.claim
-
-    @property
-    def flags(self) -> list[Flag]:
-        return self.reread.flags if self.reread else self.first_flags
-
-    @property
-    def cost(self) -> float:
-        return self.extraction.cost + (self.reread.cost if self.reread else 0.0)
-
-
-def process_claim(client, claim_id: str, *, view: str = DEFAULT_VIEW, effort: str = DEFAULT_EFFORT,
-                  model: str = MODEL) -> ProcessedClaim:
-    """Read, check, re-read the flagged boxes, decide. The full Step 6 pipeline for one claim."""
-    extraction = extract_claim(client, claim_id, view=view, effort=effort, model=model)
-    processed = ProcessedClaim(extraction)
-    if not extraction.ok:
-        return processed
-    processed.first_flags = run_checks(extraction.claim, extraction.problems)
-    if processed.first_flags:
-        processed.reread = reread_claim(client, claim_id, extraction.raw.model_dump(), extraction.claim,
-                                        extraction.problems, processed.first_flags, model=model, effort=effort)
-    return processed

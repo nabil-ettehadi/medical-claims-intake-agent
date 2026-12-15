@@ -38,13 +38,13 @@ These are dev numbers, used for the choice only; the final results come from the
 
 ### Checks on the extracted claim
 
-Twelve rule-based checks ([intake/checks.py](../intake/checks.py)) flag values to look at again: formats
+Thirteen rule-based checks ([intake/checks.py](../intake/checks.py)) flag values to look at again: formats
 (ICD-10 shape, NPI check digit, ...), required boxes, and boxes that must agree (line charges and total,
-box 6 and the patient and insured, box 1 and the payer, ...). A flag never changes a value: the form may
+box 6 and the patient and insured, box 1 and the payer, a ZIP code and its state, ...). A flag never changes a value: the form may
 be misread or printed wrong. On the 50 dev answer keys the checks raise no false alarm and find all 5
 printed errors in the extracted boxes. When one character of a correct reading is changed into a
-look-alike, they flag every changed NPI, 98% of changed charges and 21% of changed diagnosis codes;
-names, addresses and most IDs cannot be checked by rules. Details:
+look-alike, they flag every changed NPI, 98% of changed charges, 21% of changed diagnosis codes and 16%
+of changed addresses; names and most IDs cannot be checked by rules. Details:
 [results/step5_dev_checks.md](../results/step5_dev_checks.md).
 
 ### Blind re-read of flagged boxes
@@ -55,10 +55,34 @@ wide enough for a skewed or shifted scan ([intake/crops.py](../intake/crops.py))
 it never sees the first reading or why the box was flagged, so it cannot "fix" an error that is really
 printed on the claim. Code then decides: the same value again is confirmed and stays flagged for a
 person; a new value that passes the check replaces the first one, with both readings kept; anything
-else goes to a person. One round only. On the 89 flagged claim reads of the saved dev runs, the re-read
-fixed 43 of 49 misreads and confirmed all 60 errors printed on the claims, never changing a correct
-value; the 6 misreads left are one heavy-scan code whose Z really looks like a 2, and they stay flagged.
+else goes to a person. One round only. On the 90 flagged claim reads of the saved dev runs, the re-read
+fixed 43 of 50 misreads and confirmed all 60 errors printed on the claims, never changing a correct
+value. The 7 misreads left are on heavy scans where the ink itself misleads (a Z that looks like a 2, the
+G of "GA" printed like a C), and they stay flagged for a person.
 Cost: under one cent per flagged claim. Details: [results/step6_dev_reread.md](../results/step6_dev_reread.md).
+
+### Confidence per value and human review
+
+Most values cannot break any rule, so every value also gets an independent second reading
+([intake/verify.py](../intake/verify.py)). On a digital PDF it is the text layer, read by code from the
+box positions: free, and exact on all 120 digital CMS-1500 claims of the dataset. A scanned or faxed
+claim gets one more blind reading of every box from close-ups. Code then gives each value a confidence
+([intake/review.py](../intake/review.py)): **high** when no check fails and the second reading agrees,
+**medium** when the re-read changed it, **low** when a check still fails or the readings disagree. A
+claim is accepted only if every value is high; otherwise it goes to a person with a short list of what
+to check and a close-up of each box. An error that the text layer proves is printed on the form is
+labeled a claim problem, to send back to the provider. A small random share of accepted claims is
+audited by a person, to keep measuring the errors that pass every safeguard
+([intake/config.py](../intake/config.py)). The whole agent for one claim is
+[intake/pipeline.py](../intake/pipeline.py).
+
+On the dev set, the chosen setup accepts 44 of 50 claims (33 of 36 digital, 11 of 14 scanned), with no
+wrong value on an accepted claim. All 4 claims with an error printed on them go to a person, and 2 go
+because the second reading misread a heavy fax. Across all 12 saved runs, including the weaker
+readers, all 57 wrong values left after the re-read are caught, including the 50 that no check flags.
+Two readings can share a misread when the ink itself misleads: on one fax the G of "GA" prints as a C
+and both readings said "CA"; the ZIP code check (30309 is in Georgia) sends that claim to a person.
+Cost per claim: $0.065 digital, $0.171 scanned ($0.118 for the second reading). Details: [results/step7_dev_review.md](../results/step7_dev_review.md).
 
 ## 2. Claim Scrubber Agent (finds problems before the claim is submitted)
 

@@ -9,11 +9,12 @@ import json
 
 import pytest
 
-from intake.checks import CHECKS, Flag, run_checks, touches, valid_npi
-from intake.config import dev_cms1500_claim_ids, ground_truth_path
+from intake.checks import CHECKS, STATES, Flag, run_checks, touches, valid_npi
+from intake.config import dev_cms1500_claim_ids, ground_truth_path, manifest
 from intake.normalize import Problem
 from intake.schema import Cms1500Claim, load_answer_key
 from intake.step5_run_checks import final_path, plausible_swaps
+from intake.zip_prefixes import EXCEPTIONS, PREFIX_STATES, RANGES, states_for_zip
 
 CLEAN = "claim_0006"     # commercial, patient is the insured, 3 lines, 3 diagnoses, no planted issue
 MEDICARE = "claim_0031"  # Original Medicare: boxes 4 and 6 blank
@@ -210,6 +211,62 @@ def test_facility_npi_must_not_repeat_the_billing_npi():
     assert fired(c) == [("facility_npi", ["service_facility.npi"])]
 
 
+@pytest.mark.parametrize("address", ["patient.address", "payer.address", "billing_provider.address",
+                                     "service_facility.address"])
+def test_a_zip_must_belong_to_the_state(address):
+    c = claim("claim_0005")  # all four addresses in Nebraska (ZIPs 68xxx)
+    assert fired(c) == []
+    who, _ = address.split(".")
+    getattr(c, who).address.state = "IA"  # a real state, but not where 68xxx is
+    assert fired(c) == [("zip_state", [f"{address}.state", f"{address}.zip"])]
+    assert run_checks(c)[0].message.endswith("is in NE, but the state is IA")
+
+
+@pytest.mark.parametrize("zip_code", ["30374", "30374-0001"])  # a ZIP+4 is checked by its first 5 digits
+def test_the_atlanta_misread_is_caught(zip_code):
+    c = claim(CLEAN)
+    c.payer.address.state, c.payer.address.zip = "CA", zip_code  # "GA" read as "CA": 303xx is in Georgia
+    assert fired(c) == [("zip_state", ["payer.address.state", "payer.address.zip"])]
+
+
+@pytest.mark.parametrize("state, zip_code", [
+    ("GA", "30374-0001"),  # ZIP+4
+    ("", "30374"), ("GA", ""),  # nothing to compare (no check requires the address parts)
+    ("XX", "30374"), ("CA", "3037"),  # a wrong shape is check_ids_and_addresses' finding, not this one
+    ("CA", "00012"),  # a prefix not in use says nothing about the state
+])
+def test_zip_state_stays_quiet(state, zip_code):
+    c = claim(CLEAN)
+    c.payer.address.state, c.payer.address.zip = state, zip_code
+    assert "zip_state" not in rules(c)
+
+
+@pytest.mark.parametrize("zip_code, states", [
+    ("30309", {"GA"}), ("39901", {"GA"}), ("90210", {"CA"}), ("00501", {"NY"}), ("10001", {"NY"}),
+    ("20001", {"DC"}), ("20101", {"VA"}), ("20588", {"DC", "MD"}), ("06390", {"CT", "NY"}),
+    ("05501", {"MA"}), ("73301", {"TX"}), ("73960", {"OK", "TX"}), ("88510", {"TX"}), ("83414", {"ID", "WY"}),
+    ("00901", {"PR"}), ("00802", {"VI"}), ("09001", {"AE"}), ("34001", {"AA"}), ("96201", {"AP"}),
+    ("96799", {"HI", "AS"}), ("96910", {"GU", "MP", "PW", "FM", "MH"}), ("99501", {"AK"}),
+    ("88888", set()), ("00012", set()),
+])
+def test_states_for_zip(zip_code, states):
+    assert states_for_zip(zip_code) == states
+
+
+def test_the_zip_table_has_no_typos():
+    in_table = {line.split()[0] for line in RANGES.strip().splitlines()}
+    assert in_table <= STATES and set(EXCEPTIONS.values()) <= STATES
+    shared = {p: s for p, s in PREFIX_STATES.items() if len(s) > 1}
+    assert shared == {"967": {"HI", "AS"}, "969": {"GU", "MP", "PW", "FM", "MH"}}  # nothing else overlaps
+    assert all(EXCEPTIONS[z] not in PREFIX_STATES[z[:3]] for z in EXCEPTIONS)  # each exception is a real one
+
+
+def test_zip_state_raises_no_false_alarm_on_any_cms1500_answer_key():
+    ids = [c for c, row in manifest().items() if row["form_type"] == "CMS-1500"]
+    assert len(ids) == 167
+    assert [c for c in ids if "zip_state" in rules(claim(c))] == []
+
+
 # =============================================================================
 # 4. run_checks: unreadable values, and the dev answer keys
 # =============================================================================
@@ -230,7 +287,7 @@ def test_touches():
 
 
 def test_every_check_has_a_title_and_flags_are_flags():
-    assert len(CHECKS) == 12 and all(title and callable(check) for title, check in CHECKS.values())
+    assert len(CHECKS) == 13 and all(title and callable(check) for title, check in CHECKS.values())
     c = claim()
     c.diagnosis_codes[0] = "279.84"
     assert all(isinstance(f, Flag) and f.message for f in run_checks(c))

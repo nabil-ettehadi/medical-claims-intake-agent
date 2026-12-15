@@ -25,6 +25,7 @@ from dataclasses import dataclass
 
 from intake.normalize import Problem
 from intake.schema import Cms1500Claim
+from intake.zip_prefixes import states_for_zip
 
 # =============================================================================
 # 1. What a check reports
@@ -56,7 +57,7 @@ def touches(a: str, b: str) -> bool:
 
 STATES = set(
     "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY "
-    "NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC PR VI GU AS MP AA AE AP".split()
+    "NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC PR VI GU AS MP FM MH PW AA AE AP".split()
 )
 
 # Medicare member ID (MBI): 11 characters, each position a digit or a letter by
@@ -118,7 +119,7 @@ def check_service_codes(claim: Cms1500Claim) -> Findings:
             yield [f"{path}.place_of_service"], f"place of service {line.place_of_service} is not 2 digits"
 
 
-def check_ids_and_addresses(claim: Cms1500Claim) -> Findings:
+def _addresses(claim: Cms1500Claim) -> dict:
     addresses = {
         "payer.address": claim.payer.address,
         "patient.address": claim.patient.address,
@@ -126,7 +127,11 @@ def check_ids_and_addresses(claim: Cms1500Claim) -> Findings:
     }
     if claim.service_facility:
         addresses["service_facility.address"] = claim.service_facility.address
-    for path, address in addresses.items():
+    return addresses
+
+
+def check_ids_and_addresses(claim: Cms1500Claim) -> Findings:
+    for path, address in _addresses(claim).items():
         if address.state and address.state not in STATES:
             yield [f"{path}.state"], f"{address.state} is not a US state code"
         if address.zip and not re.fullmatch(r"[0-9]{5}(-[0-9]{4})?", address.zip):
@@ -281,6 +286,22 @@ def check_facility_npi(claim: Cms1500Claim) -> Findings:
         yield ["service_facility.npi"], "facility NPI (32a) repeats the billing NPI (33a)"
 
 
+def check_zip_state(claim: Cms1500Claim) -> Findings:
+    """The first 3 digits of a ZIP code belong to one state (zip_prefixes.py): "30309" is in Georgia.
+
+    A state or ZIP with the wrong shape is check_ids_and_addresses' finding,
+    and a ZIP whose prefix is not in use says nothing about the state.
+    """
+    for path, address in _addresses(claim).items():
+        state, zip_code = address.state, address.zip
+        if not state or not zip_code or state not in STATES or not re.fullmatch(r"[0-9]{5}(-[0-9]{4})?", zip_code):
+            continue
+        states = states_for_zip(zip_code)
+        if states and state not in states:
+            yield ([f"{path}.state", f"{path}.zip"],
+                   f"ZIP {zip_code} is in {' or '.join(sorted(states))}, but the state is {state}")
+
+
 # =============================================================================
 # 5. Running all checks
 # =============================================================================
@@ -300,6 +321,7 @@ CHECKS = {
     "self": ("Box 6 agrees with the patient and insured", check_self),
     "insurance_type": ("Box 1 agrees with the payer name", check_insurance_type),
     "facility_npi": ("Facility NPI does not repeat the billing NPI", check_facility_npi),
+    "zip_state": ("ZIP code belongs to the state", check_zip_state),
 }
 UNREADABLE = "unreadable"  # the rule name for values normalize.py could not convert
 
@@ -313,7 +335,7 @@ def _problem_paths(problem: Problem) -> list[str]:
 
 
 def run_checks(claim: Cms1500Claim, problems: list[Problem] = ()) -> list[Flag]:
-    """Every flag for one claim: values we could not convert first, then the 12 checks."""
+    """Every flag for one claim: values we could not convert first, then the checks."""
     flags = [Flag(UNREADABLE, _problem_paths(p), f"read as {p.raw!r}: {p.message}") for p in problems]
     unreadable = [path for flag in flags for path in flag.paths]
     for rule, (_, check) in CHECKS.items():

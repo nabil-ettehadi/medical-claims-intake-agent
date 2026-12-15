@@ -18,13 +18,12 @@ from intake.checks import UNREADABLE, Flag, run_checks
 from intake.config import dev_cms1500_claim_ids, ground_truth_path, has_text_layer, pdf_path
 from intake.crops import (DIGITAL_MARGIN_IN, MAX_EDGE, MAX_IMAGE_TOKENS, MAX_SCALE, MAX_SHIFT_IN, MAX_SKEW_DEG,
                           crop_box, crop_dpi, crop_rect, fits, image_tokens, is_scanned, margin_in)
-from intake.extractor import ExtractionResult
 from intake.form_layout import (BOX24_COLUMNS, BOXES, LAST_PAGE_BOXES, LINES_PER_PAGE, PAGE_H, PAGE_W, Region,
                                 box24_column)
 from intake.normalize import to_claim
 from intake.raw_schema import RawCms1500Claim
 from intake.reread import (HEADER_ITEMS, MISSING, _target, decide_flag, get_at, plan_items, plan_reread,
-                           process_claim, reread_claim, set_at)
+                           reread_claim, set_at)
 from intake.schema import load_answer_key
 from intake.step6_run_reread import grade
 from tests.test_normalize import printed_as_on_form
@@ -186,6 +185,9 @@ def test_scanned_claims_are_recognized():
     ("insured.id", ("header", "insured.id")),
     ("patient.name.last", ("header", "patient.name")),
     ("patient.address.zip", ("header", "patient.address")),
+    ("billing_provider.address.state", ("header", "billing_provider")),  # a zip_state flag: box 33
+    ("service_facility.address.zip", ("header", "service_facility")),
+    ("payer.address.state", ("header", "payer")),
     ("billing_provider.npi", ("header", "billing_provider")),
     ("payer.name", ("header", "payer")),
     ("total_charge", ("header", "total_charge")),
@@ -386,27 +388,6 @@ def test_a_column_with_the_wrong_number_of_rows_is_not_used():
     assert result.claim.service_lines[1].charges == 248
 
 
-def _extraction(raw: dict) -> ExtractionResult:
-    claim, problems = to_claim(RawCms1500Claim.model_validate(raw))
-    return ExtractionResult(CLEAN, "pdf", raw=RawCms1500Claim.model_validate(raw), claim=claim,
-                            problems=problems, cost=0.10)
-
-
-def test_process_claim_re_reads_only_when_a_check_flags(monkeypatch):
-    monkeypatch.setattr(reread, "extract_claim", lambda *a, **k: _extraction(printed(CLEAN)))
-    client = FakeClient()
-    processed = process_claim(client, CLEAN)
-    assert processed.reread is None and client.requests == [] and processed.claim == load_answer_key(CLEAN)
-
-    first = misread(CLEAN, wrong_diagnosis)
-    monkeypatch.setattr(reread, "extract_claim", lambda *a, **k: _extraction(first))
-    plan = plan_reread(CLEAN, run_checks(*to_claim(RawCms1500Claim.model_validate(first))), first)
-    client = FakeClient(json.dumps(truthful_answers(plan, printed(CLEAN))))
-    processed = process_claim(client, CLEAN)
-    assert len(client.requests) == 1 and processed.claim == load_answer_key(CLEAN) and processed.flags == []
-    assert processed.cost > 0.10
-
-
 # =============================================================================
 # 5. The decision rule alone, and the helpers
 # =============================================================================
@@ -467,3 +448,75 @@ def test_grade_counts_the_harm_we_must_never_see():
     graded = grade(saved)
     assert [(g.misread, g.result, g.correct_changed) for g in graded] == [
         (True, "fixed", 0), (False, "wrongly fixed", 1), (False, "confirmed", 0), (True, "fixed", 0)]
+
+
+# =============================================================================
+# Saved re-reads: when they still count, and replaying them with today's code
+# =============================================================================
+
+
+def _saved_job(tmp_path, monkeypatch, first_raw: dict, answer_raw: dict | None = None, *, stale_status=None):
+    """A Step 6 job for `first_raw`, with its re-read saved the way the runner saves it."""
+    from dataclasses import asdict
+
+    from intake import step6_run_reread as runner
+    monkeypatch.setattr(runner, "STEP6_DIR", tmp_path)
+    claim, problems, flags = first_reading(first_raw)
+    record = {"raw": first_raw, "claim": claim.model_dump(mode="json"), "problems": [asdict(p) for p in problems]}
+    job = runner.Job("haiku_image_low", CLEAN, record, flags)
+    result, _ = reread_with(CLEAN, first_raw, answer_raw)
+    saved = {"run": job.run, "claim_id": CLEAN, "error": result.error, "served_model": result.served_model,
+             "input_tokens": result.input_tokens, "output_tokens": result.output_tokens, "cost": result.cost,
+             "seconds": 1.0, "answers": result.answers,
+             "outcomes": [{**runner.outcome_json(o), **({"status": stale_status} if stale_status else {})}
+                          for o in result.outcomes],
+             "claim": result.claim.model_dump(mode="json"),
+             "flags": [{"rule": f.rule, "paths": f.paths, "message": f.message} for f in result.flags]}
+    runner.saved_path(job).parent.mkdir(parents=True, exist_ok=True)
+    runner.saved_path(job).write_text(json.dumps(saved), encoding="utf-8")
+    return runner, job
+
+
+def test_a_saved_re_read_counts_only_if_it_answered_todays_questions(tmp_path, monkeypatch):
+    runner, job = _saved_job(tmp_path, monkeypatch, misread(CLEAN, wrong_diagnosis))
+    assert runner.up_to_date(job)
+    flag = job.flags[0]
+    job.flags = [Flag(flag.rule, flag.paths, "reworded message")]
+    assert runner.up_to_date(job)  # the same box is asked: a new wording does not make it stale
+    job.flags = [flag, Flag("zip_state", ["payer.address.state", "payer.address.zip"], "ZIP 30374 is in GA")]
+    assert not runner.up_to_date(job)  # a new check points at a box the saved re-read never asked about
+    job.flags = [flag, Flag("npi", ["diagnosis_codes[0]"], "same box again")]
+    assert runner.up_to_date(job)  # a second flag on a box already asked: the saved answers cover it
+    runner.saved_path(job).unlink()
+    assert not runner.up_to_date(job)  # nothing saved
+
+
+def test_a_saved_re_read_is_decided_again_by_todays_code(tmp_path, monkeypatch):
+    runner, job = _saved_job(tmp_path, monkeypatch, misread(CLEAN, wrong_diagnosis), stale_status="unstable")
+    replayed = runner.current(job)
+    assert [o["status"] for o in replayed["outcomes"]] == ["changed"]  # not the stale "unstable"
+    assert replayed["claim"]["diagnosis_codes"][0] == "L57.0" and replayed["flags"] == []
+
+
+def test_a_saved_failure_replays_as_not_re_read(tmp_path, monkeypatch):
+    runner, job = _saved_job(tmp_path, monkeypatch, misread(CLEAN, wrong_diagnosis))
+    path = runner.saved_path(job)
+    saved = json.loads(path.read_text(encoding="utf-8"))
+    path.write_text(json.dumps({**saved, "answers": None, "error": "the reply was cut off"}), encoding="utf-8")
+    replayed = runner.current(job)
+    assert [o["status"] for o in replayed["outcomes"]] == ["not re-read"] and replayed["error"] == "the reply was cut off"
+
+
+def test_step7_uses_the_replayed_decision_and_refuses_a_stale_re_read(tmp_path, monkeypatch):
+    from intake import step7_run_review
+    runner, job = _saved_job(tmp_path, monkeypatch, misread(CLEAN, wrong_diagnosis), stale_status="unstable")
+    claim, flags, outcomes, cost = step7_run_review.finished(job.run, CLEAN, job.record)
+    assert [o.status for o in outcomes] == ["changed"] and flags == [] and cost > 0
+    assert claim.diagnosis_codes[0] == "L57.0"
+    first_raw = misread(CLEAN, lambda raw: (wrong_diagnosis(raw), raw["payer"]["address"].update(
+        city_state_zip=raw["payer"]["address"]["city_state_zip"].replace(" GA ", " CA "))))
+    _, other = _saved_job(tmp_path / "other", monkeypatch, misread(CLEAN, wrong_diagnosis))
+    record = {**other.record, "raw": first_raw}
+    record["claim"] = first_reading(first_raw)[0].model_dump(mode="json")  # now also a zip_state flag
+    with pytest.raises(SystemExit, match="no Step 6 re-read for its current flags"):
+        step7_run_review.finished(other.run, CLEAN, record)

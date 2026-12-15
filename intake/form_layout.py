@@ -88,3 +88,79 @@ BOX24_COLUMNS = {  # field -> (column label, left, right)
 def box24_column(field: str) -> Region:
     label, x0, x1 = BOX24_COLUMNS[field]
     return Region(f"column {label} of box 24", x0, BOX24_TOP, x1, BOX24_BOTTOM)
+
+
+# =============================================================================
+# 3. Inside the boxes: where each typed value and each checkbox sits
+# =============================================================================
+# Used by the text-layer check (Step 7), which reads the typed text of a
+# digital PDF by position. A zone says where a typed value STARTS (its first
+# character), so a long value may run past the zone's right edge.
+
+
+def zone(x0: float, top: float, x1: float, bottom: float) -> Region:
+    return Region("", x0, top, x1, bottom)
+
+
+# Single values: raw-schema field -> zone (boxes 1a, 2, 4, 11, 11c and 26 hold one value each)
+VALUE_ZONES = {
+    ("insured", "id"): BOXES["1a"],
+    ("insured", "name"): BOXES["4"],
+    ("insured", "policy_group_or_feca_number"): BOXES["11"],
+    ("insured", "date_of_birth"): zone(372, 228, 510, 250),        # box 11a, left of the SEX boxes
+    ("insured", "insurance_plan_name"): BOXES["11c"],
+    ("patient", "name"): BOXES["2"],
+    ("patient", "date_of_birth"): zone(232, 118, 318, 140),        # box 3, left of the SEX boxes
+    ("patient", "address", "street"): zone(22, 140, 232, 162),     # box 5, first row
+    ("patient", "address", "city"): zone(22, 162, 195, 184),       # box 5, CITY
+    ("patient", "address", "state"): zone(195, 162, 232, 184),     # box 5, STATE
+    ("patient", "address", "zip"): zone(22, 184, 110, 206),        # box 5, ZIP CODE (TELEPHONE is right of it)
+    ("patient", "account_number"): BOXES["26"],
+    ("referring_provider", "qualifier"): zone(22, 368, 40, 390),   # box 17, before the name
+    ("referring_provider", "name"): zone(40, 368, 232, 390),
+    ("referring_provider", "npi"): zone(232, 368, 372, 390),       # 17b
+    ("federal_tax_id", "number"): zone(22, 624, 122, 646),         # box 25, left of the SSN/EIN boxes
+}
+
+# Address blocks: typed lines, top to bottom (name, street, [second street], city state ZIP)
+BLOCKS = {
+    "payer": BOXES["carrier"],
+    "service_facility": zone(190, 646, 372, 688),   # box 32, above 32a/32b
+    "billing_provider": zone(372, 656, 590, 688),   # box 33, below the phone line, above 33a/33b
+}
+BILLING_PHONE = zone(372, 646, 590, 656)            # box 33 header line ("PH #")
+FACILITY_NPI = zone(190, 688, 275, 700)             # 32a
+BILLING_NPI = zone(372, 688, 462, 700)              # 33a
+
+# Money: dollars left of the dotted line, cents right of it (last page only)
+MONEY_ZONES = {
+    "total_charge": (zone(372, 624, 440, 646), zone(440, 624, 460, 646)),   # box 28
+    "amount_paid": (zone(460, 624, 522, 646), zone(522, 624, 540, 646)),    # box 29
+}
+
+# Box 21: 12 slots A-L in 3 rows of 4; a code starts right of its slot letter
+DIAGNOSIS_SLOTS = [zone(36 + (i % 4) * 87, 428 + (i // 4) * 9.5, 110 + (i % 4) * 87, 434 + (i // 4) * 9.5)
+                   for i in range(12)]
+
+# Box 24: each row is a shaded band (supplemental information) and, under it,
+# the line itself; only the line is read.
+ROW_TOP, ROW_H, SHADED_H = 480, 24, 10
+CHARGE_CENTS_X = 336  # the dotted line in 24F
+
+
+def box24_cell(field: str, row: int) -> Region:
+    _, x0, x1 = BOX24_COLUMNS[field]
+    top = ROW_TOP + row * ROW_H
+    return zone(x0, top + SHADED_H, x1, top + ROW_H)
+
+
+# Checkboxes: box -> option -> the square's top-left corner, and its size.
+# A checked box holds a typed "X".
+CHECKBOXES = {
+    "1": ({"MEDICARE": (26, 106), "MEDICAID": (74, 106), "TRICARE": (122, 106), "CHAMPVA": (168, 106),
+           "GROUP HEALTH PLAN": (214, 106), "FECA BLK LUNG": (272, 106), "OTHER": (322, 106)}, 6.0),
+    "3": ({"M": (320, 130), "F": (350, 130)}, 6.0),
+    "6": ({"self": (252, 153), "spouse": (286, 153), "child": (318, 153), "other": (350, 153)}, 5.5),
+    "11a": ({"M": (512, 239), "F": (552, 239)}, 6.0),
+    "25": ({"SSN": (124, 632), "EIN": (142, 632)}, 5.5),
+}

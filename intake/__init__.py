@@ -18,9 +18,15 @@ Modules so far:
     evaluate.py         - building block 4: the scorer (compare with the answer keys, break down)
     step4_run_eval.py   - Step 4: the evaluation harness (run / score / compare whole runs)
     checks.py           - building block 5: rule-based checks that flag suspicious values
+    zip_prefixes.py     - which state a ZIP code belongs to (used by the ZIP code check)
     step5_run_checks.py - Step 5: measure the checks on the dev claims (no API calls)
     form_layout.py      - building block 6a: where each box sits on the CMS-1500 form
     crops.py            - building block 6b: close-ups of one box, with a margin for scans
     reread.py           - building block 6c: blind re-read of flagged boxes; code decides
     step6_run_reread.py - Step 6: does the re-read fix misreads without doing harm? (dev set)
+    verify.py           - building block 7a: an independent reading of every value
+                          (the text layer, or a second blind reading of a scan)
+    review.py           - building block 7b: confidence per value; accept, or send to a person
+    pipeline.py         - the whole agent for one claim: read, check, re-read, verify, decide
+    step7_run_review.py - Step 7: does confidence-based review stop silent errors? (dev set)
 """

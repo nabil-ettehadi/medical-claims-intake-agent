@@ -41,6 +41,11 @@ MODEL = "claude-opus-5-5"
 DEFAULT_VIEW = "pdf"
 DEFAULT_EFFORT = "low"
 
+# Human review (Step 7): the share of ACCEPTED claims sent to a person anyway,
+# picked at random. It is how a live operation measures the errors that pass
+# every safeguard. Measurements on the dataset set it to 0.
+AUDIT_RATE = 0.02
+
 # Price per 1 million tokens (input, output), in US dollars (Anthropic price
 # list, Dec 2026). Used only to report what each call cost. Check the pricing
 # page if this project runs much later: https://www.anthropic.com/pricing
