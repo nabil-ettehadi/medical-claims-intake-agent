@@ -47,6 +47,19 @@ look-alike, they flag every changed NPI, 98% of changed charges and 21% of chang
 names, addresses and most IDs cannot be checked by rules. Details:
 [results/step5_dev_checks.md](../results/step5_dev_checks.md).
 
+### Blind re-read of flagged boxes
+
+When a check flags a box, the LLM model reads a close-up of just that box once more
+([intake/reread.py](../intake/reread.py)), cut out of the page with a box map of the form and a margin
+wide enough for a skewed or shifted scan ([intake/crops.py](../intake/crops.py)). The re-read is blind:
+it never sees the first reading or why the box was flagged, so it cannot "fix" an error that is really
+printed on the claim. Code then decides: the same value again is confirmed and stays flagged for a
+person; a new value that passes the check replaces the first one, with both readings kept; anything
+else goes to a person. One round only. On the 89 flagged claim reads of the saved dev runs, the re-read
+fixed 43 of 49 misreads and confirmed all 60 errors printed on the claims, never changing a correct
+value; the 6 misreads left are one heavy-scan code whose Z really looks like a 2, and they stay flagged.
+Cost: under one cent per flagged claim. Details: [results/step6_dev_reread.md](../results/step6_dev_reread.md).
+
 ## 2. Claim Scrubber Agent (finds problems before the claim is submitted)
 
 - **Builds:** finds problems on a claim, explains each one and suggests a fix. It labels each problem

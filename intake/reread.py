@@ -1,0 +1,492 @@
+"""Building block 6c: re-read the flagged boxes, blind, and let code decide.
+
+    process_claim(client, claim_id)  ->  ProcessedClaim
+        1. READ     the whole claim (extractor.py, Step 3)
+        2. CHECK    it (checks.py, Step 5); no flags -> done
+        3. RE-READ  the flagged boxes: one extra API call with close-ups of
+                    just those boxes (crops.py), asked BLIND
+        4. DECIDE   in code, flag by flag (decide_flag below)
+
+Blind means the re-read is never told the first reading, the check that
+fired, or why. If it were ("the total should equal the lines"), the LLM model
+might "fix" a total that is really printed wrong, and a real problem on the
+claim would disappear instead of reaching a person.
+
+The decision, per flag:
+    same value again               -> confirmed: what is printed, or a stubborn
+                                      misread; the flag stays for a person
+    new value, the check now passes -> changed: probably a misread, now fixed;
+                                      both readings are kept (lower confidence)
+    new value, the check still fails -> unstable: a person decides
+    box could not be re-read        -> not re-read: a person decides
+
+One round only, never a loop: re-asking until the checks pass would keep
+pushing until a value that really is printed wrong gets "fixed".
+"""
+
+import copy
+import hashlib
+import json
+import re
+import time
+from dataclasses import dataclass, field
+
+import pypdfium2 as pdfium
+from anthropic import transform_schema
+from pydantic import BaseModel, ConfigDict, Field, ValidationError, create_model
+
+from intake.checks import UNREADABLE, Flag, _problem_paths, run_checks, touches
+from intake.config import DEFAULT_EFFORT, DEFAULT_VIEW, MODEL, SERVER_FALLBACK_MODELS, pdf_path
+from intake.crops import Crop, crop_box, is_scanned
+from intake.extractor import ExtractionResult, extract_claim
+from intake.form_layout import BOX24_COLUMNS, BOXES, LAST_PAGE_BOXES, LINES_PER_PAGE, Region, box24_column
+from intake.llm import cost_in_dollars
+from intake.normalize import Problem, to_claim
+from intake.pdf_views import _PDFIUM_LOCK, to_base64
+from intake.raw_schema import (RawBillingProvider, RawCms1500Claim, RawFederalTaxId, RawPatientAddress,
+                               RawPayer, RawReferringProvider, RawServiceFacility)
+from intake.schema import Cms1500Claim
+
+# =============================================================================
+# 1. The prompt (blind: no first reading, no check, no reason)
+# =============================================================================
+
+SYSTEM_PROMPT = """\
+You are a medical claims data-entry specialist. You are shown close-ups cut \
+out of a US CMS-1500 (02/12) claim form, and you transcribe the values asked for.
+
+Rules:
+- Copy every value exactly as printed. Do not correct, reformat, complete or \
+guess anything. A value that looks wrong must still be recorded exactly as printed.
+- A blank box is an empty string "".
+- A close-up may also show parts of neighbouring boxes. Read only the box named \
+for each item: the printed box labels show which box is which.
+- Each item in the output schema says which image and which box to read."""
+
+USER_INSTRUCTION = "Transcribe the items described in the output schema."
+
+# =============================================================================
+# 2. What can be re-read: from a flagged box to a question
+# =============================================================================
+
+
+class Money(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    dollars: str = Field(description='Dollars column (left of the dotted line), as printed. "" if blank.')
+    cents: str = Field(description='Cents column (right of the dotted line), as printed. "" if blank.')
+
+
+def _choices(model, name):
+    """The checkbox options of a raw-schema field, e.g. Literal["M", "F", ""]."""
+    return model.model_fields[name].annotation
+
+
+AS_PRINTED = 'exactly as printed, keeping spaces ("" if blank)'
+DATE = 'the date exactly as printed, keeping the spaces, e.g. "02 19 26" or "11 16 1963" ("" if blank)'
+NAME = 'the name exactly as printed, "LAST, FIRST, MI" ("" if blank)'
+NO_DECIMAL = "(no decimal point is printed; do not add one)"
+ALL_DIAGNOSES = f"every diagnosis code, in slot order A., B., C., ..., skipping blank slots, each exactly as printed {NO_DECIMAL}"
+ONE_DIAGNOSIS = 'the diagnosis code in slot {letter}., exactly as printed {no_decimal} ("" if blank)'
+# Box 24: always all 6 rows of the form, so the question does not even reveal
+# how many lines the first reading found. Empty rows come back blank.
+COLUMN = ("box 24 has {n} service-line rows under the column header; give exactly {n} items, one per row "
+          "from the top, each {each}. Each row has a narrow upper band (shaded on the form) and the main line "
+          "under it: read the main line")
+COLUMN_EACH = {"modifiers": "the modifiers in that row, left to right ([] if none)",
+               "charges": 'the dollars and the cents of that row, as printed ("" and "" if blank)'}
+
+# final path -> (box, where the answer goes in the raw claim, its type, what to copy)
+HEADER_ITEMS = {
+    "insurance_type": ("1", ("insurance_type",), _choices(RawCms1500Claim, "insurance_type"),
+                       'the checked box ("" if none is checked)'),
+    "payer": ("carrier", ("payer",), RawPayer, "the payer's name and address lines, each exactly as printed"),
+    "insured.id": ("1a", ("insured", "id"), str, f"the insured's ID, {AS_PRINTED}"),
+    "insured.name": ("4", ("insured", "name"), str, NAME),
+    "insured.date_of_birth": ("11a", ("insured", "date_of_birth"), str, DATE),
+    "insured.sex": ("11a", ("insured", "sex"), _choices(RawCms1500Claim.model_fields["insured"].annotation, "sex"),
+                    'the checked SEX box ("" if none)'),
+    "insured.policy_group_or_feca_number": ("11", ("insured", "policy_group_or_feca_number"), str,
+                                            f"the number, {AS_PRINTED}"),
+    "insured.insurance_plan_name": ("11c", ("insured", "insurance_plan_name"), str, f"the plan name, {AS_PRINTED}"),
+    "patient.name": ("2", ("patient", "name"), str, NAME),
+    "patient.date_of_birth": ("3", ("patient", "date_of_birth"), str, DATE),
+    "patient.sex": ("3", ("patient", "sex"), _choices(RawCms1500Claim.model_fields["patient"].annotation, "sex"),
+                    'the checked SEX box ("" if none)'),
+    "patient.address": ("5", ("patient", "address"), RawPatientAddress,
+                        "the street, CITY, STATE and ZIP CODE, each exactly as printed"),
+    "patient.relationship_to_insured": ("6", ("patient", "relationship_to_insured"),
+                                        _choices(RawCms1500Claim.model_fields["patient"].annotation,
+                                                 "relationship_to_insured"),
+                                        'the checked box ("" if none is checked)'),
+    "patient.account_number": ("26", ("patient", "account_number"), str, f"the account number, {AS_PRINTED}"),
+    "referring_provider": ("17", ("referring_provider",), RawReferringProvider,
+                           "the qualifier, the name and the 17b NPI, each exactly as printed"),
+    "federal_tax_id": ("25", ("federal_tax_id",), RawFederalTaxId, "the number as printed and the checked box"),
+    "service_facility": ("32", ("service_facility",), RawServiceFacility,
+                         "the facility name, address lines and 32a NPI, each exactly as printed"),
+    "billing_provider": ("33", ("billing_provider",), RawBillingProvider,
+                         "the phone, name, address lines and 33a NPI, each exactly as printed"),
+    "total_charge": ("28", ("total_charge",), Money, "the total charge, dollars and cents as printed"),
+    "amount_paid": ("29", ("amount_paid",), Money, "the amount paid, dollars and cents as printed"),
+}
+LETTERS = "ABCDEFGHIJKL"
+
+
+@dataclass
+class Item:
+    """One question in the re-read: a box (or box 24 column) and what to copy from it."""
+
+    target: tuple   # ("header", final path) | ("diagnosis", i) | ("diagnoses",) | ("column", field, page)
+    box: str        # a key of BOXES, or "24:<field>" for a box 24 column
+    page: int       # 0-based page index
+    type: object    # the answer's type in the output schema
+    what: str       # what to copy, in words
+    rows: int = 0   # box 24 columns: how many service lines the first reading has on this page
+
+
+def _target(path: str):
+    """Which question re-reads a flagged path (None: there is no single box to zoom into)."""
+    if path == "diagnosis_codes":
+        return ("diagnoses",)
+    if m := re.fullmatch(r"diagnosis_codes\[(\d+)\]", path):
+        return ("diagnosis", int(m.group(1)))
+    if m := re.match(r"service_lines\[(\d+)\]\.(\w+)", path):
+        line, name = int(m.group(1)), m.group(2)
+        return ("column", name, line // LINES_PER_PAGE) if name in BOX24_COLUMNS else None
+    for prefix in HEADER_ITEMS:
+        if path == prefix or path.startswith(prefix + "."):
+            return ("header", prefix)
+    return None  # e.g. "service_lines" (no lines at all)
+
+
+def page_count(pdf: str) -> int:
+    with _PDFIUM_LOCK:
+        document = pdfium.PdfDocument(pdf)
+        n = len(document)
+        document.close()
+    return n
+
+
+def plan_items(flags: list[Flag], first_raw: dict, n_pages: int) -> list[Item]:
+    """The questions that re-read every box a flag points at (each box asked once)."""
+    targets = {}
+    for flag in flags:
+        for path in flag.paths:
+            target = _target(path)
+            if target:
+                targets.setdefault(target, None)
+    if ("diagnoses",) in targets:  # all of box 21 is asked: no need to ask single slots
+        targets = {t: None for t in targets if t[0] != "diagnosis"}
+    n_lines = len(first_raw["service_lines"])
+    items = []
+    for target in targets:
+        kind = target[0]
+        if kind == "header":
+            box, _, kind_type, what = HEADER_ITEMS[target[1]]
+            items.append(Item(target, box, n_pages - 1 if box in LAST_PAGE_BOXES else 0, kind_type, what))
+        elif kind == "diagnoses":
+            items.append(Item(target, "21", 0, list[str], ALL_DIAGNOSES))
+        elif kind == "diagnosis":
+            if target[1] >= len(LETTERS):
+                continue  # box 21 has 12 slots: a 13th code cannot be on the form
+            items.append(Item(target, "21", 0, str,
+                              ONE_DIAGNOSIS.format(letter=LETTERS[target[1]], no_decimal=NO_DECIMAL)))
+        else:
+            _, name, page = target
+            rows = min(LINES_PER_PAGE, n_lines - page * LINES_PER_PAGE)
+            if rows <= 0 or page >= n_pages:
+                continue  # the first reading has no line there: nothing to compare
+            answer = {"modifiers": list[list[str]], "charges": list[Money]}.get(name, list[str])
+            each = COLUMN_EACH.get(name, f"the value, {AS_PRINTED}")
+            items.append(Item(target, f"24:{name}", page, answer, COLUMN.format(n=LINES_PER_PAGE, each=each), rows))
+    return items
+
+
+def prompt_fingerprint() -> str:
+    """A short hash of everything the re-read can tell the LLM model: the prompts,
+    the wording of every question, the box names, and the raw-schema field
+    descriptions the answers reuse. Change one word and it changes."""
+    words = {
+        "prompts": [SYSTEM_PROMPT, USER_INSTRUCTION, ALL_DIAGNOSES, ONE_DIAGNOSIS, COLUMN, COLUMN_EACH, AS_PRINTED],
+        "header": {path: [box, what, transform_schema(Money) if kind is Money else str(kind)]
+                   for path, (box, _, kind, what) in HEADER_ITEMS.items()},
+        "raw": transform_schema(RawCms1500Claim),
+        "boxes": {key: region.name for key, region in BOXES.items()},
+        "columns": {key: label for key, (label, _, _) in BOX24_COLUMNS.items()},
+    }
+    return hashlib.sha256(json.dumps(words, sort_keys=True, default=str).encode("utf-8")).hexdigest()[:12]
+
+
+# =============================================================================
+# 3. The request: close-ups plus a small output schema
+# =============================================================================
+
+
+def _region(box: str) -> Region:
+    return box24_column(box.split(":", 1)[1]) if box.startswith("24:") else BOXES[box]
+
+
+@dataclass
+class RereadPlan:
+    """Everything needed for the re-read call, built without calling the API."""
+
+    claim_id: str
+    items: list[Item]
+    crops: list[tuple[str, int, Crop]]  # (box, page, close-up) in the order they are shown
+    request: dict                        # the keyword arguments for messages.create()
+    answer_model: type                   # the Pydantic model the answer must match
+
+    @property
+    def image_tokens(self) -> int:
+        return sum(crop.tokens for _, _, crop in self.crops)
+
+
+def plan_reread(claim_id: str, flags: list[Flag], first_raw: dict, *, model: str = MODEL,
+                effort: str = DEFAULT_EFFORT) -> RereadPlan:
+    pdf = pdf_path(claim_id)
+    scanned = is_scanned(pdf)
+    items = plan_items(flags, first_raw, page_count(str(pdf)))
+    crops, index = [], {}
+    for item in items:
+        key = (item.box, item.page)
+        if key not in index:
+            index[key] = len(crops) + 1
+            crops.append((item.box, item.page, crop_box(pdf, item.page, _region(item.box), scanned)))
+
+    content, fields = [], {}
+    for n, (box, page, crop) in enumerate(crops, start=1):
+        content.append({"type": "text", "text": f"Image {n}: {_region(box).name}, page {page + 1} of the claim."})
+        content.append({"type": "image", "source": {"type": "base64", "media_type": "image/png",
+                                                    "data": to_base64(crop.png)}})
+    content.append({"type": "text", "text": USER_INSTRUCTION})
+    for k, item in enumerate(items, start=1):
+        n = index[(item.box, item.page)]
+        fields[f"item_{k}"] = (item.type, Field(description=f"Image {n}, {_region(item.box).name}: {item.what}."))
+    answer_model = create_model("RereadAnswer", __config__=ConfigDict(extra="forbid"), **fields)
+
+    fallback = {}
+    if model in SERVER_FALLBACK_MODELS:  # same safety net as the extractor
+        fallback = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"}
+    request = dict(
+        model=model, max_tokens=8000, system=SYSTEM_PROMPT,  # thinking + a short JSON
+        messages=[{"role": "user", "content": content}],
+        output_config={"effort": effort,
+                       "format": {"type": "json_schema", "schema": transform_schema(answer_model)}},
+        **fallback,
+    )
+    return RereadPlan(claim_id, items, crops, request, answer_model)
+
+
+# =============================================================================
+# 4. Putting the answers back, and deciding
+# =============================================================================
+
+MISSING = "<not re-read>"
+
+
+def _tokens(path: str) -> list:
+    """'service_lines[1].charges' -> ['service_lines', 1, 'charges']."""
+    return [int(t) if t.isdigit() else t for t in re.findall(r"[^.\[\]]+", path)]
+
+
+def get_at(data, path: str):
+    for token in _tokens(path):
+        try:
+            data = data[token]
+        except (KeyError, IndexError, TypeError):
+            return MISSING
+    return data
+
+
+def set_at(data, path: str, value, source) -> None:
+    """Set a value in a nested dict; if a parent is missing, copy it whole from `source`."""
+    tokens = _tokens(path)
+    for i, token in enumerate(tokens[:-1]):
+        if isinstance(data, list):
+            child = data[token] if token < len(data) else None
+        else:
+            child = data.get(token)
+        if child is None:
+            data[token] = copy.deepcopy(get_at(source, ".".join(map(str, tokens[:i + 1]))))
+            return
+        data = child
+    data[tokens[-1]] = copy.deepcopy(value)
+
+
+def apply_answers(first_raw: dict, items: list[Item], answers: BaseModel) -> tuple[dict, set]:
+    """The raw claim with the re-read values put in, and the targets that could not be used."""
+    raw, failed = copy.deepcopy(first_raw), set()
+    for k, item in enumerate(items, start=1):
+        answer = getattr(answers, f"item_{k}")
+        kind = item.target[0]
+        if kind == "header":
+            location = HEADER_ITEMS[item.target[1]][1]
+            if location in (("total_charge",), ("amount_paid",)):
+                raw[f"{location[0]}_dollars"], raw[f"{location[0]}_cents"] = answer.dollars, answer.cents
+            else:
+                parent = raw
+                for key in location[:-1]:
+                    parent = parent[key]
+                parent[location[-1]] = answer.model_dump() if isinstance(answer, BaseModel) else answer
+        elif kind == "diagnoses":
+            raw["diagnosis_codes"] = list(answer)
+        elif kind == "diagnosis":
+            codes = [c for c in raw["diagnosis_codes"] if c.strip()]
+            if item.target[1] < len(codes):
+                codes[item.target[1]] = answer
+                raw["diagnosis_codes"] = codes
+            else:
+                failed.add(item.target)
+        else:
+            _, name, page = item.target
+            if len(answer) != LINES_PER_PAGE:  # not one item per row: can't tell which row is which
+                failed.add(item.target)
+                continue
+            for row, value in enumerate(answer[:item.rows]):  # the rows the first reading has
+                line = raw["service_lines"][page * LINES_PER_PAGE + row]
+                if name == "charges":
+                    line["charge_dollars"], line["charge_cents"] = value.dollars, value.cents
+                else:
+                    line[name] = value
+    return raw, failed
+
+
+@dataclass
+class FlagOutcome:
+    flag: Flag
+    status: str                 # confirmed / changed / unstable / not re-read
+    first: dict                 # path -> value in the first reading
+    second: dict                # path -> value after the re-read (MISSING if not re-read)
+
+
+def decide_flag(flag: Flag, first: dict, second: dict, second_flags: list[Flag], reread: set) -> FlagOutcome:
+    """The decision rule for one flag (see the top of this file)."""
+    before = {p: get_at(first, p) for p in flag.paths}
+    if not all(p in reread for p in flag.paths):
+        return FlagOutcome(flag, "not re-read", before, {p: MISSING for p in flag.paths})
+    after = {p: get_at(second, p) for p in flag.paths}
+    if MISSING in after.values():  # e.g. box 21 re-read with fewer codes: this one has no second reading
+        return FlagOutcome(flag, "unstable", before, after)
+    if flag.rule == UNREADABLE:
+        # An unreadable value is stored as None, and so is a blank box: compare
+        # what was READ ("read as '3 | '") instead of the stored values.
+        again = [f for f in second_flags if f.rule == UNREADABLE and f.paths == flag.paths]
+        if again:
+            return FlagOutcome(flag, "confirmed" if again[0].message == flag.message else "unstable", before, after)
+        # readable now (a value, or a clean blank): judged like any new value, below
+    elif after == before:
+        return FlagOutcome(flag, "confirmed", before, after)
+    still = any(f.rule in (flag.rule, UNREADABLE) and any(touches(a, b) for a in f.paths for b in flag.paths)
+                for f in second_flags)
+    return FlagOutcome(flag, "unstable" if still else "changed", before, after)
+
+
+# =============================================================================
+# 5. The re-read call, and the whole pipeline for one claim
+# =============================================================================
+
+
+@dataclass
+class RereadResult:
+    claim_id: str
+    outcomes: list[FlagOutcome] = field(default_factory=list)
+    claim: Cms1500Claim | None = None   # first reading + the values the re-read changed
+    flags: list[Flag] = field(default_factory=list)  # the checks on that final claim, for Step 7
+    answers: dict | None = None          # what the re-read returned, as printed
+    error: str | None = None
+    served_model: str | None = None
+    input_tokens: int = 0
+    output_tokens: int = 0
+    cost: float = 0.0
+    seconds: float = 0.0
+    response: object = None
+
+
+def reread_claim(client, claim_id: str, first_raw: dict, first_claim: Cms1500Claim, first_problems: list[Problem],
+                 flags: list[Flag], *, model: str = MODEL, effort: str = DEFAULT_EFFORT) -> RereadResult:
+    """Re-read the flagged boxes of one claim and decide every flag. Never raises for model-side failures."""
+    result = RereadResult(claim_id, claim=first_claim, flags=flags)
+    first = first_claim.model_dump(mode="json")
+    plan = plan_reread(claim_id, flags, first_raw, model=model, effort=effort)
+
+    def nothing_reread(error: str | None) -> RereadResult:
+        result.error = error
+        result.outcomes = [decide_flag(f, first, first, [], set()) for f in flags]
+        return result
+
+    if not plan.items:
+        return nothing_reread(None)
+    start = time.perf_counter()
+    response = client.beta.messages.create(**plan.request)
+    result.seconds = time.perf_counter() - start
+    result.response, result.served_model = response, getattr(response, "model", None)
+    result.input_tokens, result.output_tokens = response.usage.input_tokens, response.usage.output_tokens
+    result.cost = cost_in_dollars(response.usage, model)
+    if response.stop_reason != "end_turn":
+        return nothing_reread(f"the LLM model stopped with stop_reason={response.stop_reason!r}")
+    try:
+        answers = plan.answer_model.model_validate_json(
+            "".join(block.text for block in response.content if block.type == "text"))
+    except ValidationError as error:
+        return nothing_reread(f"reply does not match the re-read schema: {error}")
+    result.answers = answers.model_dump(mode="json")
+
+    second_raw, failed = apply_answers(first_raw, plan.items, answers)
+    second_claim, second_problems = to_claim(RawCms1500Claim.model_validate(second_raw))
+    second = second_claim.model_dump(mode="json")
+    second_flags = run_checks(second_claim, second_problems)
+    reread = {p for f in flags for p in f.paths if _target(p) and _covered(_target(p), plan.items, failed)}
+    result.outcomes = [decide_flag(f, first, second, second_flags, reread) for f in flags]
+
+    final, changed = copy.deepcopy(first), set()
+    for outcome in result.outcomes:
+        if outcome.status == "changed":
+            for path in outcome.flag.paths:
+                set_at(final, path, get_at(second, path), second)
+                changed.add(path)
+    result.claim = Cms1500Claim.model_validate(final)
+    # a value the converter could not read, now re-read and accepted, is no longer a problem
+    kept = [p for p in first_problems if not any(touches(pp, c) for pp in _problem_paths(p) for c in changed)]
+    result.flags = run_checks(result.claim, kept)
+    return result
+
+
+def _covered(target: tuple, items: list[Item], failed: set) -> bool:
+    """Was this target asked (or covered by asking all of box 21), and was the answer usable?"""
+    asked = {item.target for item in items}
+    if target[0] == "diagnosis" and ("diagnoses",) in asked:
+        target = ("diagnoses",)
+    return target in asked and target not in failed
+
+
+@dataclass
+class ProcessedClaim:
+    extraction: ExtractionResult
+    first_flags: list[Flag] = field(default_factory=list)
+    reread: RereadResult | None = None
+
+    @property
+    def claim(self) -> Cms1500Claim | None:
+        return self.reread.claim if self.reread else self.extraction.claim
+
+    @property
+    def flags(self) -> list[Flag]:
+        return self.reread.flags if self.reread else self.first_flags
+
+    @property
+    def cost(self) -> float:
+        return self.extraction.cost + (self.reread.cost if self.reread else 0.0)
+
+
+def process_claim(client, claim_id: str, *, view: str = DEFAULT_VIEW, effort: str = DEFAULT_EFFORT,
+                  model: str = MODEL) -> ProcessedClaim:
+    """Read, check, re-read the flagged boxes, decide. The full Step 6 pipeline for one claim."""
+    extraction = extract_claim(client, claim_id, view=view, effort=effort, model=model)
+    processed = ProcessedClaim(extraction)
+    if not extraction.ok:
+        return processed
+    processed.first_flags = run_checks(extraction.claim, extraction.problems)
+    if processed.first_flags:
+        processed.reread = reread_claim(client, claim_id, extraction.raw.model_dump(), extraction.claim,
+                                        extraction.problems, processed.first_flags, model=model, effort=effort)
+    return processed

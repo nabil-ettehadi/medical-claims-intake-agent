@@ -19,4 +19,8 @@ Modules so far:
     step4_run_eval.py   - Step 4: the evaluation harness (run / score / compare whole runs)
     checks.py           - building block 5: rule-based checks that flag suspicious values
     step5_run_checks.py - Step 5: measure the checks on the dev claims (no API calls)
+    form_layout.py      - building block 6a: where each box sits on the CMS-1500 form
+    crops.py            - building block 6b: close-ups of one box, with a margin for scans
+    reread.py           - building block 6c: blind re-read of flagged boxes; code decides
+    step6_run_reread.py - Step 6: does the re-read fix misreads without doing harm? (dev set)
 """
