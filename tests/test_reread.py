@@ -15,6 +15,7 @@ import pytest
 
 from intake import reread
 from intake.checks import UNREADABLE, Flag, run_checks
+from intake.checks import run_checks as checks_run  # the real checks, when a test replaces run_checks
 from intake.config import dev_cms1500_claim_ids, ground_truth_path, has_text_layer, pdf_path
 from intake.crops import (DIGITAL_MARGIN_IN, MAX_EDGE, MAX_IMAGE_TOKENS, MAX_SCALE, MAX_SHIFT_IN, MAX_SKEW_DEG,
                           crop_box, crop_dpi, crop_rect, fits, image_tokens, is_scanned, margin_in)
@@ -398,11 +399,60 @@ def test_decide_flag():
     first = {"billing_provider": {"npi": "1234567890"}}
     same, new = first, {"billing_provider": {"npi": "1234567893"}}
     path = {"billing_provider.npi"}
-    assert decide_flag(flag, first, same, [flag], path).status == "confirmed"
-    assert decide_flag(flag, first, new, [], path).status == "changed"
-    assert decide_flag(flag, first, new, [flag], path).status == "unstable"
-    assert decide_flag(flag, first, new, [], set()).status == "not re-read"
-    assert decide_flag(flag, first, {"billing_provider": {}}, [], path).status == "unstable"  # no second value
+
+    def decide(second, second_flags, reread=path, first_flags=(flag,)):
+        return decide_flag(flag, first, second, second_flags, reread, first_flags=list(first_flags)).status
+    assert decide(same, [flag]) == "confirmed"
+    assert decide(new, []) == "changed"
+    assert decide(new, [flag]) == "unstable"
+    assert decide(new, [], set()) == "not re-read"
+    assert decide({"billing_provider": {}}, []) == "unstable"  # no second value
+    required = Flag("required", ["billing_provider.npi"], "")
+    assert decide(new, [required]) == "unstable"  # a check that did not fire before fires on the value
+    assert decide(new, [required], first_flags=(flag, required)) == "changed"  # it fired before too
+    assert decide(new, [Flag("required", ["billing_provider.phone"], "")]) == "changed"  # another value
+
+
+def test_a_box_read_blank_by_mistake_is_not_a_fix():
+    # A blank NPI passes the NPI check (nothing to check), but the box is required.
+    first_raw = misread(CLEAN, lambda raw: raw["billing_provider"].update(npi="1234567890"))
+    blank = misread(CLEAN, lambda raw: raw["billing_provider"].update(npi=""))
+    result, _ = reread_with(CLEAN, first_raw, blank)
+    assert [(o.flag.rule, o.status) for o in result.outcomes] == [("npi", "unstable")]
+    assert result.claim == first_reading(first_raw)[0]
+
+
+def test_a_check_that_fired_on_the_first_reading_too_does_not_stop_a_fix(monkeypatch):
+    # A stand-in for a check that fires on every reading of this claim, on the misread value: it is
+    # not new, so it says nothing against the fix.
+    import sys
+
+    from intake import reread as module
+    always = Flag("always", ["diagnosis_codes[0]"], "fires on every reading")
+    for where in (module, sys.modules[__name__]):  # the re-read's checks, and first_reading()'s
+        monkeypatch.setattr(where, "run_checks", lambda claim, problems: [*checks_run(claim, problems), always])
+    result, _ = reread_with(CLEAN, misread(CLEAN, wrong_diagnosis))
+    assert [(o.flag.rule, o.status) for o in result.outcomes] == [
+        ("diagnosis_format", "changed"), ("always", "unstable")]  # the stand-in itself still fires
+    assert result.claim == load_answer_key(CLEAN)
+
+
+def test_a_change_must_hold_on_the_final_claim_too():
+    # Line 1's charge is unreadable and line 2's is misread (no check sees it: the total can't be
+    # added up). The re-read of the charge column gets both right, and with every answer in place
+    # the total adds up; but the final claim takes only the flagged value, and there the total is
+    # wrong. The right value alone leaves the claim wrong: a person decides.
+    def two_wrong(raw):
+        raw["service_lines"][0]["charge_dollars"], raw["service_lines"][1]["charge_dollars"] = "", "999"
+    first_raw = misread(CLEAN, two_wrong)
+    assert [(f.rule, f.paths) for f in first_reading(first_raw)[2]] == [(UNREADABLE, ["service_lines[0].charges"])]
+    result, _ = reread_with(CLEAN, first_raw)
+    assert [(o.flag.rule, o.status) for o in result.outcomes] == [(UNREADABLE, "unstable")]
+    assert result.claim == first_reading(first_raw)[0]
+
+    result, _ = reread_with(CLEAN, misread(CLEAN, lambda raw: raw["service_lines"][0].update(charge_dollars="")))
+    assert [(o.flag.rule, o.status) for o in result.outcomes] == [(UNREADABLE, "changed")]  # alone: fixed
+    assert result.claim == load_answer_key(CLEAN) and result.flags == []
 
 
 def test_get_and_set_at():

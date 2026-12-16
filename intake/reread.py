@@ -21,11 +21,20 @@ The decision, per flag:
     new value, the check still fails -> unstable: a person decides
     box could not be re-read        -> not re-read: a person decides
 
+"The check now passes" is not enough on its own: a box read BLANK passes most
+checks, because there is nothing to check. So a new value counts as changed
+only if no check fires on its values that did not fire on the first reading
+(a blank box often makes "required" fire), and only if the change holds on the
+FINAL claim too: a flag is decided on the second reading, with every answer in
+place, but the final claim takes only the changed values, so its checks are run
+again, and a changed flag that fails there goes to a person as unstable.
+
 One round only, never a loop: re-asking until the checks pass would keep
 pushing until a value that really is printed wrong gets "fixed".
 """
 
 import copy
+import dataclasses
 import hashlib
 import json
 import re
@@ -466,7 +475,24 @@ class FlagOutcome:
     second: dict                # path -> value after the re-read (MISSING if not re-read)
 
 
-def decide_flag(flag: Flag, first: dict, second: dict, second_flags: list[Flag], reread: set) -> FlagOutcome:
+def still_wrong(flag: Flag, flags_now: list[Flag], first_flags: list[Flag], boxes=None) -> bool:
+    """Do the checks on a new reading still find something wrong with this flag's values? The same
+    check again on the same values, or a check that did not fire on the first reading now firing on
+    them (a box re-read blank passes most checks, but often makes "required" fire). `boxes`: where a
+    new flag counts, the flag's own paths unless given (the UB-04 counts its whole box)."""
+    old = {(f.rule, tuple(f.paths)) for f in first_flags}
+    boxes = flag.paths if boxes is None else boxes
+    for f in flags_now:
+        if f.rule in (flag.rule, UNREADABLE):
+            if any(touches(a, b) for a in f.paths for b in flag.paths):
+                return True
+        elif (f.rule, tuple(f.paths)) not in old and any(touches(a, b) for a in f.paths for b in boxes):
+            return True
+    return False
+
+
+def decide_flag(flag: Flag, first: dict, second: dict, second_flags: list[Flag], reread: set, *,
+                first_flags: list[Flag]) -> FlagOutcome:
     """The decision rule for one flag (see the top of this file)."""
     before = {p: get_at(first, p) for p in flag.paths}
     if not all(p in reread for p in flag.paths):
@@ -483,9 +509,7 @@ def decide_flag(flag: Flag, first: dict, second: dict, second_flags: list[Flag],
         # readable now (a value, or a clean blank): judged like any new value, below
     elif after == before:
         return FlagOutcome(flag, "confirmed", before, after)
-    still = any(f.rule in (flag.rule, UNREADABLE) and any(touches(a, b) for a in f.paths for b in flag.paths)
-                for f in second_flags)
-    return FlagOutcome(flag, "unstable" if still else "changed", before, after)
+    return FlagOutcome(flag, "unstable" if still_wrong(flag, second_flags, first_flags) else "changed", before, after)
 
 
 # =============================================================================
@@ -518,7 +542,7 @@ def reread_claim(client, claim_id: str, first_raw: dict, first_claim: Cms1500Cla
 
     def nothing_reread(error: str | None) -> RereadResult:
         result.error = error
-        result.outcomes = [decide_flag(f, first, first, [], set()) for f in flags]
+        result.outcomes = [decide_flag(f, first, first, [], set(), first_flags=flags) for f in flags]
         return result
 
     if not plan.items:
@@ -543,18 +567,24 @@ def reread_claim(client, claim_id: str, first_raw: dict, first_claim: Cms1500Cla
     second = second_claim.model_dump(mode="json")
     second_flags = run_checks(second_claim, second_problems)
     reread = {p for f in flags for p in f.paths if _target(p) and _covered(_target(p), plan.items, failed)}
-    result.outcomes = [decide_flag(f, first, second, second_flags, reread) for f in flags]
-
-    final, changed = copy.deepcopy(first), set()
-    for outcome in result.outcomes:
-        if outcome.status == "changed":
-            for path in outcome.flag.paths:
-                set_at(final, path, get_at(second, path), second)
-                changed.add(path)
-    result.claim = Cms1500Claim.model_validate(final)
-    # a value the converter could not read, now re-read and accepted, is no longer a problem
-    kept = [p for p in first_problems if not any(touches(pp, c) for pp in _problem_paths(p) for c in changed)]
-    result.flags = run_checks(result.claim, kept)
+    outcomes = [decide_flag(f, first, second, second_flags, reread, first_flags=flags) for f in flags]
+    while True:  # a change that fails on the final claim goes to a person, which may stop another one
+        final, changed = copy.deepcopy(first), set()
+        for outcome in outcomes:
+            if outcome.status == "changed":
+                for path in outcome.flag.paths:
+                    set_at(final, path, get_at(second, path), second)
+                    changed.add(path)
+        claim = Cms1500Claim.model_validate(final)
+        # a value the converter could not read, now re-read and accepted, is no longer a problem
+        kept = [p for p in first_problems if not any(touches(pp, c) for pp in _problem_paths(p) for c in changed)]
+        final_flags = run_checks(claim, kept)
+        failing = {i for i, o in enumerate(outcomes)
+                   if o.status == "changed" and still_wrong(o.flag, final_flags, flags)}
+        if not failing:
+            break
+        outcomes = [dataclasses.replace(o, status="unstable") if i in failing else o for i, o in enumerate(outcomes)]
+    result.outcomes, result.claim, result.flags = outcomes, claim, final_flags
     return result
 
 
