@@ -16,6 +16,7 @@ whether or not E11.65 is a real diagnosis code; a bad NPI stays a bad NPI.
 Judging whether values are valid is Step 5 (checks) and Project 2.
 """
 
+import math
 import re
 from dataclasses import dataclass
 from datetime import date
@@ -162,14 +163,18 @@ def parse_money(dollars: str, cents: str) -> float | None:
 
 
 def parse_number(value: str) -> float | None:
-    """Units: '1' -> 1.0, '1.5' -> 1.5."""
+    """Units: '1' -> 1.0, '1.5' -> 1.5. 'nan' and 'inf' are refused: float() reads them,
+    but they are not units, and a saved NaN never equals itself when a run is checked again."""
     value = value.strip()
     if not value:
         return None
     try:
-        return float(value)
+        number = float(value)
     except ValueError:
         raise ConversionError("expected a number") from None
+    if not math.isfinite(number):
+        raise ConversionError("expected a number")
+    return number
 
 
 def format_phone(value: str) -> str | None:
@@ -253,7 +258,7 @@ class _Converter:
 
 
 def _all_blank(model) -> bool:
-    """True when every value in a raw object is "" or [] (the whole box is empty)."""
+    """True when every value in a raw object is blank ("", spaces only, or []): the whole box is empty."""
     def values(item):
         if isinstance(item, dict):
             for child in item.values():
@@ -262,7 +267,7 @@ def _all_blank(model) -> bool:
             yield from (v for child in item for v in values(child))
         else:
             yield item
-    return all(v in ("", None) for v in values(model.model_dump()))
+    return all(v is None or (isinstance(v, str) and not v.strip()) for v in values(model.model_dump()))
 
 
 # =============================================================================
@@ -293,8 +298,9 @@ def to_claim(raw: RawCms1500Claim) -> tuple[Cms1500Claim, list[Problem]]:
             "date_from": convert(f"{path}.date_from", parse_date, line.date_from),
             "date_to": convert(f"{path}.date_to", parse_date, line.date_to),
             "place_of_service": text(line.place_of_service),
-            "procedure_code": text(line.procedure_code),
-            "modifiers": [m.strip() for m in line.modifiers if m.strip()],
+            # Codes and modifiers are upper case (J1885, LT): a lower-case reading is the same code.
+            "procedure_code": text(line.procedure_code.upper()),
+            "modifiers": [m.strip().upper() for m in line.modifiers if m.strip()],
             "diagnosis_pointers": convert(f"{path}.diagnosis_pointers", split_pointers,
                                           line.diagnosis_pointers, fallback=[]),
             "charges": convert(f"{path}.charges", parse_money, line.charge_dollars, line.charge_cents),

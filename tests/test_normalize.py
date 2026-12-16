@@ -116,6 +116,9 @@ def test_parse_number():
     assert parse_number("9") == 9.0 and parse_number("1.5") == 1.5 and parse_number("") is None
     with pytest.raises(ConversionError):
         parse_number("one")
+    for not_a_number in ("nan", "NaN", "inf", "-inf", "1e400"):
+        with pytest.raises(ConversionError):
+            parse_number(not_a_number)
 
 
 def test_format_phone():
@@ -246,3 +249,21 @@ def test_a_bad_value_becomes_a_problem_not_a_crash():
     assert {p.path for p in problems} == {"service_lines[0].date_from", "total_charge"}
     assert claim.service_lines[0].date_from is None and claim.total_charge is None
     assert claim.service_lines[1].date_from == "2026-02-19"  # the rest is untouched
+
+
+def test_codes_and_modifiers_read_in_lower_case_are_upper_cased():
+    raw = printed_as_on_form(json.loads((GROUND_TRUTH_DIR / "claim_0006.json").read_text())["fields"])
+    raw.service_lines[0].procedure_code = " j1885 "
+    raw.service_lines[0].modifiers = ["lt", " 59 ", " "]
+    claim, problems = to_claim(raw)
+    assert problems == []
+    assert (claim.service_lines[0].procedure_code, claim.service_lines[0].modifiers) == ("J1885", ["LT", "59"])
+
+
+def test_a_box_read_as_spaces_only_is_blank_as_a_whole():
+    raw = printed_as_on_form(json.loads((GROUND_TRUTH_DIR / "claim_0006.json").read_text())["fields"])
+    assert to_claim(raw)[0].referring_provider is None  # boxes 17 and 32 are blank on this claim
+    raw.referring_provider.name = "  "
+    raw.service_facility.npi = " "
+    claim, problems = to_claim(raw)
+    assert claim.referring_provider is None and claim.service_facility is None and problems == []

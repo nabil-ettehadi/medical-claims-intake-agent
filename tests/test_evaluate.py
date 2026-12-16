@@ -27,8 +27,8 @@ from intake.schema import load_answer_key
 from intake.extractor import extract_claim
 from intake.llm import cost_in_dollars
 from intake.step4_run_eval import (
-    build_report, check_comparable, choose, claims_for, git_commit, load_run, run_one, run_setup, run_summary,
-    summary_markdown,
+    build_report, check_comparable, choose, claims_for, cmd_compare, git_commit, load_run, run_one, run_setup,
+    run_summary, summary_markdown,
 )
 from tests.test_normalize import printed_as_on_form
 
@@ -295,6 +295,33 @@ def test_the_summary_chooses_the_cheapest_of_equally_accurate_runs(tmp_path, mon
     assert best["model"] == "claude-haiku-5-5"  # same pooled accuracy, ~40x cheaper
     assert pooled["claude-opus-5-5"]["accuracy"] == pooled["claude-haiku-5-5"]["accuracy"] == 1.0
     assert "Chosen: **Haiku 5.5, pdf view, effort medium**" in summary_markdown(rows)
+
+
+def test_nothing_is_chosen_while_a_run_is_incomplete_and_no_model_drops_out_silently(tmp_path, monkeypatch):
+    claims = ["claim_0006", "claim_0038"]
+    monkeypatch.setattr("intake.step4_run_eval.dev_cms1500_claim_ids", lambda: claims)
+    rows = []
+    for name, model, client in (("opus_pdf_medium", "claude-opus-5-5", FakeClient(claims)),
+                                ("haiku_pdf_medium", "claude-haiku-5-5", FakeClient(claims, stop_reason="max_tokens"))):
+        setup = new_run(tmp_path / name, model)
+        run_one(client, claims[0], setup, tmp_path / name)
+        run_one(FakeClient(claims), claims[1], setup, tmp_path / name)
+        rows.extend(run_summary(tmp_path / name))
+
+    summary = summary_markdown(rows)  # Haiku: one claim cut off, so its only run is incomplete
+    assert "Chosen:" not in summary
+    assert ("Not chosen yet: every run must be complete first. Incomplete: "
+            "haiku_pdf_medium (incomplete: 1/2 claims, 1 failed).") in summary
+    assert "Opus 5.5 1 runs / " in summary and ", Haiku 5.5 no complete run." in summary
+
+
+def test_compare_refuses_two_runs_with_no_claim_in_common(tmp_path, monkeypatch):
+    monkeypatch.setattr("intake.step4_run_eval.STEP4_DIR", tmp_path)
+    for name, stop_reason in (("ok_run", "end_turn"), ("cut_off_run", "max_tokens")):
+        setup = new_run(tmp_path / name)
+        run_one(FakeClient(["claim_0006"], stop_reason=stop_reason), "claim_0006", setup, tmp_path / name)
+    with pytest.raises(SystemExit, match="no extracted claim in common"):
+        cmd_compare(SimpleNamespace(run_a="ok_run", run_b="cut_off_run"))
 
 
 def test_the_model_is_chosen_on_pooled_accuracy_not_on_one_lucky_run(monkeypatch):

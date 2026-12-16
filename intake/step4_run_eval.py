@@ -427,6 +427,9 @@ def cmd_compare(args) -> None:
     settings_a, records_a, a = load_run(STEP4_DIR / args.run_a)
     settings_b, records_b, b = load_run(STEP4_DIR / args.run_b)
     both = sorted(a.keys() & b.keys())
+    if not both:
+        raise SystemExit(f"Runs '{args.run_a}' and '{args.run_b}' have no extracted claim in common: "
+                         "nothing to compare.")
     counts, differences = compare_runs(a, b)
     n = sum(counts.values())
 
@@ -544,15 +547,16 @@ def _latency_timed(rec: list[dict]) -> str:
     return "API call only" if api_only == len(rec) else f"API call only for {api_only} of {len(rec)} claims"
 
 
-def check_comparable(rows: list[dict]) -> None:
-    """A fair comparison: every model / view / effort counted once, and the same prompt for every run."""
+def check_comparable(rows: list[dict], folder: str = "outputs/step4") -> None:
+    """A fair comparison: every model / view / effort counted once, and the same prompt for every run.
+    folder: where the runs are saved, for the message."""
     runs_by_setup, runs_by_prompt = {}, {}
     for r in rows:
         runs_by_setup.setdefault((r["model"], r["view"], r["effort"]), set()).add(r["run"])
         runs_by_prompt.setdefault(r["prompt"], set()).add(r["run"])
     duplicates = {setup: sorted(runs) for setup, runs in runs_by_setup.items() if len(runs) > 1}
     if duplicates:
-        raise SystemExit("These setups have more than one run; keep one per setup in outputs/step4 "
+        raise SystemExit(f"These setups have more than one run; keep one per setup in {folder} "
                          f"(move the others elsewhere) so that every setup counts once: {duplicates}")
     if len(runs_by_prompt) > 1:
         by_prompt = {p: sorted(runs) for p, runs in runs_by_prompt.items()}
@@ -603,7 +607,7 @@ def pooled_by_model(rows: list[dict]) -> dict[str, dict]:
     return pooled
 
 
-def choose(rows: list[dict]) -> tuple[dict, dict]:
+def choose(rows: list[dict], form: str = "CMS-1500") -> tuple[dict, dict]:
     """The selection rule (accuracy first, then cost, then latency), made robust to noise.
 
     Picking the single best of many runs rewards luck: a run can score 100%
@@ -613,14 +617,14 @@ def choose(rows: list[dict]) -> tuple[dict, dict]:
          (ties: the cheaper model);
       2. within that model, choose the run with the highest accuracy, then
          the lowest cost, then the lowest latency.
-    Only complete runs on ALL dev CMS-1500 claims take part: every claim
-    extracted, scanned and faxed ones included, none failed, none answered by
-    a fallback model. (Text views cannot read scans, so they have no row for
-    all claims.)
+    Only complete runs on ALL dev claims of the form take part (form: "CMS-1500"
+    or "UB-04"): every claim extracted, scanned and faxed ones included, none
+    failed, none answered by a fallback model. (Text views cannot read scans,
+    so they have no row for all claims.)
     Returns (the chosen run's row, the pooled numbers per model)."""
     complete = [r for r in rows if r["claims"] == "all" and _complete(r)]
     if not complete:
-        raise SystemExit("No complete run yet: a run must read every dev CMS-1500 claim, "
+        raise SystemExit(f"No complete run yet: a run must read every dev {form} claim, "
                          "scanned and faxed ones included, before choosing.")
     pooled = pooled_by_model(complete)
     best_model = min(pooled, key=lambda m: (-pooled[m]["accuracy"], pooled[m]["avg_cost"]))
@@ -652,9 +656,10 @@ def _subset_table(rows: list[dict]) -> list[str]:
 
 
 def summary_markdown(rows: list[dict]) -> str:
-    best, _ = choose(rows)
     counts = {subset: len(subset_claims(subset)) for subset in SUBSETS}
     complete_runs = {r["run"] for r in rows if r["claims"] == "all" and _complete(r)}
+    every_claim = [r for r in rows if r["claims"] == "all"]  # text views have no row here: they never take part
+    incomplete = [r for r in every_claim if not _complete(r)]
     prompts = sorted({r["prompt"] for r in rows})
     blank_box = blank_reader_baseline([load_answer_key(c).model_dump(mode="json") for c in subset_claims("all")])
     widest = {}  # each run's widest row, for its total cost
@@ -685,15 +690,28 @@ def summary_markdown(rows: list[dict]) -> str:
     pooled = {subset: pooled_by_model([r for r in rows if r["claims"] == subset and r["run"] in complete_runs])
               for subset in SUBSETS}
     shapes = {model: (a["runs"], a["total"]) for model, a in pooled["all"].items()}
-    if len(set(shapes.values())) == 1:
+    # A model whose runs are all incomplete has no pooled row at all: name it, never drop it silently.
+    without = sorted({r["model"] for r in every_claim} - set(shapes), key=MODELS.index)
+    if len(set(shapes.values())) == 1 and not without:
         n_runs, n_values = next(iter(shapes.values()))
         pooled_note = (f"Only complete runs on all claims are pooled (pdf and image views): every model has {n_runs} "
                        f"runs and {n_values:,} printed values.")
     else:
         pooled_note = ("WARNING: the models have different numbers of complete runs or values, so their pooled "
                        "numbers are not directly comparable: "
-                       + ", ".join(f"{MODEL_NAMES.get(m, m)} {r} runs / {v:,} values" for m, (r, v) in shapes.items())
+                       + ", ".join([f"{MODEL_NAMES.get(m, m)} {r} runs / {v:,} values" for m, (r, v) in shapes.items()]
+                                   + [f"{MODEL_NAMES.get(m, m)} no complete run" for m in without])
                        + ".")
+    # Choose only when every run on all claims is complete: otherwise a run with a failed claim would drop
+    # out of its model's pool instead of counting against the model.
+    if incomplete:
+        decision = ("Not chosen yet: every run must be complete first. Incomplete: "
+                    + "; ".join(f"{r['run']}{_incomplete_note(r)}" for r in incomplete) + ".")
+    else:
+        best, _ = choose(rows)
+        decision = (f"Chosen: **{MODEL_NAMES.get(best['model'], best['model'])}, {best['view']} view, effort "
+                    f"{best['effort']}** ({best['value_accuracy']:.2%} value accuracy on all {counts['all']} claims, "
+                    f"${best['avg_cost']:.4f} and {best['avg_latency_s']:.1f} s per claim).")
     lines += [
         "",
         f"Total spent on these {len(widest)} runs: ${sum(r['total_cost'] for r in widest.values()):.2f}.",
@@ -726,9 +744,7 @@ def summary_markdown(rows: list[dict]) -> str:
         "runs (more data, less noise), then the most accurate, cheapest and fastest view and effort within that "
         "model. Only runs that can read every claim, scanned and faxed ones included, take part.",
         "",
-        f"Chosen: **{MODEL_NAMES.get(best['model'], best['model'])}, {best['view']} view, effort {best['effort']}** "
-        f"({best['value_accuracy']:.2%} value accuracy on all {counts['all']} claims, ${best['avg_cost']:.4f} and "
-        f"{best['avg_latency_s']:.1f} s per claim).",
+        decision,
         "",
         "## How to read the tables",
         "",
