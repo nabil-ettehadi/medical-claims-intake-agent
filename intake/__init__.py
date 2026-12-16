@@ -38,4 +38,6 @@ Modules so far:
     extractor_ub04.py   - one UB-04 claim in, one structured claim out (two calls, side by side)
     step3_extract_one_ub04.py - Step 3 for the UB-04: extract claims and compare them with the answer key
     step4_run_eval_ub04.py - Step 4 for the UB-04: the evaluation harness on the dev UB-04 claims
+    checks_ub04.py      - rule-based checks on a UB-04, from Medicare's instructions for the form
+    step5_run_checks_ub04.py - Step 5 for the UB-04: measure the checks on the dev UB-04 claims (no API calls)
 """

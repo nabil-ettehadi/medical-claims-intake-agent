@@ -65,6 +65,9 @@ STATES = set(
 _L = "AC-HJKMNP-RT-Y"
 MBI = re.compile(rf"[1-9][{_L}][0-9{_L}][0-9][{_L}][0-9{_L}][0-9][{_L}]{{2}}[0-9]{{2}}")
 
+# ICD-10-CM: a letter, a digit, a digit or A/B, then up to 4 characters after the point.
+ICD10_CM = re.compile(r"[A-Z][0-9][0-9AB](\.[0-9A-Z]{1,4})?")
+
 
 def _original_medicare(claim: Cms1500Claim) -> bool:
     """Original Medicare is the primary payer: box 1 MEDICARE and box 11 NONE."""
@@ -72,9 +75,9 @@ def _original_medicare(claim: Cms1500Claim) -> bool:
 
 
 def check_diagnosis_format(claim: Cms1500Claim) -> Findings:
-    """ICD-10-CM: a letter, a digit, a digit or A/B, then up to 4 characters after the point."""
+    """Box 21: every code has the ICD-10-CM shape (ICD10_CM)."""
     for i, code in enumerate(claim.diagnosis_codes):
-        if not re.fullmatch(r"[A-Z][0-9][0-9AB](\.[0-9A-Z]{1,4})?", code):
+        if not ICD10_CM.fullmatch(code):
             yield [f"diagnosis_codes[{i}]"], f"{code} does not look like an ICD-10 code"
 
 

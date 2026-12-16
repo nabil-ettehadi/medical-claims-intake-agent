@@ -41,6 +41,14 @@ MODEL = "claude-opus-5-5"
 DEFAULT_VIEW = "pdf"
 DEFAULT_EFFORT = "low"
 
+# The same choice for the UB-04, made in Step 4 on the 40 dev UB-04 claims
+# (results/step4_ub04_dev_summary.md), with its own prompts: Opus 5.5 again had
+# the highest accuracy pooled over its runs (99.93%); within it, the page-image
+# view at low effort was the most accurate (4,633 of 4,634 printed values right),
+# at $0.094 and 9.2 s per claim. The four Opus runs had 1 to 5 values wrong.
+UB04_VIEW = "image"
+UB04_EFFORT = "low"
+
 # Human review (Step 7): the share of ACCEPTED claims sent to a person anyway,
 # picked at random. It is how a live operation measures the errors that pass
 # every safeguard. Measurements on the dataset set it to 0.
