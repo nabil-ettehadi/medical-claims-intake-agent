@@ -10,9 +10,10 @@ import pytest
 
 from intake import pipeline
 from intake.checks import Flag, run_checks
-from intake.config import has_text_layer, pdf_path
+from intake.config import DEFAULT_EFFORT, DEFAULT_VIEW, MODEL, has_text_layer, pdf_path
 from intake.crops import MAX_EDGE, fits
 from intake.extractor import ExtractionResult
+from intake.forms import CMS1500
 from intake.normalize import to_claim
 from intake.raw_schema import RawCms1500Claim
 from intake.reread import FlagOutcome, all_items, page_count
@@ -248,6 +249,18 @@ def test_a_clean_digital_claim_is_accepted_with_no_extra_api_call(monkeypatch):
     assert out["form"] == "CMS-1500" and result.form.method == "title and picture"
 
 
+def test_a_cms1500_is_read_with_its_own_chosen_setup(monkeypatch):
+    asked = {}
+
+    def read(client, claim_id, **setup):
+        asked.update(setup)
+        return _extraction(CLEAN, printed(CLEAN))
+
+    monkeypatch.setattr(pipeline, "extract_claim", read)
+    pipeline.process_claim(FakeClient(), CLEAN, audit_rate=0.0)
+    assert asked == {"view": DEFAULT_VIEW, "effort": DEFAULT_EFFORT, "model": MODEL}
+
+
 def test_a_misread_no_check_sees_sends_a_digital_claim_to_a_person(monkeypatch):
     first = misread(CLEAN, lambda raw: raw["patient"].__setitem__("account_number", "FHH12345"))
     monkeypatch.setattr(pipeline, "extract_claim", lambda *a, **k: _extraction(CLEAN, first))
@@ -273,12 +286,12 @@ def test_an_unreadable_claim_goes_to_a_person(monkeypatch):
 def test_the_review_sheet_shows_each_item_with_its_box(tmp_path):
     claim = load_answer_key(PRINTED_ERRORS)
     review = review_claim(claim, run_checks(claim), [], text_layer(PRINTED_ERRORS))
-    sheet = pipeline.write_review_sheet(PRINTED_ERRORS, review, tmp_path)
+    sheet = pipeline.write_review_sheet(PRINTED_ERRORS, review, tmp_path, form=CMS1500)
     text = sheet.read_text(encoding="utf-8")
     assert "claim problem" in text and "insured.id" in text
     assert len(list(tmp_path.glob("*.png"))) >= 3  # box 1a, box 28, and the charges column
     accepted = review_claim(load_answer_key(CLEAN), [], [], text_layer(CLEAN))
-    assert pipeline.write_review_sheet(CLEAN, accepted, tmp_path / "clean") is None
+    assert pipeline.write_review_sheet(CLEAN, accepted, tmp_path / "clean", form=CMS1500) is None
 
 
 def test_box_of():

@@ -42,6 +42,7 @@ from intake.checks import Flag, run_checks, touches
 from intake.config import DEFAULT_EFFORT, MODEL, OUTPUT_DIR, PRICES_PER_MTOK, dev_cms1500_claim_ids, pdf_path
 from intake.crops import is_scanned
 from intake.evaluate import score_claim
+from intake.forms import CMS1500
 from intake.llm import get_client
 from intake.pipeline import write_review_sheet
 from intake.reread import FlagOutcome, SYSTEM_PROMPT, fingerprint_plans, prompt_fingerprint
@@ -397,7 +398,7 @@ def cmd_report(_args) -> None:
     RESULTS_DIR.mkdir(exist_ok=True)
     (RESULTS_DIR / "step7_dev_review.md").write_text(markdown, encoding="utf-8", newline="\n")
     for r in chosen:  # review sheets of the chosen setup, to look at (git-ignored)
-        write_review_sheet(r["claim_id"], r["review"], STEP7_DIR / "review_sheets" / r["claim_id"])
+        write_review_sheet(r["claim_id"], r["review"], STEP7_DIR / "review_sheets" / r["claim_id"], form=CMS1500)
     print(markdown)
     print(f"Saved step7_dev_review.md to {RESULTS_DIR}; review sheets in {STEP7_DIR / 'review_sheets'}")
 

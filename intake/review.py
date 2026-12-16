@@ -19,14 +19,21 @@ Two kinds of review item:
     reading doubt   is this what the form says? check it against the image
     claim problem   the form really says this, and it is wrong (a check
                     fails and the text layer agrees): back to the provider
+
+The same rules for both forms: a UB-04 claim (verify_ub04.py) gets its own
+values, independent reading and check titles.
 """
 
 import hashlib
 from dataclasses import dataclass, field
 
+from intake import verify_ub04
 from intake.checks import CHECKS, Flag, touches
+from intake.checks_ub04 import CHECKS as UB04_CHECKS
 from intake.reread import FlagOutcome
+from intake.reread_ub04 import REMOVED
 from intake.schema import Cms1500Claim
+from intake.schema_ub04 import Ub04Claim
 from intake.verify import TEXT_LAYER, Evidence, disagreements, values_of
 
 HIGH, MEDIUM, LOW = "high", "medium", "low"
@@ -66,10 +73,18 @@ def audited(claim_id: str, rate: float) -> bool:
     return draw < rate
 
 
-def review_claim(claim: Cms1500Claim, flags: list[Flag], outcomes: list[FlagOutcome], evidence: Evidence | None,
-                 *, claim_id: str = "", audit_rate: float = 0.0) -> ClaimReview:
+def _form(claim) -> tuple:
+    """(its values by path, where an independent reading disagrees, the check titles) for the claim's form."""
+    if isinstance(claim, Ub04Claim):
+        return verify_ub04.values_of, verify_ub04.disagreements, UB04_CHECKS
+    return values_of, disagreements, CHECKS
+
+
+def review_claim(claim: Cms1500Claim | Ub04Claim, flags: list[Flag], outcomes: list[FlagOutcome],
+                 evidence: Evidence | None, *, claim_id: str = "", audit_rate: float = 0.0) -> ClaimReview:
     """Confidence for every value of the final claim, and the decision."""
-    ours = values_of(claim)
+    values, differences, checks = _form(claim)
+    ours = values(claim)
     items: list[ReviewItem] = []
     if evidence is None or evidence.claim is None:
         why = evidence.error if evidence else "no independent reading"
@@ -77,22 +92,26 @@ def review_claim(claim: Cms1500Claim, flags: list[Flag], outcomes: list[FlagOutc
                                 "check every value", sorted(ours), dict(ours)))
         differ = {}
     else:
-        differ = disagreements(claim, evidence)
+        differ = differences(claim, evidence)
 
     # 1. Checks that still fail on the final claim (confirmed, unstable, not re-read, unreadable)
     for flag in flags:
         paths = [p for p in ours if any(touches(p, f) for f in flag.paths)] or flag.paths
         printed = (evidence is not None and evidence.kind == TEXT_LAYER and evidence.claim is not None
                    and not any(touches(d, f) for d in differ for f in flag.paths))
-        title = CHECKS[flag.rule][0] if flag.rule in CHECKS else "Value could not be read"
+        title = checks[flag.rule][0] if flag.rule in checks else "Value could not be read"
         items.append(ReviewItem(CLAIM_PROBLEM if printed else READING_DOUBT, LOW, f"{title}: {flag.message}",
                                 paths, {p: ours.get(p) for p in paths}))
 
-    # 2. Values the Step 6 re-read changed
+    # 2. Values the Step 6 re-read changed (on a UB-04, also list items it removed: blank on the form)
     for outcome in outcomes:
         if outcome.status == "changed":
             paths = [p for p in ours if any(touches(p, f) for f in outcome.flag.paths)]
-            items.append(ReviewItem(READING_DOUBT, MEDIUM, "changed by the re-read: the first reading was "
+            removed = [p for p, v in outcome.second.items() if v == REMOVED]  # a UB-04 item taken out: no value left
+            paths += removed
+            what = ("removed by the re-read (blank on the form)" if removed and len(removed) == len(outcome.second)
+                    else "changed or removed by the re-read" if removed else "changed by the re-read")
+            items.append(ReviewItem(READING_DOUBT, MEDIUM, f"{what}: the first reading was "
                                     + ", ".join(f"{p} = {v!r}" for p, v in outcome.first.items()),
                                     paths, {p: ours.get(p) for p in paths}))
 

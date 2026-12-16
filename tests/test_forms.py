@@ -22,7 +22,8 @@ from generator.other_pages import KINDS
 from generator.page_changes import CHANGES
 from generator.render.scan import degrade_pdf
 from intake import forms, pipeline
-from intake.config import manifest, pdf_path
+from intake.config import MODEL, UB04_EFFORT, UB04_VIEW, manifest, pdf_path
+from intake.extractor_ub04 import Ub04ExtractionResult
 from intake.forms import CMS1500, MIN_MARGIN, MIN_SIMILARITY, UB04, FormGuess, detect_form
 from intake.review import REVIEW
 
@@ -434,12 +435,20 @@ def test_a_claim_whose_form_is_not_recognized_goes_to_a_person_unread(tmp_path, 
     assert result.review.items[0].reason.startswith("form not recognized")
     out = pipeline.to_json(result)
     assert out["form"] is None and out["claim"] is None and out["cost"] == 0
-    sheet = pipeline.write_review_sheet("claim_letter", result.review, tmp_path / "sheet")
+    sheet = pipeline.write_review_sheet("claim_letter", result.review, tmp_path / "sheet", form=result.form.form)
     assert "form not recognized" in sheet.read_text(encoding="utf-8")
 
 
-def test_a_ub04_goes_to_a_person_unread_until_the_agent_reads_it():
+def test_a_ub04_is_read_with_the_ub04_steps_and_its_chosen_setup(monkeypatch):
+    asked = {}
+
+    def cut_off(client, claim_id, **setup):
+        asked.update(setup)
+        return Ub04ExtractionResult(claim_id, setup["view"], error="the reply was cut off")
+
+    monkeypatch.setattr(pipeline, "extract_ub04_claim", cut_off)
+    monkeypatch.setattr(pipeline, "extract_claim", lambda *a, **k: pytest.fail("a UB-04 read as a CMS-1500"))
     result = pipeline.process_claim(NoApiClient(), DIGITAL_UB)
-    assert result.decision == REVIEW and result.extraction is None
-    assert result.review.items[0].reason == "a UB-04: the agent does not read this form yet"
+    assert asked == {"view": UB04_VIEW, "effort": UB04_EFFORT, "model": MODEL}
+    assert result.decision == REVIEW and "could not be read" in result.review.items[0].reason
     assert pipeline.to_json(result)["form"] == UB04

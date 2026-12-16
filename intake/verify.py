@@ -266,13 +266,12 @@ def plan_second_reading(claim_id: str, *, model: str = MODEL, effort: str = DEFA
     return [build_plan(claim_id, part, model=model, effort=effort, max_tokens=16000) for part in parts]
 
 
-def second_reading(client, claim_id: str, *, model: str = MODEL, effort: str = DEFAULT_EFFORT) -> Evidence:
-    """Read every box of a scanned claim again, blind. Never raises for model-side failures.
-
-    If one request fails, the rest are not sent: the claim has no second reading.
-    """
-    evidence, answered = Evidence(SECOND_READING), []
-    for plan in plan_second_reading(claim_id, model=model, effort=effort):
+def ask(client, plans: list, evidence: Evidence, model: str) -> list[tuple] | None:
+    """Send the requests of a second reading one after another: the (question, answer) pairs, or None
+    if one failed (evidence.error says why; the rest are not sent, and the claim has no second reading).
+    Tokens, cost and time go into `evidence`. Shared with the UB-04 (verify_ub04.py)."""
+    answered = []
+    for plan in plans:
         start = time.perf_counter()
         response = client.beta.messages.create(**plan.request)
         evidence.seconds += time.perf_counter() - start
@@ -283,15 +282,27 @@ def second_reading(client, claim_id: str, *, model: str = MODEL, effort: str = D
         evidence.cost += cost_in_dollars(response.usage, model)
         if response.stop_reason != "end_turn":
             evidence.error = f"the LLM model stopped with stop_reason={response.stop_reason!r}"
-            return evidence
+            return None
         try:
             answers = plan.answer_model.model_validate_json(
                 "".join(block.text for block in response.content if block.type == "text"))
         except ValidationError as error:
             evidence.error = f"reply does not match the schema: {error}"
-            return evidence
+            return None
         evidence.answers.append(answers.model_dump(mode="json"))
         answered += [(item, getattr(answers, f"item_{k}")) for k, item in enumerate(plan.items, start=1)]
+    return answered
+
+
+def second_reading(client, claim_id: str, *, model: str = MODEL, effort: str = DEFAULT_EFFORT) -> Evidence:
+    """Read every box of a scanned claim again, blind. Never raises for model-side failures.
+
+    If one request fails, the rest are not sent: the claim has no second reading.
+    """
+    evidence = Evidence(SECOND_READING)
+    answered = ask(client, plan_second_reading(claim_id, model=model, effort=effort), evidence, model)
+    if answered is None:
+        return evidence
     raw, evidence.missing = raw_from_answers(answered)
     evidence.raw = raw
     evidence.claim, evidence.problems = to_claim(RawCms1500Claim.model_validate(raw))
@@ -322,14 +333,16 @@ def values_of(claim: Cms1500Claim) -> dict:
 NO_VALUE = "<none>"
 
 
-def disagreements(ours: Cms1500Claim, evidence: Evidence) -> dict[str, tuple]:
+def disagreements(ours: Cms1500Claim, evidence: Evidence, *, values=values_of,
+                  problem_paths=_problem_paths) -> dict[str, tuple]:
     """path -> (our value, the independent reading's value), wherever the two differ.
 
     A value the independent reading could not convert, or a part it has no
     usable reading for, counts as a disagreement: a person should look.
+    `values` and `problem_paths` are the form's own (verify_ub04.py passes the UB-04's).
     """
-    a, b = align(values_of(ours), values_of(evidence.claim))
-    unreadable = {path: f"read as {p.raw!r}" for p in evidence.problems for path in _problem_paths(p)}
+    a, b = align(values(ours), values(evidence.claim))
+    unreadable = {path: f"read as {p.raw!r}" for p in evidence.problems for path in problem_paths(p)}
     out = {}
     for path in sorted(set(a) | set(b)):
         mine, theirs = a.get(path, NO_VALUE), b.get(path, NO_VALUE)

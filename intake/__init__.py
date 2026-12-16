@@ -43,4 +43,6 @@ Modules so far:
     form_layout_ub04.py - where each box sits on a UB-04 (CMS-1450) form
     reread_ub04.py      - the blind re-read of flagged UB-04 boxes, and the decision per flag
     step6_run_reread_ub04.py - Step 6 for the UB-04: does the re-read fix misreads, and never do harm? (dev set)
+    verify_ub04.py      - an independent reading of every UB-04 value: text layer, or a second reading
+    step7_run_review_ub04.py - Step 7 for the UB-04: does confidence-based review stop silent errors? (dev set)
 """
