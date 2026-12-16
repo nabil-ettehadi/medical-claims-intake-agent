@@ -55,11 +55,29 @@ wide enough for a skewed or shifted scan ([intake/crops.py](../intake/crops.py))
 it never sees the first reading or why the box was flagged, so it cannot "fix" an error that is really
 printed on the claim. Code then decides: the same value again is confirmed and stays flagged for a
 person; a new value that passes the check replaces the first one, with both readings kept; anything
-else goes to a person. One round only. On the 90 flagged claim reads of the saved dev runs, the re-read
-fixed 43 of 50 misreads and confirmed all 60 errors printed on the claims, never changing a correct
-value. The 7 misreads left are on heavy scans where the ink itself misleads (a Z that looks like a 2, the
+else goes to a person. A box read blank passes most checks (there is nothing to check), so a new value
+counts only if no other check now fires on it (a required box read blank does) and if it still passes
+the checks once put into the final claim. One round only. On the 90 flagged claim reads of the saved
+dev runs, the re-read fixed 43 of 50 misreads and confirmed all 60 errors printed on the claims,
+never changing a correct value. The 7 misreads left are on heavy scans where the ink itself misleads (a Z that looks like a 2, the
 G of "GA" printed like a C), and they stay flagged for a person.
 Cost: under one cent per flagged claim. Details: [results/step6_dev_reread.md](../results/step6_dev_reread.md).
+
+The UB-04 (the hospital claim form) gets the same re-read, with its own box map and questions
+([intake/reread_ub04.py](../intake/reread_ub04.py)). A close-up of the service lines is the whole table
+of a page, and every answer comes with its printed row number. The questions name the neighbouring
+boxes that first readings sometimes copy from: the patient's reason for visit (box 70) read as the
+admitting diagnosis, the ICD version "0" (box 66) read as a diagnosis, the taxonomy code of box 81 read
+as a physician. A flagged list item whose box comes back blank, at the end of its list, is removed.
+Because a box read blank proves little, a change may never blank or remove a value that no check
+flagged, a list may not get shorter, and an item is never removed from the middle of a list. On the
+105 flagged claim reads of the 12 saved UB-04 dev runs, the re-read fixed 168 of 178 misreads and
+confirmed all 60 errors printed on the claims, without changing a correct value anywhere on a claim;
+the wrong values on those claim reads, flagged or not, fell from 313 to 147. The misreads left go to a
+person: a table the first reading put one row off (fixing only the flagged values would leave the claim
+inconsistent), a D that a fax turns into a 0, and one column of charges that the re-read itself put one
+row off, which the total check caught. Cost: $0.024 per flagged claim. Details:
+[results/step6_ub04_dev_reread.md](../results/step6_ub04_dev_reread.md).
 
 ### Confidence per value and human review
 

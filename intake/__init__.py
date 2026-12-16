@@ -40,4 +40,7 @@ Modules so far:
     step4_run_eval_ub04.py - Step 4 for the UB-04: the evaluation harness on the dev UB-04 claims
     checks_ub04.py      - rule-based checks on a UB-04, from Medicare's instructions for the form
     step5_run_checks_ub04.py - Step 5 for the UB-04: measure the checks on the dev UB-04 claims (no API calls)
+    form_layout_ub04.py - where each box sits on a UB-04 (CMS-1450) form
+    reread_ub04.py      - the blind re-read of flagged UB-04 boxes, and the decision per flag
+    step6_run_reread_ub04.py - Step 6 for the UB-04: does the re-read fix misreads, and never do harm? (dev set)
 """
