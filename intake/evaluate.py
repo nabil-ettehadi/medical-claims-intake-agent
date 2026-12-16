@@ -109,10 +109,28 @@ FIELD_GROUPS = {
 }
 GROUP_ORDER = ["payer", "insured", "patient", "diagnoses", "service lines", "providers", "totals"]
 
+# The same for the UB-04 (schema_ub04.py), in form order.
+UB04_FIELD_GROUPS = {
+    "billing_provider": "provider", "federal_tax_id": "provider",
+    "patient": "patient", "patient_control_number": "patient", "medical_record_number": "patient",
+    "type_of_bill": "stay", "statement_period": "stay", "admission": "stay", "discharge_hour": "stay",
+    "patient_discharge_status": "stay",
+    "value_codes": "value codes",
+    "service_lines": "service lines",
+    "total_charges": "totals", "total_non_covered_charges": "totals",
+    "payers": "payers and insureds", "insureds": "payers and insureds",
+    "principal_diagnosis": "diagnoses", "other_diagnoses": "diagnoses", "admitting_diagnosis": "diagnoses",
+    "pps_code": "diagnoses",
+    "principal_procedure": "procedures", "other_procedures": "procedures",
+    "attending_provider": "physicians", "operating_provider": "physicians", "other_providers": "physicians",
+}
+UB04_GROUP_ORDER = ["provider", "patient", "stay", "value codes", "service lines", "totals", "payers and insureds",
+                    "diagnoses", "procedures", "physicians"]
 
-def field_group(path: str) -> str:
-    """'service_lines[2].charges' -> 'service lines'."""
-    return FIELD_GROUPS[re.match(r"[a-z_]+", path).group()]
+
+def field_group(path: str, groups: dict = FIELD_GROUPS) -> str:
+    """'service_lines[2].charges' -> 'service lines'. groups: FIELD_GROUPS, or UB04_FIELD_GROUPS."""
+    return groups[re.match(r"[a-z_]+", path).group()]
 
 
 def field_type(path: str) -> str:

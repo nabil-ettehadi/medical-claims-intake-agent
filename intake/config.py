@@ -118,6 +118,12 @@ def dev_cms1500_claim_ids() -> list[str]:
     return [c for c in dev_claim_ids() if rows[c]["form_type"] == "CMS-1500"]
 
 
+def dev_ub04_claim_ids() -> list[str]:
+    """The dev claims that are UB-04 forms, digital and scanned or faxed."""
+    rows = manifest()
+    return [c for c in dev_claim_ids() if rows[c]["form_type"] == "UB-04"]
+
+
 def has_text_layer(claim_id: str) -> bool:
     """True for a digital PDF. Scanned and faxed claims are page images only."""
     return manifest()[claim_id]["source"] == "digital"

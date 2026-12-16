@@ -31,4 +31,11 @@ Modules so far:
     step7_run_review.py - Step 7: does confidence-based review stop silent errors? (dev set)
     forms.py            - which form a claim is (CMS-1500 or UB-04), decided by code before any LLM call
     form_templates.json - the reference picture of each form, for scans and faxes (made by forms.py)
+    schema_ub04.py      - the UB-04 output schema (answer-key formats), like schema.py for the CMS-1500
+    raw_schema_ub04.py  - what the LLM model returns for a UB-04: header boxes and service lines, two calls
+    step2_schema_ub04.py - Step 2 for the UB-04: the schemas against the answer keys and the API
+    normalize_ub04.py   - UB-04 printed values -> final formats (reuses normalize.py's converters)
+    extractor_ub04.py   - one UB-04 claim in, one structured claim out (two calls, side by side)
+    step3_extract_one_ub04.py - Step 3 for the UB-04: extract claims and compare them with the answer key
+    step4_run_eval_ub04.py - Step 4 for the UB-04: the evaluation harness on the dev UB-04 claims
 """
