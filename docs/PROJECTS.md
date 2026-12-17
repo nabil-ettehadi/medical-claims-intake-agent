@@ -5,14 +5,15 @@ Three agentic AI projects, built in order. Each one reuses the previous one's ou
 All three live in this repo, share the data and the evaluation code, and get their own folder and
 results table.
 
-## 1. Claim Intake Agent (reads a claim PDF and turns it into structured data)
+## 1. Claim Intake Agent (reads a claim and turns it into structured data)
 
-- **Builds:** reads a PDF (digital, scanned or faxed) into checked JSON; a check, re-read and retry loop; per-field confidence
-  scores; low-confidence fields sent to a person.
+- **Builds:** reads a claim into checked JSON, whether it comes as a PDF (digital, scanned or faxed), a
+  picture of the form or an electronic X12 837 file; a check, re-read and retry loop; per-field
+  confidence scores; low-confidence fields sent to a person.
 - **Skills:** structured outputs, tool use, self-correction, and an evaluation harness measuring
   per-field accuracy, the share of claims that need no human touch, and cost and time per claim.
-- **Real-world match:** paper claim intake at insurers, third-party administrators and workers'
-  comp/auto insurers.
+- **Real-world match:** paper and electronic claim intake at insurers, third-party administrators and
+  workers' comp/auto insurers.
 - **Scope (v1):** the core fields first: who the patient and insured are, who pays, why (diagnoses),
   what was done, where/when/by whom, how much, plus the service lines. Expand to every answer-key field
   once v1 is validated.
@@ -121,6 +122,47 @@ on them go to a person, and 5 go with nothing wrong on them, mostly because a se
 misread a box. Across all 12 saved runs, all 157 wrong values left after the re-read are caught,
 including the 131 that no check flags. Cost per claim: $0.093 digital, $0.295 scanned ($0.194 for the
 second reading). Details: [results/step7_ub04_dev_review.md](../results/step7_ub04_dev_review.md).
+
+### Electronic claims (X12 837) and the front door
+
+Most claims reach a payer as an X12 837 file, not on paper, and every claim of the dataset also comes as
+one: an 837P for a CMS-1500, an 837I for a UB-04 ([docs/X12_837_MAPPING.md](X12_837_MAPPING.md)). The
+reader ([intake/x12_reader.py](../intake/x12_reader.py)) is plain code, with no LLM model and no cost. It
+checks the envelope (the headers and trailers around the claims, with their counts and control
+numbers), walks the loops, and maps each claim to the same claim schema as the paper form. It never
+guesses. A value it cannot map exactly, a code the form has no box for, a break of the X12 rules (a
+required element left empty, a segment out of place or repeated) or more codes than the form has boxes
+for is a **file problem**: it names the values it concerns and the segment it is in, and the claim goes
+to a person. A broken envelope sends every claim of the file to a person. A file can hold many claims
+(a batch), and each gets its own result.
+
+An 837 claim needs no second reading: code read what the file says
+([intake/review.py](../intake/review.py), `review_electronic_claim`). It goes through the same checks
+as the paper form, and every value is high unless a check fails on it or a file problem concerns it. A
+failing check is a claim problem, to send back to the provider. The review sheet shows the file's
+segments in place of close-ups of the form. There is no random audit: it measures the misreads that
+pass every safeguard, and the reader's mapping is tested against every dev answer key instead.
+
+On the 90 dev claims' 837 files (50 837P, 40 837I), every one of the 11,487 values is right, 84 claims
+are accepted, and there is no false alarm and no wrong value on an accepted claim. All 8 planted issues
+in the boxes the agent reads go to a person: the 3 missing member IDs as file problems (an ID qualifier
+sent without the ID breaks the X12 rules), and the 5 others (a total that does not add up, room days
+that do not match the stay, a diagnosis pointer with no diagnosis) through the checks. The tests change
+one thing at a time in a dev file (a separator, a count, a missing, repeated or misplaced segment, an
+empty or malformed value, a code with no box) and check that the reader reports it instead of giving a
+wrong value. Details: [results/x12_dev_837.md](../results/x12_dev_837.md).
+
+The front door ([intake/front_door.py](../intake/front_door.py)) takes any file and tells what it is
+from its content, not its name. An 837 file goes to the reader and a PDF to the PDF route. A picture
+(TIFF, PNG or JPEG, as a scanner or a fax server sends it) is made a PDF, one letter page per picture
+with every pixel unchanged (a JPEG goes in as it is, any other picture without loss), and then takes
+the scanned route. Anything else goes to a person. The page pictures of the 30 scanned and faxed dev
+claims (36 pages), sent as picture files, come out pixel-identical. Both forms are printed on letter
+paper and the close-ups assume it, so a picture without a letter page's shape (within 1%) is refused
+and goes to a person; some real fax sizes, such as A4-length pages, would go to a person this way. A
+claim's id is the file's name (`name#1`, `name#2`, ... for the claims of a batch), and each result says
+where the claim came from (`source`: X12, PDF, scanned PDF or image). The PDF route itself is
+unchanged: its saved outputs and reports are identical.
 
 ## 2. Claim Scrubber Agent (finds problems before the claim is submitted)
 

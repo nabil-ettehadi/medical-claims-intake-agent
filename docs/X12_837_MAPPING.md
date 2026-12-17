@@ -299,3 +299,21 @@ the claim checks do.
 pyx12 4.1.0, with its 005010X222A1 and 005010X223A2 maps, validates all 300 files
 (`tests/test_x12_837.py`). 295 pass with no error or warning. The 5 with a planted missing member ID
 fail, on NM109 only.
+
+## 10. Reading the files
+
+The intake agent reads these files with [intake/x12_reader.py](../intake/x12_reader.py), the reverse of
+sections 2 to 4, and is measured against the answer keys of the dev split
+([results/x12_dev_837.md](../results/x12_dev_837.md)). It never guesses. Whatever it cannot map exactly
+is a file problem that names the values and the segment it concerns, and the claim goes to a person:
+- the envelope: a missing or misplaced header or trailer, a wrong count or control number;
+- a loop or segment out of place, repeated where it may appear once, or unknown to the 837P or 837I;
+- a required element left empty, or a qualifier sent without its value;
+- a value that is not a date, a time or a number, or a number with more digits than can be held exactly;
+- a code the form has no box for, or more codes than the form has boxes for (an 837I holds up to 24
+  other diagnoses, FL67 holds 17);
+- separators that the values themselves use (a `.` as the component separator would cut `11.1` short).
+
+A diagnosis code that is not plain letters and digits is kept as sent, for the claim checks to judge.
+The reader also reads what the dataset does not use: other separators and line breaks, and several
+claims, transactions or groups in one file.
