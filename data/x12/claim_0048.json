@@ -1,0 +1,709 @@
+{
+  "fields": {
+    "claim_id": "claim_0048",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "HARBOR POINT DIALYSIS CENTER",
+      "address": {
+        "line1": "1824 W MAGNOLIA PL",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102-1592"
+      },
+      "phone": "(505) 555-0141",
+      "npi": "2803127598"
+    },
+    "patient_control_number": "5216922521",
+    "medical_record_number": "M0746520",
+    "type_of_bill": "0721",
+    "federal_tax_id": "35-5808324",
+    "statement_period": {
+      "from": "2026-07-02",
+      "through": "2026-07-30"
+    },
+    "patient": {
+      "name": {
+        "last": "MURPHY",
+        "first": "WALTER",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "address": {
+        "line1": "4342 GROVE DR",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "date_of_birth": "1971-05-17",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "48",
+        "amount": 10.2
+      },
+      {
+        "code": "A8",
+        "amount": 91.23
+      },
+      {
+        "code": "A9",
+        "amount": 186.0
+      },
+      {
+        "code": "D5",
+        "amount": 1.8
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0301",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-07-02",
+        "units": 1,
+        "total_charges": 182.69,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-07-02",
+        "units": 1,
+        "total_charges": 104.39,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-02",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-02",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-04",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-04",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-07",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-07",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-09",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-09",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-11",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-11",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 13,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-14",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 14,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-14",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 15,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-16",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 16,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-16",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 17,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-18",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 18,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-18",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 19,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-21",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 20,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-21",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 21,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-23",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 22,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-23",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 23,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-25",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 24,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-25",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 25,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-28",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 26,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-28",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 27,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA"
+        ],
+        "rate": null,
+        "service_date": "2026-07-30",
+        "units": 40,
+        "total_charges": 661.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 28,
+        "revenue_code": "0634",
+        "hcpcs": "Q4081",
+        "modifiers": [
+          "JA",
+          "JW"
+        ],
+        "rate": null,
+        "service_date": "2026-07-30",
+        "units": 60,
+        "total_charges": 991.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 29,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-02",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 30,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-04",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 31,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-07",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 32,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-09",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 33,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-11",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 34,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-14",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 35,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-16",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 36,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-18",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 37,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-21",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 38,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-23",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 39,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-25",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 40,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4"
+        ],
+        "rate": null,
+        "service_date": "2026-07-28",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 41,
+        "revenue_code": "0821",
+        "hcpcs": "90999",
+        "modifiers": [
+          "G4",
+          "V7"
+        ],
+        "rate": null,
+        "service_date": "2026-07-30",
+        "units": 1,
+        "total_charges": 404.53,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 27034.97,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MEDICARE",
+        "health_plan_id": "82779",
+        "prior_payments": null
+      },
+      {
+        "name": "MOLINA HEALTHCARE OF NEW MEXICO",
+        "health_plan_id": "41491",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "MURPHY",
+          "first": "WALTER",
+          "middle_initial": "T",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "7FV9G60QC17",
+        "group_name": null,
+        "group_number": null
+      },
+      {
+        "name": {
+          "last": "MURPHY",
+          "first": "WALTER",
+          "middle_initial": "T",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "169159029",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "I12.0",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "N18.6",
+        "poa": null
+      },
+      {
+        "code": "D63.1",
+        "poa": null
+      },
+      {
+        "code": "Z99.2",
+        "poa": null
+      },
+      {
+        "code": "E11.22",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1429400611",
+      "last": "HARRIS",
+      "first": "RICHARD"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "82779",
+        "rule": "payer_id"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "87102",
+        "x12": "87102-1592",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

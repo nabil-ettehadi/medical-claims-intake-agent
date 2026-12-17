@@ -1,0 +1,313 @@
+{
+  "fields": {
+    "claim_id": "claim_0244",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "OAK PARK COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "4686 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202-2379"
+      },
+      "phone": "(414) 555-0131",
+      "npi": "2261572723"
+    },
+    "patient_control_number": "437264841345",
+    "medical_record_number": "MR3937183",
+    "type_of_bill": "0111",
+    "federal_tax_id": "62-0625706",
+    "statement_period": {
+      "from": "2026-04-06",
+      "through": "2026-04-09"
+    },
+    "patient": {
+      "name": {
+        "last": "PARK",
+        "first": "KEISHA",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9641 ORCHARD CT",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      },
+      "date_of_birth": "1962-10-11",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-04-06",
+      "hour": "06",
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": "09",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 7269.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 40,
+        "total_charges": 4679.6,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 866.96,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 274.04,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0272",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 102.17,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0278",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 11803.38,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 264.18,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 842.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0320",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 568.88,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0360",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 13620.86,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0370",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2911.27,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0420",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 945.52,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 13,
+        "revenue_code": "0424",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 369.45,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 14,
+        "revenue_code": "0710",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2075.97,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 15,
+        "revenue_code": "0730",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 185.0,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 46778.28,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "AMBETTER FROM CENTENE",
+        "health_plan_id": "52084",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "PARK",
+          "first": "KEISHA",
+          "middle_initial": "F",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": null,
+        "group_name": null,
+        "group_number": "892383"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "M16.11",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "M16.11",
+    "pps_code": "470",
+    "principal_procedure": {
+      "code": "0SR90J9",
+      "date": "2026-04-06"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1889227561",
+      "last": "JONES",
+      "first": "KEISHA"
+    },
+    "operating_provider": {
+      "npi": "1889227561",
+      "last": "JONES",
+      "first": "KEISHA"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "52084",
+        "rule": "payer_id"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2423.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "53202",
+        "x12": "53202-2379",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "missing_insured_id",
+        "location": "FL60 line A",
+        "field_path": "insureds[0].unique_id",
+        "printed_value": null,
+        "expected_value": "U771520852",
+        "description": "Primary insured's unique ID (required) is missing.",
+        "breaks_x12_rules": "The subscriber's member ID (NM109) is required, and NM108 and NM109 come in pairs"
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

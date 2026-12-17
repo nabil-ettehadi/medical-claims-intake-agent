@@ -1,0 +1,110 @@
+{
+  "fields": {
+    "claim_id": "claim_0136",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "BLUE CROSS AND BLUE SHIELD OF NEW MEXICO",
+      "address": {
+        "line1": "PO BOX 39329",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "BET230198405",
+      "name": {
+        "last": "WRIGHT",
+        "first": "MARGARET",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1998-02-11",
+      "sex": "F",
+      "policy_group_or_feca_number": "NP493689",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "WRIGHT",
+        "first": "MARGARET",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1998-02-11",
+      "sex": "F",
+      "address": {
+        "line1": "8817 LAKE DR STE 33",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "2372191"
+    },
+    "diagnosis_codes": [
+      "J02.0"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-24",
+        "date_to": "2026-04-24",
+        "place_of_service": "20",
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 175.0,
+        "units": 1,
+        "rendering_provider_npi": "1140929757"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "626432392",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "ALBUQUERQUE WALK-IN CLINIC INC",
+      "address": {
+        "line1": "285 BROAD BLVD",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110-3511"
+      },
+      "phone": "(505) 555-0109",
+      "npi": "2947576007"
+    },
+    "total_charge": 175.0,
+    "amount_paid": 50.0
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "BLUE CROSS AND BLUE SHIELD EPO",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "87110",
+        "x12": "87110-3511",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

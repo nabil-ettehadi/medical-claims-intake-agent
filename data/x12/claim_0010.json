@@ -1,0 +1,303 @@
+{
+  "fields": {
+    "claim_id": "claim_0010",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "HARBOR POINT MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "6390 MADISON CT",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78745-7769"
+      },
+      "phone": "(512) 555-0149",
+      "npi": "2910359902"
+    },
+    "patient_control_number": "48602219",
+    "medical_record_number": "MR403548",
+    "type_of_bill": "0111",
+    "federal_tax_id": "27-6440277",
+    "statement_period": {
+      "from": "2026-09-24",
+      "through": "2026-09-25"
+    },
+    "patient": {
+      "name": {
+        "last": "CLARK",
+        "first": "GLORIA",
+        "middle_initial": "E",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1481 HILL CT",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "date_of_birth": "1963-02-24",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-09-24",
+      "hour": "05",
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": "12",
+    "patient_discharge_status": "06",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 1.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2777.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 21,
+        "total_charges": 2339.19,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0252",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 852.32,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 270.52,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 307.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0278",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 16751.35,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 657.12,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 949.84,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0307",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 288.94,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0320",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 1151.94,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0360",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 6445.57,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0370",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2985.64,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 13,
+        "revenue_code": "0420",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 624.06,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 14,
+        "revenue_code": "0424",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 418.82,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 15,
+        "revenue_code": "0710",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3042.34,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 39862.45,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "CLARK",
+          "first": "GLORIA",
+          "middle_initial": "E",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "W351987639",
+        "group_name": null,
+        "group_number": "336274240264629"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "M16.11",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "K21.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "M16.11",
+    "pps_code": "470",
+    "principal_procedure": {
+      "code": "0SR90J9",
+      "date": "2026-09-24"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1626171247",
+      "last": "MENSAH",
+      "first": "AISHA"
+    },
+    "operating_provider": {
+      "npi": "1626171247",
+      "last": "MENSAH",
+      "first": "AISHA"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "insureds[0].group_name",
+        "paper": "CRESTLINE MANUFACTURING",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2777.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "78745",
+        "x12": "78745-7769",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

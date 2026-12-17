@@ -1,0 +1,138 @@
+{
+  "fields": {
+    "claim_id": "claim_0229",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "AETNA",
+      "address": {
+        "line1": "PO BOX 813433",
+        "line2": null,
+        "city": "EL PASO",
+        "state": "TX",
+        "zip": "79998"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W749486380",
+      "name": {
+        "last": "CLARK",
+        "first": "JAMES",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "date_of_birth": null,
+      "sex": null,
+      "policy_group_or_feca_number": "764276605070362",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "CLARK",
+        "first": "GEORGE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "2010-12-23",
+      "sex": "M",
+      "address": {
+        "line1": "7392 WOODLAND ST",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35209"
+      },
+      "relationship_to_insured": "child",
+      "account_number": "PT6928649"
+    },
+    "diagnosis_codes": [
+      "J02.9",
+      "F17.210"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-12",
+        "date_to": "2026-04-12",
+        "place_of_service": "20",
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 286.0,
+        "units": 1,
+        "rendering_provider_npi": "1424917122"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-04-12",
+        "date_to": "2026-04-12",
+        "place_of_service": "20",
+        "procedure_code": "87880",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 48.0,
+        "units": 1,
+        "rendering_provider_npi": "1424917122"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "815781636",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "BIRMINGHAM WALK-IN CLINIC LLC",
+      "address": {
+        "line1": "7620 PARK CT",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35216-4506"
+      },
+      "phone": "(205) 555-0101",
+      "npi": "2754699645"
+    },
+    "total_charge": 334.0,
+    "amount_paid": 20.0
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "AETNA OPEN ACCESS MANAGED CHOICE",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": "1988-06-29",
+        "x12": null,
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": "M",
+        "x12": null,
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "35216",
+        "x12": "35216-4506",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "fields": {
+    "claim_id": "claim_0249",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "ST TERESA HOSPITAL",
+      "address": {
+        "line1": "4818 WELLNESS WAY",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15213-6483"
+      },
+      "phone": "(412) 555-0145",
+      "npi": "2414549842"
+    },
+    "patient_control_number": "897174534",
+    "medical_record_number": "M337879299",
+    "type_of_bill": "0141",
+    "federal_tax_id": "20-8386046",
+    "statement_period": {
+      "from": "2026-03-17",
+      "through": "2026-03-17"
+    },
+    "patient": {
+      "name": {
+        "last": "FLORES",
+        "first": "MATEO",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2494 WILLOW ST",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237"
+      },
+      "date_of_birth": "1985-10-04",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "9",
+      "point_of_origin": null
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0301",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-17",
+        "units": 1,
+        "total_charges": 248.61,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0301",
+        "hcpcs": "84443",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-17",
+        "units": 1,
+        "total_charges": 230.85,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 479.46,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "CIGNA HEALTHCARE",
+        "health_plan_id": "62308",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "FLORES",
+          "first": "MATEO",
+          "middle_initial": "H",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "U1507691401",
+        "group_name": null,
+        "group_number": "0593648"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "E03.9",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1948577477",
+      "last": "CARTER",
+      "first": "MINH"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "insureds[0].group_name",
+        "paper": "SILVERLINE TELECOM",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "15213",
+        "x12": "15213-6483",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

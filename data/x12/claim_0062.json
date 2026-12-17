@@ -1,0 +1,114 @@
+{
+  "fields": {
+    "claim_id": "claim_0062",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "OSCAR HEALTH",
+      "address": {
+        "line1": "PO BOX 47379",
+        "line2": null,
+        "city": "SAN ANTONIO",
+        "state": "TX",
+        "zip": "78265"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "OSC71075104",
+      "name": {
+        "last": "MARTINEZ",
+        "first": "RUTH",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1973-05-20",
+      "sex": "F",
+      "policy_group_or_feca_number": "516918",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "MARTINEZ",
+        "first": "RUTH",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1973-05-20",
+      "sex": "F",
+      "address": {
+        "line1": "1030 W CHURCH WAY",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A10419768"
+    },
+    "diagnosis_codes": [
+      "K21.9",
+      "E78.5"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-14",
+        "date_to": "2026-10-14",
+        "place_of_service": "10",
+        "procedure_code": "99214",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 260.0,
+        "units": 1,
+        "rendering_provider_npi": "1315868442"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "365666125",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "COLUMBUS FAMILY MEDICINE INC",
+      "address": {
+        "line1": "5745 WALNUT AVE",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085-5544"
+      },
+      "phone": "(614) 555-0111",
+      "npi": "2893171944"
+    },
+    "total_charge": 260.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "OSCAR SILVER EPO",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "43085",
+        "x12": "43085-5544",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

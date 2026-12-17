@@ -1,0 +1,265 @@
+{
+  "fields": {
+    "claim_id": "claim_0178",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "RIVERSIDE COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "9603 SPRING ST",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102-4343"
+      },
+      "phone": "(505) 555-0126",
+      "npi": "2698202951"
+    },
+    "patient_control_number": "008458526162",
+    "medical_record_number": "0665518",
+    "type_of_bill": "0111",
+    "federal_tax_id": "47-4707905",
+    "statement_period": {
+      "from": "2026-07-15",
+      "through": "2026-07-20"
+    },
+    "patient": {
+      "name": {
+        "last": "LARSON",
+        "first": "LISA",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1503 HICKORY PL",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "date_of_birth": "1971-05-15",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-07-15",
+      "hour": "19",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "13",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 5.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 9545.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 14,
+        "total_charges": 2004.52,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 241.32,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 13,
+        "total_charges": 1053.78,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 20,
+        "total_charges": 1989.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 500.57,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0324",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 839.94,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2662.92,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0460",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 357.5,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0480",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 5314.14,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 24508.69,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "NEW MEXICO TURQUOISE CARE",
+        "health_plan_id": "78937",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "LARSON",
+          "first": "LISA",
+          "middle_initial": "S",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "834736133",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "I13.0",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I50.23",
+        "poa": "Y"
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
+      },
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "N18.4",
+        "poa": "Y"
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      },
+      {
+        "code": "Z95.1",
+        "poa": null
+      },
+      {
+        "code": "F41.1",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "I13.0",
+    "pps_code": "291",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1660835640",
+      "last": "LEWIS",
+      "first": "KIMBERLY"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "78937",
+        "rule": "payer_id"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 1909.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "87102",
+        "x12": "87102-4343",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

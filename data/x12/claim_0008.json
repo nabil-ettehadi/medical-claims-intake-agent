@@ -1,0 +1,169 @@
+{
+  "fields": {
+    "claim_id": "claim_0008",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "CIGNA HEALTHCARE",
+      "address": {
+        "line1": "PO BOX 68123",
+        "line2": null,
+        "city": "CHATTANOOGA",
+        "state": "TN",
+        "zip": "37422"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "U4389198801",
+      "name": {
+        "last": "SMITH",
+        "first": "MATTHEW",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1979-01-17",
+      "sex": "M",
+      "policy_group_or_feca_number": "7012945",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "SMITH",
+        "first": "MATTHEW",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1979-01-17",
+      "sex": "M",
+      "address": {
+        "line1": "934 RIDGE PL",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT178915487"
+    },
+    "diagnosis_codes": [
+      "M17.1",
+      "E66.9"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-17",
+        "date_to": "2026-03-17",
+        "place_of_service": "11",
+        "procedure_code": "99214",
+        "modifiers": [
+          "25"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 302.0,
+        "units": 1,
+        "rendering_provider_npi": "1453327698"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-03-17",
+        "date_to": "2026-03-17",
+        "place_of_service": "11",
+        "procedure_code": "20610",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 297.0,
+        "units": 1,
+        "rendering_provider_npi": "1453327698"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-03-17",
+        "date_to": "2026-03-17",
+        "place_of_service": "11",
+        "procedure_code": "J3301",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 52.0,
+        "units": 4,
+        "rendering_provider_npi": "1453327698"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "201308926",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "CHARLOTTE BONE AND JOINT PLLC",
+      "address": {
+        "line1": "5234 HIGH PL",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205-3226"
+      },
+      "phone": "(704) 555-0121",
+      "npi": "2378866364"
+    },
+    "total_charge": 651.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "CIGNA LOCALPLUS",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "CHARLOTTE BONE AND JOINT PLLC",
+          "address": {
+            "line1": "5234 HIGH PL",
+            "line2": null,
+            "city": "CHARLOTTE",
+            "state": "NC",
+            "zip": "28205"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "28205",
+        "x12": "28205-3226",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "invalid_diagnosis_code",
+        "location": "Box 21A",
+        "field_path": "diagnosis_codes[0]",
+        "printed_value": "M17.1",
+        "expected_value": "M17.11",
+        "description": "Invalid ICD-10-CM code: Non-billable category - requires laterality."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

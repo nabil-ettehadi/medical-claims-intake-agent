@@ -1,0 +1,165 @@
+{
+  "fields": {
+    "claim_id": "claim_0002",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "STONEBRIDGE HEALTH SYSTEM",
+      "address": {
+        "line1": "2520 HIGH BLVD",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709-0513"
+      },
+      "phone": "(208) 555-0101",
+      "npi": "2406112617"
+    },
+    "patient_control_number": "055803403355",
+    "medical_record_number": "MR645299",
+    "type_of_bill": "0141",
+    "federal_tax_id": "75-0436211",
+    "statement_period": {
+      "from": "2026-02-27",
+      "through": "2026-02-27"
+    },
+    "patient": {
+      "name": {
+        "last": "CHAVEZ",
+        "first": "LISA",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6000 MAIN WAY",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83706"
+      },
+      "date_of_birth": "2006-09-06",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "9",
+      "point_of_origin": null
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0301",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-27",
+        "units": 1,
+        "total_charges": 184.82,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0301",
+        "hcpcs": "80061",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-27",
+        "units": 1,
+        "total_charges": 162.81,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0301",
+        "hcpcs": "84443",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-27",
+        "units": 1,
+        "total_charges": 171.61,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0301",
+        "hcpcs": "83036",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-27",
+        "units": 1,
+        "total_charges": 123.21,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 642.45,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "BLUE CROSS OF IDAHO",
+        "health_plan_id": "46155",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "CHAVEZ",
+          "first": "LISA",
+          "middle_initial": "F",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "PWF343549344",
+        "group_name": null,
+        "group_number": "TY216535"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "E11.9",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1779881121",
+      "last": "WALKER",
+      "first": "MALIK"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "46155",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "COPPERLEAF HOSPITALITY",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "83709",
+        "x12": "83709-0513",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

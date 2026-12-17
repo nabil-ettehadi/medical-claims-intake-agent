@@ -1,0 +1,451 @@
+{
+  "fields": {
+    "claim_id": "claim_0206",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "ATLANTA GENERAL HOSPITAL",
+      "address": {
+        "line1": "7173 CEDAR BLVD",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318-8781"
+      },
+      "phone": "(404) 555-0101",
+      "npi": "2000971871"
+    },
+    "patient_control_number": "080838295703",
+    "medical_record_number": "83282833",
+    "type_of_bill": "0117",
+    "federal_tax_id": "36-7999190",
+    "statement_period": {
+      "from": "2026-03-06",
+      "through": "2026-03-12"
+    },
+    "patient": {
+      "name": {
+        "last": "O'CONNOR",
+        "first": "STEPHANIE",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6204 GROVE DR",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      },
+      "date_of_birth": "1974-10-22",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-03-06",
+      "hour": "19",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "13",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 6.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 12882.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 33,
+        "total_charges": 3382.83,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0251",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 22,
+        "total_charges": 801.68,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0252",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 201.36,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 632.32,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 23,
+        "total_charges": 2380.73,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 15,
+        "total_charges": 3237.9,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0302",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 359.82,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 746.13,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0306",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 760.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0307",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 131.68,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0351",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2120.19,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 13,
+        "revenue_code": "0412",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 721.26,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 14,
+        "revenue_code": "0420",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 947.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 15,
+        "revenue_code": "0424",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 348.21,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 16,
+        "revenue_code": "0430",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 178.61,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 17,
+        "revenue_code": "0440",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 268.85,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 18,
+        "revenue_code": "0444",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 350.57,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 19,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3346.96,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 20,
+        "revenue_code": "0460",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 442.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 21,
+        "revenue_code": "0731",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 240.62,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 22,
+        "revenue_code": "0921",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 849.17,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 23,
+        "revenue_code": "0942",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 172.84,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 35504.53,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "OSCAR HEALTH",
+        "health_plan_id": "63705",
+        "prior_payments": null
+      },
+      {
+        "name": "AMBETTER FROM CENTENE",
+        "health_plan_id": "52084",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "O'CONNOR",
+          "first": "STEPHANIE",
+          "middle_initial": "N",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "OSC46137452",
+        "group_name": null,
+        "group_number": "001886"
+      },
+      {
+        "name": {
+          "last": "O'CONNOR",
+          "first": "DESHAWN",
+          "middle_initial": "T",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "U729754725",
+        "group_name": null,
+        "group_number": "913673"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "I63.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "I48.91",
+        "poa": "Y"
+      },
+      {
+        "code": "N17.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      },
+      {
+        "code": "D64.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      },
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "F32.A",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "I63.9",
+    "pps_code": "065",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1851028567",
+      "last": "MARTIN",
+      "first": "ISABELLA"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "63705",
+        "rule": "payer_id"
+      },
+      {
+        "field": "payers[1].health_plan_id",
+        "paper": null,
+        "x12": "52084",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "LAKESHORE RETAIL GROUP",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "insureds[1].group_name",
+        "paper": "SILVERLINE TELECOM",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2147.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "30318",
+        "x12": "30318-8781",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

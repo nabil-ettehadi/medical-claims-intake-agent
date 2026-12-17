@@ -1,0 +1,162 @@
+{
+  "fields": {
+    "claim_id": "claim_0076",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "EASTWOOD COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "467 HEALTH PKWY",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64111-4798"
+      },
+      "phone": "(816) 555-0121",
+      "npi": "2299362774"
+    },
+    "patient_control_number": "016787305",
+    "medical_record_number": "M196664731",
+    "type_of_bill": "0131",
+    "federal_tax_id": "27-3755490",
+    "statement_period": {
+      "from": "2026-02-24",
+      "through": "2026-02-24"
+    },
+    "patient": {
+      "name": {
+        "last": "RODRIGUEZ",
+        "first": "GLORIA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "9786 HIGH ST",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64131"
+      },
+      "date_of_birth": "1949-09-07",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-24",
+        "units": 2,
+        "total_charges": 112.12,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifiers": [
+          "25"
+        ],
+        "rate": null,
+        "service_date": "2026-02-24",
+        "units": 1,
+        "total_charges": 1700.74,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0450",
+        "hcpcs": "12002",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-24",
+        "units": 1,
+        "total_charges": 1149.46,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 2962.32,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MEDICARE",
+        "health_plan_id": "49162",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "RODRIGUEZ",
+          "first": "GLORIA",
+          "middle_initial": "C",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "2Y46GT3AK01",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "S01.81XA",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1274267891",
+      "last": "RIVERA",
+      "first": "DONALD"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "49162",
+        "rule": "payer_id"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "64111",
+        "x12": "64111-4798",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "admission.date",
+        "paper": "2026-02-24",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      },
+      {
+        "field": "admission.hour",
+        "paper": "08",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "fields": {
+    "claim_id": "claim_0114",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "ST ELIAS HOSPITAL",
+      "address": {
+        "line1": "1327 HEALTH PKWY",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237-1282"
+      },
+      "phone": "(412) 555-0149",
+      "npi": "2738832874"
+    },
+    "patient_control_number": "00907287729",
+    "medical_record_number": "45943404",
+    "type_of_bill": "0111",
+    "federal_tax_id": "41-9941176",
+    "statement_period": {
+      "from": "2026-10-04",
+      "through": "2026-10-06"
+    },
+    "patient": {
+      "name": {
+        "last": "KOWALSKI",
+        "first": "EUGENE",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2090 PRAIRIE TRL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
+      },
+      "date_of_birth": "1988-04-23",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-10-04",
+      "hour": "12",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "19",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4178.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 17,
+        "total_charges": 1535.78,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 397.72,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 23,
+        "total_charges": 1190.71,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 717.96,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 772.56,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2700.95,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0730",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 12048.68,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "HIGHMARK BLUE CROSS BLUE SHIELD",
+        "health_plan_id": "24869",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "KOWALSKI",
+          "first": "EUGENE",
+          "middle_initial": "L",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "AAG202462208",
+        "group_name": null,
+        "group_number": "RF386588"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "A08.4",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E86.0",
+        "poa": "N"
+      },
+      {
+        "code": "E87.1",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.9",
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1588849806",
+      "last": "ROBINSON",
+      "first": "RALPH"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "24869",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "CITY OF RIVERTON",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2089.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "15237",
+        "x12": "15237-1282",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "missing_drg",
+        "location": "FL71",
+        "field_path": "pps_code",
+        "printed_value": null,
+        "expected_value": "392",
+        "description": "Inpatient claim is missing the MS-DRG (PPS code)."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

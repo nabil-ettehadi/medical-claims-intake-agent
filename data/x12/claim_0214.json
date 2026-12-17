@@ -1,0 +1,218 @@
+{
+  "fields": {
+    "claim_id": "claim_0214",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "EASTWOOD COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "1115 WELLNESS WAY",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55407-6050"
+      },
+      "phone": "(612) 555-0103",
+      "npi": "2834752433"
+    },
+    "patient_control_number": "762073470",
+    "medical_record_number": "M76278783",
+    "type_of_bill": "0131",
+    "federal_tax_id": "36-9983598",
+    "statement_period": {
+      "from": "2026-11-05",
+      "through": "2026-11-09"
+    },
+    "patient": {
+      "name": {
+        "last": "YOUNG",
+        "first": "MIA",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "4719 ORCHARD LN",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419"
+      },
+      "date_of_birth": "1954-05-12",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-11-05",
+        "units": 1,
+        "total_charges": 204.84,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-11-05",
+        "units": 2,
+        "total_charges": 397.26,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0420",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-11-05",
+        "units": 1,
+        "total_charges": 217.25,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-11-09",
+        "units": 2,
+        "total_charges": 409.68,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-11-09",
+        "units": 1,
+        "total_charges": 198.63,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0420",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-11-09",
+        "units": 1,
+        "total_charges": 217.25,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0424",
+        "hcpcs": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-11-05",
+        "units": 1,
+        "total_charges": 471.75,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 2116.66,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "AETNA MEDICARE",
+        "health_plan_id": "60054",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "YOUNG",
+          "first": "MIA",
+          "middle_initial": "W",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "W941202949",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "M54.50",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1474265414",
+      "last": "ANDERSON",
+      "first": "KEISHA"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1796403412",
+        "last": "JENSEN",
+        "first": "OLIVIA"
+      }
+    ]
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "55407",
+        "x12": "55407-6050",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "invalid_npi_check_digit",
+        "location": "FL56",
+        "field_path": "billing_provider.npi",
+        "printed_value": "2834752433",
+        "expected_value": "2834752430",
+        "description": "Billing provider NPI fails the NPI Luhn check-digit validation."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "fields": {
+    "claim_id": "claim_0118",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "ST HELENA HOSPITAL",
+      "address": {
+        "line1": "8252 WOODLAND CT",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55407-8222"
+      },
+      "phone": "(612) 555-0132",
+      "npi": "2933569677"
+    },
+    "patient_control_number": "97409414",
+    "medical_record_number": "MR446366",
+    "type_of_bill": "0117",
+    "federal_tax_id": "88-8873026",
+    "statement_period": {
+      "from": "2026-10-05",
+      "through": "2026-10-08"
+    },
+    "patient": {
+      "name": {
+        "last": "GONZALEZ",
+        "first": "PAUL",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "6588 CHURCH BLVD",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      },
+      "date_of_birth": "1963-05-15",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-10-05",
+      "hour": "12",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "18",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 3732.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0200",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 4686.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 20,
+        "total_charges": 1842.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 875.64,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 15,
+        "total_charges": 1293.6,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 14,
+        "total_charges": 3261.3,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 168.12,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0306",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 1461.72,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2382.21,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0731",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 262.27,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 19965.06,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MINNESOTA MEDICAL ASSISTANCE",
+        "health_plan_id": "54261",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "GONZALEZ",
+          "first": "PAUL",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "460356611933",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "A41.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "R65.20",
+        "poa": "Y"
+      },
+      {
+        "code": "J96.01",
+        "poa": "Y"
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      },
+      {
+        "code": "K21.9",
+        "poa": "Y"
+      },
+      {
+        "code": "I25.10",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R50.9",
+    "pps_code": "871",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1314893045",
+      "last": "WANG",
+      "first": "RICHARD"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "54261",
+        "rule": "payer_id"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 1866.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "service_lines[1].rate",
+        "paper": 4686.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "55407",
+        "x12": "55407-8222",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

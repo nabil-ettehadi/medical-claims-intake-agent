@@ -1,0 +1,168 @@
+{
+  "fields": {
+    "claim_id": "claim_0239",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "HIGHLAND PARK HEALTH SYSTEM",
+      "address": {
+        "line1": "1990 HOSPITAL DR",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219-2343"
+      },
+      "phone": "(804) 555-0135",
+      "npi": "2892267560"
+    },
+    "patient_control_number": "10739770",
+    "medical_record_number": "MR7055869",
+    "type_of_bill": "0131",
+    "federal_tax_id": "46-7525234",
+    "statement_period": {
+      "from": "2026-04-28",
+      "through": "2026-04-28"
+    },
+    "patient": {
+      "name": {
+        "last": "DAVIS",
+        "first": "RAJ",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8914 CHESTNUT ST",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      },
+      "date_of_birth": "1968-06-28",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-28",
+        "units": 1,
+        "total_charges": 133.35,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifiers": [
+          "25"
+        ],
+        "rate": null,
+        "service_date": "2026-04-28",
+        "units": 1,
+        "total_charges": 1586.3,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0450",
+        "hcpcs": "12002",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-04-28",
+        "units": 1,
+        "total_charges": 1072.12,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 2791.77,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+        "health_plan_id": "41968",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "DAVIS",
+          "first": "CHLOE",
+          "middle_initial": "H",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "KEE597897938",
+        "group_name": null,
+        "group_number": "WU354057"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "S01.81XA",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1881296127",
+      "last": "NGUYEN",
+      "first": "AHMED"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "41968",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "HARBORVIEW SCHOOL DISTRICT",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "23219",
+        "x12": "23219-2343",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "admission.date",
+        "paper": "2026-04-28",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      },
+      {
+        "field": "admission.hour",
+        "paper": "00",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

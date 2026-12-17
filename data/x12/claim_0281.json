@@ -1,0 +1,116 @@
+{
+  "fields": {
+    "claim_id": "claim_0281",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MARYLAND HEALTHCHOICE",
+      "address": {
+        "line1": "PO BOX 57969",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "530775836277",
+      "name": {
+        "last": "MITCHELL",
+        "first": "JOSEPH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "2016-07-23",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "MARYLAND HEALTHCHOICE"
+    },
+    "patient": {
+      "name": {
+        "last": "MITCHELL",
+        "first": "JOSEPH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "2016-07-23",
+      "sex": "M",
+      "address": {
+        "line1": "7423 HIGH PL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT130853817"
+    },
+    "diagnosis_codes": [
+      "Z00.129"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-06",
+        "date_to": "2026-07-06",
+        "place_of_service": "11",
+        "procedure_code": "99393",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 243.0,
+        "units": 1,
+        "rendering_provider_npi": "1768073334"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "359501038",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "SUMMIT PEDIATRICS PC",
+      "address": {
+        "line1": "2794 MAPLE LN",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201-3410"
+      },
+      "phone": "(410) 555-0142",
+      "npi": "2734545991"
+    },
+    "total_charge": 243.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "2016-07-23",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "21201",
+        "x12": "21201-3410",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

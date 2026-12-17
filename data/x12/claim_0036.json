@@ -1,0 +1,156 @@
+{
+  "fields": {
+    "claim_id": "claim_0036",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
+      "address": {
+        "line1": "PO BOX 47372",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "437791582",
+      "name": {
+        "last": "MARTINEZ",
+        "first": "LUCAS",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1974-03-15",
+      "sex": "M",
+      "policy_group_or_feca_number": "184468",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "MARTINEZ",
+        "first": "LUCAS",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1974-03-15",
+      "sex": "M",
+      "address": {
+        "line1": "1707 GROVE ST",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "61879017"
+    },
+    "diagnosis_codes": [
+      "I48.91",
+      "E66.9"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-27",
+        "date_to": "2026-08-27",
+        "place_of_service": "11",
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 243.0,
+        "units": 1,
+        "rendering_provider_npi": "1499963399"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-27",
+        "date_to": "2026-08-27",
+        "place_of_service": "11",
+        "procedure_code": "93000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 77.0,
+        "units": 1,
+        "rendering_provider_npi": "1499963399"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-08-27",
+        "date_to": "2026-08-27",
+        "place_of_service": "11",
+        "procedure_code": "93306",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 1307.0,
+        "units": 1,
+        "rendering_provider_npi": "1499963399"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "882606440",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "DENVER HEART AND VASCULAR LLC",
+      "address": {
+        "line1": "2517 CEDAR TRL",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205-4825"
+      },
+      "phone": "(303) 555-0103",
+      "npi": "2622289058"
+    },
+    "total_charge": 1627.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "UHC CHOICE PLUS",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "DENVER HEART AND VASCULAR LLC",
+          "address": {
+            "line1": "2517 CEDAR TRL",
+            "line2": null,
+            "city": "DENVER",
+            "state": "CO",
+            "zip": "80205"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "80205",
+        "x12": "80205-4825",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

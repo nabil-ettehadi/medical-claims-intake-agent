@@ -1,0 +1,134 @@
+{
+  "fields": {
+    "claim_id": "claim_0205",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "PASSPORT BY MOLINA HEALTHCARE",
+      "address": {
+        "line1": "PO BOX 47920",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "517972587854",
+      "name": {
+        "last": "CARTER",
+        "first": "OMAR",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1977-10-27",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "PASSPORT BY MOLINA HEALTHCARE MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "CARTER",
+        "first": "OMAR",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1977-10-27",
+      "sex": "M",
+      "address": {
+        "line1": "604 ELM DR",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "84371388"
+    },
+    "diagnosis_codes": [
+      "Z12.11"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-10",
+        "date_to": "2026-04-10",
+        "place_of_service": "24",
+        "procedure_code": "45378",
+        "modifiers": [
+          "33"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 1174.0,
+        "units": 1,
+        "rendering_provider_npi": "1709995041"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "930116482",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "STONEBRIDGE ENDOSCOPY CENTER",
+      "address": {
+        "line1": "1015 HIGHLAND CT",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220-1625"
+      },
+      "npi": "2649487016"
+    },
+    "billing_provider": {
+      "name": "LOUISVILLE DIGESTIVE HEALTH",
+      "address": {
+        "line1": "2324 MEADOW PL",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220-3112"
+      },
+      "phone": "(502) 555-0105",
+      "npi": "2030181996"
+    },
+    "total_charge": 1174.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1977-10-27",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "40220",
+        "x12": "40220-1625",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "40220",
+        "x12": "40220-3112",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

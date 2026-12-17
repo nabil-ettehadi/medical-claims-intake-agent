@@ -1,0 +1,188 @@
+{
+  "fields": {
+    "claim_id": "claim_0154",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "AMBETTER FROM CENTENE",
+      "address": {
+        "line1": "PO BOX 473212",
+        "line2": null,
+        "city": "FARMINGTON",
+        "state": "MO",
+        "zip": "63640"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "U767853146",
+      "name": {
+        "last": "PHAM",
+        "first": "LUCAS",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "date_of_birth": "1983-10-16",
+      "sex": "M",
+      "policy_group_or_feca_number": "126000",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "PHAM",
+        "first": "LUCAS",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "date_of_birth": "1983-10-16",
+      "sex": "M",
+      "address": {
+        "line1": "7665 MAGNOLIA WAY",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT1146473"
+    },
+    "diagnosis_codes": [
+      "I50.23",
+      "N17.9"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-07",
+        "date_to": "2026-05-07",
+        "place_of_service": "21",
+        "procedure_code": "99222",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 350.0,
+        "units": 1,
+        "rendering_provider_npi": "1209149834"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-08",
+        "date_to": "2026-05-08",
+        "place_of_service": "21",
+        "procedure_code": "99232",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 185.0,
+        "units": 1,
+        "rendering_provider_npi": "1209149834"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-05-09",
+        "date_to": "2026-05-09",
+        "place_of_service": "21",
+        "procedure_code": "99232",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 185.0,
+        "units": 1,
+        "rendering_provider_npi": "1209149834"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-05-10",
+        "date_to": "2026-05-10",
+        "place_of_service": "21",
+        "procedure_code": "99233",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 270.0,
+        "units": 1,
+        "rendering_provider_npi": "1209149834"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-05-11",
+        "date_to": "2026-05-11",
+        "place_of_service": "21",
+        "procedure_code": "99239",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 249.0,
+        "units": 1,
+        "rendering_provider_npi": "1209149834"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "863394388",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "PINECREST MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "3241 VALLEY ST",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224-5633"
+      },
+      "npi": "2575205093"
+    },
+    "billing_provider": {
+      "name": "HIGHLAND PARK HOSPITALIST GROUP INC",
+      "address": {
+        "line1": "7453 W MAGNOLIA RD",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201-0919"
+      },
+      "phone": "(410) 555-0100",
+      "npi": "2088015047"
+    },
+    "total_charge": 1239.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "AMBETTER BALANCED CARE",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "21224",
+        "x12": "21224-5633",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "21201",
+        "x12": "21201-0919",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

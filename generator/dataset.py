@@ -7,6 +7,10 @@ Two kinds of documents are built:
     passing the rendered claim through a scanner or fax model ([scanned]).
 The two are planned from separate random streams, so the scanned claims can be
 added or changed without altering any digital claim or its split.
+
+Every claim also gets its electronic version, an X12 837 file with its own
+answer key (data/x12/, generator/render/x12_837.py). The 837 writer draws no
+random numbers, so it changes nothing else.
 """
 
 import datetime as dt
@@ -22,6 +26,7 @@ from .reference.scenarios import PROFESSIONAL, INSTITUTIONAL
 from .render.cms1500 import render_cms1500
 from .render.scan import SEVERITIES, SOURCES, degrade_pdf
 from .render.ub04 import render_ub04
+from .render.x12_837 import answer_key as x12_answer_key, write_837
 from .split import _largest_remainder, scanned_counts, split_records, split_summary, write_split
 
 GENERATOR_VERSION = "1.1.0"
@@ -251,11 +256,12 @@ def render_captured(fields, meta, source, severity, render, pdf_path):
 
 def build_dataset(cfg, verbose=True):
     out = Path(cfg["dataset"]["output_dir"])
-    pdf_dir, gt_dir = out / "pdfs", out / "ground_truth"
-    pdf_dir.mkdir(parents=True, exist_ok=True)
-    gt_dir.mkdir(parents=True, exist_ok=True)
+    pdf_dir, gt_dir, x12_dir = out / "pdfs", out / "ground_truth", out / "x12"
+    for folder in (pdf_dir, gt_dir, x12_dir):
+        folder.mkdir(parents=True, exist_ok=True)
     # remove stale outputs from a previous (possibly larger) build
-    for old in list(pdf_dir.glob("claim_*.pdf")) + list(gt_dir.glob("claim_*.json")):
+    for old in (list(pdf_dir.glob("claim_*.pdf")) + list(gt_dir.glob("claim_*.json"))
+                + list(x12_dir.glob("claim_*.837")) + list(x12_dir.glob("claim_*.json"))):
         old.unlink()
 
     records = []
@@ -272,6 +278,10 @@ def build_dataset(cfg, verbose=True):
             meta["capture"] = render_captured(fields, meta, source, degradation, render, pdf_path)
         gt_path.write_text(json.dumps({"fields": fields, "metadata": meta}, indent=2) + "\n",
                            encoding="utf-8", newline="\n")  # LF on every OS -> identical bytes
+        # the electronic version (837P / 837I) and its answer key
+        (x12_dir / f"{cid}.837").write_bytes(write_837(fields, meta).encode("ascii"))
+        (x12_dir / f"{cid}.json").write_text(json.dumps(x12_answer_key(fields, meta), indent=2) + "\n",
+                                             encoding="utf-8", newline="\n")
         is_cms = doc["form_type"] == "CMS-1500"
         n_dx = len(fields["diagnosis_codes"]) if is_cms else 1 + len(fields["other_diagnoses"])
         records.append({

@@ -1,0 +1,150 @@
+{
+  "fields": {
+    "claim_id": "claim_0086",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+      "address": {
+        "line1": "PO BOX 990481",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40201"
+      }
+    },
+    "insurance_type": "TRICARE",
+    "insured": {
+      "id": "01779042264",
+      "name": {
+        "last": "ABDULLAH",
+        "first": "NANCY",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1975-08-16",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "TRICARE PRIME"
+    },
+    "patient": {
+      "name": {
+        "last": "ABDULLAH",
+        "first": "NANCY",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1975-08-16",
+      "sex": "F",
+      "address": {
+        "line1": "5814 CHESTNUT RD",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT3514340"
+    },
+    "diagnosis_codes": [
+      "N39.0",
+      "Z87.440"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-17",
+        "date_to": "2026-08-17",
+        "place_of_service": "20",
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 199.0,
+        "units": 1,
+        "rendering_provider_npi": "1927061584"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-17",
+        "date_to": "2026-08-17",
+        "place_of_service": "20",
+        "procedure_code": "81003",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 19.0,
+        "units": 1,
+        "rendering_provider_npi": "1927061584"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-08-17",
+        "date_to": "2026-08-17",
+        "place_of_service": "20",
+        "procedure_code": "87086",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 65.0,
+        "units": 1,
+        "rendering_provider_npi": "1927061584"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "414776662",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PITTSBURGH WALK-IN CLINIC PC",
+      "address": {
+        "line1": "9382 WOODLAND ST",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15222-2990"
+      },
+      "phone": "(412) 555-0128",
+      "npi": "2276198563"
+    },
+    "total_charge": 283.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "PITTSBURGH WALK-IN CLINIC PC",
+          "address": {
+            "line1": "9382 WOODLAND ST",
+            "line2": null,
+            "city": "PITTSBURGH",
+            "state": "PA",
+            "zip": "15222"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "15222",
+        "x12": "15222-2990",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

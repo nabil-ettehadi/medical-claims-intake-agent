@@ -1,0 +1,195 @@
+{
+  "fields": {
+    "claim_id": "claim_0034",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "IDAHO MEDICAID",
+      "address": {
+        "line1": "PO BOX 96229",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": null,
+      "name": {
+        "last": "CHEN",
+        "first": "NOAH",
+        "middle_initial": null,
+        "suffix": "SR"
+      },
+      "date_of_birth": "1988-07-18",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "IDAHO MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "CHEN",
+        "first": "NOAH",
+        "middle_initial": null,
+        "suffix": "SR"
+      },
+      "date_of_birth": "1988-07-18",
+      "sex": "M",
+      "address": {
+        "line1": "6866 MARKET BLVD",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT3890441"
+    },
+    "diagnosis_codes": [
+      "F33.1",
+      "F17.210"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-02",
+        "date_to": "2026-06-02",
+        "place_of_service": "10",
+        "procedure_code": "90834",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 240.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-06-09",
+        "date_to": "2026-06-09",
+        "place_of_service": "10",
+        "procedure_code": "90832",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 168.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-06-16",
+        "date_to": "2026-06-16",
+        "place_of_service": "10",
+        "procedure_code": "90837",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 318.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-06-24",
+        "date_to": "2026-06-24",
+        "place_of_service": "10",
+        "procedure_code": "90834",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 240.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "934055232",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "RUTH BUTLER",
+      "address": {
+        "line1": "1360 SUNSET CT",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709-8710"
+      },
+      "phone": "(208) 555-0139",
+      "npi": "1323011142"
+    },
+    "total_charge": 1016.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1988-07-18",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "83709",
+        "x12": "83709-8710",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.name",
+        "paper": "RUTH BUTLER PSYD",
+        "x12": "RUTH BUTLER",
+        "rule": "no_credential"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "missing_insured_id",
+        "location": "Box 1a",
+        "field_path": "insured.id",
+        "printed_value": null,
+        "expected_value": "239536389",
+        "description": "Insured's ID number (required) is missing.",
+        "breaks_x12_rules": "The subscriber's member ID (NM109) is required, and NM108 and NM109 come in pairs"
+      },
+      {
+        "type": "total_charge_mismatch",
+        "location": "Box 28",
+        "field_path": "total_charge",
+        "printed_value": 1016.0,
+        "expected_value": 966.0,
+        "description": "Total charge does not equal the sum of the line charges in 24F."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

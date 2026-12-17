@@ -1,0 +1,297 @@
+{
+  "fields": {
+    "claim_id": "claim_0169",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+      "address": {
+        "line1": "PO BOX 53466",
+        "line2": null,
+        "city": "COLUMBIA",
+        "state": "SC",
+        "zip": "29202"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "4UY6UE5TN31",
+      "name": {
+        "last": "CHEN",
+        "first": "SOFIA",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "date_of_birth": "1947-11-20",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "CHEN",
+        "first": "SOFIA",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "date_of_birth": "1947-11-20",
+      "sex": "F",
+      "address": {
+        "line1": "6110 LAUREL PL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A583339"
+    },
+    "diagnosis_codes": [
+      "M54.16"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-14",
+        "date_to": "2026-08-14",
+        "place_of_service": "11",
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 275.0,
+        "units": 1,
+        "rendering_provider_npi": "1463166508"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-14",
+        "date_to": "2026-08-14",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 321.0,
+        "units": 3,
+        "rendering_provider_npi": "1463166508"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-08-14",
+        "date_to": "2026-08-14",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 202.0,
+        "units": 2,
+        "rendering_provider_npi": "1463166508"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-08-14",
+        "date_to": "2026-08-14",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 230.0,
+        "units": 2,
+        "rendering_provider_npi": "1463166508"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-08-18",
+        "date_to": "2026-08-18",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 321.0,
+        "units": 3,
+        "rendering_provider_npi": "1463166508"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-08-18",
+        "date_to": "2026-08-18",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 110.0,
+        "units": 1,
+        "rendering_provider_npi": "1463166508"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-08-24",
+        "date_to": "2026-08-24",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 321.0,
+        "units": 3,
+        "rendering_provider_npi": "1463166508"
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-08-24",
+        "date_to": "2026-08-24",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 202.0,
+        "units": 2,
+        "rendering_provider_npi": "1463166508"
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-08-24",
+        "date_to": "2026-08-24",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 230.0,
+        "units": 2,
+        "rendering_provider_npi": "1463166508"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "RALPH E ROBERTS",
+      "npi": "1724977412"
+    },
+    "federal_tax_id": {
+      "number": "563827463",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "ATLANTA SPORTS AND SPINE REHAB",
+      "address": {
+        "line1": "1595 VALLEY PL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303-1050"
+      },
+      "phone": "(404) 555-0139",
+      "npi": "2615796945"
+    },
+    "total_charge": 2212.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "CHEN",
+          "first": "SOFIA",
+          "middle_initial": "R",
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1947-11-20",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "RALPH E ROBERTS PA-C",
+        "x12": "RALPH E ROBERTS",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "ATLANTA SPORTS AND SPINE REHAB",
+          "address": {
+            "line1": "1595 VALLEY PL",
+            "line2": null,
+            "city": "ATLANTA",
+            "state": "GA",
+            "zip": "30303"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "30303",
+        "x12": "30303-1050",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

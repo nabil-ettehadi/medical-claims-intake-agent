@@ -1,0 +1,248 @@
+{
+  "fields": {
+    "claim_id": "claim_0017",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "ST ANNE HOSPITAL",
+      "address": {
+        "line1": "242 WELLNESS WAY",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33602-5675"
+      },
+      "phone": "(813) 555-0100",
+      "npi": "2124927825"
+    },
+    "patient_control_number": "813520042054",
+    "medical_record_number": "MR3116934",
+    "type_of_bill": "0137",
+    "federal_tax_id": "81-0307167",
+    "statement_period": {
+      "from": "2026-08-26",
+      "through": "2026-08-26"
+    },
+    "patient": {
+      "name": {
+        "last": "PHAM",
+        "first": "AMANDA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "9896 HICKORY LN",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33606"
+      },
+      "date_of_birth": "1997-04-21",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0258",
+        "hcpcs": "J7030",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-26",
+        "units": 1,
+        "total_charges": 50.02,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0260",
+        "hcpcs": "96374",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-26",
+        "units": 1,
+        "total_charges": 484.54,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0260",
+        "hcpcs": "96375",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-26",
+        "units": 1,
+        "total_charges": 192.77,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0260",
+        "hcpcs": "96361",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-26",
+        "units": 1,
+        "total_charges": 192.77,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0300",
+        "hcpcs": "81003",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-26",
+        "units": 1,
+        "total_charges": 57.31,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0301",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-26",
+        "units": 1,
+        "total_charges": 218.83,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-26",
+        "units": 1,
+        "total_charges": 125.04,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0352",
+        "hcpcs": "74177",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-26",
+        "units": 1,
+        "total_charges": 4063.9,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0450",
+        "hcpcs": "99285",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-26",
+        "units": 1,
+        "total_charges": 4011.79,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0636",
+        "hcpcs": "J2405",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-26",
+        "units": 4,
+        "total_charges": 25.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0636",
+        "hcpcs": "J1885",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-08-26",
+        "units": 1,
+        "total_charges": 33.34,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 9455.31,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+        "health_plan_id": "39681",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "PHAM",
+          "first": "AMANDA",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "41503952013",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "R10.31",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1122377306",
+      "last": "YOUNG",
+      "first": "ANDREW"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "39681",
+        "rule": "payer_id"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "33602",
+        "x12": "33602-5675",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "admission.date",
+        "paper": "2026-08-26",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      },
+      {
+        "field": "admission.hour",
+        "paper": "14",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

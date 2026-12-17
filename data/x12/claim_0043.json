@@ -1,0 +1,156 @@
+{
+  "fields": {
+    "claim_id": "claim_0043",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "CIGNA HEALTHCARE",
+      "address": {
+        "line1": "PO BOX 258590",
+        "line2": null,
+        "city": "CHATTANOOGA",
+        "state": "TN",
+        "zip": "37422"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "U1411425201",
+      "name": {
+        "last": "CRUZ",
+        "first": "CHRISTOPHER",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1973-03-19",
+      "sex": "M",
+      "policy_group_or_feca_number": "2696041",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "CRUZ",
+        "first": "CHRISTOPHER",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1973-03-19",
+      "sex": "M",
+      "address": {
+        "line1": "3903 SPRING WAY",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48202"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT879966908"
+    },
+    "diagnosis_codes": [
+      "L57.0"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-15",
+        "date_to": "2026-04-15",
+        "place_of_service": "11",
+        "procedure_code": "99213",
+        "modifiers": [
+          "25"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 163.0,
+        "units": 1,
+        "rendering_provider_npi": "1274315344"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-04-15",
+        "date_to": "2026-04-15",
+        "place_of_service": "11",
+        "procedure_code": "17000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 145.0,
+        "units": 1,
+        "rendering_provider_npi": "1274315344"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-04-15",
+        "date_to": "2026-04-15",
+        "place_of_service": "11",
+        "procedure_code": "17003",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 138.0,
+        "units": 6,
+        "rendering_provider_npi": "1274315344"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "717182187",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "CEDAR HILLS DERMATOLOGY PC",
+      "address": {
+        "line1": "5765 CHURCH AVE",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48228-7526"
+      },
+      "phone": "(313) 555-0111",
+      "npi": "2966657670"
+    },
+    "total_charge": 446.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "CIGNA OPEN ACCESS PLUS",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "CEDAR HILLS DERMATOLOGY PC",
+          "address": {
+            "line1": "5765 CHURCH AVE",
+            "line2": null,
+            "city": "DETROIT",
+            "state": "MI",
+            "zip": "48228"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "48228",
+        "x12": "48228-7526",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

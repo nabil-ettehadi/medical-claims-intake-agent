@@ -1,0 +1,152 @@
+{
+  "fields": {
+    "claim_id": "claim_0015",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "AETNA MEDICARE",
+      "address": {
+        "line1": "PO BOX 862019",
+        "line2": null,
+        "city": "LEXINGTON",
+        "state": "KY",
+        "zip": "40512"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W553845782",
+      "name": {
+        "last": "DOS SANTOS",
+        "first": "KEISHA",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "date_of_birth": "1950-01-07",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "AETNA MEDICARE ELITE HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "DOS SANTOS",
+        "first": "KEISHA",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "date_of_birth": "1950-01-07",
+      "sex": "F",
+      "address": {
+        "line1": "6478 N MEADOWBROOK BLVD STE 299",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "5940975"
+    },
+    "diagnosis_codes": [
+      "S52.501A",
+      "W19.XXXA"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-06",
+        "date_to": "2026-05-06",
+        "place_of_service": "11",
+        "procedure_code": "25600",
+        "modifiers": [
+          "LT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 798.0,
+        "units": 1,
+        "rendering_provider_npi": "1940655685"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-06",
+        "date_to": "2026-05-06",
+        "place_of_service": "11",
+        "procedure_code": "73110",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 231.0,
+        "units": 1,
+        "rendering_provider_npi": "1940655685"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "845451334",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "CEDAR HILLS ORTHOPEDIC GROUP LLC",
+      "address": {
+        "line1": "4944 CHURCH PL",
+        "line2": null,
+        "city": "CHARLOTTE",
+        "state": "NC",
+        "zip": "28205-7627"
+      },
+      "phone": "(704) 555-0143",
+      "npi": "2202741189"
+    },
+    "total_charge": 1029.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "CEDAR HILLS ORTHOPEDIC GROUP LLC",
+          "address": {
+            "line1": "4944 CHURCH PL",
+            "line2": null,
+            "city": "CHARLOTTE",
+            "state": "NC",
+            "zip": "28205"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "28205",
+        "x12": "28205-7627",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "laterality_mismatch",
+        "location": "Box 24D line 1",
+        "field_path": "service_lines[0].modifiers",
+        "printed_value": [
+          "LT"
+        ],
+        "expected_value": [
+          "RT"
+        ],
+        "description": "Laterality modifier contradicts the laterality of the linked diagnosis code."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

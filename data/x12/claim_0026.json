@@ -1,0 +1,316 @@
+{
+  "fields": {
+    "claim_id": "claim_0026",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "GREENVALLEY REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "2092 WELLNESS WAY",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83706-6148"
+      },
+      "phone": "(208) 555-0121",
+      "npi": "2073588479"
+    },
+    "patient_control_number": "877390676",
+    "medical_record_number": "MR882753",
+    "type_of_bill": "0111",
+    "federal_tax_id": "87-0162328",
+    "statement_period": {
+      "from": "2026-05-31",
+      "through": "2026-06-04"
+    },
+    "patient": {
+      "name": {
+        "last": "WILLIAMS",
+        "first": "JAMES",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5614 MILL WAY",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83706"
+      },
+      "date_of_birth": "1939-04-15",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-05-31",
+      "hour": "09",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "15",
+    "patient_discharge_status": "03",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 4.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 7488.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 1795.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 306.35,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 24,
+        "total_charges": 1562.64,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0272",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 248.94,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0278",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 8437.22,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 1061.39,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 1016.28,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0320",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 572.87,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0360",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 10064.47,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0370",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 4169.98,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0420",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 521.13,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 13,
+        "revenue_code": "0424",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 357.73,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 14,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3750.17,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 15,
+        "revenue_code": "0710",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1411.52,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 16,
+        "revenue_code": "0730",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 185.0,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 42949.22,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "UNITEDHEALTHCARE MEDICARE",
+        "health_plan_id": "87726",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WILLIAMS",
+          "first": "JAMES",
+          "middle_initial": "R",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "103756931",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "S72.002A",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "Z88.0",
+        "poa": null
+      },
+      {
+        "code": "E66.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "S72.002A",
+    "pps_code": "482",
+    "principal_procedure": {
+      "code": "0QS704Z",
+      "date": "2026-05-31"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1774554921",
+      "last": "NOWAK",
+      "first": "WILLIAM"
+    },
+    "operating_provider": {
+      "npi": "1322003868",
+      "last": "WANG",
+      "first": "ARTHUR"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "service_lines[0].rate",
+        "paper": 1872.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "83706",
+        "x12": "83706-6148",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

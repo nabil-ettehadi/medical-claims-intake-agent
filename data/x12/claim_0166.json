@@ -1,0 +1,227 @@
+{
+  "fields": {
+    "claim_id": "claim_0166",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "BRIDGEWATER HEALTH SYSTEM",
+      "address": {
+        "line1": "5483 HICKORY AVE",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35203-6443"
+      },
+      "phone": "(205) 555-0141",
+      "npi": "2638043119"
+    },
+    "patient_control_number": "44732370",
+    "medical_record_number": "7243273",
+    "type_of_bill": "0131",
+    "federal_tax_id": "45-7984602",
+    "statement_period": {
+      "from": "2026-06-16",
+      "through": "2026-06-16"
+    },
+    "patient": {
+      "name": {
+        "last": "WILLIAMS",
+        "first": "JOHN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "1491 W MEADOWBROOK CT",
+        "line2": null,
+        "city": "BIRMINGHAM",
+        "state": "AL",
+        "zip": "35216"
+      },
+      "date_of_birth": "1976-12-22",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0258",
+        "hcpcs": "J7030",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 1,
+        "total_charges": 55.57,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0260",
+        "hcpcs": "96375",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 2,
+        "total_charges": 428.32,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0335",
+        "hcpcs": "96413",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 1,
+        "total_charges": 1134.46,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0335",
+        "hcpcs": "96417",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 2,
+        "total_charges": 972.4,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0636",
+        "hcpcs": "J9271",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 200,
+        "total_charges": 25930.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0636",
+        "hcpcs": "J9305",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 82,
+        "total_charges": 8068.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0636",
+        "hcpcs": "J9045",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 10,
+        "total_charges": 520.9,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0636",
+        "hcpcs": "J2405",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 8,
+        "total_charges": 55.6,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0636",
+        "hcpcs": "J1100",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-16",
+        "units": 12,
+        "total_charges": 69.48,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 37235.53,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WILLIAMS",
+          "first": "JOHN",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "W707819682",
+        "group_name": null,
+        "group_number": "568061143352461"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "Z51.11",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z51.12",
+        "poa": null
+      },
+      {
+        "code": "C34.90",
+        "poa": null
+      },
+      {
+        "code": "D64.9",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1724839554",
+      "last": "ORTIZ",
+      "first": "PAUL"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "insureds[0].group_name",
+        "paper": "SUMMIT RIDGE ENGINEERING",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "35203",
+        "x12": "35203-6443",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

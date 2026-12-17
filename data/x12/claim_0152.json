@@ -1,0 +1,134 @@
+{
+  "fields": {
+    "claim_id": "claim_0152",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "UNITEDHEALTHCARE MEDICARE",
+      "address": {
+        "line1": "PO BOX 27716",
+        "line2": null,
+        "city": "SALT LAKE CITY",
+        "state": "UT",
+        "zip": "84130"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "766371449",
+      "name": {
+        "last": "LE",
+        "first": "NORA",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "date_of_birth": "1948-02-05",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "AARP MEDICARE ADVANTAGE HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "LE",
+        "first": "NORA",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "date_of_birth": "1948-02-05",
+      "sex": "F",
+      "address": {
+        "line1": "1233 PARK RD",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23225"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "551633248"
+    },
+    "diagnosis_codes": [
+      "Z23"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "procedure_code": "G0008",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 46.0,
+        "units": 1,
+        "rendering_provider_npi": "1724585579"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "procedure_code": "90653",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 107.0,
+        "units": 1,
+        "rendering_provider_npi": "1724585579"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "826367992",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "HIGHLAND PARK PRIMARY CARE INC",
+      "address": {
+        "line1": "3144 UNION DR",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23233-7147"
+      },
+      "phone": "(804) 555-0111",
+      "npi": "2868770506"
+    },
+    "total_charge": 153.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "HIGHLAND PARK PRIMARY CARE INC",
+          "address": {
+            "line1": "3144 UNION DR",
+            "line2": null,
+            "city": "RICHMOND",
+            "state": "VA",
+            "zip": "23233"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "23233",
+        "x12": "23233-7147",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

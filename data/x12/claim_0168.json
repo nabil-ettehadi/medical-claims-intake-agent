@@ -1,0 +1,227 @@
+{
+  "fields": {
+    "claim_id": "claim_0168",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "EASTWOOD HEALTH SYSTEM",
+      "address": {
+        "line1": "4681 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46220-0405"
+      },
+      "phone": "(317) 555-0115",
+      "npi": "2573394451"
+    },
+    "patient_control_number": "5042017625",
+    "medical_record_number": "MR144105",
+    "type_of_bill": "0131",
+    "federal_tax_id": "93-3177408",
+    "statement_period": {
+      "from": "2026-06-09",
+      "through": "2026-06-15"
+    },
+    "patient": {
+      "name": {
+        "last": "RUIZ",
+        "first": "FRANK",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8894 VALLEY TRL",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      },
+      "date_of_birth": "1949-05-24",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-09",
+        "units": 3,
+        "total_charges": 622.77,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-09",
+        "units": 1,
+        "total_charges": 201.3,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-12",
+        "units": 3,
+        "total_charges": 622.77,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-12",
+        "units": 2,
+        "total_charges": 402.6,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0420",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-12",
+        "units": 1,
+        "total_charges": 220.18,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-15",
+        "units": 3,
+        "total_charges": 622.77,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-15",
+        "units": 2,
+        "total_charges": 402.6,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0424",
+        "hcpcs": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-06-09",
+        "units": 1,
+        "total_charges": 478.1,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 3573.09,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MEDICARE",
+        "health_plan_id": "77181",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "RUIZ",
+          "first": "FRANK",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "4AA5ED8JY87",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "M75.101",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1930420686",
+      "last": "SHAH",
+      "first": "JENNIFER"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1412820312",
+        "last": "ABDULLAH",
+        "first": "LIAM"
+      }
+    ]
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "77181",
+        "rule": "payer_id"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "46220",
+        "x12": "46220-0405",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

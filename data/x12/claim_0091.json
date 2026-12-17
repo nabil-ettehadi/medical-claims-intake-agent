@@ -1,0 +1,174 @@
+{
+  "fields": {
+    "claim_id": "claim_0091",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JL)",
+      "address": {
+        "line1": "PO BOX 214583",
+        "line2": null,
+        "city": "MECHANICSBURG",
+        "state": "PA",
+        "zip": "17055"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "8M73DE5FJ75",
+      "name": {
+        "last": "WATTS",
+        "first": "HAROLD",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "date_of_birth": "1955-12-24",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "WATTS",
+        "first": "HAROLD",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "date_of_birth": "1955-12-24",
+      "sex": "M",
+      "address": {
+        "line1": "8236 FAIRVIEW DR",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "1810620"
+    },
+    "diagnosis_codes": [
+      "S52.501A",
+      "W01.0XXA"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-10",
+        "date_to": "2026-03-10",
+        "place_of_service": "11",
+        "procedure_code": "25600",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 695.0,
+        "units": 1,
+        "rendering_provider_npi": "1015670833"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-03-10",
+        "date_to": "2026-03-10",
+        "place_of_service": "11",
+        "procedure_code": "73110",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 201.0,
+        "units": 1,
+        "rendering_provider_npi": "1015670833"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "273261701",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "STONEBRIDGE ORTHOPEDIC GROUP INC",
+      "address": {
+        "line1": "7442 WOODLAND WAY",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224-6645"
+      },
+      "phone": "(410) 555-0130",
+      "npi": "2754262402"
+    },
+    "total_charge": 896.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "WATTS",
+          "first": "HAROLD",
+          "middle_initial": "L",
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1955-12-24",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "STONEBRIDGE ORTHOPEDIC GROUP INC",
+          "address": {
+            "line1": "7442 WOODLAND WAY",
+            "line2": null,
+            "city": "BALTIMORE",
+            "state": "MD",
+            "zip": "21224"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "21224",
+        "x12": "21224-6645",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

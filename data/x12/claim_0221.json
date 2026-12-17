@@ -1,0 +1,234 @@
+{
+  "fields": {
+    "claim_id": "claim_0221",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MOLINA HEALTHCARE OF OHIO",
+      "address": {
+        "line1": "PO BOX 62034",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "818023492",
+      "name": {
+        "last": "O'CONNOR",
+        "first": "HANNAH",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "date_of_birth": "1993-06-25",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "MOLINA HEALTHCARE OF OHIO MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "O'CONNOR",
+        "first": "HANNAH",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "date_of_birth": "1993-06-25",
+      "sex": "F",
+      "address": {
+        "line1": "8327 BROAD TRL",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT4296934"
+    },
+    "diagnosis_codes": [
+      "M54.16"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "procedure_code": "97161",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 192.0,
+        "units": 1,
+        "rendering_provider_npi": "1302012475"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 166.0,
+        "units": 2,
+        "rendering_provider_npi": "1302012475"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-09-14",
+        "date_to": "2026-09-14",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 79.0,
+        "units": 1,
+        "rendering_provider_npi": "1302012475"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-09-18",
+        "date_to": "2026-09-18",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 83.0,
+        "units": 1,
+        "rendering_provider_npi": "1302012475"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-09-18",
+        "date_to": "2026-09-18",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 79.0,
+        "units": 1,
+        "rendering_provider_npi": "1302012475"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-09-18",
+        "date_to": "2026-09-18",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 89.0,
+        "units": 1,
+        "rendering_provider_npi": "1302012475"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-09-21",
+        "date_to": "2026-09-21",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 249.0,
+        "units": 3,
+        "rendering_provider_npi": "1302012475"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "JOHN D WATSON",
+      "npi": "1127825044"
+    },
+    "federal_tax_id": {
+      "number": "816219778",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "COLUMBUS SPORTS AND SPINE REHAB INC",
+      "address": {
+        "line1": "7639 HILL RD",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085-6517"
+      },
+      "phone": "(614) 555-0117",
+      "npi": "2087111987"
+    },
+    "total_charge": 1037.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1993-06-25",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "JOHN D WATSON PA-C",
+        "x12": "JOHN D WATSON",
+        "rule": "no_credential"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "43085",
+        "x12": "43085-6517",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "total_charge_mismatch",
+        "location": "Box 28",
+        "field_path": "total_charge",
+        "printed_value": 1037.0,
+        "expected_value": 937.0,
+        "description": "Total charge does not equal the sum of the line charges in 24F."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

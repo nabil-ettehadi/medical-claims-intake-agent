@@ -1,0 +1,260 @@
+{
+  "fields": {
+    "claim_id": "claim_0057",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "ST TERESA HOSPITAL",
+      "address": {
+        "line1": "8287 MEADOWBROOK RD",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215-3007"
+      },
+      "phone": "(614) 555-0134",
+      "npi": "2098244918"
+    },
+    "patient_control_number": "02017986049",
+    "medical_record_number": "M511167",
+    "type_of_bill": "0111",
+    "federal_tax_id": "82-4593115",
+    "statement_period": {
+      "from": "2026-04-10",
+      "through": "2026-04-13"
+    },
+    "patient": {
+      "name": {
+        "last": "GRAY",
+        "first": "MARGARET",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "address": {
+        "line1": "3008 WASHINGTON TRL STE 244",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43201"
+      },
+      "date_of_birth": "1993-08-01",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-04-10",
+      "hour": "12",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "17",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 5577.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 45,
+        "total_charges": 5665.95,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 488.11,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 660.3,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0271",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 566.46,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 14,
+        "total_charges": 2741.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 727.5,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0324",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 1126.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0410",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 23,
+        "total_charges": 3256.57,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3205.86,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0730",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 370.0,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 24385.48,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "CIGNA HEALTHCARE",
+        "health_plan_id": "62308",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "GRAY",
+          "first": "MARGARET",
+          "middle_initial": "T",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "U6318242301",
+        "group_name": null,
+        "group_number": "3573405"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "J18.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "F17.210",
+        "poa": "Y"
+      },
+      {
+        "code": "K21.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R05.9",
+    "pps_code": "195",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1390209207",
+      "last": "HERNANDEZ",
+      "first": "TAMIKA"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "insureds[0].group_name",
+        "paper": "ALDER & PINE ACCOUNTING",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 1859.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "43215",
+        "x12": "43215-3007",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

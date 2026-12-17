@@ -1,0 +1,369 @@
+{
+  "fields": {
+    "claim_id": "claim_0133",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "GREENVALLEY MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "9583 HIGH PL",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110-1131"
+      },
+      "phone": "(505) 555-0110",
+      "npi": "2448145021"
+    },
+    "patient_control_number": "1032307656",
+    "medical_record_number": "M2828758",
+    "type_of_bill": "0111",
+    "federal_tax_id": "74-1820058",
+    "statement_period": {
+      "from": "2026-08-20",
+      "through": "2026-08-27"
+    },
+    "patient": {
+      "name": {
+        "last": "HALL",
+        "first": "YESENIA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6401 JEFFERSON AVE",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120"
+      },
+      "date_of_birth": "1941-01-15",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-08-20",
+      "hour": "14",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "10",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 7.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 17864.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 45,
+        "total_charges": 5806.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0251",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 430.32,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0260",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 799.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 259.6,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 670.88,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 252.9,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0307",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 327.78,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0402",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1040.48,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0412",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 888.4,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0430",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 477.78,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0434",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 393.5,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 13,
+        "revenue_code": "0440",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 409.42,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 14,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3621.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 15,
+        "revenue_code": "0460",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 284.98,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 16,
+        "revenue_code": "0730",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 17,
+        "revenue_code": "0942",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 203.74,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 34285.58,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MEDICARE PART A",
+        "health_plan_id": "82779",
+        "prior_payments": null
+      },
+      {
+        "name": "AARP MEDICARE SUPPLEMENT",
+        "health_plan_id": "55891",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "HALL",
+          "first": "YESENIA",
+          "middle_initial": "N",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "7NJ9RX1DY37",
+        "group_name": null,
+        "group_number": null
+      },
+      {
+        "name": {
+          "last": "HALL",
+          "first": "YESENIA",
+          "middle_initial": "N",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "172254501",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "N17.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E87.1",
+        "poa": "Y"
+      },
+      {
+        "code": "E86.0",
+        "poa": "N"
+      },
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E55.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z79.84",
+        "poa": null
+      },
+      {
+        "code": "D64.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E03.9",
+        "poa": "Y"
+      },
+      {
+        "code": "F41.1",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "N17.9",
+    "pps_code": "683",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1530558414",
+      "last": "WATSON",
+      "first": "ANTHONY"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "82779",
+        "rule": "payer_id"
+      },
+      {
+        "field": "payers[1].health_plan_id",
+        "paper": null,
+        "x12": "55891",
+        "rule": "payer_id"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2552.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "87110",
+        "x12": "87110-1131",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

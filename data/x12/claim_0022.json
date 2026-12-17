@@ -1,0 +1,167 @@
+{
+  "fields": {
+    "claim_id": "claim_0022",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JL)",
+      "address": {
+        "line1": "PO BOX 811276",
+        "line2": null,
+        "city": "MECHANICSBURG",
+        "state": "PA",
+        "zip": "17055"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "3NF5U04QH93",
+      "name": {
+        "last": "WILLIAMS",
+        "first": "KIMBERLY",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1957-08-13",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "WILLIAMS",
+        "first": "KIMBERLY",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1957-08-13",
+      "sex": "F",
+      "address": {
+        "line1": "3497 CHESTNUT DR",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21218"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT525997"
+    },
+    "diagnosis_codes": [
+      "J18.9"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-08",
+        "date_to": "2026-02-08",
+        "place_of_service": "23",
+        "procedure_code": "71046",
+        "modifiers": [
+          "26"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 62.0,
+        "units": 1,
+        "rendering_provider_npi": "1143853111"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "ASHLEY H JAMES",
+      "npi": "1569088382"
+    },
+    "federal_tax_id": {
+      "number": "361126919",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "EASTWOOD COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "7457 S CENTER PL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224-3420"
+      },
+      "npi": "2145860740"
+    },
+    "billing_provider": {
+      "name": "BALTIMORE IMAGING PHYSICIANS LLC",
+      "address": {
+        "line1": "8491 PRAIRIE LN",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201-6462"
+      },
+      "phone": "(410) 555-0138",
+      "npi": "2805074491"
+    },
+    "total_charge": 62.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "WILLIAMS",
+          "first": "KIMBERLY",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1957-08-13",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "ASHLEY H JAMES NP",
+        "x12": "ASHLEY H JAMES",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "21224",
+        "x12": "21224-3420",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "21201",
+        "x12": "21201-6462",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

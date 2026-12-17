@@ -1,0 +1,135 @@
+{
+  "fields": {
+    "claim_id": "claim_0275",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "RIVERSIDE REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "7521 N ADAMS TRL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201-2143"
+      },
+      "phone": "(410) 555-0148",
+      "npi": "2769739790"
+    },
+    "patient_control_number": "321680220",
+    "medical_record_number": "MR5095963",
+    "type_of_bill": "0131",
+    "federal_tax_id": "36-2981609",
+    "statement_period": {
+      "from": "2026-06-12",
+      "through": "2026-06-12"
+    },
+    "patient": {
+      "name": {
+        "last": "WILSON",
+        "first": "ELIJAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8594 UNION TRL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
+      },
+      "date_of_birth": "1995-03-06",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0610",
+        "hcpcs": "73721",
+        "modifiers": [
+          "RT"
+        ],
+        "rate": null,
+        "service_date": "2026-06-12",
+        "units": 1,
+        "total_charges": 2869.88,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 2869.88,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "CAREFIRST BLUECROSS BLUESHIELD",
+        "health_plan_id": "32763",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WILSON",
+          "first": "ELIJAH",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "ZWF088219278",
+        "group_name": null,
+        "group_number": "BH507035"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "M25.561",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1942662994",
+      "last": "SULLIVAN",
+      "first": "MELISSA"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1203521475",
+        "last": "THOMPSON",
+        "first": "KEVIN"
+      }
+    ]
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "32763",
+        "rule": "payer_id"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "21201",
+        "x12": "21201-2143",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

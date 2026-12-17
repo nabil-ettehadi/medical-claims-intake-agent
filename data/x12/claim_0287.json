@@ -1,0 +1,116 @@
+{
+  "fields": {
+    "claim_id": "claim_0287",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "WISCONSIN BADGERCARE PLUS",
+      "address": {
+        "line1": "PO BOX 96672",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "206988945061",
+      "name": {
+        "last": "GARCIA",
+        "first": "ETHAN",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "date_of_birth": "1986-02-25",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "WISCONSIN BADGERCARE PLUS"
+    },
+    "patient": {
+      "name": {
+        "last": "GARCIA",
+        "first": "ETHAN",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "date_of_birth": "1986-02-25",
+      "sex": "M",
+      "address": {
+        "line1": "2847 GROVE BLVD",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A80608168"
+    },
+    "diagnosis_codes": [
+      "L57.0"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "procedure_code": "17000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 154.0,
+        "units": 1,
+        "rendering_provider_npi": "1843446372"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "205770493",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "MILWAUKEE SKIN AND CANCER CENTER PLLC",
+      "address": {
+        "line1": "2247 SPRING WAY",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222-0119"
+      },
+      "phone": "(414) 555-0108",
+      "npi": "2588189201"
+    },
+    "total_charge": 154.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1986-02-25",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "53222",
+        "x12": "53222-0119",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

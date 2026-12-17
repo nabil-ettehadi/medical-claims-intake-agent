@@ -5,6 +5,7 @@ pypdfium2==5.15.2    # renders PDF pages to images (previews, scans, the image v
 pillow==13.0.0       # image processing and image-only PDFs (scanned and faxed claims)
 numpy==2.5.5         # seeded noise and image arrays for the scanner and fax models
 pytest==9.2.0        # test runner
+pyx12==4.1.0         # validates the X12 837 files (tests only)
 anthropic==2.18.0    # Claude API client (Project 1: intake agent)
 pydantic==2.14.4     # data models / schemas for structured outputs
 python-dotenv==1.2.4 # loads the API key from the git-ignored .env file

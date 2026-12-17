@@ -1,0 +1,122 @@
+{
+  "fields": {
+    "claim_id": "claim_0012",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "address": {
+        "line1": "PO BOX 72504",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "VNW226326238",
+      "name": {
+        "last": "VON ESSEN",
+        "first": "KAREN",
+        "middle_initial": "K",
+        "suffix": null
+      },
+      "date_of_birth": null,
+      "sex": null,
+      "policy_group_or_feca_number": "ZN541673",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "VON ESSEN",
+        "first": "STEPHANIE",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "date_of_birth": "2019-05-03",
+      "sex": "F",
+      "address": {
+        "line1": "8489 MARKET WAY",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "relationship_to_insured": "child",
+      "account_number": "PT032877"
+    },
+    "diagnosis_codes": [
+      "Z00.129"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-04",
+        "date_to": "2026-05-04",
+        "place_of_service": "11",
+        "procedure_code": "99393",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 250.0,
+        "units": 1,
+        "rendering_provider_npi": "1280893458"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "277874648",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "COLUMBUS CHILDRENS CLINIC PC",
+      "address": {
+        "line1": "5706 VALLEY CT",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215-2309"
+      },
+      "phone": "(614) 555-0129",
+      "npi": "2503201115"
+    },
+    "total_charge": 250.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "BCBS PPO",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": "1988-01-21",
+        "x12": null,
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": "F",
+        "x12": null,
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "43215",
+        "x12": "43215-2309",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

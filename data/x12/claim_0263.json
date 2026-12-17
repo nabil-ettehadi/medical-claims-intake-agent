@@ -1,0 +1,183 @@
+{
+  "fields": {
+    "claim_id": "claim_0263",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J8)",
+      "address": {
+        "line1": "PO BOX 64135",
+        "line2": null,
+        "city": "MADISON",
+        "state": "WI",
+        "zip": "53708"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "1RE7HP2PH27",
+      "name": {
+        "last": "WILLIAMS",
+        "first": "LIN",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1950-03-20",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "WILLIAMS",
+        "first": "LIN",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1950-03-20",
+      "sex": "F",
+      "address": {
+        "line1": "5184 LINCOLN DR",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "60881554"
+    },
+    "diagnosis_codes": [
+      "N39.0"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-16",
+        "date_to": "2026-02-16",
+        "place_of_service": "20",
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 315.0,
+        "units": 1,
+        "rendering_provider_npi": "1769627211"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-16",
+        "date_to": "2026-02-16",
+        "place_of_service": "20",
+        "procedure_code": "81003",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 21.0,
+        "units": 1,
+        "rendering_provider_npi": "1769627211"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-16",
+        "date_to": "2026-02-16",
+        "place_of_service": "20",
+        "procedure_code": "87086",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 70.0,
+        "units": 1,
+        "rendering_provider_npi": "1769627211"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "394687792",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "FAIRMONT URGENT CARE INC",
+      "address": {
+        "line1": "6292 CHESTNUT WAY",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46227-1763"
+      },
+      "phone": "(317) 555-0145",
+      "npi": "2406799959"
+    },
+    "total_charge": 406.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "WILLIAMS",
+          "first": "LIN",
+          "middle_initial": "P",
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1950-03-20",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "FAIRMONT URGENT CARE INC",
+          "address": {
+            "line1": "6292 CHESTNUT WAY",
+            "line2": null,
+            "city": "INDIANAPOLIS",
+            "state": "IN",
+            "zip": "46227"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "46227",
+        "x12": "46227-1763",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

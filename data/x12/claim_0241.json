@@ -1,0 +1,291 @@
+{
+  "fields": {
+    "claim_id": "claim_0241",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "PORTLAND GENERAL HOSPITAL",
+      "address": {
+        "line1": "8061 GROVE TRL",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97204-8213"
+      },
+      "phone": "(503) 555-0128",
+      "npi": "2386364741"
+    },
+    "patient_control_number": "289777332159",
+    "medical_record_number": "MR6322412",
+    "type_of_bill": "0111",
+    "federal_tax_id": "93-8019104",
+    "statement_period": {
+      "from": "2026-09-24",
+      "through": "2026-09-26"
+    },
+    "patient": {
+      "name": {
+        "last": "PEREZ",
+        "first": "LIN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8220 MAIN ST",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97214"
+      },
+      "date_of_birth": "1981-01-06",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-09-24",
+      "hour": "02",
+      "type": "2",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "19",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 3990.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 41,
+        "total_charges": 2831.46,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 413.28,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 1356.08,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0272",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 734.16,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 786.5,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 951.36,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0360",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 9298.69,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0370",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3988.39,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0402",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 884.21,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3019.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0710",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1456.99,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 13,
+        "revenue_code": "0730",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 30265.65,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "AMBETTER FROM CENTENE",
+        "health_plan_id": "52084",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "PEREZ",
+          "first": "LIN",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "U776614082",
+        "group_name": null,
+        "group_number": "665636"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "K80.12",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E87.1",
+        "poa": "Y"
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.11",
+    "pps_code": "418",
+    "principal_procedure": {
+      "code": "0FT44ZZ",
+      "date": "2026-09-24"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1082207907",
+      "last": "RIVERA",
+      "first": "WILLIAM"
+    },
+    "operating_provider": {
+      "npi": "1082207907",
+      "last": "RIVERA",
+      "first": "WILLIAM"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "52084",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "COPPERLEAF HOSPITALITY",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 1995.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "97204",
+        "x12": "97204-8213",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

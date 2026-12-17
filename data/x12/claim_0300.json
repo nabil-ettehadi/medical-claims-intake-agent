@@ -1,0 +1,256 @@
+{
+  "fields": {
+    "claim_id": "claim_0300",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "SUMMIT HEALTH SYSTEM",
+      "address": {
+        "line1": "3655 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27601-0203"
+      },
+      "phone": "(919) 555-0106",
+      "npi": "2386904215"
+    },
+    "patient_control_number": "31791904213",
+    "medical_record_number": "MR325973",
+    "type_of_bill": "0111",
+    "federal_tax_id": "61-1175043",
+    "statement_period": {
+      "from": "2026-04-24",
+      "through": "2026-04-28"
+    },
+    "patient": {
+      "name": {
+        "last": "HALL",
+        "first": "WALTER",
+        "middle_initial": "T",
+        "suffix": "II"
+      },
+      "address": {
+        "line1": "7249 N ORCHARD AVE",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27615"
+      },
+      "date_of_birth": "1970-02-01",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-04-24",
+      "hour": "01",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "09",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 4.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2398.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0200",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 12044.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 710.48,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 516.15,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 2344.6,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 639.08,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 215.49,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0306",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 551.88,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0324",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 388.35,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3014.29,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 22822.32,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "HALL",
+          "first": "WALTER",
+          "middle_initial": "T",
+          "suffix": "II"
+        },
+        "relationship_code": "18",
+        "unique_id": "W663114600",
+        "group_name": null,
+        "group_number": "610033340731856"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "A41.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R50.9",
+    "pps_code": "872",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1735933800",
+      "last": "JONES",
+      "first": "AVA"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "insureds[0].group_name",
+        "paper": "LAKESHORE RETAIL GROUP",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2398.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "service_lines[1].rate",
+        "paper": 6022.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "27601",
+        "x12": "27601-0203",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "room_units_los_mismatch",
+        "location": "FL46 line 1",
+        "field_path": "service_lines[0].units",
+        "printed_value": 1,
+        "expected_value": 2,
+        "description": "Room & board units do not match the number of days between admission and discharge (minus ICU days)."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

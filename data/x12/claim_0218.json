@@ -1,0 +1,143 @@
+{
+  "fields": {
+    "claim_id": "claim_0218",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+      "address": {
+        "line1": "PO BOX 32926",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "MKL377523620",
+      "name": {
+        "last": "MACDONALD",
+        "first": "PATRICIA",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1992-01-17",
+      "sex": "F",
+      "policy_group_or_feca_number": "RZ696664",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "MACDONALD",
+        "first": "PATRICIA",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1992-01-17",
+      "sex": "F",
+      "address": {
+        "line1": "965 OAK DR",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A44070194"
+    },
+    "diagnosis_codes": [
+      "F43.23"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-10",
+        "date_to": "2026-08-10",
+        "place_of_service": "02",
+        "procedure_code": "90837",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 262.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-17",
+        "date_to": "2026-08-17",
+        "place_of_service": "02",
+        "procedure_code": "90834",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 198.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "589499052",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "SAMUEL CHAVEZ",
+      "address": {
+        "line1": "8381 CHURCH PL",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220-7660"
+      },
+      "phone": "(303) 555-0124",
+      "npi": "1462844132"
+    },
+    "total_charge": 460.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "BCBS PPO",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "80220",
+        "x12": "80220-7660",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.name",
+        "paper": "SAMUEL CHAVEZ PSYD",
+        "x12": "SAMUEL CHAVEZ",
+        "rule": "no_credential"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "invalid_npi_check_digit",
+        "location": "Box 33a",
+        "field_path": "billing_provider.npi",
+        "printed_value": "1462844132",
+        "expected_value": "1462844139",
+        "description": "Billing provider NPI fails the NPI Luhn check-digit validation."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

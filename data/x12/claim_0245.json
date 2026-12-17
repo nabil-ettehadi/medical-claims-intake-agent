@@ -1,0 +1,129 @@
+{
+  "fields": {
+    "claim_id": "claim_0245",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "DENVER GENERAL HOSPITAL",
+      "address": {
+        "line1": "2126 RIVER RD",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202-9473"
+      },
+      "phone": "(303) 555-0135",
+      "npi": "2326104199"
+    },
+    "patient_control_number": "327697749",
+    "medical_record_number": "M968673",
+    "type_of_bill": "0131",
+    "federal_tax_id": "45-5078909",
+    "statement_period": {
+      "from": "2026-05-05",
+      "through": "2026-05-05"
+    },
+    "patient": {
+      "name": {
+        "last": "BAKER",
+        "first": "EVELYN",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "8005 CENTER ST",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      },
+      "date_of_birth": "1958-10-01",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0610",
+        "hcpcs": "73721",
+        "modifiers": [
+          "RT"
+        ],
+        "rate": null,
+        "service_date": "2026-05-05",
+        "units": 1,
+        "total_charges": 3425.88,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 3425.88,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "HUMANA MEDICARE",
+        "health_plan_id": "61101",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "BAKER",
+          "first": "EVELYN",
+          "middle_initial": "C",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "H12884251",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "M25.561",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1363655238",
+      "last": "HERNANDEZ",
+      "first": "HIEU"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1502087541",
+        "last": "MITCHELL",
+        "first": "EVELYN"
+      }
+    ]
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "80202",
+        "x12": "80202-9473",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

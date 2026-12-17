@@ -1,0 +1,298 @@
+{
+  "fields": {
+    "claim_id": "claim_0060",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "PRAIRIE VIEW MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "4047 HOSPITAL DR",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85004-4339"
+      },
+      "phone": "(602) 555-0109",
+      "npi": "2559673274"
+    },
+    "patient_control_number": "886640543",
+    "medical_record_number": "MR10153461",
+    "type_of_bill": "0111",
+    "federal_tax_id": "81-0799045",
+    "statement_period": {
+      "from": "2026-10-12",
+      "through": "2026-10-16"
+    },
+    "patient": {
+      "name": {
+        "last": "SULLIVAN",
+        "first": "MARIA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "6686 MILL AVE",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85004"
+      },
+      "date_of_birth": "1969-02-13",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-10-12",
+      "hour": "03",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "14",
+    "patient_discharge_status": "06",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 4.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4092.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0200",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 10278.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 31,
+        "total_charges": 4647.52,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 177.5,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 16,
+        "total_charges": 1102.24,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 958.68,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 366.68,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0306",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 682.71,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0324",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 505.99,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0430",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 399.7,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2442.78,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0730",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 185.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 13,
+        "revenue_code": "0731",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 703.54,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 26542.34,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "BANNER UNIVERSITY FAMILY CARE",
+        "health_plan_id": "14170",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "SULLIVAN",
+          "first": "MARIA",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "927512453650",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "A41.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "R65.20",
+        "poa": "Y"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "E87.1",
+        "poa": "Y"
+      },
+      {
+        "code": "J96.01",
+        "poa": "Y"
+      },
+      {
+        "code": "E55.9",
+        "poa": "Y"
+      },
+      {
+        "code": "F32.A",
+        "poa": "Y"
+      },
+      {
+        "code": "E66.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R50.9",
+    "pps_code": "871",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1568395028",
+      "last": "REYES",
+      "first": "WALTER"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2046.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "service_lines[1].rate",
+        "paper": 5139.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "85004",
+        "x12": "85004-4339",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

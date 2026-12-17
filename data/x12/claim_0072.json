@@ -1,0 +1,156 @@
+{
+  "fields": {
+    "claim_id": "claim_0072",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "PRAIRIE VIEW REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "3712 HOSPITAL DR",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27609-8305"
+      },
+      "phone": "(919) 555-0132",
+      "npi": "2146315702"
+    },
+    "patient_control_number": "60405848",
+    "medical_record_number": "924007953",
+    "type_of_bill": "0131",
+    "federal_tax_id": "88-2534591",
+    "statement_period": {
+      "from": "2026-09-27",
+      "through": "2026-09-27"
+    },
+    "patient": {
+      "name": {
+        "last": "RAMIREZ",
+        "first": "STEPHANIE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "6298 FAIRVIEW LN",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27609"
+      },
+      "date_of_birth": "1993-01-01",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-09-27",
+        "units": 1,
+        "total_charges": 95.88,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifiers": [
+          "25"
+        ],
+        "rate": null,
+        "service_date": "2026-09-27",
+        "units": 1,
+        "total_charges": 1581.39,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0450",
+        "hcpcs": "12002",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-09-27",
+        "units": 1,
+        "total_charges": 1068.8,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 2746.07,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "AMERIHEALTH CARITAS NORTH CAROLINA",
+        "health_plan_id": "08367",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "RAMIREZ",
+          "first": "STEPHANIE",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "3326939356",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "S01.81XA",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1128721986",
+      "last": "GONZALEZ",
+      "first": "MARK"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "27609",
+        "x12": "27609-8305",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "admission.date",
+        "paper": "2026-09-27",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      },
+      {
+        "field": "admission.hour",
+        "paper": "13",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

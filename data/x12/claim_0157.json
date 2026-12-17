@@ -1,0 +1,161 @@
+{
+  "fields": {
+    "claim_id": "claim_0157",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF)",
+      "address": {
+        "line1": "PO BOX 446413",
+        "line2": null,
+        "city": "FARGO",
+        "state": "ND",
+        "zip": "58108"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "3D16MY4KA04",
+      "name": {
+        "last": "MOORE",
+        "first": "DONNA",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1959-03-02",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "MOORE",
+        "first": "DONNA",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1959-03-02",
+      "sex": "F",
+      "address": {
+        "line1": "1594 MAGNOLIA CT STE 79",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97204"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A482481497"
+    },
+    "diagnosis_codes": [
+      "F41.1"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-15",
+        "date_to": "2026-07-15",
+        "place_of_service": "11",
+        "procedure_code": "90791",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 357.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "519152921",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "ROBERT TORRES",
+      "address": {
+        "line1": "8488 MEADOW TRL",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97204-7463"
+      },
+      "phone": "(503) 555-0132",
+      "npi": "1978096620"
+    },
+    "total_charge": 357.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "MOORE",
+          "first": "DONNA",
+          "middle_initial": "B",
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1959-03-02",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "ROBERT TORRES PHD",
+          "address": {
+            "line1": "8488 MEADOW TRL",
+            "line2": null,
+            "city": "PORTLAND",
+            "state": "OR",
+            "zip": "97204"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "97204",
+        "x12": "97204-7463",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.name",
+        "paper": "ROBERT TORRES PHD",
+        "x12": "ROBERT TORRES",
+        "rule": "no_credential"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

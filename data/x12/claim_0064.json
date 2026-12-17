@@ -1,0 +1,134 @@
+{
+  "fields": {
+    "claim_id": "claim_0064",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MINNESOTA MEDICAL ASSISTANCE",
+      "address": {
+        "line1": "PO BOX 66075",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "794571360",
+      "name": {
+        "last": "CAMPBELL",
+        "first": "MARGARET",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1983-09-04",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "MINNESOTA MEDICAL ASSISTANCE"
+    },
+    "patient": {
+      "name": {
+        "last": "CAMPBELL",
+        "first": "MARGARET",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1983-09-04",
+      "sex": "F",
+      "address": {
+        "line1": "7701 LINCOLN AVE",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT081338"
+    },
+    "diagnosis_codes": [
+      "J30.9",
+      "J45.909"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-28",
+        "date_to": "2026-08-28",
+        "place_of_service": "11",
+        "procedure_code": "99203",
+        "modifiers": [
+          "25"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 281.0,
+        "units": 1,
+        "rendering_provider_npi": "1252920487"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-28",
+        "date_to": "2026-08-28",
+        "place_of_service": "11",
+        "procedure_code": "95004",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 700.0,
+        "units": 50,
+        "rendering_provider_npi": "1252920487"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "935194922",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "MINNEAPOLIS ALLERGY CLINIC",
+      "address": {
+        "line1": "5435 MAGNOLIA BLVD",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401-6224"
+      },
+      "phone": "(612) 555-0118",
+      "npi": "2503791404"
+    },
+    "total_charge": 981.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1983-09-04",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "55401",
+        "x12": "55401-6224",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

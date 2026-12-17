@@ -2,7 +2,9 @@
 
 A reproducible generator and a ready-made dataset of **300 synthetic, realistic US medical
 insurance claims**, each with a JSON answer key: 200 digital PDFs and 100 scanned or faxed
-copies that are images only, as paper claims arrive in practice. It is built for developing
+copies that are images only, as paper claims arrive in practice. Every claim also comes as an
+electronic **X12 837** file (837P / 837I), the HIPAA standard format, with its own answer key.
+It is built for developing
 and evaluating **document-extraction / agentic AI systems** on the kind of documents that health
 insurers and hospital revenue-cycle teams process every day.
 
@@ -137,13 +139,17 @@ generator/
     cms1500.py, ub04.py     <- draw the official form layouts (reportlab)
     common.py               <- drawing + print-formatting helpers
     scan.py                 <- scanner and fax models: clean PDF -> image-only PDF
+    x12_837.py              <- the electronic version: an X12 837P / 837I file and its answer key
 tests/test_dataset.py       <- PDF-vs-answer-key (two-way), coding-rule, consistency and reproducibility tests
+tests/test_x12_837.py       <- 837 files: X12 validation (pyx12), answer-key differences, envelope
 tools/render_previews.py    <- PDF -> PNG previews
 docs/SCHEMA.md              <- answer-key schema, box/FL mapping, X12 837 mapping, issue types
+docs/X12_837_MAPPING.md     <- where each box goes in the 837 files, and where the two formats differ
 docs/PROJECTS.md            <- the three agent projects built on this dataset
 data/
   pdfs/claim_0001.pdf ...   <- the documents: 0001-0200 digital (selectable text), 0201-0300 scanned or faxed
   ground_truth/claim_0001.json ...
+  x12/claim_0001.837, claim_0001.json ...  <- the same claims as X12 837 files, and their answer keys
   manifest.csv              <- one row per document: split, form, source (digital/scan/fax), degradation,
                                scenario, payer, difficulty, issues ...
   splits/dev.txt, eval.txt
@@ -161,6 +167,14 @@ Each `data/ground_truth/claim_XXXX.json` has:
   resolution in dpi).
 
 Full field reference, form-box mapping and X12 837P/837I mapping: **[docs/SCHEMA.md](docs/SCHEMA.md)**.
+
+Each `data/x12/claim_XXXX.837` is the same claim as an X12 837 file (5010: an 837P for a CMS-1500,
+an 837I for a UB-04). Its answer key `data/x12/claim_XXXX.json` holds the fields an intake agent
+reads, as a correct reading of the 837 gives them. A few values differ from the paper form, because
+the two formats follow different rules (for example, an 837 has no element for a room rate and
+requires a 9-digit ZIP code for the billing provider). Each difference is listed in the key's
+`metadata.differences_from_paper`, with its rule: see
+**[docs/X12_837_MAPPING.md](docs/X12_837_MAPPING.md)**.
 
 Suggested evaluation: compare an agent's JSON output to `fields` field-by-field (exact match after
 normalization for codes, IDs and dates; numeric tolerance for money). Report accuracy per field group
@@ -193,9 +207,17 @@ their own seed, so changing `[scanned]` never alters a digital claim or its spli
   and the form is not printed in drop-out red ink as real CMS-1500 stock is.
 - Forms are faithful re-drawings of the CMS-1500 (02/12) and UB-04 layouts, not the official
   printed stock.
+- The 837 files follow the published 5010 structure (checked with pyx12) and X12's public
+  interpretations of its usage rules. The X12 implementation guides themselves are sold and were
+  not used, so a few usage notes could not be checked (see docs/X12_837_MAPPING.md). Each file
+  holds one claim, sent by the billing provider straight to the primary payer.
 
 ## Version history
 
+- **1.3.0**: adds the electronic version of every claim: an X12 837P or 837I file (5010) with its
+  own answer key, in `data/x12/`. All 300 files pass X12 validation (pyx12), except the 5 with a
+  planted missing member ID, which fail on that ID only. The 837 writer draws no random numbers, so
+  the PDFs, answer keys, manifest and split are byte-identical to 1.2.0.
 - **1.2.0**: adds 100 scanned and faxed claims (claim_0201 to claim_0300) to dev and eval, with the
   same scanned share in both, and the `source` and `degradation` manifest columns. The claim
   generator itself is unchanged, so every answer key still records `generator_version` 1.1.0 and

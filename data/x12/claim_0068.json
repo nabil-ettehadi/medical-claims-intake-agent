@@ -1,0 +1,122 @@
+{
+  "fields": {
+    "claim_id": "claim_0068",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "HUMANA MEDICARE",
+      "address": {
+        "line1": "PO BOX 293149",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40512"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "H71945123",
+      "name": {
+        "last": "GREEN",
+        "first": "ROBERT",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1937-08-22",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "HUMANA GOLD PLUS HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "GREEN",
+        "first": "ROBERT",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1937-08-22",
+      "sex": "M",
+      "address": {
+        "line1": "9468 MEADOW BLVD",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A893403"
+    },
+    "diagnosis_codes": [
+      "R07.89",
+      "E86.0"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-11",
+        "date_to": "2026-01-11",
+        "place_of_service": "23",
+        "procedure_code": "99283",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 281.0,
+        "units": 1,
+        "rendering_provider_npi": "1525680983"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "358233595",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "FAIRMONT HEALTH SYSTEM",
+      "address": {
+        "line1": "5961 MADISON RD",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110-5895"
+      },
+      "npi": "2155741772"
+    },
+    "billing_provider": {
+      "name": "SILVER CREEK EMERGENCY PHYSICIANS",
+      "address": {
+        "line1": "430 HILL PL",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110-7573"
+      },
+      "phone": "(505) 555-0137",
+      "npi": "2071443701"
+    },
+    "total_charge": 281.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "service_facility.address.zip",
+        "paper": "87110",
+        "x12": "87110-5895",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "87110",
+        "x12": "87110-7573",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

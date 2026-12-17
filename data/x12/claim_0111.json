@@ -1,0 +1,233 @@
+{
+  "fields": {
+    "claim_id": "claim_0111",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "OMAHA GENERAL HOSPITAL",
+      "address": {
+        "line1": "3197 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102-7368"
+      },
+      "phone": "(402) 555-0134",
+      "npi": "2540015411"
+    },
+    "patient_control_number": "9703703785",
+    "medical_record_number": "M401152",
+    "type_of_bill": "0111",
+    "federal_tax_id": "52-8688178",
+    "statement_period": {
+      "from": "2026-07-26",
+      "through": "2026-07-28"
+    },
+    "patient": {
+      "name": {
+        "last": "JAMES",
+        "first": "NGOC",
+        "middle_initial": "K",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5503 MAIN PL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68114"
+      },
+      "date_of_birth": "2006-07-11",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-07-26",
+      "hour": "11",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "13",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 5570.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 28,
+        "total_charges": 5896.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 455.92,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 1968.02,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 754.56,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0440",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 538.17,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3260.32,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0730",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 370.0,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 18813.79,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "OSCAR HEALTH",
+        "health_plan_id": "63705",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "JAMES",
+          "first": "JOSEPH",
+          "middle_initial": "R",
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "OSC35031075",
+        "group_name": null,
+        "group_number": "670866"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "A08.4",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E86.0",
+        "poa": "W"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "F32.A",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.9",
+    "pps_code": "392",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1815494459",
+      "last": "BENNETT",
+      "first": "EVELYN"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "63705",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "SUMMIT RIDGE ENGINEERING",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2785.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "68102",
+        "x12": "68102-7368",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

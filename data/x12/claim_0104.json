@@ -1,0 +1,264 @@
+{
+  "fields": {
+    "claim_id": "claim_0104",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+      "address": {
+        "line1": "PO BOX 402420",
+        "line2": null,
+        "city": "COLUMBIA",
+        "state": "SC",
+        "zip": "29202"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "2M62W65DF47",
+      "name": {
+        "last": "PETERSON",
+        "first": "DONALD",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1946-12-02",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "PETERSON",
+        "first": "DONALD",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1946-12-02",
+      "sex": "M",
+      "address": {
+        "line1": "2397 MONROE RD",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A21177880"
+    },
+    "diagnosis_codes": [
+      "M17.12"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-02",
+        "date_to": "2026-04-02",
+        "place_of_service": "11",
+        "procedure_code": "97161",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 255.0,
+        "units": 1,
+        "rendering_provider_npi": "1763269408"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-04-02",
+        "date_to": "2026-04-02",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 110.0,
+        "units": 1,
+        "rendering_provider_npi": "1763269408"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-04-02",
+        "date_to": "2026-04-02",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 104.0,
+        "units": 1,
+        "rendering_provider_npi": "1763269408"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-04-02",
+        "date_to": "2026-04-02",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 236.0,
+        "units": 2,
+        "rendering_provider_npi": "1763269408"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-04-06",
+        "date_to": "2026-04-06",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 110.0,
+        "units": 1,
+        "rendering_provider_npi": "1763269408"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-04-06",
+        "date_to": "2026-04-06",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 104.0,
+        "units": 1,
+        "rendering_provider_npi": "1763269408"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-04-06",
+        "date_to": "2026-04-06",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 113.0,
+        "units": 1,
+        "rendering_provider_npi": "1763269408"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "MATTHEW D RIVERA",
+      "npi": "1627319985"
+    },
+    "federal_tax_id": {
+      "number": "271669928",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "STONEBRIDGE PHYSICAL THERAPY INC",
+      "address": {
+        "line1": "3785 S ELM TRL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318-5060"
+      },
+      "phone": "(404) 555-0101",
+      "npi": "2058602832"
+    },
+    "total_charge": 1032.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "PETERSON",
+          "first": "DONALD",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1946-12-02",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "MATTHEW D RIVERA PA-C",
+        "x12": "MATTHEW D RIVERA",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "STONEBRIDGE PHYSICAL THERAPY INC",
+          "address": {
+            "line1": "3785 S ELM TRL",
+            "line2": null,
+            "city": "ATLANTA",
+            "state": "GA",
+            "zip": "30318"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "30318",
+        "x12": "30318-5060",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

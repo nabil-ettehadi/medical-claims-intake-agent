@@ -1,0 +1,407 @@
+{
+  "fields": {
+    "claim_id": "claim_0037",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "FAIRMONT HEALTH SYSTEM",
+      "address": {
+        "line1": "4068 CHURCH AVE",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318-5739"
+      },
+      "phone": "(404) 555-0149",
+      "npi": "2215522238"
+    },
+    "patient_control_number": "83675787",
+    "medical_record_number": "07793111",
+    "type_of_bill": "0137",
+    "federal_tax_id": "56-2046702",
+    "statement_period": {
+      "from": "2026-03-03",
+      "through": "2026-03-30"
+    },
+    "patient": {
+      "name": {
+        "last": "PHAM",
+        "first": "JENNIFER",
+        "middle_initial": "E",
+        "suffix": null
+      },
+      "address": {
+        "line1": "905 PRAIRIE LN",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
+      },
+      "date_of_birth": "1993-01-03",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-03",
+        "units": 3,
+        "total_charges": 605.07,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-03",
+        "units": 2,
+        "total_charges": 391.16,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-06",
+        "units": 1,
+        "total_charges": 201.69,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-06",
+        "units": 1,
+        "total_charges": 195.58,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0420",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-06",
+        "units": 1,
+        "total_charges": 213.91,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-09",
+        "units": 1,
+        "total_charges": 201.69,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-09",
+        "units": 2,
+        "total_charges": 391.16,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0420",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-09",
+        "units": 1,
+        "total_charges": 213.91,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-12",
+        "units": 1,
+        "total_charges": 201.69,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-12",
+        "units": 2,
+        "total_charges": 391.16,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0420",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-12",
+        "units": 1,
+        "total_charges": 213.91,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-16",
+        "units": 3,
+        "total_charges": 605.07,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 13,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-16",
+        "units": 1,
+        "total_charges": 195.58,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 14,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-20",
+        "units": 3,
+        "total_charges": 605.07,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 15,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-20",
+        "units": 2,
+        "total_charges": 391.16,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 16,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-24",
+        "units": 3,
+        "total_charges": 605.07,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 17,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-24",
+        "units": 2,
+        "total_charges": 391.16,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 18,
+        "revenue_code": "0420",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-24",
+        "units": 1,
+        "total_charges": 213.91,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 19,
+        "revenue_code": "0420",
+        "hcpcs": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-30",
+        "units": 2,
+        "total_charges": 403.38,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 20,
+        "revenue_code": "0420",
+        "hcpcs": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-30",
+        "units": 1,
+        "total_charges": 195.58,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 21,
+        "revenue_code": "0420",
+        "hcpcs": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-30",
+        "units": 1,
+        "total_charges": 213.91,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 22,
+        "revenue_code": "0424",
+        "hcpcs": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "rate": null,
+        "service_date": "2026-03-03",
+        "units": 1,
+        "total_charges": 464.5,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 7505.32,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "PHAM",
+          "first": "JENNIFER",
+          "middle_initial": "E",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "W002263562",
+        "group_name": null,
+        "group_number": "171291743175292"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "M17.12",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1204949352",
+      "last": "MURPHY",
+      "first": "ROBERT"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1255816260",
+        "last": "RUIZ",
+        "first": "STEPHANIE"
+      }
+    ]
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "30318",
+        "x12": "30318-5739",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

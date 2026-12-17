@@ -1,0 +1,135 @@
+{
+  "fields": {
+    "claim_id": "claim_0020",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "LOUISVILLE GENERAL HOSPITAL",
+      "address": {
+        "line1": "2454 N HILL PL",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202-2586"
+      },
+      "phone": "(502) 555-0144",
+      "npi": "2363744907"
+    },
+    "patient_control_number": "020633527924",
+    "medical_record_number": "MR866358275",
+    "type_of_bill": "0131",
+    "federal_tax_id": "71-1213301",
+    "statement_period": {
+      "from": "2026-06-29",
+      "through": "2026-06-29"
+    },
+    "patient": {
+      "name": {
+        "last": "ANDERSON",
+        "first": "GLORIA",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6806 CEDAR BLVD",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220"
+      },
+      "date_of_birth": "1972-12-23",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0610",
+        "hcpcs": "73721",
+        "modifiers": [
+          "LT"
+        ],
+        "rate": null,
+        "service_date": "2026-06-29",
+        "units": 1,
+        "total_charges": 3289.79,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 3289.79,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "AETNA",
+        "health_plan_id": "60054",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "ANDERSON",
+          "first": "GLORIA",
+          "middle_initial": "P",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "W568163578",
+        "group_name": null,
+        "group_number": "164816690812436"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "M25.562",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1878348758",
+      "last": "WRIGHT",
+      "first": "EVELYN"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1646669873",
+        "last": "GREEN",
+        "first": "AIDEN"
+      }
+    ]
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "insureds[0].group_name",
+        "paper": "LAKESHORE RETAIL GROUP",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "40202",
+        "x12": "40202-2586",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

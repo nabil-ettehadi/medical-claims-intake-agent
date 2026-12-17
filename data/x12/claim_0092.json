@@ -1,0 +1,155 @@
+{
+  "fields": {
+    "claim_id": "claim_0092",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5)",
+      "address": {
+        "line1": "PO BOX 76030",
+        "line2": null,
+        "city": "MADISON",
+        "state": "WI",
+        "zip": "53708"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "1X82KX5HV10",
+      "name": {
+        "last": "CARTER",
+        "first": "LUIS",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "date_of_birth": "1953-01-16",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "CARTER",
+        "first": "LUIS",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "date_of_birth": "1953-01-16",
+      "sex": "M",
+      "address": {
+        "line1": "312 MONROE BLVD",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64131"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT113938"
+    },
+    "diagnosis_codes": [
+      "K80.10"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-17",
+        "date_to": "2026-07-17",
+        "place_of_service": "21",
+        "procedure_code": "47562",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 2971.0,
+        "units": 1,
+        "rendering_provider_npi": "1489763247"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "629733929",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "ST LUCIA HOSPITAL",
+      "address": {
+        "line1": "2711 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64111-7641"
+      },
+      "npi": "2886224239"
+    },
+    "billing_provider": {
+      "name": "SUMMIT SURGICAL ASSOCIATES LLC",
+      "address": {
+        "line1": "5260 WILLOW RD",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106-5055"
+      },
+      "phone": "(816) 555-0103",
+      "npi": "2694824121"
+    },
+    "total_charge": 2971.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "CARTER",
+          "first": "LUIS",
+          "middle_initial": "J",
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1953-01-16",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "64111",
+        "x12": "64111-7641",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "64106",
+        "x12": "64106-5055",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

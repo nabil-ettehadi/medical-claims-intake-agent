@@ -1,0 +1,260 @@
+{
+  "fields": {
+    "claim_id": "claim_0084",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "STONEBRIDGE HEALTH SYSTEM",
+      "address": {
+        "line1": "4601 WELLNESS WAY",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220-0947"
+      },
+      "phone": "(502) 555-0117",
+      "npi": "2419200896"
+    },
+    "patient_control_number": "92094234554",
+    "medical_record_number": "67269962",
+    "type_of_bill": "0111",
+    "federal_tax_id": "45-4584749",
+    "statement_period": {
+      "from": "2026-09-03",
+      "through": "2026-09-05"
+    },
+    "patient": {
+      "name": {
+        "last": "SULLIVAN",
+        "first": "DANIEL",
+        "middle_initial": "K",
+        "suffix": null
+      },
+      "address": {
+        "line1": "7046 CHESTNUT BLVD",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220"
+      },
+      "date_of_birth": "1974-07-22",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-09-03",
+      "hour": "01",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "18",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 5350.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 49,
+        "total_charges": 6812.47,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 736.5,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 1108.35,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 573.6,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0351",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2238.01,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0420",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 1129.74,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0424",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 348.21,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2488.44,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0730",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 21340.23,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+        "health_plan_id": "41968",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "SULLIVAN",
+          "first": "DANIEL",
+          "middle_initial": "K",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "KLZ188751570",
+        "group_name": null,
+        "group_number": "HJ144939"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "I63.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "I63.9",
+    "pps_code": "066",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1122161882",
+      "last": "GONZALEZ",
+      "first": "ISABELLA"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "41968",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "TRIDENT AEROSPACE CORP",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2675.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "40220",
+        "x12": "40220-0947",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "total_charge_mismatch",
+        "location": "FL47 line 23 (totals)",
+        "field_path": "total_charges",
+        "printed_value": 21340.23,
+        "expected_value": 21340.32,
+        "description": "Total charges do not equal the sum of the line charges in FL47."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

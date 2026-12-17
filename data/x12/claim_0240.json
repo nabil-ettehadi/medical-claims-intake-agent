@@ -1,0 +1,223 @@
+{
+  "fields": {
+    "claim_id": "claim_0240",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JH)",
+      "address": {
+        "line1": "PO BOX 304724",
+        "line2": null,
+        "city": "MECHANICSBURG",
+        "state": "PA",
+        "zip": "17055"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": null,
+      "name": {
+        "last": "HUSSAIN",
+        "first": "YESENIA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1936-01-22",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "HUSSAIN",
+        "first": "YESENIA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1936-01-22",
+      "sex": "F",
+      "address": {
+        "line1": "7953 WALNUT ST",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT523305084"
+    },
+    "diagnosis_codes": [
+      "E11.65",
+      "E78.5"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-12",
+        "date_to": "2026-05-12",
+        "place_of_service": "11",
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 210.0,
+        "units": 1,
+        "rendering_provider_npi": "1119129132"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-12",
+        "date_to": "2026-05-12",
+        "place_of_service": "11",
+        "procedure_code": "83036",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 62.0,
+        "units": 1,
+        "rendering_provider_npi": "1119129132"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-05-12",
+        "date_to": "2026-05-12",
+        "place_of_service": "11",
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 85.0,
+        "units": 1,
+        "rendering_provider_npi": "1119129132"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-05-12",
+        "date_to": "2026-05-12",
+        "place_of_service": "11",
+        "procedure_code": "80061",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 79.0,
+        "units": 1,
+        "rendering_provider_npi": "1119129132"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-05-12",
+        "date_to": "2026-05-12",
+        "place_of_service": "11",
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 23.0,
+        "units": 1,
+        "rendering_provider_npi": "1119129132"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "915638774",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "THOMPSON FAMILY PRACTICE INC",
+      "address": {
+        "line1": "654 OAK AVE",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205-2574"
+      },
+      "phone": "(303) 555-0107",
+      "npi": "2201071349"
+    },
+    "total_charge": 459.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "HUSSAIN",
+          "first": "YESENIA",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1936-01-22",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "THOMPSON FAMILY PRACTICE INC",
+          "address": {
+            "line1": "654 OAK AVE",
+            "line2": null,
+            "city": "DENVER",
+            "state": "CO",
+            "zip": "80205"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "80205",
+        "x12": "80205-2574",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "missing_insured_id",
+        "location": "Box 1a",
+        "field_path": "insured.id",
+        "printed_value": null,
+        "expected_value": "2RD1N74WP44",
+        "description": "Insured's ID number (required) is missing.",
+        "breaks_x12_rules": "The subscriber's member ID (NM109) is required, and NM108 and NM109 come in pairs"
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

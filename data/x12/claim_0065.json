@@ -1,0 +1,225 @@
+{
+  "fields": {
+    "claim_id": "claim_0065",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "BANNER UNIVERSITY FAMILY CARE",
+      "address": {
+        "line1": "PO BOX 469278",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85004"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "778809111",
+      "name": {
+        "last": "YOUNG",
+        "first": "LUIS",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "date_of_birth": "2022-01-29",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "BANNER UNIVERSITY FAMILY CARE MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "YOUNG",
+        "first": "LUIS",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "date_of_birth": "2022-01-29",
+      "sex": "M",
+      "address": {
+        "line1": "167 COLLEGE WAY",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85004"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT13792624"
+    },
+    "diagnosis_codes": [
+      "Z00.129",
+      "Z23"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "99392",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 244.0,
+        "units": 1,
+        "rendering_provider_npi": "1949324226"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "90716",
+        "modifiers": [
+          "SL"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 0.0,
+        "units": 1,
+        "rendering_provider_npi": "1949324226"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "90707",
+        "modifiers": [
+          "SL"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 0.0,
+        "units": 1,
+        "rendering_provider_npi": "1949324226"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "90713",
+        "modifiers": [
+          "SL"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 0.0,
+        "units": 1,
+        "rendering_provider_npi": "1949324226"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "90700",
+        "modifiers": [
+          "SL"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 0.0,
+        "units": 1,
+        "rendering_provider_npi": "1949324226"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "90656",
+        "modifiers": [
+          "SL"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 0.0,
+        "units": 1,
+        "rendering_provider_npi": "1949324226"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "90460",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 240.0,
+        "units": 5,
+        "rendering_provider_npi": "1949324226"
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "90461",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 128.0,
+        "units": 4,
+        "rendering_provider_npi": "1949324226"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "462286539",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PHOENIX CHILDRENS CLINIC PLLC",
+      "address": {
+        "line1": "6384 S VALLEY WAY",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016-2230"
+      },
+      "phone": "(602) 555-0125",
+      "npi": "2678065279"
+    },
+    "total_charge": 612.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "2022-01-29",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "85016",
+        "x12": "85016-2230",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

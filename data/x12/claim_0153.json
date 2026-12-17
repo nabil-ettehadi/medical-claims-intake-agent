@@ -1,0 +1,326 @@
+{
+  "fields": {
+    "claim_id": "claim_0153",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "UNITEDHEALTHCARE MEDICARE",
+      "address": {
+        "line1": "PO BOX 44005",
+        "line2": null,
+        "city": "SALT LAKE CITY",
+        "state": "UT",
+        "zip": "84130"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "180030933",
+      "name": {
+        "last": "MCDONALD",
+        "first": "LINDA",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1960-04-24",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "AARP MEDICARE ADVANTAGE CHOICE PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "MCDONALD",
+        "first": "LINDA",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1960-04-24",
+      "sex": "F",
+      "address": {
+        "line1": "7497 UNION BLVD",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15213"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A122106826"
+    },
+    "diagnosis_codes": [
+      "M54.16"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-19",
+        "date_to": "2026-08-19",
+        "place_of_service": "11",
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 295.0,
+        "units": 1,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-19",
+        "date_to": "2026-08-19",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 342.0,
+        "units": 3,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-08-19",
+        "date_to": "2026-08-19",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 108.0,
+        "units": 1,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-08-24",
+        "date_to": "2026-08-24",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 228.0,
+        "units": 2,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-08-24",
+        "date_to": "2026-08-24",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 108.0,
+        "units": 1,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-08-24",
+        "date_to": "2026-08-24",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 246.0,
+        "units": 2,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-08-28",
+        "date_to": "2026-08-28",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 228.0,
+        "units": 2,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-08-28",
+        "date_to": "2026-08-28",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 216.0,
+        "units": 2,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-08-28",
+        "date_to": "2026-08-28",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 246.0,
+        "units": 2,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-08-28",
+        "date_to": "2026-08-28",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 118.0,
+        "units": 1,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 11,
+        "date_from": "2026-08-31",
+        "date_to": "2026-08-31",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 342.0,
+        "units": 3,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 12,
+        "date_from": "2026-08-31",
+        "date_to": "2026-08-31",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 216.0,
+        "units": 2,
+        "rendering_provider_npi": "1616687798"
+      },
+      {
+        "line_number": 13,
+        "date_from": "2026-08-31",
+        "date_to": "2026-08-31",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 118.0,
+        "units": 1,
+        "rendering_provider_npi": "1616687798"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "RUTH KIM",
+      "npi": "1053871921"
+    },
+    "federal_tax_id": {
+      "number": "822328987",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "WESTSIDE PHYSICAL THERAPY PA",
+      "address": {
+        "line1": "106 MEADOW DR",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15213-2115"
+      },
+      "phone": "(412) 555-0101",
+      "npi": "2198367106"
+    },
+    "total_charge": 2811.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "referring_provider.name",
+        "paper": "RUTH KIM MD",
+        "x12": "RUTH KIM",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "WESTSIDE PHYSICAL THERAPY PA",
+          "address": {
+            "line1": "106 MEADOW DR",
+            "line2": null,
+            "city": "PITTSBURGH",
+            "state": "PA",
+            "zip": "15213"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "15213",
+        "x12": "15213-2115",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "fields": {
+    "claim_id": "claim_0140",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "AMBETTER FROM CENTENE",
+      "address": {
+        "line1": "PO BOX 12269",
+        "line2": null,
+        "city": "FARMINGTON",
+        "state": "MO",
+        "zip": "63640"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "U763784294",
+      "name": {
+        "last": "MORALES",
+        "first": "LIN",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "date_of_birth": "1969-12-25",
+      "sex": "F",
+      "policy_group_or_feca_number": "954660",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "MORALES",
+        "first": "LIN",
+        "middle_initial": "F",
+        "suffix": null
+      },
+      "date_of_birth": "1969-12-25",
+      "sex": "F",
+      "address": {
+        "line1": "6273 JEFFERSON AVE UNIT 109",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48226"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A9195414"
+    },
+    "diagnosis_codes": [
+      "N39.0",
+      "Z87.440"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-09",
+        "date_to": "2026-10-09",
+        "place_of_service": "20",
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 201.0,
+        "units": 1,
+        "rendering_provider_npi": "1009411905"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-10-09",
+        "date_to": "2026-10-09",
+        "place_of_service": "20",
+        "procedure_code": "81003",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 20.0,
+        "units": 1,
+        "rendering_provider_npi": "1009411905"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-10-09",
+        "date_to": "2026-10-09",
+        "place_of_service": "20",
+        "procedure_code": "87086",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 65.0,
+        "units": 1,
+        "rendering_provider_npi": "1009411905"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "860789631",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "DETROIT WALK-IN CLINIC PC",
+      "address": {
+        "line1": "6686 N SPRING CT",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48202-5712"
+      },
+      "phone": "(313) 555-0109",
+      "npi": "2522226689"
+    },
+    "total_charge": 286.0,
+    "amount_paid": 25.0
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "AMBETTER ESSENTIAL CARE",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "DETROIT WALK-IN CLINIC PC",
+          "address": {
+            "line1": "6686 N SPRING CT",
+            "line2": null,
+            "city": "DETROIT",
+            "state": "MI",
+            "zip": "48202"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "48202",
+        "x12": "48202-5712",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "fields": {
+    "claim_id": "claim_0039",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "HEALTH SHARE OF OREGON",
+      "address": {
+        "line1": "PO BOX 772193",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97204"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "2053739232",
+      "name": {
+        "last": "MORALES",
+        "first": "DEBORAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "2017-05-03",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "HEALTH SHARE OF OREGON MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "MORALES",
+        "first": "DEBORAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "2017-05-03",
+      "sex": "F",
+      "address": {
+        "line1": "5016 COLLEGE RD",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97204"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT931136290"
+    },
+    "diagnosis_codes": [
+      "Z00.129"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-09",
+        "date_to": "2026-07-09",
+        "place_of_service": "11",
+        "procedure_code": "99393",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 267.0,
+        "units": 1,
+        "rendering_provider_npi": "1576408730"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "413476776",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PORTLAND CHILDRENS CLINIC PC",
+      "address": {
+        "line1": "1763 PINE DR",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97229-1165"
+      },
+      "phone": "(503) 555-0134",
+      "npi": "2104893948"
+    },
+    "total_charge": 267.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "2017-05-03",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "97229",
+        "x12": "97229-1165",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

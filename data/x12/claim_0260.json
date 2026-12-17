@@ -1,0 +1,164 @@
+{
+  "fields": {
+    "claim_id": "claim_0260",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "CARESOURCE INDIANA",
+      "address": {
+        "line1": "PO BOX 98166",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46204"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "9656646355",
+      "name": {
+        "last": "MURPHY",
+        "first": "AIDEN",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "date_of_birth": "1973-02-07",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "CARESOURCE INDIANA MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "MURPHY",
+        "first": "AIDEN",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "date_of_birth": "1973-02-07",
+      "sex": "M",
+      "address": {
+        "line1": "6796 MAGNOLIA TRL UNIT 173",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46220"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A08580772"
+    },
+    "diagnosis_codes": [
+      "E11.9",
+      "E78.5",
+      "E66.9",
+      "Z68.30"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-03",
+        "date_to": "2026-08-03",
+        "place_of_service": "11",
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 158.0,
+        "units": 1,
+        "rendering_provider_npi": "1898096098"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-03",
+        "date_to": "2026-08-03",
+        "place_of_service": "11",
+        "procedure_code": "83036",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 47.0,
+        "units": 1,
+        "rendering_provider_npi": "1898096098"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-08-03",
+        "date_to": "2026-08-03",
+        "place_of_service": "11",
+        "procedure_code": "80061",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 60.0,
+        "units": 1,
+        "rendering_provider_npi": "1898096098"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-08-03",
+        "date_to": "2026-08-03",
+        "place_of_service": "11",
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 17.0,
+        "units": 1,
+        "rendering_provider_npi": "1898096098"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "867687141",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "EASTWOOD PRIMARY CARE PC",
+      "address": {
+        "line1": "714 FOREST AVE",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46227-9824"
+      },
+      "phone": "(317) 555-0112",
+      "npi": "2953938695"
+    },
+    "total_charge": 282.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1973-02-07",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "46227",
+        "x12": "46227-9824",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

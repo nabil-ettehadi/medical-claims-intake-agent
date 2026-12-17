@@ -1,0 +1,168 @@
+{
+  "fields": {
+    "claim_id": "claim_0007",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+      "address": {
+        "line1": "PO BOX 147681",
+        "line2": null,
+        "city": "COLUMBIA",
+        "state": "SC",
+        "zip": "29202"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "3DC1KG0DG10",
+      "name": {
+        "last": "MORALES",
+        "first": "MARK",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1954-03-01",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "MORALES",
+        "first": "MARK",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1954-03-01",
+      "sex": "M",
+      "address": {
+        "line1": "3340 MILL ST",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT64434952"
+    },
+    "diagnosis_codes": [
+      "M25.562"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-23",
+        "date_to": "2026-06-23",
+        "place_of_service": "22",
+        "procedure_code": "73721",
+        "modifiers": [
+          "26",
+          "LT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 151.0,
+        "units": 1,
+        "rendering_provider_npi": "1070261452"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "YESENIA B FLORES",
+      "npi": "1033025515"
+    },
+    "federal_tax_id": {
+      "number": "719865293",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "MAPLEWOOD COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "7801 RIDGE ST",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303-3746"
+      },
+      "npi": "2207110448"
+    },
+    "billing_provider": {
+      "name": "ATLANTA IMAGING PHYSICIANS PC",
+      "address": {
+        "line1": "1712 FAIRVIEW BLVD",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309-7962"
+      },
+      "phone": "(404) 555-0117",
+      "npi": "2052918879"
+    },
+    "total_charge": 151.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "MORALES",
+          "first": "MARK",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1954-03-01",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "YESENIA B FLORES PA-C",
+        "x12": "YESENIA B FLORES",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "30303",
+        "x12": "30303-3746",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "30309",
+        "x12": "30309-7962",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

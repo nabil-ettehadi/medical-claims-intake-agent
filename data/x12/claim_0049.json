@@ -1,0 +1,322 @@
+{
+  "fields": {
+    "claim_id": "claim_0049",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "PEACH STATE HEALTH PLAN",
+      "address": {
+        "line1": "PO BOX 42511",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "624013444624",
+      "name": {
+        "last": "O'NEILL",
+        "first": "MIA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1980-02-26",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "PEACH STATE HEALTH PLAN MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "O'NEILL",
+        "first": "MIA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1980-02-26",
+      "sex": "F",
+      "address": {
+        "line1": "651 GROVE PL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "834413"
+    },
+    "diagnosis_codes": [
+      "M17.12"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-04",
+        "date_to": "2026-02-04",
+        "place_of_service": "11",
+        "procedure_code": "97161",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 194.0,
+        "units": 1,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-04",
+        "date_to": "2026-02-04",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 84.0,
+        "units": 1,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-04",
+        "date_to": "2026-02-04",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 79.0,
+        "units": 1,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-02-04",
+        "date_to": "2026-02-04",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 86.0,
+        "units": 1,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-02-09",
+        "date_to": "2026-02-09",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 84.0,
+        "units": 1,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-02-09",
+        "date_to": "2026-02-09",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 86.0,
+        "units": 1,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 168.0,
+        "units": 2,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 158.0,
+        "units": 2,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 180.0,
+        "units": 2,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-02-13",
+        "date_to": "2026-02-13",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 86.0,
+        "units": 1,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 11,
+        "date_from": "2026-02-17",
+        "date_to": "2026-02-17",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 168.0,
+        "units": 2,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 12,
+        "date_from": "2026-02-17",
+        "date_to": "2026-02-17",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 158.0,
+        "units": 2,
+        "rendering_provider_npi": "1953417320"
+      },
+      {
+        "line_number": 13,
+        "date_from": "2026-02-17",
+        "date_to": "2026-02-17",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 90.0,
+        "units": 1,
+        "rendering_provider_npi": "1953417320"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "STEPHANIE TRAN",
+      "npi": "1262243490"
+    },
+    "federal_tax_id": {
+      "number": "313972959",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "SUMMIT PHYSICAL THERAPY PLLC",
+      "address": {
+        "line1": "5862 SPRING PL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318-0787"
+      },
+      "phone": "(404) 555-0144",
+      "npi": "2019534660"
+    },
+    "total_charge": 1621.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1980-02-26",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "STEPHANIE TRAN DO",
+        "x12": "STEPHANIE TRAN",
+        "rule": "no_credential"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "30318",
+        "x12": "30318-0787",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "fields": {
+    "claim_id": "claim_0112",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+      "address": {
+        "line1": "PO BOX 499272",
+        "line2": null,
+        "city": "COLUMBIA",
+        "state": "SC",
+        "zip": "29202"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "4A45FX2VM04",
+      "name": {
+        "last": "CAMPBELL",
+        "first": "LIN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1958-09-12",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "CAMPBELL",
+        "first": "LIN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1958-09-12",
+      "sex": "F",
+      "address": {
+        "line1": "2910 COLLEGE WAY",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A0942338"
+    },
+    "diagnosis_codes": [
+      "J18.9",
+      "I10"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-10",
+        "date_to": "2026-08-10",
+        "place_of_service": "21",
+        "procedure_code": "99223",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 423.0,
+        "units": 1,
+        "rendering_provider_npi": "1926742168"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-11",
+        "date_to": "2026-08-11",
+        "place_of_service": "21",
+        "procedure_code": "99233",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 237.0,
+        "units": 1,
+        "rendering_provider_npi": "1926742168"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-08-12",
+        "date_to": "2026-08-12",
+        "place_of_service": "21",
+        "procedure_code": "99231",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 102.0,
+        "units": 1,
+        "rendering_provider_npi": "1926742168"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-08-13",
+        "date_to": "2026-08-13",
+        "place_of_service": "21",
+        "procedure_code": "99233",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 237.0,
+        "units": 1,
+        "rendering_provider_npi": "1926742168"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-08-14",
+        "date_to": "2026-08-14",
+        "place_of_service": "21",
+        "procedure_code": "99239",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 219.0,
+        "units": 1,
+        "rendering_provider_npi": "1926742168"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-08-14",
+        "date_to": "2026-08-14",
+        "place_of_service": "21",
+        "procedure_code": "99239",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 219.0,
+        "units": 1,
+        "rendering_provider_npi": "1926742168"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "810293613",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "ATLANTA GENERAL HOSPITAL",
+      "address": {
+        "line1": "7173 CEDAR BLVD",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318-8781"
+      },
+      "npi": "2000971871"
+    },
+    "billing_provider": {
+      "name": "SILVER CREEK HOSPITALIST GROUP PA",
+      "address": {
+        "line1": "1521 BROAD PL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303-7876"
+      },
+      "phone": "(404) 555-0134",
+      "npi": "2374408849"
+    },
+    "total_charge": 1437.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "CAMPBELL",
+          "first": "LIN",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1958-09-12",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "30318",
+        "x12": "30318-8781",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "30303",
+        "x12": "30303-7876",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "duplicate_service_line",
+        "location": "Box 24 line 6",
+        "field_path": "service_lines[5].procedure_code",
+        "printed_value": "99239",
+        "expected_value": null,
+        "description": "Service line 6 duplicates line 5 (same code, date and units) - likely duplicate billing."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "fields": {
+    "claim_id": "claim_0199",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "TRICARE WEST REGION (TRIWEST)",
+      "address": {
+        "line1": "PO BOX 119846",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85072"
+      }
+    },
+    "insurance_type": "TRICARE",
+    "insured": {
+      "id": "34553424009",
+      "name": {
+        "last": "THOMPSON",
+        "first": "KIMBERLY",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": null,
+      "sex": null,
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "TRICARE SELECT"
+    },
+    "patient": {
+      "name": {
+        "last": "BENNETT",
+        "first": "LUCAS",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "date_of_birth": "1972-09-04",
+      "sex": "M",
+      "address": {
+        "line1": "654 MILL LN",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "relationship_to_insured": "spouse",
+      "account_number": "A12785585"
+    },
+    "diagnosis_codes": [
+      "F33.1",
+      "F41.1"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-19",
+        "date_to": "2026-05-19",
+        "place_of_service": "10",
+        "procedure_code": "90832",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 153.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-26",
+        "date_to": "2026-05-26",
+        "place_of_service": "10",
+        "procedure_code": "90837",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 289.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-06-01",
+        "date_to": "2026-06-01",
+        "place_of_service": "10",
+        "procedure_code": "90832",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 153.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-06-08",
+        "date_to": "2026-06-08",
+        "place_of_service": "10",
+        "procedure_code": "90837",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 289.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "461522751",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "ELIJAH ROBERTS",
+      "address": {
+        "line1": "9379 BROAD WAY",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110-7442"
+      },
+      "phone": "(505) 555-0142",
+      "npi": "1387016870"
+    },
+    "total_charge": 884.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": "1975-08-25",
+        "x12": null,
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": "F",
+        "x12": null,
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "87110",
+        "x12": "87110-7442",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.name",
+        "paper": "ELIJAH ROBERTS LCSW",
+        "x12": "ELIJAH ROBERTS",
+        "rule": "no_credential"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "fields": {
+    "claim_id": "claim_0171",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "UNITEDHEALTHCARE COMMUNITY PLAN",
+      "address": {
+        "line1": "PO BOX 75799",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "729697143553",
+      "name": {
+        "last": "MARTIN",
+        "first": "LISA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1975-11-21",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "UNITEDHEALTHCARE COMMUNITY PLAN MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "MARTIN",
+        "first": "LISA",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1975-11-21",
+      "sex": "F",
+      "address": {
+        "line1": "5053 CEDAR AVE",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT196945775"
+    },
+    "diagnosis_codes": [
+      "Z12.11",
+      "K63.5",
+      "K57.30"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-01",
+        "date_to": "2026-07-01",
+        "place_of_service": "24",
+        "procedure_code": "45380",
+        "modifiers": [
+          "33"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 1196.0,
+        "units": 1,
+        "rendering_provider_npi": "1040674826"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "270720202",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "HARBOR POINT ENDOSCOPY CENTER",
+      "address": {
+        "line1": "6957 WOODLAND DR",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211-0490"
+      },
+      "npi": "2827918568"
+    },
+    "billing_provider": {
+      "name": "WESTSIDE GASTROENTEROLOGY PA",
+      "address": {
+        "line1": "3284 FOREST PL",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211-3932"
+      },
+      "phone": "(615) 555-0127",
+      "npi": "2643289244"
+    },
+    "total_charge": 1196.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1975-11-21",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "37211",
+        "x12": "37211-0490",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "37211",
+        "x12": "37211-3932",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

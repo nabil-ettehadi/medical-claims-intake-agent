@@ -1,0 +1,240 @@
+{
+  "fields": {
+    "claim_id": "claim_0237",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "NORTHGATE COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "1962 HEALTH PKWY",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202-7956"
+      },
+      "phone": "(303) 555-0128",
+      "npi": "2985061508"
+    },
+    "patient_control_number": "759349892627",
+    "medical_record_number": "4315462",
+    "type_of_bill": "0111",
+    "federal_tax_id": "88-3665044",
+    "statement_period": {
+      "from": "2026-02-15",
+      "through": "2026-02-17"
+    },
+    "patient": {
+      "name": {
+        "last": "SAINT-JOHN",
+        "first": "GEORGE",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5772 OAK BLVD",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      },
+      "date_of_birth": "1948-02-23",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-02-15",
+      "hour": "18",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "15",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4552.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 50,
+        "total_charges": 4576.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 429.48,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 838.97,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 547.38,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 1397.6,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0402",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 709.48,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0412",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 543.34,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2695.58,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 16289.83,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "HUMANA MEDICARE",
+        "health_plan_id": "61101",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "SAINT-JOHN",
+          "first": "GEORGE",
+          "middle_initial": "N",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "H76428425",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "A08.4",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E86.0",
+        "poa": "Y"
+      },
+      {
+        "code": "E87.1",
+        "poa": "Y"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "E66.9",
+        "poa": "Y"
+      },
+      {
+        "code": "I25.10",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.9",
+    "pps_code": "392",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1188313591",
+      "last": "SANCHEZ",
+      "first": "TERRELL"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2276.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "80202",
+        "x12": "80202-7956",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

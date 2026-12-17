@@ -1,0 +1,168 @@
+{
+  "fields": {
+    "claim_id": "claim_0016",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "MAPLEWOOD HEALTH SYSTEM",
+      "address": {
+        "line1": "4430 HEALTH PKWY",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303-0521"
+      },
+      "phone": "(404) 555-0127",
+      "npi": "2159309683"
+    },
+    "patient_control_number": "22655164",
+    "medical_record_number": "MR269175916",
+    "type_of_bill": "0131",
+    "federal_tax_id": "39-7872827",
+    "statement_period": {
+      "from": "2026-09-11",
+      "through": "2026-09-11"
+    },
+    "patient": {
+      "name": {
+        "last": "BROWN",
+        "first": "PATRICIA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "7436 W OAK BLVD APT 310",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "date_of_birth": "2000-12-08",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-09-11",
+        "units": 3,
+        "total_charges": 313.56,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifiers": [
+          "25"
+        ],
+        "rate": null,
+        "service_date": "2026-09-11",
+        "units": 1,
+        "total_charges": 1871.29,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0450",
+        "hcpcs": "12002",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-09-11",
+        "units": 1,
+        "total_charges": 1264.73,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 3449.58,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "OSCAR HEALTH",
+        "health_plan_id": "63705",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "BROWN",
+          "first": "ROSA",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "19",
+        "unique_id": "OSC67380209",
+        "group_name": null,
+        "group_number": "768479"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "S01.81XA",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1994816381",
+      "last": "WALKER",
+      "first": "ANDREW"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "63705",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "COPPERLEAF HOSPITALITY",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "30303",
+        "x12": "30303-0521",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "admission.date",
+        "paper": "2026-09-11",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      },
+      {
+        "field": "admission.hour",
+        "paper": "01",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

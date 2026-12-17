@@ -1,0 +1,167 @@
+{
+  "fields": {
+    "claim_id": "claim_0289",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "NEBRASKA TOTAL CARE",
+      "address": {
+        "line1": "PO BOX 52837",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "257172991209",
+      "name": {
+        "last": "MARTINEZ",
+        "first": "ARTHUR",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "date_of_birth": "1999-10-31",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "NEBRASKA TOTAL CARE MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "MARTINEZ",
+        "first": "ARTHUR",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "date_of_birth": "1999-10-31",
+      "sex": "M",
+      "address": {
+        "line1": "4672 MAGNOLIA TRL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT701409421"
+    },
+    "diagnosis_codes": [
+      "R55",
+      "E86.0",
+      "I10"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-29",
+        "date_to": "2026-04-29",
+        "place_of_service": "23",
+        "procedure_code": "99283",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "E"
+        ],
+        "charges": 334.0,
+        "units": 1,
+        "rendering_provider_npi": "1026407191"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-04-29",
+        "date_to": "2026-04-29",
+        "place_of_service": "23",
+        "procedure_code": "93010",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 37.0,
+        "units": 1,
+        "rendering_provider_npi": "1026407191"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "932163657",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "CEDAR HILLS COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "3279 MONROE AVE",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102-8331"
+      },
+      "npi": "2195571825"
+    },
+    "billing_provider": {
+      "name": "OMAHA EMERGENCY MEDICINE GROUP LLC",
+      "address": {
+        "line1": "4369 JEFFERSON TRL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68114-2696"
+      },
+      "phone": "(402) 555-0103",
+      "npi": "2568405544"
+    },
+    "total_charge": 371.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1999-10-31",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "68102",
+        "x12": "68102-8331",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "68114",
+        "x12": "68114-2696",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "diagnosis_pointer_out_of_range",
+        "location": "Box 24E line 1",
+        "field_path": "service_lines[0].diagnosis_pointers",
+        "printed_value": [
+          "A",
+          "B",
+          "E"
+        ],
+        "expected_value": [
+          "A",
+          "B",
+          "C"
+        ],
+        "description": "Diagnosis pointer 'E' refers to a diagnosis that is not listed in box 21."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

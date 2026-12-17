@@ -1,0 +1,268 @@
+{
+  "fields": {
+    "claim_id": "claim_0207",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "WESTSIDE MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "2045 HOSPITAL DR",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53215-0512"
+      },
+      "phone": "(414) 555-0118",
+      "npi": "2221898309"
+    },
+    "patient_control_number": "1234932854",
+    "medical_record_number": "M072494250",
+    "type_of_bill": "0111",
+    "federal_tax_id": "83-1192055",
+    "statement_period": {
+      "from": "2026-07-21",
+      "through": "2026-07-25"
+    },
+    "patient": {
+      "name": {
+        "last": "MITCHELL",
+        "first": "MATEO",
+        "middle_initial": "B",
+        "suffix": "II"
+      },
+      "address": {
+        "line1": "7019 JACKSON LN",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53222"
+      },
+      "date_of_birth": "1954-12-03",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-07-21",
+      "hour": "03",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "18",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 4.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 6984.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0200",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 5848.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 32,
+        "total_charges": 1176.96,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 16,
+        "total_charges": 960.48,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0278",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 5914.09,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 1246.56,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 581.48,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2604.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0481",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 19473.08,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 44789.45,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MEDICARE PART A",
+        "health_plan_id": "83948",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "MITCHELL",
+          "first": "MATEO",
+          "middle_initial": "B",
+          "suffix": "II"
+        },
+        "relationship_code": "18",
+        "unique_id": "5N49XK6AD65",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "I21.4",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E11.9",
+        "poa": "Y"
+      },
+      {
+        "code": "N17.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      },
+      {
+        "code": "Z95.1",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "R07.9",
+    "pps_code": "322",
+    "principal_procedure": {
+      "code": "027034Z",
+      "date": "2026-07-22"
+    },
+    "other_procedures": [
+      {
+        "code": "4A023N7",
+        "date": "2026-07-22"
+      }
+    ],
+    "attending_provider": {
+      "npi": "1521835136",
+      "last": "BENNETT",
+      "first": "MATTHEW"
+    },
+    "operating_provider": {
+      "npi": "1521835136",
+      "last": "BENNETT",
+      "first": "MATTHEW"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "83948",
+        "rule": "payer_id"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2328.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "service_lines[1].rate",
+        "paper": 5848.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "53215",
+        "x12": "53215-0512",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

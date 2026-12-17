@@ -1,0 +1,178 @@
+{
+  "fields": {
+    "claim_id": "claim_0163",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "PRESBYTERIAN TURQUOISE CARE",
+      "address": {
+        "line1": "PO BOX 33163",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "157317549",
+      "name": {
+        "last": "MENSAH",
+        "first": "JOSEPH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1962-01-03",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "PRESBYTERIAN TURQUOISE CARE MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "MENSAH",
+        "first": "JOSEPH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1962-01-03",
+      "sex": "M",
+      "address": {
+        "line1": "5711 BROAD LN APT 232",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT15350389"
+    },
+    "diagnosis_codes": [
+      "I12.9",
+      "N18.4",
+      "E78.5"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-05",
+        "date_to": "2026-06-05",
+        "place_of_service": "11",
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "charges": 232.0,
+        "units": 1,
+        "rendering_provider_npi": "1049566262"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-06-05",
+        "date_to": "2026-06-05",
+        "place_of_service": "11",
+        "procedure_code": "80048",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 47.0,
+        "units": 1,
+        "rendering_provider_npi": "1049566262"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-06-05",
+        "date_to": "2026-06-05",
+        "place_of_service": "11",
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "D"
+        ],
+        "charges": 17.0,
+        "units": 1,
+        "rendering_provider_npi": "1049566262"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "820003921",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "ALBUQUERQUE INTERNAL MEDICINE ASSOCIATES INC",
+      "address": {
+        "line1": "9009 BROAD TRL",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102-7889"
+      },
+      "phone": "(505) 555-0145",
+      "npi": "2269455426"
+    },
+    "total_charge": 296.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1962-01-03",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "ALBUQUERQUE INTERNAL MEDICINE ASSOCIATES INC",
+          "address": {
+            "line1": "9009 BROAD TRL",
+            "line2": null,
+            "city": "ALBUQUERQUE",
+            "state": "NM",
+            "zip": "87102"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "87102",
+        "x12": "87102-7889",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "diagnosis_pointer_out_of_range",
+        "location": "Box 24E line 3",
+        "field_path": "service_lines[2].diagnosis_pointers",
+        "printed_value": [
+          "D"
+        ],
+        "expected_value": [
+          "A"
+        ],
+        "description": "Diagnosis pointer 'D' refers to a diagnosis that is not listed in box 21."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

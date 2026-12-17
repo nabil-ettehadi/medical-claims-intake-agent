@@ -1,0 +1,173 @@
+{
+  "fields": {
+    "claim_id": "claim_0101",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JH)",
+      "address": {
+        "line1": "PO BOX 597357",
+        "line2": null,
+        "city": "MECHANICSBURG",
+        "state": "PA",
+        "zip": "17055"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "5JC2N93CX39",
+      "name": {
+        "last": "JONES",
+        "first": "OLIVIA",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "date_of_birth": "1938-10-18",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "JONES",
+        "first": "OLIVIA",
+        "middle_initial": "R",
+        "suffix": null
+      },
+      "date_of_birth": "1938-10-18",
+      "sex": "F",
+      "address": {
+        "line1": "6657 ADAMS CT",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT24234354"
+    },
+    "diagnosis_codes": [
+      "I48.91",
+      "I25.10",
+      "E66.9"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-18",
+        "date_to": "2026-03-18",
+        "place_of_service": "11",
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "charges": 305.0,
+        "units": 1,
+        "rendering_provider_npi": "1943977417"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-03-18",
+        "date_to": "2026-03-18",
+        "place_of_service": "11",
+        "procedure_code": "93000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 96.0,
+        "units": 1,
+        "rendering_provider_npi": "1943977417"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "350837173",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "AUSTIN HEART AND VASCULAR",
+      "address": {
+        "line1": "490 S MONROE BLVD",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78745-5262"
+      },
+      "phone": "(512) 555-0142",
+      "npi": "2851414823"
+    },
+    "total_charge": 401.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "JONES",
+          "first": "OLIVIA",
+          "middle_initial": "R",
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1938-10-18",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "AUSTIN HEART AND VASCULAR",
+          "address": {
+            "line1": "490 S MONROE BLVD",
+            "line2": null,
+            "city": "AUSTIN",
+            "state": "TX",
+            "zip": "78745"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "78745",
+        "x12": "78745-5262",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

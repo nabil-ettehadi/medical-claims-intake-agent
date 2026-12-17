@@ -1,0 +1,294 @@
+{
+  "fields": {
+    "claim_id": "claim_0277",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "ST SEBASTIAN HOSPITAL",
+      "address": {
+        "line1": "6052 WOODLAND RD",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33612-7887"
+      },
+      "phone": "(813) 555-0113",
+      "npi": "2293284701"
+    },
+    "patient_control_number": "35712757",
+    "medical_record_number": "MR03125935",
+    "type_of_bill": "0111",
+    "federal_tax_id": "35-3621683",
+    "statement_period": {
+      "from": "2026-06-22",
+      "through": "2026-06-25"
+    },
+    "patient": {
+      "name": {
+        "last": "COHEN",
+        "first": "CHLOE",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "4831 OAK AVE",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33602"
+      },
+      "date_of_birth": "1950-11-30",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-06-22",
+      "hour": "13",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "12",
+    "patient_discharge_status": "62",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 8151.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 12,
+        "total_charges": 2137.56,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 18,
+        "total_charges": 1300.68,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 3846.74,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 1016.3,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0351",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2546.38,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0420",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 1142.25,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0424",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 353.73,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0434",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 387.43,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0440",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 720.72,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3501.13,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0610",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3288.69,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 28392.61,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MEDICARE PART A",
+        "health_plan_id": "42805",
+        "prior_payments": null
+      },
+      {
+        "name": "MUTUAL OF OMAHA",
+        "health_plan_id": "56157",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "COHEN",
+          "first": "CHLOE",
+          "middle_initial": "S",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "2YU5TW9PW38",
+        "group_name": null,
+        "group_number": null
+      },
+      {
+        "name": {
+          "last": "COHEN",
+          "first": "CHLOE",
+          "middle_initial": "S",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "266502347",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "I63.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "N17.9",
+        "poa": "Y"
+      },
+      {
+        "code": "E03.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "I63.9",
+    "pps_code": "065",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1153726959",
+      "last": "REYES",
+      "first": "RUTH"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "42805",
+        "rule": "payer_id"
+      },
+      {
+        "field": "payers[1].health_plan_id",
+        "paper": null,
+        "x12": "56157",
+        "rule": "payer_id"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2717.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "33612",
+        "x12": "33612-7887",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

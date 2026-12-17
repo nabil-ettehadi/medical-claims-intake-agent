@@ -1,0 +1,167 @@
+{
+  "fields": {
+    "claim_id": "claim_0279",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF)",
+      "address": {
+        "line1": "PO BOX 821850",
+        "line2": null,
+        "city": "FARGO",
+        "state": "ND",
+        "zip": "58108"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "2PW3G42YE78",
+      "name": {
+        "last": "THOMPSON",
+        "first": "SARAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1950-12-23",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "THOMPSON",
+        "first": "SARAH",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1950-12-23",
+      "sex": "F",
+      "address": {
+        "line1": "4065 SPRING RD",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83706"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A58119983"
+    },
+    "diagnosis_codes": [
+      "R07.9"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-09-18",
+        "date_to": "2026-09-18",
+        "place_of_service": "23",
+        "procedure_code": "71046",
+        "modifiers": [
+          "26"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 67.0,
+        "units": 1,
+        "rendering_provider_npi": "1993731185"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "MASON JAMES",
+      "npi": "1206687976"
+    },
+    "federal_tax_id": {
+      "number": "411198019",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "ST ELIAS HOSPITAL",
+      "address": {
+        "line1": "1491 WELLNESS WAY",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709-2388"
+      },
+      "npi": "2545696835"
+    },
+    "billing_provider": {
+      "name": "BOISE IMAGING PHYSICIANS",
+      "address": {
+        "line1": "3759 E PRAIRIE AVE",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702-2381"
+      },
+      "phone": "(208) 555-0111",
+      "npi": "2818359202"
+    },
+    "total_charge": 67.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "THOMPSON",
+          "first": "SARAH",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1950-12-23",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "MASON JAMES NP",
+        "x12": "MASON JAMES",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "83709",
+        "x12": "83709-2388",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "83702",
+        "x12": "83702-2381",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "fields": {
+    "claim_id": "claim_0083",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "PEACH STATE HEALTH PLAN",
+      "address": {
+        "line1": "PO BOX 787272",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "1892936584",
+      "name": {
+        "last": "WHITE",
+        "first": "ANDREW",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1961-04-14",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "PEACH STATE HEALTH PLAN MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "WHITE",
+        "first": "ANDREW",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1961-04-14",
+      "sex": "M",
+      "address": {
+        "line1": "8389 LAKE DR",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT42875844"
+    },
+    "diagnosis_codes": [
+      "I10"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "81",
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 73.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "81",
+        "procedure_code": "80061",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 68.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-01-23",
+        "date_to": "2026-01-23",
+        "place_of_service": "81",
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 19.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "JOSHUA W HUSSAIN",
+      "npi": "1542655232"
+    },
+    "federal_tax_id": {
+      "number": "627148641",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "SILVER CREEK DIAGNOSTIC LABORATORIES PC",
+      "address": {
+        "line1": "4047 FRANKLIN LN",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30318-0038"
+      },
+      "phone": "(404) 555-0102",
+      "npi": "2280975089"
+    },
+    "total_charge": 160.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1961-04-14",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "JOSHUA W HUSSAIN MD",
+        "x12": "JOSHUA W HUSSAIN",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "SILVER CREEK DIAGNOSTIC LABORATORIES PC",
+          "address": {
+            "line1": "4047 FRANKLIN LN",
+            "line2": null,
+            "city": "ATLANTA",
+            "state": "GA",
+            "zip": "30318"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "30318",
+        "x12": "30318-0038",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

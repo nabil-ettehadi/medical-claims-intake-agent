@@ -1,0 +1,142 @@
+{
+  "fields": {
+    "claim_id": "claim_0006",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
+      "address": {
+        "line1": "PO BOX 69559",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "908416776",
+      "name": {
+        "last": "HUSSAIN",
+        "first": "PATRICIA",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1963-11-16",
+      "sex": "F",
+      "policy_group_or_feca_number": "750742",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "HUSSAIN",
+        "first": "PATRICIA",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1963-11-16",
+      "sex": "F",
+      "address": {
+        "line1": "7053 FAIRVIEW CT",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83702"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT80957477"
+    },
+    "diagnosis_codes": [
+      "L57.0",
+      "D49.2",
+      "L82.1"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-19",
+        "date_to": "2026-02-19",
+        "place_of_service": "11",
+        "procedure_code": "17000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 171.0,
+        "units": 1,
+        "rendering_provider_npi": "1355603790"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-19",
+        "date_to": "2026-02-19",
+        "place_of_service": "11",
+        "procedure_code": "17003",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 243.0,
+        "units": 9,
+        "rendering_provider_npi": "1355603790"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-19",
+        "date_to": "2026-02-19",
+        "place_of_service": "11",
+        "procedure_code": "11102",
+        "modifiers": [
+          "59"
+        ],
+        "diagnosis_pointers": [
+          "B"
+        ],
+        "charges": 223.0,
+        "units": 1,
+        "rendering_provider_npi": "1355603790"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "587790862",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "BOISE SKIN AND CANCER CENTER PLLC",
+      "address": {
+        "line1": "6408 MEADOWBROOK CT",
+        "line2": null,
+        "city": "BOISE",
+        "state": "ID",
+        "zip": "83709-3667"
+      },
+      "phone": "(208) 555-0131",
+      "npi": "2038181527"
+    },
+    "total_charge": 637.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "UHC OPTIONS PPO",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "83709",
+        "x12": "83709-3667",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

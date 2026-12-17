@@ -1,0 +1,159 @@
+{
+  "fields": {
+    "claim_id": "claim_0226",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JF)",
+      "address": {
+        "line1": "PO BOX 05959",
+        "line2": null,
+        "city": "FARGO",
+        "state": "ND",
+        "zip": "58108"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "7EV5DX6XV71",
+      "name": {
+        "last": "RODRIGUEZ",
+        "first": "PRIYA",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1936-02-03",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "RODRIGUEZ",
+        "first": "PRIYA",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "date_of_birth": "1936-02-03",
+      "sex": "F",
+      "address": {
+        "line1": "4162 HIGHLAND RD",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85032"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A37338152"
+    },
+    "diagnosis_codes": [
+      "I10",
+      "E66.9",
+      "F17.210"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-15",
+        "date_to": "2026-10-15",
+        "place_of_service": "11",
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "charges": 225.0,
+        "units": 1,
+        "rendering_provider_npi": "1439678735"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "821825451",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PRAIRIE VIEW INTERNAL MEDICINE LLC",
+      "address": {
+        "line1": "5582 GROVE BLVD",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85016-6960"
+      },
+      "phone": "(602) 555-0103",
+      "npi": "2673745297"
+    },
+    "total_charge": 225.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "RODRIGUEZ",
+          "first": "PRIYA",
+          "middle_initial": "H",
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1936-02-03",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "PRAIRIE VIEW INTERNAL MEDICINE LLC",
+          "address": {
+            "line1": "5582 GROVE BLVD",
+            "line2": null,
+            "city": "PHOENIX",
+            "state": "AZ",
+            "zip": "85016"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "85016",
+        "x12": "85016-6960",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

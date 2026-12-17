@@ -1,0 +1,261 @@
+{
+  "fields": {
+    "claim_id": "claim_0095",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "EASTWOOD REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "2019 E SUNSET WAY",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303-7128"
+      },
+      "phone": "(404) 555-0126",
+      "npi": "2913074128"
+    },
+    "patient_control_number": "691198761",
+    "medical_record_number": "M7417907",
+    "type_of_bill": "0111",
+    "federal_tax_id": "20-6094601",
+    "statement_period": {
+      "from": "2026-04-25",
+      "through": "2026-04-28"
+    },
+    "patient": {
+      "name": {
+        "last": "WRIGHT",
+        "first": "MICHELLE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "7636 MARKET TRL",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "date_of_birth": "1968-04-17",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-04-25",
+      "hour": "07",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "09",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 5580.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 3441.09,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 615.64,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 16,
+        "total_charges": 1291.52,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 536.62,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0324",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 1001.46,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0402",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 861.15,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2869.19,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0480",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 5569.88,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0921",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 1064.21,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 22830.76,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "CIGNA HEALTHCARE",
+        "health_plan_id": "62308",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "GUTIERREZ",
+          "first": "ROBERT",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "01",
+        "unique_id": "U6523763001",
+        "group_name": null,
+        "group_number": "6739104"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "I13.0",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I50.23",
+        "poa": "Y"
+      },
+      {
+        "code": "N18.4",
+        "poa": "Y"
+      },
+      {
+        "code": "N17.9",
+        "poa": "Y"
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
+      },
+      {
+        "code": "G47.33",
+        "poa": "Y"
+      },
+      {
+        "code": "E11.22",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "I13.0",
+    "pps_code": "291",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1689530875",
+      "last": "CAMPBELL",
+      "first": "PRIYA"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "insureds[0].group_name",
+        "paper": "LAKESHORE RETAIL GROUP",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 1860.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "30303",
+        "x12": "30303-7128",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "fields": {
+    "claim_id": "claim_0137",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "SILVER CREEK REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "3438 E MILL PL",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27615-3160"
+      },
+      "phone": "(919) 555-0130",
+      "npi": "2770586669"
+    },
+    "patient_control_number": "92183568",
+    "medical_record_number": "MR977576",
+    "type_of_bill": "0111",
+    "federal_tax_id": "86-0606530",
+    "statement_period": {
+      "from": "2026-02-18",
+      "through": "2026-02-21"
+    },
+    "patient": {
+      "name": {
+        "last": "CHEN",
+        "first": "STEVEN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "6264 PRAIRIE TRL",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27601"
+      },
+      "date_of_birth": "1972-04-04",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-02-18",
+      "hour": "13",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "09",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 5396.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0200",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 6776.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 21,
+        "total_charges": 1825.95,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 918.12,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 1881.95,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0278",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 6142.78,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 998.88,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 284.49,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3098.58,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0481",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 26115.89,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0730",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 555.0,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 53993.64,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "OSCAR HEALTH",
+        "health_plan_id": "63705",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "CHEN",
+          "first": "STEVEN",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "OSC51323916",
+        "group_name": null,
+        "group_number": "037917"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "I21.4",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "Z79.01",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "R07.9",
+    "pps_code": "322",
+    "principal_procedure": {
+      "code": "027034Z",
+      "date": "2026-02-19"
+    },
+    "other_procedures": [
+      {
+        "code": "4A023N7",
+        "date": "2026-02-19"
+      }
+    ],
+    "attending_provider": {
+      "npi": "1270481462",
+      "last": "ANDERSON",
+      "first": "GLORIA"
+    },
+    "operating_provider": {
+      "npi": "1270481462",
+      "last": "ANDERSON",
+      "first": "GLORIA"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "63705",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "CITY OF RIVERTON",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2698.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "service_lines[1].rate",
+        "paper": 6776.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "27615",
+        "x12": "27615-3160",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

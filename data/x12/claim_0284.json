@@ -1,0 +1,241 @@
+{
+  "fields": {
+    "claim_id": "claim_0284",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "ST MATTHIAS HOSPITAL",
+      "address": {
+        "line1": "1131 E CHESTNUT LN",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102-0177"
+      },
+      "phone": "(505) 555-0127",
+      "npi": "2532329432"
+    },
+    "patient_control_number": "6152465070",
+    "medical_record_number": "M29657526",
+    "type_of_bill": "0111",
+    "federal_tax_id": "91-6753025",
+    "statement_period": {
+      "from": "2026-04-14",
+      "through": "2026-04-17"
+    },
+    "patient": {
+      "name": {
+        "last": "FLORES",
+        "first": "ANA",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "868 RIVER PL",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87110"
+      },
+      "date_of_birth": "1944-01-02",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-04-14",
+      "hour": "04",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "16",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 7767.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 26,
+        "total_charges": 2591.16,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 1080.16,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 1076.2,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 721.65,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 201.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0310",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 710.3,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3629.33,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0750",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3593.31,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 21370.11,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MEDICARE PART A",
+        "health_plan_id": "82779",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "FLORES",
+          "first": "ANA",
+          "middle_initial": "W",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "7PT4PG0NW62",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "K92.2",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E86.0",
+        "poa": "N"
+      },
+      {
+        "code": "F41.1",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "K92.2",
+    "pps_code": "379",
+    "principal_procedure": {
+      "code": "0DB68ZX",
+      "date": "2026-04-14"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1232929897",
+      "last": "HUSSAIN",
+      "first": "NOAH"
+    },
+    "operating_provider": {
+      "npi": "1221462777",
+      "last": "PARK",
+      "first": "AMANDA"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "82779",
+        "rule": "payer_id"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2589.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "87102",
+        "x12": "87102-0177",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

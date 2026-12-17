@@ -1,0 +1,181 @@
+{
+  "fields": {
+    "claim_id": "claim_0174",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "AETNA MEDICARE",
+      "address": {
+        "line1": "PO BOX 95000",
+        "line2": null,
+        "city": "LEXINGTON",
+        "state": "KY",
+        "zip": "40512"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W573303811",
+      "name": {
+        "last": "WANG",
+        "first": "KEISHA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1952-02-16",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "AETNA MEDICARE PREMIER PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "WANG",
+        "first": "KEISHA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1952-02-16",
+      "sex": "F",
+      "address": {
+        "line1": "6998 ADAMS RD",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64111"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT7716263"
+    },
+    "diagnosis_codes": [
+      "F41.1",
+      "F17.210"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-15",
+        "date_to": "2026-05-15",
+        "place_of_service": "10",
+        "procedure_code": "90832",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 165.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-26",
+        "date_to": "2026-05-26",
+        "place_of_service": "10",
+        "procedure_code": "90834",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 236.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-06-01",
+        "date_to": "2026-06-01",
+        "place_of_service": "10",
+        "procedure_code": "90834",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 236.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-06-08",
+        "date_to": "2026-06-08",
+        "place_of_service": "10",
+        "procedure_code": "90834",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 236.0,
+        "units": 1,
+        "rendering_provider_npi": null
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "848653960",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "FATIMA JENSEN",
+      "address": {
+        "line1": "6711 HICKORY CT",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64106-0610"
+      },
+      "phone": "(816) 555-0100",
+      "npi": "1172963427"
+    },
+    "total_charge": 873.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "FATIMA JENSEN PSYD",
+          "address": {
+            "line1": "6711 HICKORY CT",
+            "line2": null,
+            "city": "KANSAS CITY",
+            "state": "MO",
+            "zip": "64106"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "64106",
+        "x12": "64106-0610",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.name",
+        "paper": "FATIMA JENSEN PSYD",
+        "x12": "FATIMA JENSEN",
+        "rule": "no_credential"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "fields": {
+    "claim_id": "claim_0018",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "UCARE",
+      "address": {
+        "line1": "PO BOX 54750",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "308449815995",
+      "name": {
+        "last": "AL-RASHID",
+        "first": "EMMA",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1981-07-24",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "UCARE MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "AL-RASHID",
+        "first": "EMMA",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1981-07-24",
+      "sex": "F",
+      "address": {
+        "line1": "6289 RIVER CT",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55407"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT860428053"
+    },
+    "diagnosis_codes": [
+      "E11.40",
+      "E66.9",
+      "Z68.30",
+      "E78.5"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-23",
+        "date_to": "2026-10-23",
+        "place_of_service": "11",
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "charges": 185.0,
+        "units": 1,
+        "rendering_provider_npi": "1281443493"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-10-23",
+        "date_to": "2026-10-23",
+        "place_of_service": "11",
+        "procedure_code": "83036",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 55.0,
+        "units": 1,
+        "rendering_provider_npi": "1281443493"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-10-23",
+        "date_to": "2026-10-23",
+        "place_of_service": "11",
+        "procedure_code": "80061",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "D"
+        ],
+        "charges": 70.0,
+        "units": 1,
+        "rendering_provider_npi": "1281443493"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-10-23",
+        "date_to": "2026-10-23",
+        "place_of_service": "11",
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 20.0,
+        "units": 1,
+        "rendering_provider_npi": "1281443493"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "865125225",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "MINNEAPOLIS FAMILY MEDICINE",
+      "address": {
+        "line1": "4232 PRAIRIE LN",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419-0428"
+      },
+      "phone": "(612) 555-0133",
+      "npi": "2780486314"
+    },
+    "total_charge": 330.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1981-07-24",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "MINNEAPOLIS FAMILY MEDICINE",
+          "address": {
+            "line1": "4232 PRAIRIE LN",
+            "line2": null,
+            "city": "MINNEAPOLIS",
+            "state": "MN",
+            "zip": "55419"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "55419",
+        "x12": "55419-0428",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

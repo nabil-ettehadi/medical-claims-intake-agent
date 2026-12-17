@@ -1,0 +1,132 @@
+{
+  "fields": {
+    "claim_id": "claim_0126",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "ROCKY MOUNTAIN HEALTH PLANS",
+      "address": {
+        "line1": "PO BOX 97855",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "0734162720",
+      "name": {
+        "last": "REYES",
+        "first": "MEI",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1968-05-28",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "ROCKY MOUNTAIN HEALTH PLANS MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "REYES",
+        "first": "MEI",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1968-05-28",
+      "sex": "F",
+      "address": {
+        "line1": "2707 HIGH RD",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "16551097"
+    },
+    "diagnosis_codes": [
+      "R55"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-21",
+        "date_to": "2026-03-21",
+        "place_of_service": "23",
+        "procedure_code": "99284",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 468.0,
+        "units": 1,
+        "rendering_provider_npi": "1228833269"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "454358399",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "ST GABRIEL HOSPITAL",
+      "address": {
+        "line1": "1406 WELLNESS WAY",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202-2066"
+      },
+      "npi": "2837509852"
+    },
+    "billing_provider": {
+      "name": "DENVER EMERGENCY MEDICINE GROUP INC",
+      "address": {
+        "line1": "4629 ELM RD",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80205-5647"
+      },
+      "phone": "(303) 555-0146",
+      "npi": "2928184698"
+    },
+    "total_charge": 468.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1968-05-28",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "80202",
+        "x12": "80202-2066",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "80205",
+        "x12": "80205-5647",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

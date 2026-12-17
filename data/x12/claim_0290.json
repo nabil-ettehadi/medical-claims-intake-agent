@@ -1,0 +1,179 @@
+{
+  "fields": {
+    "claim_id": "claim_0290",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "LAKEVIEW COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "7527 WILLOW AVE",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085-6794"
+      },
+      "phone": "(614) 555-0131",
+      "npi": "2886604984"
+    },
+    "patient_control_number": "168094809645",
+    "medical_record_number": "MR619980",
+    "type_of_bill": "0131",
+    "federal_tax_id": "95-3269839",
+    "statement_period": {
+      "from": "2026-01-27",
+      "through": "2026-01-27"
+    },
+    "patient": {
+      "name": {
+        "last": "WATSON",
+        "first": "JUAN",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "address": {
+        "line1": "2876 JEFFERSON LN UNIT 328",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215"
+      },
+      "date_of_birth": "1964-05-25",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-01-27",
+        "units": 3,
+        "total_charges": 228.12,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0272",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-01-27",
+        "units": 1,
+        "total_charges": 109.53,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0370",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-01-27",
+        "units": 1,
+        "total_charges": 2779.04,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0710",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-01-27",
+        "units": 1,
+        "total_charges": 1982.56,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0750",
+        "hcpcs": "45378",
+        "modifiers": [
+          "33"
+        ],
+        "rate": null,
+        "service_date": "2026-01-27",
+        "units": 1,
+        "total_charges": 3081.16,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 8180.41,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "CIGNA HEALTHCARE",
+        "health_plan_id": "62308",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WATSON",
+          "first": "JUAN",
+          "middle_initial": "M",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "U1118009501",
+        "group_name": null,
+        "group_number": "7122732"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "Z12.11",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1609937184",
+      "last": "TAYLOR",
+      "first": "CARLOS"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1406655716",
+        "last": "JOHNSON",
+        "first": "FATIMA"
+      }
+    ]
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "insureds[0].group_name",
+        "paper": "LAKESHORE RETAIL GROUP",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "43085",
+        "x12": "43085-6794",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

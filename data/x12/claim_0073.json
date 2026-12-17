@@ -1,0 +1,132 @@
+{
+  "fields": {
+    "claim_id": "claim_0073",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+      "address": {
+        "line1": "PO BOX 14517",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40201"
+      }
+    },
+    "insurance_type": "TRICARE",
+    "insured": {
+      "id": "23121876240",
+      "name": {
+        "last": "NELSON",
+        "first": "DEBORAH",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "date_of_birth": "1977-12-24",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "TRICARE SELECT"
+    },
+    "patient": {
+      "name": {
+        "last": "NELSON",
+        "first": "DEBORAH",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "date_of_birth": "1977-12-24",
+      "sex": "F",
+      "address": {
+        "line1": "4492 PRAIRIE RD",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A766425"
+    },
+    "diagnosis_codes": [
+      "R55"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-20",
+        "date_to": "2026-03-20",
+        "place_of_service": "22",
+        "procedure_code": "70450",
+        "modifiers": [
+          "26"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 130.0,
+        "units": 1,
+        "rendering_provider_npi": "1085622128"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "JOAN MITCHELL",
+      "npi": "1464751605"
+    },
+    "federal_tax_id": {
+      "number": "712931349",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "ST DOMINIC HOSPITAL",
+      "address": {
+        "line1": "3536 MEDICAL CENTER DR",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237-2629"
+      },
+      "npi": "2309269621"
+    },
+    "billing_provider": {
+      "name": "OAK PARK RADIOLOGY ASSOCIATES LLC",
+      "address": {
+        "line1": "7786 PINE AVE",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15213-1739"
+      },
+      "phone": "(412) 555-0126",
+      "npi": "2502136809"
+    },
+    "total_charge": 130.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "referring_provider.name",
+        "paper": "JOAN MITCHELL NP",
+        "x12": "JOAN MITCHELL",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "15237",
+        "x12": "15237-2629",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "15213",
+        "x12": "15213-1739",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

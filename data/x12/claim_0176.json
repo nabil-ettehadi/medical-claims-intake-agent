@@ -1,0 +1,129 @@
+{
+  "fields": {
+    "claim_id": "claim_0176",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "CIGNA HEALTHCARE",
+      "address": {
+        "line1": "PO BOX 54418",
+        "line2": null,
+        "city": "CHATTANOOGA",
+        "state": "TN",
+        "zip": "37422"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "U8066482901",
+      "name": {
+        "last": "JONES",
+        "first": "NGOC",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1983-10-09",
+      "sex": "F",
+      "policy_group_or_feca_number": "1543153",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "JONES",
+        "first": "NGOC",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1983-10-09",
+      "sex": "F",
+      "address": {
+        "line1": "3570 E PARK BLVD",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95823"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "238560630"
+    },
+    "diagnosis_codes": [
+      "S52.501A",
+      "W01.0XXA"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-26",
+        "date_to": "2026-08-26",
+        "place_of_service": "20",
+        "procedure_code": "25600",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 712.0,
+        "units": 1,
+        "rendering_provider_npi": "1645484662"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-26",
+        "date_to": "2026-08-26",
+        "place_of_service": "20",
+        "procedure_code": "73110",
+        "modifiers": [
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 206.0,
+        "units": 1,
+        "rendering_provider_npi": "1645484662"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "935410905",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "SILVER CREEK ORTHOPEDIC GROUP PA",
+      "address": {
+        "line1": "9339 MILL LN",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95823-0502"
+      },
+      "phone": "(916) 555-0147",
+      "npi": "2790382628"
+    },
+    "total_charge": 918.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "CIGNA OPEN ACCESS PLUS",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "95823",
+        "x12": "95823-0502",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

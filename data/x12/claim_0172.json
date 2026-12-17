@@ -1,0 +1,130 @@
+{
+  "fields": {
+    "claim_id": "claim_0172",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "PRESBYTERIAN TURQUOISE CARE",
+      "address": {
+        "line1": "PO BOX 66171",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "5037820256",
+      "name": {
+        "last": "TAYLOR",
+        "first": "BRIAN",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1989-07-02",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "PRESBYTERIAN TURQUOISE CARE MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "TAYLOR",
+        "first": "BRIAN",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1989-07-02",
+      "sex": "M",
+      "address": {
+        "line1": "4392 FAIRVIEW CT",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A3368590"
+    },
+    "diagnosis_codes": [
+      "Z23"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-05-26",
+        "date_to": "2026-05-26",
+        "place_of_service": "11",
+        "procedure_code": "90471",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 39.0,
+        "units": 1,
+        "rendering_provider_npi": "1109214530"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-05-26",
+        "date_to": "2026-05-26",
+        "place_of_service": "11",
+        "procedure_code": "90715",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 79.0,
+        "units": 1,
+        "rendering_provider_npi": "1109214530"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "824891943",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "WILLIAMS FAMILY PRACTICE LLC",
+      "address": {
+        "line1": "3281 UNION AVE",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102-5979"
+      },
+      "phone": "(505) 555-0132",
+      "npi": "2322583792"
+    },
+    "total_charge": 118.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1989-07-02",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "87102",
+        "x12": "87102-5979",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

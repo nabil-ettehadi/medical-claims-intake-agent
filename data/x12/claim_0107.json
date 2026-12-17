@@ -1,0 +1,270 @@
+{
+  "fields": {
+    "claim_id": "claim_0107",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "LAKEVIEW MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "552 CEDAR AVE",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68102-2812"
+      },
+      "phone": "(402) 555-0146",
+      "npi": "2656294867"
+    },
+    "patient_control_number": "148804358543",
+    "medical_record_number": "MR2563276",
+    "type_of_bill": "0111",
+    "federal_tax_id": "39-6185384",
+    "statement_period": {
+      "from": "2026-08-10",
+      "through": "2026-08-13"
+    },
+    "patient": {
+      "name": {
+        "last": "GUTIERREZ",
+        "first": "PAUL",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6853 ORCHARD DR",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
+      },
+      "date_of_birth": "1963-08-06",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-08-10",
+      "hour": "08",
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": "15",
+    "patient_discharge_status": "03",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 3.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 5850.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 993.7,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 10,
+        "total_charges": 1151.5,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 631.28,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0278",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 9441.9,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 222.04,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 896.56,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0320",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 453.65,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0360",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 7592.03,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0370",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3642.79,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0420",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 1049.64,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0424",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 414.37,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 13,
+        "revenue_code": "0710",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2433.57,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 34773.03,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "NEBRASKA TOTAL CARE",
+        "health_plan_id": "63934",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "GUTIERREZ",
+          "first": "PAUL",
+          "middle_initial": "M",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "5345168277",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "M16.12",
+      "poa": "Y"
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": "M16.12",
+    "pps_code": "470",
+    "principal_procedure": {
+      "code": "0SRB0J9",
+      "date": "2026-08-10"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1168751422",
+      "last": "WHITE",
+      "first": "SHIRLEY"
+    },
+    "operating_provider": {
+      "npi": "1168751422",
+      "last": "WHITE",
+      "first": "SHIRLEY"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "service_lines[0].rate",
+        "paper": 1950.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "68102",
+        "x12": "68102-2812",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

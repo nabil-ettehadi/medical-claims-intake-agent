@@ -1,0 +1,136 @@
+{
+  "fields": {
+    "claim_id": "claim_0161",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "UNITEDHEALTHCARE MEDICARE",
+      "address": {
+        "line1": "PO BOX 52801",
+        "line2": null,
+        "city": "SALT LAKE CITY",
+        "state": "UT",
+        "zip": "84130"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "941656118",
+      "name": {
+        "last": "BENNETT",
+        "first": "ANA",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1958-01-28",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "AARP MEDICARE ADVANTAGE HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "BENNETT",
+        "first": "ANA",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1958-01-28",
+      "sex": "F",
+      "address": {
+        "line1": "7039 MEADOW PL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "4155464"
+    },
+    "diagnosis_codes": [
+      "I48.91",
+      "Z79.01"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-05",
+        "date_to": "2026-08-05",
+        "place_of_service": "11",
+        "procedure_code": "99215",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 395.0,
+        "units": 1,
+        "rendering_provider_npi": "1245008192"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-05",
+        "date_to": "2026-08-05",
+        "place_of_service": "11",
+        "procedure_code": "93000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 88.0,
+        "units": 1,
+        "rendering_provider_npi": "1245008192"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "358725525",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PRAIRIE VIEW CARDIOLOGY ASSOCIATES PC",
+      "address": {
+        "line1": "7506 E MADISON PL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21218-1531"
+      },
+      "phone": "(410) 555-0146",
+      "npi": "2279244836"
+    },
+    "total_charge": 483.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "PRAIRIE VIEW CARDIOLOGY ASSOCIATES PC",
+          "address": {
+            "line1": "7506 E MADISON PL",
+            "line2": null,
+            "city": "BALTIMORE",
+            "state": "MD",
+            "zip": "21218"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "21218",
+        "x12": "21218-1531",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

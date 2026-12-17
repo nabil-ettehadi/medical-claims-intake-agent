@@ -1,0 +1,159 @@
+{
+  "fields": {
+    "claim_id": "claim_0185",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "PRAIRIE VIEW COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "884 HILL ST",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97229-9037"
+      },
+      "phone": "(503) 555-0126",
+      "npi": "2746365362"
+    },
+    "patient_control_number": "99074278262",
+    "medical_record_number": "MR736985",
+    "type_of_bill": "0131",
+    "federal_tax_id": "88-7142986",
+    "statement_period": {
+      "from": "2026-03-23",
+      "through": "2026-03-23"
+    },
+    "patient": {
+      "name": {
+        "last": "HALL",
+        "first": "CHLOE",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "address": {
+        "line1": "5395 S LINCOLN CT",
+        "line2": null,
+        "city": "PORTLAND",
+        "state": "OR",
+        "zip": "97229"
+      },
+      "date_of_birth": "1943-02-12",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0300",
+        "hcpcs": "81003",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-23",
+        "units": 1,
+        "total_charges": 60.59,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0306",
+        "hcpcs": "87086",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-23",
+        "units": 1,
+        "total_charges": 181.76,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-03-23",
+        "units": 1,
+        "total_charges": 1597.26,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 1839.61,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "WELLCARE MEDICARE",
+        "health_plan_id": "14163",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "HALL",
+          "first": "CHLOE",
+          "middle_initial": "W",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "51590530",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "N39.0",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "R50.9",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1253701373",
+      "last": "DAVIS",
+      "first": "MATTHEW"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "97229",
+        "x12": "97229-9037",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "admission.date",
+        "paper": "2026-03-23",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      },
+      {
+        "field": "admission.hour",
+        "paper": "14",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

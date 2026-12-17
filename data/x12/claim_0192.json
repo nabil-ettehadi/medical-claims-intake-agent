@@ -1,0 +1,201 @@
+{
+  "fields": {
+    "claim_id": "claim_0192",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+      "address": {
+        "line1": "PO BOX 82148",
+        "line2": null,
+        "city": "COLUMBIA",
+        "state": "SC",
+        "zip": "29202"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "6FV8UA0HN39",
+      "name": {
+        "last": "SCOTT",
+        "first": "RUTH",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "date_of_birth": "1940-05-11",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "SCOTT",
+        "first": "RUTH",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "date_of_birth": "1940-05-11",
+      "sex": "F",
+      "address": {
+        "line1": "1293 W WOODLAND BLVD",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT1517343"
+    },
+    "diagnosis_codes": [
+      "E11.9",
+      "E66.9",
+      "Z68.30"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-10",
+        "date_to": "2026-06-10",
+        "place_of_service": "11",
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "charges": 273.0,
+        "units": 1,
+        "rendering_provider_npi": "1991902374"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-06-10",
+        "date_to": "2026-06-10",
+        "place_of_service": "11",
+        "procedure_code": "83036",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 56.0,
+        "units": 1,
+        "rendering_provider_npi": "1991902374"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-06-10",
+        "date_to": "2026-06-10",
+        "place_of_service": "11",
+        "procedure_code": "80053",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 76.0,
+        "units": 1,
+        "rendering_provider_npi": "1991902374"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-06-10",
+        "date_to": "2026-06-10",
+        "place_of_service": "11",
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 20.0,
+        "units": 1,
+        "rendering_provider_npi": "1991902374"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "812209453",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "NASHVILLE FAMILY MEDICINE",
+      "address": {
+        "line1": "4707 FRANKLIN RD",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203-8515"
+      },
+      "phone": "(615) 555-0109",
+      "npi": "2457469528"
+    },
+    "total_charge": 425.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "SCOTT",
+          "first": "RUTH",
+          "middle_initial": "D",
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1940-05-11",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "NASHVILLE FAMILY MEDICINE",
+          "address": {
+            "line1": "4707 FRANKLIN RD",
+            "line2": null,
+            "city": "NASHVILLE",
+            "state": "TN",
+            "zip": "37203"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "37203",
+        "x12": "37203-8515",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

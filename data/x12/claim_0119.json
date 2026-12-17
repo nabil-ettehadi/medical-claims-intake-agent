@@ -1,0 +1,201 @@
+{
+  "fields": {
+    "claim_id": "claim_0119",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "TAMPA GENERAL HOSPITAL",
+      "address": {
+        "line1": "2298 HEALTH PKWY",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33602-1634"
+      },
+      "phone": "(813) 555-0118",
+      "npi": "2070531662"
+    },
+    "patient_control_number": "76140890",
+    "medical_record_number": "144612534",
+    "type_of_bill": "0131",
+    "federal_tax_id": "71-3804431",
+    "statement_period": {
+      "from": "2026-10-28",
+      "through": "2026-10-28"
+    },
+    "patient": {
+      "name": {
+        "last": "THOMPSON",
+        "first": "PAUL",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "address": {
+        "line1": "4508 HICKORY ST",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33606"
+      },
+      "date_of_birth": "1979-09-30",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-10-28",
+        "units": 3,
+        "total_charges": 565.98,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0272",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-10-28",
+        "units": 1,
+        "total_charges": 140.34,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0310",
+        "hcpcs": "88305",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-10-28",
+        "units": 1,
+        "total_charges": 446.19,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0370",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-10-28",
+        "units": 1,
+        "total_charges": 2708.93,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0710",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-10-28",
+        "units": 1,
+        "total_charges": 1610.92,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0750",
+        "hcpcs": "45380",
+        "modifiers": [
+          "33"
+        ],
+        "rate": null,
+        "service_date": "2026-10-28",
+        "units": 1,
+        "total_charges": 3930.74,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 9403.1,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "FLORIDA BLUE",
+        "health_plan_id": "77052",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "THOMPSON",
+          "first": "PAUL",
+          "middle_initial": "N",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "LBS966130747",
+        "group_name": null,
+        "group_number": "YG521446"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "Z12.11",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "K63.5",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1716911296",
+      "last": "MARTIN",
+      "first": "CHRISTOPHER"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1857790434",
+        "last": "LEWIS",
+        "first": "RUTH"
+      }
+    ]
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "77052",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "IRONWOOD CONSTRUCTION CO",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "33602",
+        "x12": "33602-1634",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

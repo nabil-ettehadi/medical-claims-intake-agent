@@ -1,0 +1,138 @@
+{
+  "fields": {
+    "claim_id": "claim_0139",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
+      "address": {
+        "line1": "PO BOX 41787",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "316380126",
+      "name": {
+        "last": "DAVIS",
+        "first": "KEVIN",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "date_of_birth": "1982-11-24",
+      "sex": "M",
+      "policy_group_or_feca_number": "822798",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "DAVIS",
+        "first": "KEVIN",
+        "middle_initial": "M",
+        "suffix": null
+      },
+      "date_of_birth": "1982-11-24",
+      "sex": "M",
+      "address": {
+        "line1": "777 SPRING ST",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT762341"
+    },
+    "diagnosis_codes": [
+      "J18.9"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-09-06",
+        "date_to": "2026-09-06",
+        "place_of_service": "23",
+        "procedure_code": "71046",
+        "modifiers": [
+          "26"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 64.0,
+        "units": 1,
+        "rendering_provider_npi": "1455702120"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "PATRICIA P DAVIS",
+      "npi": "1194986372"
+    },
+    "federal_tax_id": {
+      "number": "916891493",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "MAPLEWOOD HEALTH SYSTEM",
+      "address": {
+        "line1": "3240 HOSPITAL DR",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201-0829"
+      },
+      "npi": "2217651324"
+    },
+    "billing_provider": {
+      "name": "OAK PARK RADIOLOGY ASSOCIATES PLLC",
+      "address": {
+        "line1": "3083 RIVER TRL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224-0993"
+      },
+      "phone": "(410) 555-0109",
+      "npi": "2451135802"
+    },
+    "total_charge": 64.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "UHC NAVIGATE HMO",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "PATRICIA P DAVIS DO",
+        "x12": "PATRICIA P DAVIS",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "21201",
+        "x12": "21201-0829",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "21224",
+        "x12": "21224-0993",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

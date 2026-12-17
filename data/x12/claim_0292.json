@@ -1,0 +1,134 @@
+{
+  "fields": {
+    "claim_id": "claim_0292",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "TRICARE WEST REGION (TRIWEST)",
+      "address": {
+        "line1": "PO BOX 895197",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85072"
+      }
+    },
+    "insurance_type": "TRICARE",
+    "insured": {
+      "id": "64801125056",
+      "name": {
+        "last": "MARTIN",
+        "first": "MASON",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1988-04-22",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "TRICARE PRIME"
+    },
+    "patient": {
+      "name": {
+        "last": "MARTIN",
+        "first": "MASON",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1988-04-22",
+      "sex": "M",
+      "address": {
+        "line1": "6617 FAIRVIEW PL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "610933"
+    },
+    "diagnosis_codes": [
+      "R55"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-09",
+        "date_to": "2026-08-09",
+        "place_of_service": "23",
+        "procedure_code": "99285",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 616.0,
+        "units": 1,
+        "rendering_provider_npi": "1021911072"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-09",
+        "date_to": "2026-08-09",
+        "place_of_service": "23",
+        "procedure_code": "93010",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 29.0,
+        "units": 1,
+        "rendering_provider_npi": "1021911072"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "932163657",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "RIVERSIDE REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "206 CENTER CT",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68134-0201"
+      },
+      "npi": "2718559554"
+    },
+    "billing_provider": {
+      "name": "OMAHA EMERGENCY MEDICINE GROUP LLC",
+      "address": {
+        "line1": "4369 JEFFERSON TRL",
+        "line2": null,
+        "city": "OMAHA",
+        "state": "NE",
+        "zip": "68114-2696"
+      },
+      "phone": "(402) 555-0103",
+      "npi": "2568405544"
+    },
+    "total_charge": 645.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "service_facility.address.zip",
+        "paper": "68134",
+        "x12": "68134-0201",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "68114",
+        "x12": "68114-2696",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

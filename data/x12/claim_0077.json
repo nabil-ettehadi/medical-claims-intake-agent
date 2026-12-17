@@ -1,0 +1,304 @@
+{
+  "fields": {
+    "claim_id": "claim_0077",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MERCY CARE",
+      "address": {
+        "line1": "PO BOX 27237",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85004"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "060599791",
+      "name": {
+        "last": "JACKSON",
+        "first": "JUAN",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "date_of_birth": "1976-04-16",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "MERCY CARE MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "JACKSON",
+        "first": "JUAN",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "date_of_birth": "1976-04-16",
+      "sex": "M",
+      "address": {
+        "line1": "808 SPRING AVE STE 393",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85032"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A1403466"
+    },
+    "diagnosis_codes": [
+      "M25.561"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-05",
+        "date_to": "2026-01-05",
+        "place_of_service": "11",
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 256.0,
+        "units": 1,
+        "rendering_provider_npi": "1935133763"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-01-05",
+        "date_to": "2026-01-05",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 198.0,
+        "units": 2,
+        "rendering_provider_npi": "1935133763"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-01-05",
+        "date_to": "2026-01-05",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 188.0,
+        "units": 2,
+        "rendering_provider_npi": "1935133763"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-01-05",
+        "date_to": "2026-01-05",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 102.0,
+        "units": 1,
+        "rendering_provider_npi": "1935133763"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-01-07",
+        "date_to": "2026-01-07",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 99.0,
+        "units": 1,
+        "rendering_provider_npi": "1935133763"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-01-07",
+        "date_to": "2026-01-07",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 94.0,
+        "units": 1,
+        "rendering_provider_npi": "1935133763"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-01-07",
+        "date_to": "2026-01-07",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 102.0,
+        "units": 1,
+        "rendering_provider_npi": "1935133763"
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-01-09",
+        "date_to": "2026-01-09",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 297.0,
+        "units": 3,
+        "rendering_provider_npi": "1935133763"
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-01-09",
+        "date_to": "2026-01-09",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 94.0,
+        "units": 1,
+        "rendering_provider_npi": "1935133763"
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-01-09",
+        "date_to": "2026-01-09",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 102.0,
+        "units": 1,
+        "rendering_provider_npi": "1935133763"
+      },
+      {
+        "line_number": 11,
+        "date_from": "2026-01-13",
+        "date_to": "2026-01-13",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 99.0,
+        "units": 1,
+        "rendering_provider_npi": "1935133763"
+      },
+      {
+        "line_number": 12,
+        "date_from": "2026-01-13",
+        "date_to": "2026-01-13",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 188.0,
+        "units": 2,
+        "rendering_provider_npi": "1935133763"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "MINH JENSEN",
+      "npi": "1808059962"
+    },
+    "federal_tax_id": {
+      "number": "824636685",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "SILVER CREEK PHYSICAL THERAPY PLLC",
+      "address": {
+        "line1": "6297 RIDGE AVE",
+        "line2": null,
+        "city": "PHOENIX",
+        "state": "AZ",
+        "zip": "85032-8361"
+      },
+      "phone": "(602) 555-0104",
+      "npi": "2265068314"
+    },
+    "total_charge": 1819.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1976-04-16",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "MINH JENSEN NP",
+        "x12": "MINH JENSEN",
+        "rule": "no_credential"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "85032",
+        "x12": "85032-8361",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "fields": {
+    "claim_id": "claim_0264",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "EASTWOOD HEALTH SYSTEM",
+      "address": {
+        "line1": "8149 WILLOW LN",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203-3250"
+      },
+      "phone": "(615) 555-0131",
+      "npi": "2471129546"
+    },
+    "patient_control_number": "561658232201",
+    "medical_record_number": "M93327820",
+    "type_of_bill": "0131",
+    "federal_tax_id": "83-8023170",
+    "statement_period": {
+      "from": "2026-07-31",
+      "through": "2026-07-31"
+    },
+    "patient": {
+      "name": {
+        "last": "MILLER",
+        "first": "DONALD",
+        "middle_initial": "D",
+        "suffix": null
+      },
+      "address": {
+        "line1": "1916 HIGH CT",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      },
+      "date_of_birth": "1976-03-13",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0301",
+        "hcpcs": "80053",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-07-31",
+        "units": 1,
+        "total_charges": 215.3,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0301",
+        "hcpcs": "84484",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-07-31",
+        "units": 1,
+        "total_charges": 292.19,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0305",
+        "hcpcs": "85025",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-07-31",
+        "units": 1,
+        "total_charges": 123.03,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0324",
+        "hcpcs": "71046",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-07-31",
+        "units": 1,
+        "total_charges": 430.6,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0450",
+        "hcpcs": "99284",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-07-31",
+        "units": 1,
+        "total_charges": 2409.29,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0730",
+        "hcpcs": "93005",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-07-31",
+        "units": 1,
+        "total_charges": 189.67,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 3660.08,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "CIGNA HEALTHCARE",
+        "health_plan_id": "62308",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "MILLER",
+          "first": "DONALD",
+          "middle_initial": "D",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "U3608412601",
+        "group_name": null,
+        "group_number": "4608173"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "R07.9",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1091303903",
+      "last": "CARTER",
+      "first": "NORA"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "insureds[0].group_name",
+        "paper": "TRIDENT AEROSPACE CORP",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "37203",
+        "x12": "37203-3250",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "admission.date",
+        "paper": "2026-07-31",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      },
+      {
+        "field": "admission.hour",
+        "paper": "07",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

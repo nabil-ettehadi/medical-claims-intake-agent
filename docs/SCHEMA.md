@@ -35,7 +35,9 @@ Values that are printed wrong on purpose (see [Planted issues](#planted-issues))
 
 ## CMS-1500 (`form_type: "CMS-1500"`)
 
-The X12 837P column gives the matching location in the electronic claim, for orientation.
+The X12 837P column gives the matching location in the electronic claim. The full mapping used for
+the 837 files in `data/x12/`, and the few values that differ from the paper form, are in
+[X12_837_MAPPING.md](X12_837_MAPPING.md).
 
 | JSON path | Box | 837P |
 |---|---|---|
@@ -47,21 +49,21 @@ The X12 837P column gives the matching location in the electronic claim, for ori
 | `insured.name` | 4 (blank when Original Medicare is primary) | 2010BA NM1\*IL |
 | `patient.address`, `patient.phone` | 5 | N3/N4 |
 | `patient.relationship_to_insured` | 6 | SBR02 / PAT01 |
-| `insured.address`, `insured.phone` | 7 | 2010BA N3/N4 |
-| `other_insured.insured_name` | 9 (a name, or the string `"SAME"` for a Medigap policy held by the patient) | 2330A NM1 |
-| `other_insured.policy_or_group_number` | 9a (`MEDIGAP` + policy number for Medigap) | 2320 SBR03 |
-| `other_insured.insurance_plan_name` | 9d (the 5-digit Medigap COBA ID for Medigap) | 2320 SBR04 |
+| `insured.address`, `insured.phone` | 7 | address: 2010BA N3/N4 when the patient is the subscriber; phone: not in 5010 |
+| `other_insured.insured_name` | 9 (a name, or the string `"SAME"` for a Medigap policy held by the patient) | 2330A NM1 (Medigap: the patient) |
+| `other_insured.policy_or_group_number` | 9a (`MEDIGAP` + policy number for Medigap) | 2320 SBR03; Medigap: the policy number is the member ID, 2330A NM109 |
+| `other_insured.insurance_plan_name` | 9d (the 5-digit Medigap COBA ID for Medigap) | 2320 SBR04, only when 9a is blank; Medigap: the COBA ID is the payer ID, 2330B NM109 |
 | `condition_related_to.*` | 10a–10c | CLM11 |
-| `claim_codes` | 10d (`MCD` + Medicaid ID for Medicare + Medicaid dual eligibles) | K3 |
-| `insured.policy_group_or_feca_number` | 11 (`NONE` for Original Medicare) | SBR03 |
+| `claim_codes` | 10d (`MCD` + Medicaid ID for Medicare + Medicaid dual eligibles) | Medicaid as the other payer: 2320, 2330A NM109 |
+| `insured.policy_group_or_feca_number` | 11 (`NONE` for Original Medicare) | SBR03 (`NONE` is not sent) |
 | `insured.date_of_birth`, `insured.sex` | 11a | 2010BA DMG |
 | `insured.other_claim_id` | 11b | |
-| `insured.insurance_plan_name` | 11c | SBR04 |
+| `insured.insurance_plan_name` | 11c | SBR04, only when box 11 is blank (X12: never both) |
 | `has_other_health_plan` | 11d | 2320 present |
 | `patient_signature`, `insured_signature` | 12, 13 | CLM09, CLM08 |
 | `date_of_current_illness` `{date, qualifier}` | 14 | DTP\*431 |
 | `other_date`, `unable_to_work` | 15, 16 | DTP |
-| `referring_provider` `{qualifier DN/DK, name, npi}` | 17, 17b | 2310A NM1\*DN / DK |
+| `referring_provider` `{qualifier DN/DK, name, npi}` | 17, 17b | 2310A NM1\*DN; DK: 2420E NM1\*DK |
 | `hospitalization_dates` `{from, to}` | 18 | DTP\*435 / 096 |
 | `additional_claim_information` | 19 | NTE |
 | `outside_lab` | 20 | PS1 |
@@ -72,7 +74,7 @@ The X12 837P column gives the matching location in the electronic claim, for ori
 | `clia_number` | 23 (CLIA certificate number when lab tests are billed; then no prior authorization) | REF\*X4 |
 | `service_lines[]` | 24 | 2400 |
 | └ `date_from`, `date_to` | 24A | DTP\*472 |
-| └ `place_of_service` | 24B | SV105 |
+| └ `place_of_service` | 24B | CLM05-1 (SV105 when a line differs) |
 | └ `emergency` | 24C | SV109 |
 | └ `procedure_code`, `modifiers` | 24D | SV101 |
 | └ `diagnosis_pointers` | 24E | SV107 |
@@ -80,7 +82,7 @@ The X12 837P column gives the matching location in the electronic claim, for ori
 | └ `units` | 24G | SV104 |
 | └ `epsdt` | 24H shaded area (`Y` on Medicaid EPSDT well-child visits) | SV111 |
 | └ `family_planning` | 24H unshaded area | SV112 |
-| └ `rendering_provider_npi` | 24J | 2420A NM1\*82 |
+| └ `rendering_provider_npi` | 24J | 2310B NM1\*82 (2420A when a line differs) |
 | └ `supplemental_info` (e.g. NDC `N4…`) | 24 shaded area | 2410 LIN/CTP |
 | `federal_tax_id` `{number, type}` | 25 | 2010AA REF\*EI |
 | `patient.account_number` | 26 | CLM01 |
@@ -100,6 +102,9 @@ vaccines at `$0.00` with modifier `SL`.
 
 ## UB-04 (`form_type: "UB-04"`)
 
+The X12 837I column gives the matching location in the electronic claim (full mapping:
+[X12_837_MAPPING.md](X12_837_MAPPING.md)).
+
 | JSON path | Form locator | 837I |
 |---|---|---|
 | `billing_provider` `{name, address, phone, npi}` | FL1, FL56 (NPI in the FL50 header row) | 2010AA |
@@ -109,7 +114,7 @@ vaccines at `$0.00` with modifier `SL`.
 | `type_of_bill` | FL4 (e.g. `0111` inpatient, `0131` outpatient, `0141` non-patient lab, `0721` dialysis; last digit `7` = replacement) | CLM05 |
 | `federal_tax_id` | FL5 | REF\*EI |
 | `statement_period` `{from, through}` | FL6 | DTP\*434 |
-| `patient` `{id, name, address, date_of_birth, sex}` | FL8–FL11 | 2010CA / 2010BA |
+| `patient` `{id, name, address, date_of_birth, sex}` | FL8–FL11 | 2010CA / 2010BA (FL8a `id` is not in 5010) |
 | `admission` `{date, hour, type, point_of_origin}` | FL12–FL15 | DTP\*435, CL101, CL102 |
 | `discharge_hour` | FL16 | DTP\*096 |
 | `patient_discharge_status` | FL17 | CL103 |
@@ -123,15 +128,15 @@ vaccines at `$0.00` with modifier `SL`.
 | └ `revenue_code` | FL42 | SV201 |
 | └ `description` | FL43 | |
 | └ `supplemental_info` | FL43, before the description (Medicaid drug NDC `N4… ML2`) | LIN/CTP |
-| └ `hcpcs`, `modifiers`, `rate` | FL44 (HCPCS or room rate) | SV202, SV206 |
+| └ `hcpcs`, `modifiers`, `rate` | FL44 (HCPCS or room rate) | SV202 (the rate is not in 5010: SV206 is not used) |
 | └ `service_date` | FL45 (outpatient) | DTP\*472 |
 | └ `units` | FL46 | SV205 |
 | └ `total_charges` | FL47 | SV203 |
 | └ `non_covered_charges` | FL48 | SV207 |
 | `total_charges`, `total_non_covered_charges` | Line 23 (last page only) | CLM02 |
 | `creation_date` | Line 23 | |
-| `payers[]` `{name, health_plan_id, release_of_information, assignment_of_benefits, prior_payments, estimated_amount_due}` | FL50–FL55 (rows A/B/C) | 2010BB, CLM08/CLM09 |
-| `insureds[]` `{name, relationship_code, unique_id, group_name, group_number}` | FL58–FL62 (`18` self, `01` spouse, `19` child) | 2010BA, SBR |
+| `payers[]` `{name, health_plan_id, release_of_information, assignment_of_benefits, prior_payments, estimated_amount_due}` | FL50–FL55 (rows A/B/C) | row A: 2010BB, CLM08/CLM09; rows B, C: 2330B, 2320 OI, AMT\*D |
+| `insureds[]` `{name, relationship_code, unique_id, group_name, group_number}` | FL58–FL62 (`18` self, `01` spouse, `19` child) | row A: 2010BA, 2000B SBR; rows B, C: 2330A, 2320 SBR (SBR04 group name only when FL62 is blank) |
 | `treatment_authorization_codes` | FL63 | REF\*G1 |
 | `document_control_number` | FL64 | REF\*F8 |
 | `employer_names` | FL65 | |

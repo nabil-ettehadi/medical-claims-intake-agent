@@ -1,0 +1,122 @@
+{
+  "fields": {
+    "claim_id": "claim_0052",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "HUMANA MEDICARE",
+      "address": {
+        "line1": "PO BOX 759610",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40512"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "H82369703",
+      "name": {
+        "last": "WATTS",
+        "first": "SUSAN",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1958-04-30",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "HUMANA GOLD PLUS HMO"
+    },
+    "patient": {
+      "name": {
+        "last": "WATTS",
+        "first": "SUSAN",
+        "middle_initial": "N",
+        "suffix": null
+      },
+      "date_of_birth": "1958-04-30",
+      "sex": "F",
+      "address": {
+        "line1": "8501 W OAK PL",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78701"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT95377364"
+    },
+    "diagnosis_codes": [
+      "R51.9",
+      "I10"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-07-06",
+        "date_to": "2026-07-06",
+        "place_of_service": "23",
+        "procedure_code": "99285",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 767.0,
+        "units": 1,
+        "rendering_provider_npi": "1119136566"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "839579761",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "AUSTIN GENERAL HOSPITAL",
+      "address": {
+        "line1": "7887 MEADOWBROOK RD",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78745-9496"
+      },
+      "npi": "2804804534"
+    },
+    "billing_provider": {
+      "name": "STONEBRIDGE EMERGENCY PHYSICIANS PA",
+      "address": {
+        "line1": "978 WILLOW WAY",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704-8458"
+      },
+      "phone": "(512) 555-0129",
+      "npi": "2870049980"
+    },
+    "total_charge": 767.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "service_facility.address.zip",
+        "paper": "78745",
+        "x12": "78745-9496",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "78704",
+        "x12": "78704-8458",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "fields": {
+    "claim_id": "claim_0189",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "WELLCARE OF KENTUCKY",
+      "address": {
+        "line1": "PO BOX 63176",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "205004100129",
+      "name": {
+        "last": "JENSEN",
+        "first": "JESSICA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1966-12-17",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "WELLCARE OF KENTUCKY MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "JENSEN",
+        "first": "JESSICA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1966-12-17",
+      "sex": "F",
+      "address": {
+        "line1": "4878 RIVER CT APT 371",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40205"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT73659567"
+    },
+    "diagnosis_codes": [
+      "Z12.11",
+      "K57.30"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-12",
+        "date_to": "2026-06-12",
+        "place_of_service": "22",
+        "procedure_code": "45378",
+        "modifiers": [
+          "33"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 1177.0,
+        "units": 1,
+        "rendering_provider_npi": "1390839912"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "930116482",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "LOUISVILLE GENERAL HOSPITAL",
+      "address": {
+        "line1": "2454 N HILL PL",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202-2586"
+      },
+      "npi": "2363744907"
+    },
+    "billing_provider": {
+      "name": "LOUISVILLE DIGESTIVE HEALTH",
+      "address": {
+        "line1": "2324 MEADOW PL",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220-3112"
+      },
+      "phone": "(502) 555-0105",
+      "npi": "2030181996"
+    },
+    "total_charge": 1177.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1966-12-17",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "40202",
+        "x12": "40202-2586",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "40220",
+        "x12": "40220-3112",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

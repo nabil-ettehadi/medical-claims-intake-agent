@@ -1,0 +1,133 @@
+{
+  "fields": {
+    "claim_id": "claim_0110",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "MAPLEWOOD REGIONAL MEDICAL CENTER",
+      "address": {
+        "line1": "532 HEALTH PKWY",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48226-2728"
+      },
+      "phone": "(313) 555-0113",
+      "npi": "2799791142"
+    },
+    "patient_control_number": "7697043136",
+    "medical_record_number": "MR369350",
+    "type_of_bill": "0131",
+    "federal_tax_id": "87-4764679",
+    "statement_period": {
+      "from": "2026-06-11",
+      "through": "2026-06-11"
+    },
+    "patient": {
+      "name": {
+        "last": "OKAFOR",
+        "first": "FRANCES",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6888 W SPRING CT",
+        "line2": null,
+        "city": "DETROIT",
+        "state": "MI",
+        "zip": "48226"
+      },
+      "date_of_birth": "1949-03-04",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "2"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0351",
+        "hcpcs": "70450",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-11",
+        "units": 1,
+        "total_charges": 2524.55,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 2524.55,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MEDICARE",
+        "health_plan_id": "77181",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "OKAFOR",
+          "first": "FRANCES",
+          "middle_initial": "C",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "5F16RA0WD06",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "G43.909",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1863333575",
+      "last": "KOWALSKI",
+      "first": "JOSHUA"
+    },
+    "operating_provider": null,
+    "other_providers": [
+      {
+        "qualifier": "DN",
+        "npi": "1444867711",
+        "last": "KING",
+        "first": "LIAM"
+      }
+    ]
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "77181",
+        "rule": "payer_id"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "48226",
+        "x12": "48226-2728",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

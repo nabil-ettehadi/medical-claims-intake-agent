@@ -1,0 +1,324 @@
+{
+  "fields": {
+    "claim_id": "claim_0061",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "ST SEBASTIAN HOSPITAL",
+      "address": {
+        "line1": "8027 W HIGH AVE",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30303-8323"
+      },
+      "phone": "(404) 555-0122",
+      "npi": "2254674494"
+    },
+    "patient_control_number": "82771706",
+    "medical_record_number": "994319",
+    "type_of_bill": "0131",
+    "federal_tax_id": "95-6572538",
+    "statement_period": {
+      "from": "2026-02-02",
+      "through": "2026-02-23"
+    },
+    "patient": {
+      "name": {
+        "last": "RAMIREZ",
+        "first": "LIAM",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "5173 MEADOW BLVD",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30309"
+      },
+      "date_of_birth": "1965-12-07",
+      "sex": "M"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "3",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0258",
+        "hcpcs": "J7030",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 1,
+        "total_charges": 52.52,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0258",
+        "hcpcs": "J7030",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 1,
+        "total_charges": 52.52,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0260",
+        "hcpcs": "96375",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 2,
+        "total_charges": 404.88,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0260",
+        "hcpcs": "96375",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 2,
+        "total_charges": 404.88,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0335",
+        "hcpcs": "96413",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 1,
+        "total_charges": 1072.37,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0335",
+        "hcpcs": "96417",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 2,
+        "total_charges": 919.18,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0335",
+        "hcpcs": "96413",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 1,
+        "total_charges": 1072.37,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0335",
+        "hcpcs": "96417",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 2,
+        "total_charges": 919.18,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0636",
+        "hcpcs": "J9271",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 200,
+        "total_charges": 24512.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0636",
+        "hcpcs": "J9305",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 82,
+        "total_charges": 7626.82,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0636",
+        "hcpcs": "J9045",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 10,
+        "total_charges": 492.4,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0636",
+        "hcpcs": "J2405",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 8,
+        "total_charges": 52.56,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 13,
+        "revenue_code": "0636",
+        "hcpcs": "J1100",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-02",
+        "units": 12,
+        "total_charges": 65.64,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 14,
+        "revenue_code": "0636",
+        "hcpcs": "J9271",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 200,
+        "total_charges": 24512.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 15,
+        "revenue_code": "0636",
+        "hcpcs": "J9305",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 96,
+        "total_charges": 8928.96,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 16,
+        "revenue_code": "0636",
+        "hcpcs": "J9045",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 14,
+        "total_charges": 689.36,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 17,
+        "revenue_code": "0636",
+        "hcpcs": "J2405",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 8,
+        "total_charges": 52.56,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 18,
+        "revenue_code": "0636",
+        "hcpcs": "J1100",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-02-23",
+        "units": 12,
+        "total_charges": 65.64,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 71895.84,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "PEACH STATE HEALTH PLAN",
+        "health_plan_id": "75746",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "RAMIREZ",
+          "first": "LIAM",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "2789041243",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "Z51.11",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z51.12",
+        "poa": null
+      },
+      {
+        "code": "C34.90",
+        "poa": null
+      },
+      {
+        "code": "D64.9",
+        "poa": null
+      },
+      {
+        "code": "Z87.891",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1998034908",
+      "last": "TORRES",
+      "first": "DAVID"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "30303",
+        "x12": "30303-8323",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

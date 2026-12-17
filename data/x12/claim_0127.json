@@ -1,0 +1,168 @@
+{
+  "fields": {
+    "claim_id": "claim_0127",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - CGS ADMINISTRATORS (J15)",
+      "address": {
+        "line1": "PO BOX 340362",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37202"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "6XJ0FD9MK50",
+      "name": {
+        "last": "WANG",
+        "first": "MARTHA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1959-07-24",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "WANG",
+        "first": "MARTHA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1959-07-24",
+      "sex": "F",
+      "address": {
+        "line1": "6251 HIGHLAND WAY",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "3966622"
+    },
+    "diagnosis_codes": [
+      "M25.561"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-20",
+        "date_to": "2026-10-20",
+        "place_of_service": "22",
+        "procedure_code": "73721",
+        "modifiers": [
+          "26",
+          "RT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 177.0,
+        "units": 1,
+        "rendering_provider_npi": "1330550744"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DK",
+      "name": "LINDA D JOHNSON",
+      "npi": "1439159611"
+    },
+    "federal_tax_id": {
+      "number": "387329212",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "SUMMIT HEALTH SYSTEM",
+      "address": {
+        "line1": "2802 SPRING CT",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220-2521"
+      },
+      "npi": "2503684583"
+    },
+    "billing_provider": {
+      "name": "RIVERSIDE RADIOLOGY ASSOCIATES PA",
+      "address": {
+        "line1": "4802 CHESTNUT PL",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40205-0649"
+      },
+      "phone": "(502) 555-0115",
+      "npi": "2853769042"
+    },
+    "total_charge": 177.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "WANG",
+          "first": "MARTHA",
+          "middle_initial": "C",
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1959-07-24",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "LINDA D JOHNSON DO",
+        "x12": "LINDA D JOHNSON",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "40220",
+        "x12": "40220-2521",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "40205",
+        "x12": "40205-0649",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

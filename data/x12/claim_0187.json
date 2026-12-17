@@ -1,0 +1,157 @@
+{
+  "fields": {
+    "claim_id": "claim_0187",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MOLINA HEALTHCARE OF WISCONSIN",
+      "address": {
+        "line1": "PO BOX 623532",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "7278335152",
+      "name": {
+        "last": "KING",
+        "first": "AHMED",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1965-10-01",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "MOLINA HEALTHCARE OF WISCONSIN MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "KING",
+        "first": "AHMED",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1965-10-01",
+      "sex": "M",
+      "address": {
+        "line1": "1531 ADAMS RD",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53215"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT3000940"
+    },
+    "diagnosis_codes": [
+      "E11.6",
+      "E78.5",
+      "Z79.4"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-14",
+        "date_to": "2026-04-14",
+        "place_of_service": "11",
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B",
+          "C"
+        ],
+        "charges": 226.0,
+        "units": 1,
+        "rendering_provider_npi": "1600999738"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-04-14",
+        "date_to": "2026-04-14",
+        "place_of_service": "11",
+        "procedure_code": "83036",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 67.0,
+        "units": 1,
+        "rendering_provider_npi": "1600999738"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-04-14",
+        "date_to": "2026-04-14",
+        "place_of_service": "11",
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 24.0,
+        "units": 1,
+        "rendering_provider_npi": "1600999738"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "463635451",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "OKAFOR FAMILY PRACTICE PLLC",
+      "address": {
+        "line1": "2719 BROAD DR",
+        "line2": null,
+        "city": "MILWAUKEE",
+        "state": "WI",
+        "zip": "53202-2071"
+      },
+      "phone": "(414) 555-0114",
+      "npi": "2920861814"
+    },
+    "total_charge": 317.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1965-10-01",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "53202",
+        "x12": "53202-2071",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "invalid_diagnosis_code",
+        "location": "Box 21A",
+        "field_path": "diagnosis_codes[0]",
+        "printed_value": "E11.6",
+        "expected_value": "E11.65",
+        "description": "Invalid ICD-10-CM code: Non-billable category - requires 5th/6th character."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

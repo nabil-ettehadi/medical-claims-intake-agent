@@ -1,0 +1,132 @@
+{
+  "fields": {
+    "claim_id": "claim_0197",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "VIRGINIA CARDINAL CARE",
+      "address": {
+        "line1": "PO BOX 758569",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "653706069833",
+      "name": {
+        "last": "KOWALSKI",
+        "first": "DAVID",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1967-04-07",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "VIRGINIA CARDINAL CARE"
+    },
+    "patient": {
+      "name": {
+        "last": "KOWALSKI",
+        "first": "DAVID",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1967-04-07",
+      "sex": "M",
+      "address": {
+        "line1": "2191 S BIRCH BLVD APT 230",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A768702"
+    },
+    "diagnosis_codes": [
+      "J02.9"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-28",
+        "date_to": "2026-04-28",
+        "place_of_service": "20",
+        "procedure_code": "99213",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 220.0,
+        "units": 1,
+        "rendering_provider_npi": "1535447852"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "528248101",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "RICHMOND WALK-IN CLINIC PA",
+      "address": {
+        "line1": "8678 W BROAD WAY",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23233-1804"
+      },
+      "phone": "(804) 555-0113",
+      "npi": "2882456850"
+    },
+    "total_charge": 220.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1967-04-07",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "RICHMOND WALK-IN CLINIC PA",
+          "address": {
+            "line1": "8678 W BROAD WAY",
+            "line2": null,
+            "city": "RICHMOND",
+            "state": "VA",
+            "zip": "23233"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "23233",
+        "x12": "23233-1804",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "fields": {
+    "claim_id": "claim_0250",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "UNITEDHEALTHCARE COMMUNITY PLAN",
+      "address": {
+        "line1": "PO BOX 91225",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "301086602225",
+      "name": {
+        "last": "PARK",
+        "first": "MATEO",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "date_of_birth": "1963-05-24",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "UNITEDHEALTHCARE COMMUNITY PLAN MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "PARK",
+        "first": "MATEO",
+        "middle_initial": "W",
+        "suffix": null
+      },
+      "date_of_birth": "1963-05-24",
+      "sex": "M",
+      "address": {
+        "line1": "6212 PINE ST",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "1736644"
+    },
+    "diagnosis_codes": [
+      "J06.9",
+      "F17.210"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-09-07",
+        "date_to": "2026-09-07",
+        "place_of_service": "20",
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 246.0,
+        "units": 1,
+        "rendering_provider_npi": "1946828955"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-09-07",
+        "date_to": "2026-09-07",
+        "place_of_service": "20",
+        "procedure_code": "87880",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 41.0,
+        "units": 1,
+        "rendering_provider_npi": "1946828955"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-09-07",
+        "date_to": "2026-09-07",
+        "place_of_service": "20",
+        "procedure_code": "87635",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 137.0,
+        "units": 1,
+        "rendering_provider_npi": "1946828955"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "879873994",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "NASHVILLE WALK-IN CLINIC PC",
+      "address": {
+        "line1": "5494 WALNUT PL",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203-7300"
+      },
+      "phone": "(615) 555-0113",
+      "npi": "2982985212"
+    },
+    "total_charge": 424.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1963-05-24",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "37203",
+        "x12": "37203-7300",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

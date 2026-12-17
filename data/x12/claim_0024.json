@@ -1,0 +1,181 @@
+{
+  "fields": {
+    "claim_id": "claim_0024",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "TRICARE EAST REGION (HUMANA MILITARY)",
+      "address": {
+        "line1": "PO BOX 035751",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40201"
+      }
+    },
+    "insurance_type": "TRICARE",
+    "insured": {
+      "id": "41986791330",
+      "name": {
+        "last": "SAINT-JOHN",
+        "first": "WALTER",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "date_of_birth": "1973-01-15",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "TRICARE PRIME"
+    },
+    "patient": {
+      "name": {
+        "last": "SAINT-JOHN",
+        "first": "WALTER",
+        "middle_initial": "A",
+        "suffix": null
+      },
+      "date_of_birth": "1973-01-15",
+      "sex": "M",
+      "address": {
+        "line1": "618 W MEADOWBROOK RD",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21224"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "1049009"
+    },
+    "diagnosis_codes": [
+      "M54.50"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-29",
+        "date_to": "2026-10-29",
+        "place_of_service": "11",
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 285.0,
+        "units": 1,
+        "rendering_provider_npi": "1514823925"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-10-29",
+        "date_to": "2026-10-29",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 330.0,
+        "units": 3,
+        "rendering_provider_npi": "1514823925"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-10-29",
+        "date_to": "2026-10-29",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 210.0,
+        "units": 2,
+        "rendering_provider_npi": "1514823925"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-10-29",
+        "date_to": "2026-10-29",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 119.0,
+        "units": 1,
+        "rendering_provider_npi": "1514823925"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-10-29",
+        "date_to": "2026-10-29",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 114.0,
+        "units": 1,
+        "rendering_provider_npi": "1514823925"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "JUAN F BROWN",
+      "npi": "1492047455"
+    },
+    "federal_tax_id": {
+      "number": "882872506",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PRAIRIE VIEW PHYSICAL THERAPY",
+      "address": {
+        "line1": "6690 PARK RD",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21218-5779"
+      },
+      "phone": "(410) 555-0110",
+      "npi": "2865522918"
+    },
+    "total_charge": 1058.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "referring_provider.name",
+        "paper": "JUAN F BROWN PA-C",
+        "x12": "JUAN F BROWN",
+        "rule": "no_credential"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "21218",
+        "x12": "21218-5779",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

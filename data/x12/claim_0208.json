@@ -1,0 +1,237 @@
+{
+  "fields": {
+    "claim_id": "claim_0208",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "DENVER GENERAL HOSPITAL",
+      "address": {
+        "line1": "2126 RIVER RD",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80202-9473"
+      },
+      "phone": "(303) 555-0135",
+      "npi": "2326104199"
+    },
+    "patient_control_number": "413381137",
+    "medical_record_number": "MR576234219",
+    "type_of_bill": "0111",
+    "federal_tax_id": "45-5078909",
+    "statement_period": {
+      "from": "2026-09-05",
+      "through": "2026-09-09"
+    },
+    "patient": {
+      "name": {
+        "last": "PHAM",
+        "first": "MICHELLE",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "8008 SUNSET DR",
+        "line2": null,
+        "city": "DENVER",
+        "state": "CO",
+        "zip": "80220"
+      },
+      "date_of_birth": "1939-05-15",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-09-05",
+      "hour": "12",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "17",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 4.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 10448.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 13,
+        "total_charges": 1849.64,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 667.08,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 17,
+        "total_charges": 1838.72,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 240.95,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 908.28,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0310",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 889.1,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3401.51,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0750",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3267.01,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 23510.29,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MEDICARE PART A",
+        "health_plan_id": "82779",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "PHAM",
+          "first": "MICHELLE",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "8T18CG7EA34",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "K92.2",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "K92.2",
+    "pps_code": "379",
+    "principal_procedure": {
+      "code": "0DB68ZX",
+      "date": "2026-09-06"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1869109078",
+      "last": "WHITE",
+      "first": "AHMED"
+    },
+    "operating_provider": {
+      "npi": "1456554553",
+      "last": "GREEN",
+      "first": "DESHAWN"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "82779",
+        "rule": "payer_id"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2612.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "80202",
+        "x12": "80202-9473",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

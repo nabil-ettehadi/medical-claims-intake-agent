@@ -1,0 +1,283 @@
+{
+  "fields": {
+    "claim_id": "claim_0128",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "AETNA",
+      "address": {
+        "line1": "PO BOX 21278",
+        "line2": null,
+        "city": "EL PASO",
+        "state": "TX",
+        "zip": "79998"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W510035627",
+      "name": {
+        "last": "HARRIS",
+        "first": "SANDRA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1990-05-08",
+      "sex": "F",
+      "policy_group_or_feca_number": "700594212311371",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "HARRIS",
+        "first": "SANDRA",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1990-05-08",
+      "sex": "F",
+      "address": {
+        "line1": "1735 E LINCOLN ST",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27609"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A554073"
+    },
+    "diagnosis_codes": [
+      "M54.50"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-26",
+        "date_to": "2026-02-26",
+        "place_of_service": "11",
+        "procedure_code": "97162",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 275.0,
+        "units": 1,
+        "rendering_provider_npi": "1020138024"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-26",
+        "date_to": "2026-02-26",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 107.0,
+        "units": 1,
+        "rendering_provider_npi": "1020138024"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-26",
+        "date_to": "2026-02-26",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 228.0,
+        "units": 2,
+        "rendering_provider_npi": "1020138024"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-02-26",
+        "date_to": "2026-02-26",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 110.0,
+        "units": 1,
+        "rendering_provider_npi": "1020138024"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 321.0,
+        "units": 3,
+        "rendering_provider_npi": "1020138024"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 101.0,
+        "units": 1,
+        "rendering_provider_npi": "1020138024"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-03-02",
+        "date_to": "2026-03-02",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 114.0,
+        "units": 1,
+        "rendering_provider_npi": "1020138024"
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-03-04",
+        "date_to": "2026-03-04",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 321.0,
+        "units": 3,
+        "rendering_provider_npi": "1020138024"
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-03-04",
+        "date_to": "2026-03-04",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 228.0,
+        "units": 2,
+        "rendering_provider_npi": "1020138024"
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-03-04",
+        "date_to": "2026-03-04",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 110.0,
+        "units": 1,
+        "rendering_provider_npi": "1020138024"
+      },
+      {
+        "line_number": 11,
+        "date_from": "2026-03-09",
+        "date_to": "2026-03-09",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 321.0,
+        "units": 3,
+        "rendering_provider_npi": "1020138024"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "MARTHA G LARSON",
+      "npi": "1473069460"
+    },
+    "federal_tax_id": {
+      "number": "473757333",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "RALEIGH SPORTS AND SPINE REHAB LLC",
+      "address": {
+        "line1": "4682 FRANKLIN BLVD",
+        "line2": null,
+        "city": "RALEIGH",
+        "state": "NC",
+        "zip": "27601-5032"
+      },
+      "phone": "(919) 555-0112",
+      "npi": "2493100608"
+    },
+    "total_charge": 2236.0,
+    "amount_paid": 75.0
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "AETNA HMO",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "MARTHA G LARSON PA-C",
+        "x12": "MARTHA G LARSON",
+        "rule": "no_credential"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "27601",
+        "x12": "27601-5032",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

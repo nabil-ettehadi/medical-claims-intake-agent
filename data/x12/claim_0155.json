@@ -1,0 +1,263 @@
+{
+  "fields": {
+    "claim_id": "claim_0155",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "AETNA",
+      "address": {
+        "line1": "PO BOX 72001",
+        "line2": null,
+        "city": "EL PASO",
+        "state": "TX",
+        "zip": "79998"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W205586447",
+      "name": {
+        "last": "BAKER",
+        "first": "GUADALUPE",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": null,
+      "sex": null,
+      "policy_group_or_feca_number": "166909426719602",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "BAKER",
+        "first": "CARLOS",
+        "middle_initial": "P",
+        "suffix": null
+      },
+      "date_of_birth": "1985-05-17",
+      "sex": "M",
+      "address": {
+        "line1": "6934 ADAMS RD",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43085"
+      },
+      "relationship_to_insured": "spouse",
+      "account_number": "A461339"
+    },
+    "diagnosis_codes": [
+      "M25.561"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-02-06",
+        "date_to": "2026-02-06",
+        "place_of_service": "11",
+        "procedure_code": "97161",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 231.0,
+        "units": 1,
+        "rendering_provider_npi": "1056646551"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-02-06",
+        "date_to": "2026-02-06",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 100.0,
+        "units": 1,
+        "rendering_provider_npi": "1056646551"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-02-06",
+        "date_to": "2026-02-06",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 107.0,
+        "units": 1,
+        "rendering_provider_npi": "1056646551"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-02-09",
+        "date_to": "2026-02-09",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 300.0,
+        "units": 3,
+        "rendering_provider_npi": "1056646551"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-02-09",
+        "date_to": "2026-02-09",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 94.0,
+        "units": 1,
+        "rendering_provider_npi": "1056646551"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-02-11",
+        "date_to": "2026-02-11",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 200.0,
+        "units": 2,
+        "rendering_provider_npi": "1056646551"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-02-11",
+        "date_to": "2026-02-11",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 94.0,
+        "units": 1,
+        "rendering_provider_npi": "1056646551"
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-02-11",
+        "date_to": "2026-02-11",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 107.0,
+        "units": 1,
+        "rendering_provider_npi": "1056646551"
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-02-11",
+        "date_to": "2026-02-11",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 103.0,
+        "units": 1,
+        "rendering_provider_npi": "1056646551"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "EMMA K LARSON",
+      "npi": "1089265635"
+    },
+    "federal_tax_id": {
+      "number": "754733340",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "LAKEVIEW PHYSICAL THERAPY INC",
+      "address": {
+        "line1": "9016 CEDAR LN",
+        "line2": null,
+        "city": "COLUMBUS",
+        "state": "OH",
+        "zip": "43215-0799"
+      },
+      "phone": "(614) 555-0125",
+      "npi": "2073933139"
+    },
+    "total_charge": 1336.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "AETNA OPEN ACCESS MANAGED CHOICE",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": "1982-09-28",
+        "x12": null,
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": "F",
+        "x12": null,
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "EMMA K LARSON PA-C",
+        "x12": "EMMA K LARSON",
+        "rule": "no_credential"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "43215",
+        "x12": "43215-0799",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

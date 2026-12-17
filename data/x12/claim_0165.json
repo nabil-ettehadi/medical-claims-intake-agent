@@ -1,0 +1,260 @@
+{
+  "fields": {
+    "claim_id": "claim_0165",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "CIGNA HEALTHCARE",
+      "address": {
+        "line1": "PO BOX 882214",
+        "line2": null,
+        "city": "CHATTANOOGA",
+        "state": "TN",
+        "zip": "37422"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "U8667423001",
+      "name": {
+        "last": "GARCIA",
+        "first": "MIGUEL",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1973-07-09",
+      "sex": "M",
+      "policy_group_or_feca_number": "8884275",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "GARCIA",
+        "first": "MIGUEL",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "date_of_birth": "1973-07-09",
+      "sex": "M",
+      "address": {
+        "line1": "4581 LAKE BLVD",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23219"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT4388637"
+    },
+    "diagnosis_codes": [
+      "M54.50"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-25",
+        "date_to": "2026-03-25",
+        "place_of_service": "11",
+        "procedure_code": "97161",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 256.0,
+        "units": 1,
+        "rendering_provider_npi": "1375972951"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-03-25",
+        "date_to": "2026-03-25",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 111.0,
+        "units": 1,
+        "rendering_provider_npi": "1375972951"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-03-25",
+        "date_to": "2026-03-25",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 105.0,
+        "units": 1,
+        "rendering_provider_npi": "1375972951"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-03-25",
+        "date_to": "2026-03-25",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 114.0,
+        "units": 1,
+        "rendering_provider_npi": "1375972951"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-03-30",
+        "date_to": "2026-03-30",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 111.0,
+        "units": 1,
+        "rendering_provider_npi": "1375972951"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-03-30",
+        "date_to": "2026-03-30",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 105.0,
+        "units": 1,
+        "rendering_provider_npi": "1375972951"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-03-30",
+        "date_to": "2026-03-30",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 238.0,
+        "units": 2,
+        "rendering_provider_npi": "1375972951"
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-03-30",
+        "date_to": "2026-03-30",
+        "place_of_service": "11",
+        "procedure_code": "97112",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 114.0,
+        "units": 1,
+        "rendering_provider_npi": "1375972951"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "JAMES WALKER",
+      "npi": "1692290186"
+    },
+    "federal_tax_id": {
+      "number": "458911710",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "EASTWOOD PHYSICAL THERAPY LLC",
+      "address": {
+        "line1": "4400 LAUREL RD",
+        "line2": null,
+        "city": "RICHMOND",
+        "state": "VA",
+        "zip": "23233-7764"
+      },
+      "phone": "(804) 555-0135",
+      "npi": "2675377944"
+    },
+    "total_charge": 1154.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "CIGNA OPEN ACCESS PLUS",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "JAMES WALKER PA-C",
+        "x12": "JAMES WALKER",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "EASTWOOD PHYSICAL THERAPY LLC",
+          "address": {
+            "line1": "4400 LAUREL RD",
+            "line2": null,
+            "city": "RICHMOND",
+            "state": "VA",
+            "zip": "23233"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "23233",
+        "x12": "23233-7764",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "invalid_npi_check_digit",
+        "location": "Box 33a",
+        "field_path": "billing_provider.npi",
+        "printed_value": "2675377944",
+        "expected_value": "2675377941",
+        "description": "Billing provider NPI fails the NPI Luhn check-digit validation."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

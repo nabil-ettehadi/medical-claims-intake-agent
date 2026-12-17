@@ -1,0 +1,171 @@
+{
+  "fields": {
+    "claim_id": "claim_0236",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "STONEBRIDGE COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "294 LAUREL RD",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64111-5779"
+      },
+      "phone": "(816) 555-0122",
+      "npi": "2784827281"
+    },
+    "patient_control_number": "41613483028",
+    "medical_record_number": "463890646",
+    "type_of_bill": "0131",
+    "federal_tax_id": "61-5445431",
+    "statement_period": {
+      "from": "2026-06-03",
+      "through": "2026-06-03"
+    },
+    "patient": {
+      "name": {
+        "last": "WILSON",
+        "first": "LIN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "address": {
+        "line1": "650 ELM PL",
+        "line2": null,
+        "city": "KANSAS CITY",
+        "state": "MO",
+        "zip": "64131"
+      },
+      "date_of_birth": "1969-10-22",
+      "sex": "F"
+    },
+    "admission": {
+      "date": null,
+      "hour": null,
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": null,
+    "patient_discharge_status": "01",
+    "value_codes": [],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-05-12",
+        "units": 3,
+        "total_charges": 218.49,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0450",
+        "hcpcs": "99283",
+        "modifiers": [
+          "25"
+        ],
+        "rate": null,
+        "service_date": "2026-06-03",
+        "units": 1,
+        "total_charges": 1471.88,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0450",
+        "hcpcs": "12002",
+        "modifiers": [],
+        "rate": null,
+        "service_date": "2026-06-03",
+        "units": 1,
+        "total_charges": 994.79,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 2685.16,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MO HEALTHNET",
+        "health_plan_id": "88747",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "WILSON",
+          "first": "LIN",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "288260751035",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "S01.81XA",
+      "poa": null
+    },
+    "other_diagnoses": [],
+    "admitting_diagnosis": null,
+    "pps_code": null,
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1345294767",
+      "last": "ROBERTS",
+      "first": "ARJUN"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "88747",
+        "rule": "payer_id"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "64111",
+        "x12": "64111-5779",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "admission.date",
+        "paper": "2026-06-03",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      },
+      {
+        "field": "admission.hour",
+        "paper": "07",
+        "x12": null,
+        "rule": "no_outpatient_admission"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "line_date_outside_statement_period",
+        "location": "FL45 line 1",
+        "field_path": "service_lines[0].service_date",
+        "printed_value": "2026-05-12",
+        "expected_value": "2026-06-03",
+        "description": "Line service date falls outside the statement covers period (FL6)."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

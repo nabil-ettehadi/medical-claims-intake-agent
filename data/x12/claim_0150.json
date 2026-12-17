@@ -1,0 +1,240 @@
+{
+  "fields": {
+    "claim_id": "claim_0150",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "FAIRMONT COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "4256 WELLNESS WAY",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37211-8588"
+      },
+      "phone": "(615) 555-0136",
+      "npi": "2574943314"
+    },
+    "patient_control_number": "9951361452",
+    "medical_record_number": "MR134472",
+    "type_of_bill": "0111",
+    "federal_tax_id": "84-7354693",
+    "statement_period": {
+      "from": "2026-02-24",
+      "through": "2026-03-01"
+    },
+    "patient": {
+      "name": {
+        "last": "BROWN",
+        "first": "DONALD",
+        "middle_initial": "L",
+        "suffix": null
+      },
+      "address": {
+        "line1": "128 PINE RD",
+        "line2": null,
+        "city": "NASHVILLE",
+        "state": "TN",
+        "zip": "37203"
+      },
+      "date_of_birth": "1979-07-16",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-02-24",
+      "hour": "17",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "09",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 5.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 8115.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0200",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 13588.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 35,
+        "total_charges": 1275.05,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 816.75,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 22,
+        "total_charges": 2632.96,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 6,
+        "total_charges": 1186.02,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 277.05,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0306",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 547.18,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3089.51,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 31527.52,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "BLUECROSS BLUESHIELD OF TENNESSEE",
+        "health_plan_id": "12870",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "BROWN",
+          "first": "DONALD",
+          "middle_initial": "L",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "WKE779931046",
+        "group_name": null,
+        "group_number": "XB030241"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "A41.9",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "N39.0",
+        "poa": "Y"
+      },
+      {
+        "code": "Z88.0",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "R50.9",
+    "pps_code": "872",
+    "principal_procedure": null,
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1543543403",
+      "last": "MARTINEZ",
+      "first": "JESSICA"
+    },
+    "operating_provider": null,
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "12870",
+        "rule": "payer_id"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2705.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "service_lines[1].rate",
+        "paper": 6794.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "37211",
+        "x12": "37211-8588",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

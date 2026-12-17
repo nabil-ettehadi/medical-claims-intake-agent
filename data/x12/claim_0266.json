@@ -1,0 +1,208 @@
+{
+  "fields": {
+    "claim_id": "claim_0266",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "STONEBRIDGE HEALTH SYSTEM",
+      "address": {
+        "line1": "7036 MAPLE ST",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55419-2512"
+      },
+      "phone": "(612) 555-0108",
+      "npi": "2744774532"
+    },
+    "patient_control_number": "927381664",
+    "medical_record_number": "M84015060",
+    "type_of_bill": "0111",
+    "federal_tax_id": "58-2973657",
+    "statement_period": {
+      "from": "2026-06-08",
+      "through": "2026-06-10"
+    },
+    "patient": {
+      "name": {
+        "last": "YOUNG",
+        "first": "LISA",
+        "middle_initial": "H",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6303 MARKET ST",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      },
+      "date_of_birth": "1990-02-21",
+      "sex": "F"
+    },
+    "admission": {
+      "date": "2026-06-08",
+      "hour": "20",
+      "type": "2",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "19",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 2.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0122",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4006.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 45,
+        "total_charges": 2745.9,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 772.8,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 762.84,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0300",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 4405.15,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0720",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 6219.51,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 18912.2,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "MINNESOTA MEDICAL ASSISTANCE",
+        "health_plan_id": "54261",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "YOUNG",
+          "first": "LISA",
+          "middle_initial": "H",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "753668714",
+        "group_name": null,
+        "group_number": null
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "O80",
+      "poa": null
+    },
+    "other_diagnoses": [
+      {
+        "code": "Z37.0",
+        "poa": null
+      },
+      {
+        "code": "Z3A.39",
+        "poa": null
+      }
+    ],
+    "admitting_diagnosis": "O80",
+    "pps_code": "807",
+    "principal_procedure": {
+      "code": "10E0XZZ",
+      "date": "2026-06-09"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1074853387",
+      "last": "ROBINSON",
+      "first": "ROBERT"
+    },
+    "operating_provider": {
+      "npi": "1074853387",
+      "last": "ROBINSON",
+      "first": "ROBERT"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "54261",
+        "rule": "payer_id"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2003.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "55419",
+        "x12": "55419-2512",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

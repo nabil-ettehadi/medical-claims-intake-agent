@@ -1,0 +1,316 @@
+{
+  "fields": {
+    "claim_id": "claim_0143",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "FLORIDA MEDICAID",
+      "address": {
+        "line1": "PO BOX 412619",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33602"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": null,
+      "name": {
+        "last": "THOMAS",
+        "first": "DANIEL",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "2001-11-05",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "FLORIDA MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "THOMAS",
+        "first": "DANIEL",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "2001-11-05",
+      "sex": "M",
+      "address": {
+        "line1": "1411 WALNUT TRL",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33612"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "8002871"
+    },
+    "diagnosis_codes": [
+      "M54.16"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-31",
+        "date_to": "2026-03-31",
+        "place_of_service": "11",
+        "procedure_code": "97161",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 228.0,
+        "units": 1,
+        "rendering_provider_npi": "1791509643"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-03-31",
+        "date_to": "2026-03-31",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 196.0,
+        "units": 2,
+        "rendering_provider_npi": "1791509643"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-03-31",
+        "date_to": "2026-03-31",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 186.0,
+        "units": 2,
+        "rendering_provider_npi": "1791509643"
+      },
+      {
+        "line_number": 4,
+        "date_from": "2026-04-03",
+        "date_to": "2026-04-03",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 196.0,
+        "units": 2,
+        "rendering_provider_npi": "1791509643"
+      },
+      {
+        "line_number": 5,
+        "date_from": "2026-04-03",
+        "date_to": "2026-04-03",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 186.0,
+        "units": 2,
+        "rendering_provider_npi": "1791509643"
+      },
+      {
+        "line_number": 6,
+        "date_from": "2026-04-06",
+        "date_to": "2026-04-06",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 98.0,
+        "units": 1,
+        "rendering_provider_npi": "1791509643"
+      },
+      {
+        "line_number": 7,
+        "date_from": "2026-04-06",
+        "date_to": "2026-04-06",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 93.0,
+        "units": 1,
+        "rendering_provider_npi": "1791509643"
+      },
+      {
+        "line_number": 8,
+        "date_from": "2026-04-06",
+        "date_to": "2026-04-06",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 106.0,
+        "units": 1,
+        "rendering_provider_npi": "1791509643"
+      },
+      {
+        "line_number": 9,
+        "date_from": "2026-04-10",
+        "date_to": "2026-04-10",
+        "place_of_service": "11",
+        "procedure_code": "97110",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 98.0,
+        "units": 1,
+        "rendering_provider_npi": "1791509643"
+      },
+      {
+        "line_number": 10,
+        "date_from": "2026-04-10",
+        "date_to": "2026-04-10",
+        "place_of_service": "11",
+        "procedure_code": "97140",
+        "modifiers": [
+          "59",
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 186.0,
+        "units": 2,
+        "rendering_provider_npi": "1791509643"
+      },
+      {
+        "line_number": 11,
+        "date_from": "2026-04-10",
+        "date_to": "2026-04-10",
+        "place_of_service": "11",
+        "procedure_code": "97530",
+        "modifiers": [
+          "GP"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 106.0,
+        "units": 1,
+        "rendering_provider_npi": "1791509643"
+      }
+    ],
+    "referring_provider": {
+      "qualifier": "DN",
+      "name": "CHRISTOPHER H WHITE",
+      "npi": "1652053749"
+    },
+    "federal_tax_id": {
+      "number": "545092884",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "TAMPA SPORTS AND SPINE REHAB INC",
+      "address": {
+        "line1": "3996 ELM LN",
+        "line2": null,
+        "city": "TAMPA",
+        "state": "FL",
+        "zip": "33606-6083"
+      },
+      "phone": "(813) 555-0112",
+      "npi": "2812793505"
+    },
+    "total_charge": 1679.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "2001-11-05",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "referring_provider.name",
+        "paper": "CHRISTOPHER H WHITE DO",
+        "x12": "CHRISTOPHER H WHITE",
+        "rule": "no_credential"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "TAMPA SPORTS AND SPINE REHAB INC",
+          "address": {
+            "line1": "3996 ELM LN",
+            "line2": null,
+            "city": "TAMPA",
+            "state": "FL",
+            "zip": "33606"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "33606",
+        "x12": "33606-6083",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "missing_insured_id",
+        "location": "Box 1a",
+        "field_path": "insured.id",
+        "printed_value": null,
+        "expected_value": "726365660113",
+        "description": "Insured's ID number (required) is missing.",
+        "breaks_x12_rules": "The subscriber's member ID (NM109) is required, and NM108 and NM109 come in pairs"
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "fields": {
+    "claim_id": "claim_0099",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "PASSPORT BY MOLINA HEALTHCARE",
+      "address": {
+        "line1": "PO BOX 06601",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "758296058948",
+      "name": {
+        "last": "JENSEN",
+        "first": "LUIS",
+        "middle_initial": "E",
+        "suffix": null
+      },
+      "date_of_birth": "1964-06-26",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "PASSPORT BY MOLINA HEALTHCARE MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "JENSEN",
+        "first": "LUIS",
+        "middle_initial": "E",
+        "suffix": null
+      },
+      "date_of_birth": "1964-06-26",
+      "sex": "M",
+      "address": {
+        "line1": "5712 MILL TRL STE 306",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A21291621"
+    },
+    "diagnosis_codes": [
+      "I48.91",
+      "I10"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-17",
+        "date_to": "2026-06-17",
+        "place_of_service": "11",
+        "procedure_code": "99204",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 436.0,
+        "units": 1,
+        "rendering_provider_npi": "1477880623"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-06-17",
+        "date_to": "2026-06-17",
+        "place_of_service": "11",
+        "procedure_code": "93000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 99.0,
+        "units": 1,
+        "rendering_provider_npi": "1477880623"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "914051225",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "NORTHGATE CARDIOLOGY ASSOCIATES PLLC",
+      "address": {
+        "line1": "2942 CHESTNUT BLVD",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202-9444"
+      },
+      "phone": "(502) 555-0109",
+      "npi": "2358330860"
+    },
+    "total_charge": 535.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1964-06-26",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "M",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "40202",
+        "x12": "40202-9444",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

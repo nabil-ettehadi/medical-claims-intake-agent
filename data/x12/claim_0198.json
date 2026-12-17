@@ -1,0 +1,139 @@
+{
+  "fields": {
+    "claim_id": "claim_0198",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "AETNA MEDICARE",
+      "address": {
+        "line1": "PO BOX 437435",
+        "line2": null,
+        "city": "LEXINGTON",
+        "state": "KY",
+        "zip": "40512"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W639380983",
+      "name": {
+        "last": "NOWAK",
+        "first": "ETHAN",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "date_of_birth": "1958-07-27",
+      "sex": "M",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "AETNA MEDICARE PREMIER PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "NOWAK",
+        "first": "ETHAN",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "date_of_birth": "1958-07-27",
+      "sex": "M",
+      "address": {
+        "line1": "9779 OAK WAY",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "PT84890142"
+    },
+    "diagnosis_codes": [
+      "S52.502A",
+      "W01.0XXA"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-09",
+        "date_to": "2026-03-09",
+        "place_of_service": "11",
+        "procedure_code": "25600",
+        "modifiers": [
+          "LT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 658.0,
+        "units": 1,
+        "rendering_provider_npi": "1740693258"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-03-09",
+        "date_to": "2026-03-09",
+        "place_of_service": "11",
+        "procedure_code": "73110",
+        "modifiers": [
+          "LT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 190.0,
+        "units": 1,
+        "rendering_provider_npi": "1740693258"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "264227843",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "ALBUQUERQUE BONE AND JOINT PA",
+      "address": {
+        "line1": "8656 ADAMS ST",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120-8076"
+      },
+      "phone": "(505) 555-0129",
+      "npi": "2954285393"
+    },
+    "total_charge": 848.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "ALBUQUERQUE BONE AND JOINT PA",
+          "address": {
+            "line1": "8656 ADAMS ST",
+            "line2": null,
+            "city": "ALBUQUERQUE",
+            "state": "NM",
+            "zip": "87120"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "87120",
+        "x12": "87120-8076",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

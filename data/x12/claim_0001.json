@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "claim_id": "claim_0001",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
+      "address": {
+        "line1": "PO BOX 30441",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "605230744",
+      "name": {
+        "last": "LOPEZ",
+        "first": "CHRISTOPHER",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "date_of_birth": "1967-04-26",
+      "sex": "M",
+      "policy_group_or_feca_number": "486070",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "LOPEZ",
+        "first": "CHRISTOPHER",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "date_of_birth": "1967-04-26",
+      "sex": "M",
+      "address": {
+        "line1": "4197 BIRCH DR",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87120"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "A759864098"
+    },
+    "diagnosis_codes": [
+      "Z23"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-14",
+        "date_to": "2026-01-14",
+        "place_of_service": "11",
+        "procedure_code": "90471",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 47.0,
+        "units": 1,
+        "rendering_provider_npi": "1876206776"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-01-14",
+        "date_to": "2026-01-14",
+        "place_of_service": "11",
+        "procedure_code": "90750",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 304.0,
+        "units": 1,
+        "rendering_provider_npi": "1876206776"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "814306228",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "WATTS FAMILY PRACTICE LLC",
+      "address": {
+        "line1": "3739 MONROE BLVD",
+        "line2": null,
+        "city": "ALBUQUERQUE",
+        "state": "NM",
+        "zip": "87102-6781"
+      },
+      "phone": "(505) 555-0149",
+      "npi": "2658047347"
+    },
+    "total_charge": 351.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "UHC OPTIONS PPO",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "WATTS FAMILY PRACTICE LLC",
+          "address": {
+            "line1": "3739 MONROE BLVD",
+            "line2": null,
+            "city": "ALBUQUERQUE",
+            "state": "NM",
+            "zip": "87102"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "87102",
+        "x12": "87102-6781",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

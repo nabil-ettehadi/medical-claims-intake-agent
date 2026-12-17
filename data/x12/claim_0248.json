@@ -1,0 +1,134 @@
+{
+  "fields": {
+    "claim_id": "claim_0248",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "AETNA MEDICARE",
+      "address": {
+        "line1": "PO BOX 18841",
+        "line2": null,
+        "city": "LEXINGTON",
+        "state": "KY",
+        "zip": "40512"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "W811701129",
+      "name": {
+        "last": "CHEN",
+        "first": "NANCY",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "date_of_birth": "1937-12-31",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "AETNA MEDICARE PREMIER PPO"
+    },
+    "patient": {
+      "name": {
+        "last": "CHEN",
+        "first": "NANCY",
+        "middle_initial": "J",
+        "suffix": null
+      },
+      "date_of_birth": "1937-12-31",
+      "sex": "F",
+      "address": {
+        "line1": "3259 FOREST ST",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40202"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "9539174"
+    },
+    "diagnosis_codes": [
+      "R55"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-08-09",
+        "date_to": "2026-08-09",
+        "place_of_service": "23",
+        "procedure_code": "99283",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 298.0,
+        "units": 1,
+        "rendering_provider_npi": "1307550123"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-08-09",
+        "date_to": "2026-08-09",
+        "place_of_service": "23",
+        "procedure_code": "93010",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 33.0,
+        "units": 1,
+        "rendering_provider_npi": "1307550123"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "318739736",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "SUMMIT HEALTH SYSTEM",
+      "address": {
+        "line1": "2802 SPRING CT",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40220-2521"
+      },
+      "npi": "2503684583"
+    },
+    "billing_provider": {
+      "name": "LOUISVILLE EMERGENCY MEDICINE GROUP INC",
+      "address": {
+        "line1": "7358 CHESTNUT RD",
+        "line2": null,
+        "city": "LOUISVILLE",
+        "state": "KY",
+        "zip": "40205-9249"
+      },
+      "phone": "(502) 555-0126",
+      "npi": "2656068634"
+    },
+    "total_charge": 331.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "service_facility.address.zip",
+        "paper": "40220",
+        "x12": "40220-2521",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "40205",
+        "x12": "40205-9249",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

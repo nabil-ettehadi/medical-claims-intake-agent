@@ -1,0 +1,154 @@
+{
+  "fields": {
+    "claim_id": "claim_0131",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "UNITEDHEALTHCARE",
+      "address": {
+        "line1": "PO BOX 53995",
+        "line2": null,
+        "city": "ATLANTA",
+        "state": "GA",
+        "zip": "30374"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "590763748",
+      "name": {
+        "last": "MENSAH",
+        "first": "EMILY",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "date_of_birth": "1966-08-03",
+      "sex": "F",
+      "policy_group_or_feca_number": "251496",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "MENSAH",
+        "first": "EMILY",
+        "middle_initial": "T",
+        "suffix": null
+      },
+      "date_of_birth": "1966-08-03",
+      "sex": "F",
+      "address": {
+        "line1": "9707 ELM AVE",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95814"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT212096699"
+    },
+    "diagnosis_codes": [
+      "I10"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-06-08",
+        "date_to": "2026-06-08",
+        "place_of_service": "11",
+        "procedure_code": "99214",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 267.0,
+        "units": 1,
+        "rendering_provider_npi": "1369613488"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-06-08",
+        "date_to": "2026-06-08",
+        "place_of_service": "11",
+        "procedure_code": "80048",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 54.0,
+        "units": 1,
+        "rendering_provider_npi": "1369613488"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-06-08",
+        "date_to": "2026-06-08",
+        "place_of_service": "11",
+        "procedure_code": "36415",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 20.0,
+        "units": 1,
+        "rendering_provider_npi": "1369613488"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "418021619",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "SACRAMENTO INTERNAL MEDICINE ASSOCIATES PA",
+      "address": {
+        "line1": "905 SPRING PL",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95816-0709"
+      },
+      "phone": "(916) 555-0110",
+      "npi": "2536908538"
+    },
+    "total_charge": 341.0,
+    "amount_paid": 40.0
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "UHC CHOICE PLUS",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "SACRAMENTO INTERNAL MEDICINE ASSOCIATES PA",
+          "address": {
+            "line1": "905 SPRING PL",
+            "line2": null,
+            "city": "SACRAMENTO",
+            "state": "CA",
+            "zip": "95816"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "95816",
+        "x12": "95816-0709",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

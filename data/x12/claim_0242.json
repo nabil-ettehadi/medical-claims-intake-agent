@@ -1,0 +1,293 @@
+{
+  "fields": {
+    "claim_id": "claim_0242",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "RIVERSIDE COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "6583 E JACKSON LN",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46227-4115"
+      },
+      "phone": "(317) 555-0146",
+      "npi": "2802799108"
+    },
+    "patient_control_number": "679129530004",
+    "medical_record_number": "MR20762284",
+    "type_of_bill": "0111",
+    "federal_tax_id": "84-4171232",
+    "statement_period": {
+      "from": "2026-08-10",
+      "through": "2026-08-14"
+    },
+    "patient": {
+      "name": {
+        "last": "MOORE",
+        "first": "MASON",
+        "middle_initial": "S",
+        "suffix": null
+      },
+      "address": {
+        "line1": "650 BROAD PL UNIT 61",
+        "line2": null,
+        "city": "INDIANAPOLIS",
+        "state": "IN",
+        "zip": "46220"
+      },
+      "date_of_birth": "1966-12-12",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-08-10",
+      "hour": "11",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "16",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 5.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 4,
+        "total_charges": 9228.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 40,
+        "total_charges": 6090.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0252",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 5,
+        "total_charges": 1812.55,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0270",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 372.96,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 8,
+        "total_charges": 975.44,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 7,
+        "total_charges": 297.22,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0306",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 973.68,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0310",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 779.02,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0412",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 11,
+        "total_charges": 1313.4,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3840.16,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0730",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 185.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 12,
+        "revenue_code": "0750",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 3077.17,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 28944.6,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+        "health_plan_id": "41968",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "MOORE",
+          "first": "MASON",
+          "middle_initial": "S",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": "UEP099896294",
+        "group_name": null,
+        "group_number": "ZB449198"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "K92.2",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "I10",
+        "poa": "Y"
+      },
+      {
+        "code": "E86.0",
+        "poa": "Y"
+      },
+      {
+        "code": "F41.1",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "K92.2",
+    "pps_code": "379",
+    "principal_procedure": {
+      "code": "0DB68ZX",
+      "date": "2026-08-10"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1598666497",
+      "last": "KIM",
+      "first": "MATTHEW"
+    },
+    "operating_provider": {
+      "npi": "1109972293",
+      "last": "GRAY",
+      "first": "LIN"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "41968",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "CITY OF RIVERTON",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2307.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "46227",
+        "x12": "46227-4115",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "covered_days_mismatch",
+        "location": "FL39 value code 80",
+        "field_path": "value_codes[code=80].amount",
+        "printed_value": 5.0,
+        "expected_value": 4.0,
+        "description": "Covered days (value code 80) disagree with the statement covers period."
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

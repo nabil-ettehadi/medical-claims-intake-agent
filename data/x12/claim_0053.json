@@ -1,0 +1,287 @@
+{
+  "fields": {
+    "claim_id": "claim_0053",
+    "form_type": "UB-04",
+    "billing_provider": {
+      "name": "MAPLEWOOD COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "1154 JEFFERSON PL",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55407-3833"
+      },
+      "phone": "(612) 555-0146",
+      "npi": "2467235737"
+    },
+    "patient_control_number": "92219217",
+    "medical_record_number": "M191480765",
+    "type_of_bill": "0111",
+    "federal_tax_id": "87-1502714",
+    "statement_period": {
+      "from": "2026-02-13",
+      "through": "2026-02-14"
+    },
+    "patient": {
+      "name": {
+        "last": "O'NEILL",
+        "first": "JOSHUA",
+        "middle_initial": "B",
+        "suffix": null
+      },
+      "address": {
+        "line1": "6774 W MONROE BLVD",
+        "line2": null,
+        "city": "MINNEAPOLIS",
+        "state": "MN",
+        "zip": "55401"
+      },
+      "date_of_birth": "1995-03-18",
+      "sex": "M"
+    },
+    "admission": {
+      "date": "2026-02-13",
+      "hour": "02",
+      "type": "1",
+      "point_of_origin": "1"
+    },
+    "discharge_hour": "15",
+    "patient_discharge_status": "01",
+    "value_codes": [
+      {
+        "code": "80",
+        "amount": 1.0
+      }
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "revenue_code": "0120",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 2,
+        "total_charges": 4324.0,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 2,
+        "revenue_code": "0250",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 44,
+        "total_charges": 2615.36,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 3,
+        "revenue_code": "0258",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 3,
+        "total_charges": 412.08,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 4,
+        "revenue_code": "0272",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 83.4,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 5,
+        "revenue_code": "0301",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 19,
+        "total_charges": 1499.86,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 6,
+        "revenue_code": "0305",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 9,
+        "total_charges": 639.9,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 7,
+        "revenue_code": "0360",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 8172.85,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 8,
+        "revenue_code": "0370",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 4369.57,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 9,
+        "revenue_code": "0402",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 757.83,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 10,
+        "revenue_code": "0450",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2799.85,
+        "non_covered_charges": null
+      },
+      {
+        "line_number": 11,
+        "revenue_code": "0710",
+        "hcpcs": null,
+        "modifiers": [],
+        "rate": null,
+        "service_date": null,
+        "units": 1,
+        "total_charges": 2362.81,
+        "non_covered_charges": null
+      }
+    ],
+    "total_charges": 28037.51,
+    "total_non_covered_charges": null,
+    "payers": [
+      {
+        "name": "AMBETTER FROM CENTENE",
+        "health_plan_id": "52084",
+        "prior_payments": null
+      }
+    ],
+    "insureds": [
+      {
+        "name": {
+          "last": "O'NEILL",
+          "first": "JOSHUA",
+          "middle_initial": "B",
+          "suffix": null
+        },
+        "relationship_code": "18",
+        "unique_id": null,
+        "group_name": null,
+        "group_number": "750619"
+      }
+    ],
+    "principal_diagnosis": {
+      "code": "K80.00",
+      "poa": "Y"
+    },
+    "other_diagnoses": [
+      {
+        "code": "E78.5",
+        "poa": "Y"
+      },
+      {
+        "code": "E03.9",
+        "poa": "Y"
+      }
+    ],
+    "admitting_diagnosis": "R10.11",
+    "pps_code": "419",
+    "principal_procedure": {
+      "code": "0FT44ZZ",
+      "date": "2026-02-13"
+    },
+    "other_procedures": [],
+    "attending_provider": {
+      "npi": "1232792279",
+      "last": "RODRIGUEZ",
+      "first": "NGOC"
+    },
+    "operating_provider": {
+      "npi": "1232792279",
+      "last": "RODRIGUEZ",
+      "first": "NGOC"
+    },
+    "other_providers": []
+  },
+  "metadata": {
+    "format": "837I",
+    "x12_version": "005010X223A2",
+    "differences_from_paper": [
+      {
+        "field": "payers[0].health_plan_id",
+        "paper": null,
+        "x12": "52084",
+        "rule": "payer_id"
+      },
+      {
+        "field": "insureds[0].group_name",
+        "paper": "COPPERLEAF HOSPITALITY",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_lines[0].rate",
+        "paper": 2162.0,
+        "x12": null,
+        "rule": "no_room_rate"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "55407",
+        "x12": "55407-3833",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [
+      {
+        "type": "room_units_los_mismatch",
+        "location": "FL46 line 1",
+        "field_path": "service_lines[0].units",
+        "printed_value": 2,
+        "expected_value": 1,
+        "description": "Room & board units do not match the number of days between admission and discharge (minus ICU days)."
+      },
+      {
+        "type": "missing_insured_id",
+        "location": "FL60 line A",
+        "field_path": "insureds[0].unique_id",
+        "printed_value": null,
+        "expected_value": "U768819790",
+        "description": "Primary insured's unique ID (required) is missing.",
+        "breaks_x12_rules": "The subscriber's member ID (NM109) is required, and NM108 and NM109 come in pairs"
+      }
+    ],
+    "has_planted_issues": true,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

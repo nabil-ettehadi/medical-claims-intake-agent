@@ -1,0 +1,185 @@
+{
+  "fields": {
+    "claim_id": "claim_0274",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - NOVITAS SOLUTIONS (JL)",
+      "address": {
+        "line1": "PO BOX 47724",
+        "line2": null,
+        "city": "MECHANICSBURG",
+        "state": "PA",
+        "zip": "17055"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "9Q84K42JJ11",
+      "name": {
+        "last": "ROBERTS",
+        "first": "KAREN",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "date_of_birth": "1947-09-21",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "ROBERTS",
+        "first": "KAREN",
+        "middle_initial": "G",
+        "suffix": null
+      },
+      "date_of_birth": "1947-09-21",
+      "sex": "F",
+      "address": {
+        "line1": "4867 GROVE CT",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15213"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "070076"
+    },
+    "diagnosis_codes": [
+      "I48.91",
+      "Z79.01"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-10-06",
+        "date_to": "2026-10-06",
+        "place_of_service": "11",
+        "procedure_code": "99204",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 432.0,
+        "units": 1,
+        "rendering_provider_npi": "1675971000"
+      },
+      {
+        "line_number": 2,
+        "date_from": "2026-10-06",
+        "date_to": "2026-10-06",
+        "place_of_service": "11",
+        "procedure_code": "93000",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 98.0,
+        "units": 1,
+        "rendering_provider_npi": "1675971000"
+      },
+      {
+        "line_number": 3,
+        "date_from": "2026-10-06",
+        "date_to": "2026-10-06",
+        "place_of_service": "11",
+        "procedure_code": "93306",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 1672.0,
+        "units": 1,
+        "rendering_provider_npi": "1675971000"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "832909781",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "PITTSBURGH HEART AND VASCULAR PLLC",
+      "address": {
+        "line1": "3094 WILLOW PL",
+        "line2": null,
+        "city": "PITTSBURGH",
+        "state": "PA",
+        "zip": "15237-6204"
+      },
+      "phone": "(412) 555-0102",
+      "npi": "2182985111"
+    },
+    "total_charge": 2202.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "ROBERTS",
+          "first": "KAREN",
+          "middle_initial": "G",
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1947-09-21",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility",
+        "paper": {
+          "name": "PITTSBURGH HEART AND VASCULAR PLLC",
+          "address": {
+            "line1": "3094 WILLOW PL",
+            "line2": null,
+            "city": "PITTSBURGH",
+            "state": "PA",
+            "zip": "15237"
+          },
+          "npi": null
+        },
+        "x12": null,
+        "rule": "facility_is_billing_location"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "15237",
+        "x12": "15237-6204",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

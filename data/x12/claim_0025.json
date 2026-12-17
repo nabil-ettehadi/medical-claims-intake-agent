@@ -1,0 +1,157 @@
+{
+  "fields": {
+    "claim_id": "claim_0025",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "MEDICARE PART B - NORIDIAN HEALTHCARE SOLUTIONS (JE)",
+      "address": {
+        "line1": "PO BOX 48579",
+        "line2": null,
+        "city": "FARGO",
+        "state": "ND",
+        "zip": "58108"
+      }
+    },
+    "insurance_type": "MEDICARE",
+    "insured": {
+      "id": "5AD4Q74RJ95",
+      "name": {
+        "last": "TAYLOR",
+        "first": "JOAN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1949-05-18",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "TAYLOR",
+        "first": "JOAN",
+        "middle_initial": null,
+        "suffix": null
+      },
+      "date_of_birth": "1949-05-18",
+      "sex": "F",
+      "address": {
+        "line1": "7389 W WILLOW CT UNIT 222",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95816"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "027648725"
+    },
+    "diagnosis_codes": [
+      "M17.12"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-01-14",
+        "date_to": "2026-01-14",
+        "place_of_service": "21",
+        "procedure_code": "27447",
+        "modifiers": [
+          "LT"
+        ],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 6820.0,
+        "units": 1,
+        "rendering_provider_npi": "1330152343"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "260281842",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "SUMMIT COMMUNITY HOSPITAL",
+      "address": {
+        "line1": "4454 RIVER DR",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95814-5186"
+      },
+      "npi": "2166939845"
+    },
+    "billing_provider": {
+      "name": "SACRAMENTO BONE AND JOINT PC",
+      "address": {
+        "line1": "9694 W HIGHLAND BLVD",
+        "line2": null,
+        "city": "SACRAMENTO",
+        "state": "CA",
+        "zip": "95823-3078"
+      },
+      "phone": "(916) 555-0101",
+      "npi": "2299909749"
+    },
+    "total_charge": 6820.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.name",
+        "paper": null,
+        "x12": {
+          "last": "TAYLOR",
+          "first": "JOAN",
+          "middle_initial": null,
+          "suffix": null
+        },
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "patient.relationship_to_insured",
+        "paper": null,
+        "x12": "self",
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.policy_group_or_feca_number",
+        "paper": "NONE",
+        "x12": null,
+        "rule": "medicare_subscriber"
+      },
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1949-05-18",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "95814",
+        "x12": "95814-5186",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "95823",
+        "x12": "95823-3078",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "fields": {
+    "claim_id": "claim_0013",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "CAREFIRST BLUECROSS BLUESHIELD",
+      "address": {
+        "line1": "PO BOX 015708",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
+      }
+    },
+    "insurance_type": "GROUP HEALTH PLAN",
+    "insured": {
+      "id": "HEM532394643",
+      "name": {
+        "last": "SHAH",
+        "first": "MARGARET",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1976-04-03",
+      "sex": "F",
+      "policy_group_or_feca_number": "AG584180",
+      "insurance_plan_name": null
+    },
+    "patient": {
+      "name": {
+        "last": "SHAH",
+        "first": "MARGARET",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1976-04-03",
+      "sex": "F",
+      "address": {
+        "line1": "2109 PARK PL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT75386366"
+    },
+    "diagnosis_codes": [
+      "K80.10"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-04-09",
+        "date_to": "2026-04-09",
+        "place_of_service": "21",
+        "procedure_code": "47562",
+        "modifiers": [],
+        "diagnosis_pointers": [
+          "A"
+        ],
+        "charges": 2871.0,
+        "units": 1,
+        "rendering_provider_npi": "1136573429"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "270162704",
+      "type": "EIN"
+    },
+    "service_facility": {
+      "name": "RIVERSIDE MEMORIAL HOSPITAL",
+      "address": {
+        "line1": "6452 CHURCH TRL",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21201-1584"
+      },
+      "npi": "2919614083"
+    },
+    "billing_provider": {
+      "name": "HARBOR POINT SURGICAL ASSOCIATES LLC",
+      "address": {
+        "line1": "5270 HIGHLAND CT",
+        "line2": null,
+        "city": "BALTIMORE",
+        "state": "MD",
+        "zip": "21218-5871"
+      },
+      "phone": "(410) 555-0126",
+      "npi": "2858381165"
+    },
+    "total_charge": 2871.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.insurance_plan_name",
+        "paper": "BCBS BLUECARD PPO",
+        "x12": null,
+        "rule": "group_number_or_name"
+      },
+      {
+        "field": "service_facility.address.zip",
+        "paper": "21201",
+        "x12": "21201-1584",
+        "rule": "zip_plus_4"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "21218",
+        "x12": "21218-5871",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}

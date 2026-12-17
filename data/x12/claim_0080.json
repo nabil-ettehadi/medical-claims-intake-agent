@@ -1,0 +1,120 @@
+{
+  "fields": {
+    "claim_id": "claim_0080",
+    "form_type": "CMS-1500",
+    "payer": {
+      "name": "TEXAS MEDICAID",
+      "address": {
+        "line1": "PO BOX 88631",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78701"
+      }
+    },
+    "insurance_type": "MEDICAID",
+    "insured": {
+      "id": "025444985",
+      "name": {
+        "last": "MARTIN",
+        "first": "SOFIA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1967-08-11",
+      "sex": "F",
+      "policy_group_or_feca_number": null,
+      "insurance_plan_name": "TEXAS MEDICAID"
+    },
+    "patient": {
+      "name": {
+        "last": "MARTIN",
+        "first": "SOFIA",
+        "middle_initial": "C",
+        "suffix": null
+      },
+      "date_of_birth": "1967-08-11",
+      "sex": "F",
+      "address": {
+        "line1": "7294 JACKSON ST",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78745"
+      },
+      "relationship_to_insured": "self",
+      "account_number": "ACCT769813"
+    },
+    "diagnosis_codes": [
+      "J45.909",
+      "F41.1"
+    ],
+    "service_lines": [
+      {
+        "line_number": 1,
+        "date_from": "2026-03-13",
+        "date_to": "2026-03-13",
+        "place_of_service": "10",
+        "procedure_code": "99213",
+        "modifiers": [
+          "95"
+        ],
+        "diagnosis_pointers": [
+          "A",
+          "B"
+        ],
+        "charges": 197.0,
+        "units": 1,
+        "rendering_provider_npi": "1747340606"
+      }
+    ],
+    "referring_provider": null,
+    "federal_tax_id": {
+      "number": "828702176",
+      "type": "EIN"
+    },
+    "service_facility": null,
+    "billing_provider": {
+      "name": "OLSON FAMILY PRACTICE INC",
+      "address": {
+        "line1": "7999 WILLOW PL",
+        "line2": null,
+        "city": "AUSTIN",
+        "state": "TX",
+        "zip": "78704-1959"
+      },
+      "phone": "(512) 555-0119",
+      "npi": "2110328038"
+    },
+    "total_charge": 197.0,
+    "amount_paid": null
+  },
+  "metadata": {
+    "format": "837P",
+    "x12_version": "005010X222A1",
+    "differences_from_paper": [
+      {
+        "field": "insured.date_of_birth",
+        "paper": null,
+        "x12": "1967-08-11",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "insured.sex",
+        "paper": null,
+        "x12": "F",
+        "rule": "subscriber_demographics"
+      },
+      {
+        "field": "billing_provider.address.zip",
+        "paper": "78704",
+        "x12": "78704-1959",
+        "rule": "zip_plus_4"
+      }
+    ],
+    "planted_issues": [],
+    "has_planted_issues": false,
+    "generator_version": "1.1.0",
+    "synthetic": true
+  }
+}
