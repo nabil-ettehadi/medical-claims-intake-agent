@@ -5,6 +5,9 @@ means editing one line instead of hunting through the code.
 """
 
 import csv
+import threading
+from collections.abc import Iterator
+from contextlib import contextmanager
 from pathlib import Path
 
 # =============================================================================
@@ -76,9 +79,33 @@ PRICE_PER_MTOK_INPUT, PRICE_PER_MTOK_OUTPUT = PRICES_PER_MTOK[MODEL]
 # =============================================================================
 
 
+# Claims that come through the front door (front_door.py) from any folder: claim id -> its file (the
+# PDF the PDF route reads). Every other claim id is a dataset claim in PDF_DIR. Ids are kept with their
+# case folded: ACCT and acct name the same folder on Windows.
+_CLAIM_FILES: dict[str, Path] = {}
+_CLAIM_FILES_LOCK = threading.Lock()
+
+
 def pdf_path(claim_id: str) -> Path:
-    """data/pdfs/claim_0006.pdf for 'claim_0006'."""
-    return PDF_DIR / f"{claim_id}.pdf"
+    """data/pdfs/claim_0006.pdf for 'claim_0006', or the file the front door gave this claim id."""
+    return _CLAIM_FILES.get(claim_id.casefold()) or PDF_DIR / f"{claim_id}.pdf"
+
+
+@contextmanager
+def claim_file(claim_id: str, path: Path) -> Iterator[None]:
+    """Inside this block, pdf_path(claim_id) is `path`: every step of the PDF route reads that file.
+    One file at a time for a claim id, whatever its case: while it is in use, another is refused
+    (ValueError)."""
+    key = claim_id.casefold()
+    with _CLAIM_FILES_LOCK:
+        if key in _CLAIM_FILES:
+            raise ValueError(f"claim id {claim_id!r} is in use: a file with this name is being processed")
+        _CLAIM_FILES[key] = Path(path)
+    try:
+        yield
+    finally:
+        with _CLAIM_FILES_LOCK:
+            del _CLAIM_FILES[key]
 
 
 def ground_truth_path(claim_id: str) -> Path:

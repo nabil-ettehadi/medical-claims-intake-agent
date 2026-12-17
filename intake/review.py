@@ -22,6 +22,12 @@ Two kinds of review item:
 
 The same rules for both forms: a UB-04 claim (verify_ub04.py) gets its own
 values, independent reading and check titles.
+
+A claim that arrives as an electronic 837 file is not read from a picture,
+so nothing about it is a reading doubt (review_electronic_claim): every
+value is high unless a check fails on it (a claim problem) or the file
+itself has a problem the reader reports (a third kind of item, the file
+problem: a broken X12 rule, or something the reader does not map).
 """
 
 import hashlib
@@ -39,16 +45,20 @@ from intake.verify import TEXT_LAYER, Evidence, disagreements, values_of
 HIGH, MEDIUM, LOW = "high", "medium", "low"
 ACCEPT, REVIEW = "accept", "review"
 READING_DOUBT, CLAIM_PROBLEM, AUDIT = "reading doubt", "claim problem", "random audit"
+FILE_PROBLEM = "file problem"  # the file itself: an 837 file that breaks an X12 rule or holds what
+                               # the reader does not map, or a file no route can read
 
 
 @dataclass
 class ReviewItem:
-    kind: str                  # READING_DOUBT, CLAIM_PROBLEM or AUDIT
+    kind: str                  # READING_DOUBT, CLAIM_PROBLEM, AUDIT or FILE_PROBLEM
     confidence: str            # of the values concerned: LOW or MEDIUM
     reason: str                # for the person, in words
     paths: list[str]           # the values concerned
     values: dict               # path -> the value we would submit
     other: dict = field(default_factory=dict)  # path -> what another reading says
+    segments: list[int] = field(default_factory=list)  # a file problem: where in the 837 file it is
+                                                       # (segment numbers, from 1)
 
 
 @dataclass
@@ -133,4 +143,41 @@ def review_claim(claim: Cms1500Claim | Ub04Claim, flags: list[Flag], outcomes: l
     for path in ours:
         levels = [i.confidence for i in items if i.kind != AUDIT and _concerns(i, path)]
         confidence[path] = LOW if LOW in levels else MEDIUM if MEDIUM in levels else HIGH
+    return ClaimReview(REVIEW if items else ACCEPT, items, confidence)
+
+
+def _within(path: str, whole: str) -> bool:
+    """Whether `path` is the value `whole`, or a part of it: 'insured.id' is within 'insured.id' and 'insured'."""
+    return path == whole or path.startswith((f"{whole}.", f"{whole}["))
+
+
+def review_electronic_claim(claim: Cms1500Claim | Ub04Claim, flags: list[Flag], problems: list) -> ClaimReview:
+    """Confidence for every value of a claim read from an 837 file (x12_reader.py), and the decision.
+
+    `problems` are the file problems (x12_reader.FileProblem) of the claim and of its file. No
+    re-read, no independent reading and no random audit: the file says what it says, and code read
+    it. Every value is high unless a file problem or a check concerns it; then it is low. A file
+    problem with no paths (the envelope, a file cut short) concerns every value. A failing check is
+    a claim problem: the file really says this.
+    """
+    values, _, checks = _form(claim)
+    ours = values(claim)
+    items: list[ReviewItem] = []
+    for problem in problems:
+        paths = [p for p in ours if any(touches(p, f) for f in problem.paths)] if problem.paths else sorted(ours)
+        paths = paths or problem.paths
+        items.append(ReviewItem(FILE_PROBLEM, LOW, problem.reason, paths, {p: ours.get(p) for p in paths},
+                                segments=[problem.segment] if problem.segment else []))
+    blanked = [path for problem in problems for path in problem.paths]
+    for flag in flags:
+        # a value the reader left blank because of a file problem is reported already: not again as a blank box.
+        # Only a problem about that value or a part of it: one about a whole part of the claim (all the service
+        # lines, say) does not say why this value is blank.
+        if flag.rule == "required" and any(_within(path, flag.paths[0]) for path in blanked):
+            continue
+        paths = [p for p in ours if any(touches(p, f) for f in flag.paths)] or flag.paths
+        title = checks[flag.rule][0] if flag.rule in checks else "Value could not be read"
+        items.append(ReviewItem(CLAIM_PROBLEM, LOW, f"{title}: {flag.message}", paths,
+                                {p: ours.get(p) for p in paths}))
+    confidence = {path: LOW if any(_concerns(item, path) for item in items) else HIGH for path in ours}
     return ClaimReview(REVIEW if items else ACCEPT, items, confidence)
