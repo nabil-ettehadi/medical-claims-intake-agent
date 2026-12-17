@@ -33,35 +33,41 @@ from tests.test_review import PartsClient, perfect_replies
 # =============================================================================
 # 1. The CMS-1500 requests are pinned
 # =============================================================================
-# The saved CMS-1500 results (Steps 4, 6 and 7) were made with exactly these
-# requests: they were made by uncommitted work that became commits f81b368,
-# 09e273f and f367e0f, and the code of those commits builds the same requests
-# (checked without API calls). The page pictures are hashed pixel by pixel, as
-# rendered on Windows with the pinned pypdfium2 and Pillow: another system could
-# render a pixel differently, and these tests would then fail (the safe side).
-# If one of these tests fails, the CMS-1500 request changed, and those results
-# no longer describe the code: run them again. Never just update the numbers here.
+# These are the CMS-1500 requests of the final evaluation. The saved dev results
+# (Steps 4, 6 and 7) were made with the same requests but for one sentence: the
+# top description of the extraction schema read "Every v1 core value of one
+# CMS-1500 claim, copied as printed (all pages)." (prompt fingerprints
+# cb2e588427c5 and ec142fa50ec7, as their reports record). The re-read and
+# second-reading requests did not change; their prompt fingerprint covers the
+# whole extraction schema, so it changed too. Today's code therefore refuses to
+# rebuild those dev reports; the code of commit 30a1871 still rebuilds them.
+# The page pictures are hashed pixel by pixel, as rendered on Windows with the
+# pinned pypdfium2 and Pillow: another system could render a pixel differently,
+# and these tests would then fail (the safe side).
+# If one of these tests fails, the CMS-1500 request changed, and results made
+# before no longer describe the code: run them again. Never update the numbers
+# here without saying which saved results they leave behind.
 
-PROMPTS = {"extractor": "cb2e588427c5", "reread": "ec142fa50ec7"}
+PROMPTS = {"extractor": "c8906b08023c", "reread": "38a22352dde5"}
 STEP4_REQUESTS = {  # (model, view, effort) -> request fingerprint: the 18 Step 4 setups
-    ("claude-opus-5-5", "pdf", "low"): "e4955b8c82a6",
-    ("claude-opus-5-5", "pdf", "medium"): "f51dfd98e9bb",
-    ("claude-opus-5-5", "image", "low"): "c98e9ff0cc20",
-    ("claude-opus-5-5", "image", "medium"): "07f73c1d1d34",
-    ("claude-opus-5-5", "layout", "low"): "31ce25396208",
-    ("claude-opus-5-5", "layout", "medium"): "bd80f69e85da",
-    ("claude-sonnet-5-5", "pdf", "low"): "a9d5c632ebd1",
-    ("claude-sonnet-5-5", "pdf", "medium"): "2d024ce64218",
-    ("claude-sonnet-5-5", "image", "low"): "3109e7a322e9",
-    ("claude-sonnet-5-5", "image", "medium"): "e60c7e995464",
-    ("claude-sonnet-5-5", "layout", "low"): "f680c6441369",
-    ("claude-sonnet-5-5", "layout", "medium"): "ee6420632536",
-    ("claude-haiku-5-5", "pdf", "low"): "092477d0557e",
-    ("claude-haiku-5-5", "pdf", "medium"): "514cb290d481",
-    ("claude-haiku-5-5", "image", "low"): "977ed0094319",
-    ("claude-haiku-5-5", "image", "medium"): "60001b2ec857",
-    ("claude-haiku-5-5", "layout", "low"): "b3ece91386c0",
-    ("claude-haiku-5-5", "layout", "medium"): "98627fc510ed",
+    ("claude-opus-5-5", "pdf", "low"): "60f2a64dc373",
+    ("claude-opus-5-5", "pdf", "medium"): "1820a85bff1b",
+    ("claude-opus-5-5", "image", "low"): "a8775d0194b0",
+    ("claude-opus-5-5", "image", "medium"): "e4fe46367c88",
+    ("claude-opus-5-5", "layout", "low"): "31c7546df8b3",
+    ("claude-opus-5-5", "layout", "medium"): "d6682187f6ee",
+    ("claude-sonnet-5-5", "pdf", "low"): "9656a92c4f4e",
+    ("claude-sonnet-5-5", "pdf", "medium"): "90f2da38673b",
+    ("claude-sonnet-5-5", "image", "low"): "23d3b24c0de5",
+    ("claude-sonnet-5-5", "image", "medium"): "48cd3e9faa50",
+    ("claude-sonnet-5-5", "layout", "low"): "9ff9598fde70",
+    ("claude-sonnet-5-5", "layout", "medium"): "88c4b61ec032",
+    ("claude-haiku-5-5", "pdf", "low"): "4fd861ca8808",
+    ("claude-haiku-5-5", "pdf", "medium"): "1d25973637e9",
+    ("claude-haiku-5-5", "image", "low"): "4aaa2243b15c",
+    ("claude-haiku-5-5", "image", "medium"): "30eba019dd41",
+    ("claude-haiku-5-5", "layout", "low"): "fade0ceccda2",
+    ("claude-haiku-5-5", "layout", "medium"): "620a9c0421e1",
 }
 STEP6_REQUEST = "4cf13a03c7b1"  # every kind of re-read question, on claim_0170 and claim_0252
 STEP7_REQUEST = "65030ed9e3bb"  # the second reading of claim_0252

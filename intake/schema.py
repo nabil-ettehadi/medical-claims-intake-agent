@@ -232,7 +232,7 @@ class ServiceLine(_Base):
 
 
 class Cms1500Claim(_Base):
-    """The v1 core fields of one CMS-1500 claim (all pages together)."""
+    """The fields this agent reads from one CMS-1500 claim (all pages together)."""
 
     payer: Payer
     insurance_type: InsuranceType = Field(description=f"Box 1: the checked box. {BLANK}")
@@ -264,7 +264,7 @@ class Cms1500Claim(_Base):
 
 
 def load_answer_key(claim_id: str) -> Cms1500Claim:
-    """The answer key of one claim, cut down to the v1 core fields.
+    """The answer key of one claim, cut down to the fields this agent reads.
 
     Because of extra="ignore", validating the full answer key against
     Cms1500Claim keeps exactly the fields this schema has. So "what the

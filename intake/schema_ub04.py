@@ -141,7 +141,7 @@ class Insured(_Base):
 
 
 class Ub04Claim(_Base):
-    """The v1 core fields of one UB-04 claim (all pages together), in form order."""
+    """The fields this agent reads from one UB-04 claim (all pages together), in form order."""
 
     billing_provider: BillingProvider
     patient_control_number: Text = Field(description="FL3a, the hospital's account number for this bill.")
@@ -176,7 +176,7 @@ class Ub04Claim(_Base):
 
 
 def load_ub04_answer_key(claim_id: str) -> Ub04Claim:
-    """The answer key of one UB-04 claim, cut down to the v1 core fields (see schema.load_answer_key)."""
+    """The answer key of one UB-04 claim, cut down to the fields this agent reads (see schema.load_answer_key)."""
     fields = json.loads(ground_truth_path(claim_id).read_text())["fields"]
     if fields["form_type"] != "UB-04":
         raise ValueError(f"{claim_id} is a {fields['form_type']}, not a UB-04")

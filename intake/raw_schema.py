@@ -164,7 +164,7 @@ class RawServiceLine(_Raw):
 
 
 class RawCms1500Claim(_Raw):
-    """Every v1 core value of one CMS-1500 claim, copied as printed (all pages)."""
+    """One CMS-1500 claim, copied as printed (all pages)."""
 
     payer: RawPayer
     insurance_type: Literal[
