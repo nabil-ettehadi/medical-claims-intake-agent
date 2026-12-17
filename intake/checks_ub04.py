@@ -20,13 +20,18 @@ Four kinds of checks:
   4. AGREE      boxes contradict each other                      (line charges vs the total)
 
 Out of scope, as for the CMS-1500: whether a code exists, and whether the
-billing makes sense. That is the Claim Scrubber's job (Project 2).
+billing makes sense. That is the Claim Scrubber's job (Project 2). One
+exception: a procedure code must be in the ICD-10-PCS code set (icd10_pcs.py).
+Its 7 characters have few shapes to check, and a misread often keeps the shape
+(027034Z read as 0270342), so the code set is the check that catches it.
 """
 
 import re
 from datetime import date, timedelta
 
 from intake.checks import ICD10_CM, MBI, STATES, UNREADABLE, Findings, Flag, touches, valid_npi
+from intake.icd10_pcs import SHAPE as PCS_SHAPE
+from intake.icd10_pcs import is_pcs_code
 from intake.normalize import Problem
 from intake.schema_ub04 import Ub04Claim
 from intake.zip_prefixes import states_for_zip
@@ -129,8 +134,16 @@ def _procedures(claim: Ub04Claim) -> dict:
 def check_procedure_format(claim: Ub04Claim) -> Findings:
     """ICD-10-PCS: 7 characters, digits and letters without I and O (they look like 1 and 0)."""
     for path, procedure in _procedures(claim).items():
-        if procedure.code and not re.fullmatch(r"[0-9A-HJ-NP-Z]{7}", procedure.code):
+        if procedure.code and not PCS_SHAPE.fullmatch(procedure.code):
             yield [f"{path}.code"], f"{procedure.code} does not look like an ICD-10-PCS code"
+
+
+def check_procedure_code(claim: Ub04Claim) -> Findings:
+    """A procedure code of the right shape is in the ICD-10-PCS code set (icd10_pcs.py): only some
+    combinations of its 7 characters are codes. A code of the wrong shape is check_procedure_format's."""
+    for path, procedure in _procedures(claim).items():
+        if procedure.code and PCS_SHAPE.fullmatch(procedure.code) and not is_pcs_code(procedure.code):
+            yield [f"{path}.code"], f"{procedure.code} is not in the ICD-10-PCS code set"
 
 
 def _npis(claim: Ub04Claim) -> dict:
@@ -567,6 +580,7 @@ CHECKS = {
     "diagnosis_format": ("Diagnosis code looks like ICD-10-CM (FL67, FL69)", check_diagnosis_format),
     "poa": ("Present-on-admission indicator is Y, N, U, W or 1 (FL67)", check_poa),
     "procedure_format": ("Procedure code looks like ICD-10-PCS (FL74)", check_procedure_format),
+    "procedure_code": ("Procedure code is in the ICD-10-PCS code set (FL74)", check_procedure_code),
     "npi": ("NPI has 10 digits and a valid check digit (FL56, FL76-79)", check_npi),
     "other_provider_qualifier": ("Other provider qualifier is DN, ZZ or 82 (FL78-79)",
                                  check_other_provider_qualifier),

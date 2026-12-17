@@ -71,12 +71,13 @@ admitting diagnosis, the ICD version "0" (box 66) read as a diagnosis, the taxon
 as a physician. A flagged list item whose box comes back blank, at the end of its list, is removed.
 Because a box read blank proves little, a change may never blank or remove a value that no check
 flagged, a list may not get shorter, and an item is never removed from the middle of a list. On the
-105 flagged claim reads of the 12 saved UB-04 dev runs, the re-read fixed 168 of 178 misreads and
+110 flagged claim reads of the 12 saved UB-04 dev runs, the re-read fixed 174 of 190 misreads and
 confirmed all 60 errors printed on the claims, without changing a correct value anywhere on a claim;
-the wrong values on those claim reads, flagged or not, fell from 313 to 147. The misreads left go to a
+the wrong values on those claim reads, flagged or not, fell from 318 to 146. The misreads left go to a
 person: a table the first reading put one row off (fixing only the flagged values would leave the claim
-inconsistent), a D that a fax turns into a 0, and one column of charges that the re-read itself put one
-row off, which the total check caught. Cost: $0.024 per flagged claim. Details:
+inconsistent), a D that a fax turns into a 0, a procedure code whose Z is printed like a 2 (read the
+same way again in 6 of 8 re-reads), and one column of charges that the re-read itself put one row off,
+which the total check caught. Cost: $0.024 per flagged claim. Details:
 [results/step6_ub04_dev_reread.md](../results/step6_ub04_dev_reread.md).
 
 ### Confidence per value and human review

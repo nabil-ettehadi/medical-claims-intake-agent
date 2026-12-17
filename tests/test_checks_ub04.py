@@ -88,12 +88,26 @@ def test_poa_indicator(poa, ok):
     assert fired(c) == ([] if ok else [("poa", ["other_diagnoses[0].poa"])])
 
 
-@pytest.mark.parametrize("code, ok", [("0SRD0J9", True), ("0270342", True),  # a misread that keeps the shape
-                                      ("0SRD0JI", False), ("0SRD0O9", False), ("0SRD0J", False)])
+@pytest.mark.parametrize("code, ok", [("0SRD0J9", True), ("0SRD0JI", False), ("0SRD0O9", False), ("0SRD0J", False)])
 def test_procedure_format(code, ok):
     c = claim()
     c.principal_procedure.code = code
     assert fired(c) == ([] if ok else [("procedure_format", ["principal_procedure.code"])])
+
+
+@pytest.mark.parametrize("code, ok", [("027034Z", True), ("0270346", True),
+                                      ("0270342", False),   # a Z read as a 2: the shape is right, the code is not
+                                      ("0DB68EX", False)])  # 0DB68ZX with its Z read as an E
+def test_a_procedure_code_must_be_in_the_icd10_pcs_code_set(code, ok):
+    c = claim(ICU)
+    c.other_procedures[0].code = code
+    assert fired(c) == ([] if ok else [("procedure_code", ["other_procedures[0].code"])])
+
+
+def test_a_procedure_code_of_the_wrong_shape_is_flagged_once():
+    c = claim()
+    c.principal_procedure.code = "0SRD0JI"
+    assert fired(c) == [("procedure_format", ["principal_procedure.code"])]
 
 
 def test_every_npi_is_checked_and_a_taxonomy_code_is_not_an_npi():
@@ -573,7 +587,7 @@ def test_problems_on_values_printed_in_one_piece_point_at_every_part():
 
 
 def test_every_check_has_a_title_and_flags_are_flags():
-    assert len(CHECKS) == 20
+    assert len(CHECKS) == 21
     for rule, (title, check) in CHECKS.items():
         assert title and callable(check), rule
     c = claim(OUTPATIENT)
