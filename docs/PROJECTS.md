@@ -103,6 +103,25 @@ Two readings can share a misread when the ink itself misleads: on one fax the G 
 and both readings said "CA"; the ZIP code check (30309 is in Georgia) sends that claim to a person.
 Cost per claim: $0.065 digital, $0.171 scanned ($0.118 for the second reading). Details: [results/step7_dev_review.md](../results/step7_dev_review.md).
 
+The UB-04 gets the same review ([intake/verify_ub04.py](../intake/verify_ub04.py)). Its text layer is
+read by code from a map of where each value starts on the form
+([intake/form_layout_ub04.py](../intake/form_layout_ub04.py)), and it matches what is printed on all 80
+digital UB-04 claims of the dataset. The second reading of a scan asks for every box, blind, in a few
+requests, because one answer format for the whole form is too large for the API's structured outputs:
+one for boxes 1 to 41, one for boxes 50 to 79, and one per page of service lines, where every row comes
+with its printed row number. On the 16 scanned dev claims it was exact on 13. Two of the others misread
+a heavy scan (a stray space in an ID; a D and an 8 read as 0), which sends the claim to a person but
+never changes a value. The third is a misread shared with the first reading: the Z of procedure code
+027034Z prints like a 2, and both readings said 0270342. That is not a code, so a check against the
+CMS list of ICD-10-PCS codes ([intake/icd10_pcs.py](../intake/icd10_pcs.py)) flags it. That check raises
+no false alarm on the dev answer keys, and it catches 94% of procedure codes with one character changed
+into a look-alike, up from 12%. On the dev set the chosen setup accepts 33 of 40 claims (22 of 24
+digital, 11 of 16 scanned), with no wrong value on an accepted claim. Both claims with an error printed
+on them go to a person, and 5 go with nothing wrong on them, mostly because a second reading of a scan
+misread a box. Across all 12 saved runs, all 157 wrong values left after the re-read are caught,
+including the 131 that no check flags. Cost per claim: $0.093 digital, $0.295 scanned ($0.194 for the
+second reading). Details: [results/step7_ub04_dev_review.md](../results/step7_ub04_dev_review.md).
+
 ## 2. Claim Scrubber Agent (finds problems before the claim is submitted)
 
 - **Builds:** finds problems on a claim, explains each one and suggests a fix. It labels each problem
