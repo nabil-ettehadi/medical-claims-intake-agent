@@ -217,7 +217,9 @@ their own seed, so changing `[scanned]` never alters a digital claim or its spli
 - **1.3.0**: adds the electronic version of every claim: an X12 837P or 837I file (5010) with its
   own answer key, in `data/x12/`. All 300 files pass X12 validation (pyx12), except the 5 with a
   planted missing member ID, which fail on that ID only. The 837 writer draws no random numbers, so
-  the PDFs, answer keys, manifest and split are byte-identical to 1.2.0.
+  the PDFs, answer keys, manifest and split are byte-identical to 1.2.0. The generator also no longer
+  fails when two planted issues would need the same service line (seen only with other seeds or
+  settings; the committed claims are unchanged).
 - **1.2.0**: adds 100 scanned and faxed claims (claim_0201 to claim_0300) to dev and eval, with the
   same scanned share in both, and the `source` and `degradation` manifest columns. The claim
   generator itself is unchanged, so every answer key still records `generator_version` 1.1.0 and

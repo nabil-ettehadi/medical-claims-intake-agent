@@ -21,7 +21,7 @@ import tomllib
 from pathlib import Path
 
 from .builder import build_claim, code_descriptions, compatible_scenarios, is_multi_line_capable
-from .issues import ISSUE_TYPES, candidates, compatible, plant_issues, scenario_can_carry
+from .issues import ISSUE_TYPES, can_plant, compatible, plant_issues, scenario_can_carry, scenario_can_carry_all
 from .reference.scenarios import PROFESSIONAL, INSTITUTIONAL
 from .render.cms1500 import render_cms1500
 from .render.scan import SEVERITIES, SOURCES, degrade_pdf
@@ -97,7 +97,7 @@ def _assign_issue_types(rng, form, docs, cover_all=True):
         if not compatible(form, kinds):
             return False
         pool = compatible_scenarios(form, doc["payer_category"])
-        return any(all(scenario_can_carry(sc, k) for k in kinds) for sc in pool)
+        return any(scenario_can_carry_all(sc, kinds) for sc in pool)
 
     queue = []
     for doc in issue_docs:
@@ -215,7 +215,7 @@ def build_document(doc, cfg):
             return all(scenario_can_carry(sc, k) for k in kinds)
 
         def accept(fields, meta):
-            return set(kinds) <= set(candidates(fields, meta))
+            return can_plant(fields, meta, kinds)
     fields, meta, rng = build_claim(doc["index"], doc["form_type"], doc["difficulty"], doc["payer_category"],
                                     cfg, scenario_key=doc["scenario"], scenario_filter=scenario_filter,
                                     accept=accept)

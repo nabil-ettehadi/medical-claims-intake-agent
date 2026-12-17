@@ -10,7 +10,9 @@ correct value should have been. This lets you evaluate an agent on two tasks:
 Every record's `field_path` resolves (see resolve_path) to its `printed_value`.
 When two issues are planted on one claim they never touch the same service
 line, the line-adding issue (duplicate) is applied first and the wrong-total
-issue last, so no issue silently undoes or shifts another.
+issue last, so no issue silently undoes or shifts another. A claim takes a set
+of issues only if each line-level issue can have a line of its own (can_plant),
+and a line is never taken that a later issue needs.
 """
 
 import copy
@@ -139,6 +141,66 @@ def compatible(form, kinds):
     return not {"laterality_mismatch", "preventive_code_age_mismatch"} <= set(kinds)
 
 
+def scenario_can_carry_all(sc, kinds):
+    """Planning-time pre-filter for the issue types of one claim: can this scenario carry them all?
+
+    Each type must fit the scenario, and a one-line UB-04 scenario (one template line, one
+    visit, not billed monthly: its claims always have exactly one line) cannot take two issues
+    that each change a line. A CMS-1500 template does not tell how many lines its claims have
+    (a vaccine brings its administration line), so there the build retries instead (can_plant).
+    """
+    if not all(scenario_can_carry(sc, k) for k in kinds):
+        return False
+    one_line = (sc["form"] == "UB-04" and len(sc.get("lines", [])) == 1
+                and tuple(sc.get("visits", ())) == (1, 1) and not sc.get("monthly"))
+    return not (one_line and sum(1 for k in kinds if _line_fits(sc["form"], k)) > 1)
+
+
+def _line_fits(form, kind):
+    """Which existing service lines an issue type can be planted on (None: it changes no line).
+
+    The UB-04 room-units issue changes the room line, but no other issue that changes a line
+    can be planted on an inpatient claim, so it never competes for one.
+    """
+    if kind == "duplicate_service_line" or (form == "CMS-1500" and kind == "diagnosis_pointer_out_of_range"):
+        return lambda line: True
+    if kind == "laterality_mismatch":
+        return lambda line: any(m in ("RT", "LT") for m in line["modifiers"])
+    if form == "CMS-1500" and kind == "preventive_code_age_mismatch":
+        return lambda line: line["procedure_code"] in PREVENTIVE_WRONG_BAND
+    if form == "UB-04" and kind == "line_date_outside_statement_period":
+        return lambda line: bool(line["service_date"])
+    return None
+
+
+def lines_suffice(form, lines, kinds):
+    """Can each line-level issue in `kinds` be planted on a line of its own among `lines`?"""
+    fits = [f for f in (_line_fits(form, k) for k in kinds) if f]
+
+    def assign(i, used):               # try every line for issue i, then place the rest
+        return i == len(fits) or any(fits[i](line) and assign(i + 1, used | {j})
+                                     for j, line in enumerate(lines) if j not in used)
+
+    return assign(0, frozenset())
+
+
+def can_plant(fields, meta, kinds):
+    """Can all these issue types be planted on this claim?"""
+    return (set(kinds) <= set(candidates(fields, meta))
+            and lines_suffice(fields["form_type"], fields["service_lines"], kinds))
+
+
+def _pick(rng, pool, keeps_room, fallback=()):
+    """A random line from `pool`, but never one that an issue still to plant needs.
+
+    The first draw is kept whenever it leaves room; only otherwise is another line drawn.
+    """
+    line = rng.choice(pool)
+    if keeps_room(line):
+        return line
+    return rng.choice([l for l in pool if keeps_room(l)] or [l for l in fallback if keeps_room(l)])
+
+
 def scenario_can_carry(sc, kind):
     """Cheap scenario-level pre-filter used when building a claim for a given issue type."""
     has_lr = any("{LR}" in ln["mods"] for ln in sc.get("lines", []))
@@ -160,7 +222,7 @@ def scenario_can_carry(sc, kind):
 # ---------------------------------------------------------------------------
 # CMS-1500
 # ---------------------------------------------------------------------------
-def _plant_cms(rng, f, kind, busy):
+def _plant_cms(rng, f, kind, busy, keeps_room):
     lines = f["service_lines"]
     free = [l for l in lines if l["line_number"] not in busy]
     if kind == "total_charge_mismatch":
@@ -189,7 +251,7 @@ def _plant_cms(rng, f, kind, busy):
                 "printed_value": f["physician_signature"]["date"], "expected_value": correct,
                 "description": "Claim is signed/dated before the last date of service (services billed before they were rendered)."}
     if kind == "duplicate_service_line":
-        src = rng.choice(free)
+        src = _pick(rng, free, keeps_room)
         dup = copy.deepcopy(src)
         lines.append(dup)
         dup["line_number"] = len(lines)
@@ -213,7 +275,7 @@ def _plant_cms(rng, f, kind, busy):
                 "description": f"Invalid ICD-10-CM code: {why}."}
     if kind == "diagnosis_pointer_out_of_range":
         n = len(f["diagnosis_codes"])
-        line = rng.choice(free)
+        line = _pick(rng, free, keeps_room)
         busy.add(line["line_number"])
         correct = list(line["diagnosis_pointers"])
         bad = "ABCDEFGHIJKL"[n + rng.randint(0, min(2, 11 - n))]
@@ -223,7 +285,7 @@ def _plant_cms(rng, f, kind, busy):
                 "printed_value": list(line["diagnosis_pointers"]), "expected_value": correct,
                 "description": f"Diagnosis pointer '{bad}' refers to a diagnosis that is not listed in box 21."}
     if kind == "laterality_mismatch":
-        line = rng.choice([l for l in free if any(m in ("RT", "LT") for m in l["modifiers"])])
+        line = _pick(rng, [l for l in free if any(m in ("RT", "LT") for m in l["modifiers"])], keeps_room)
         busy.add(line["line_number"])
         correct = list(line["modifiers"])
         line["modifiers"] = ["LT" if m == "RT" else "RT" if m == "LT" else m for m in line["modifiers"]]
@@ -232,7 +294,7 @@ def _plant_cms(rng, f, kind, busy):
                 "printed_value": list(line["modifiers"]), "expected_value": correct,
                 "description": "Laterality modifier contradicts the laterality of the linked diagnosis code."}
     if kind == "preventive_code_age_mismatch":
-        line = next(l for l in free if l["procedure_code"] in PREVENTIVE_WRONG_BAND)
+        line = next(l for l in free if l["procedure_code"] in PREVENTIVE_WRONG_BAND and keeps_room(l))
         busy.add(line["line_number"])
         correct = line["procedure_code"]
         line["procedure_code"] = PREVENTIVE_WRONG_BAND[correct]
@@ -246,7 +308,7 @@ def _plant_cms(rng, f, kind, busy):
 # ---------------------------------------------------------------------------
 # UB-04
 # ---------------------------------------------------------------------------
-def _plant_ub(rng, f, kind, busy):
+def _plant_ub(rng, f, kind, busy, keeps_room):
     lines = f["service_lines"]
     free = [l for l in lines if l["line_number"] not in busy]
     if kind == "total_charge_mismatch":
@@ -301,7 +363,7 @@ def _plant_ub(rng, f, kind, busy):
         return {"location": "FL71", "field_path": "pps_code", "printed_value": None, "expected_value": correct,
                 "description": "Inpatient claim is missing the MS-DRG (PPS code)."}
     if kind == "line_date_outside_statement_period":
-        line = rng.choice([l for l in free if l["service_date"]])
+        line = _pick(rng, [l for l in free if l["service_date"]], keeps_room)
         busy.add(line["line_number"])
         correct = line["service_date"]
         start = dt.date.fromisoformat(f["statement_period"]["from"])
@@ -317,7 +379,7 @@ def _plant_ub(rng, f, kind, busy):
                 "printed_value": line["service_date"], "expected_value": correct,
                 "description": "Line service date falls outside the statement covers period (FL6)."}
     if kind == "duplicate_service_line":
-        src = rng.choice([l for l in free if l["hcpcs"]] or free)
+        src = _pick(rng, [l for l in free if l["hcpcs"]] or free, keeps_room, fallback=free)
         dup = copy.deepcopy(src)
         lines.insert(lines.index(src) + 1, dup)
         for i, l in enumerate(lines, start=1):
@@ -331,7 +393,7 @@ def _plant_ub(rng, f, kind, busy):
                 "printed_value": dup[key], "expected_value": None,
                 "description": f"Service line {dup['line_number']} duplicates line {src['line_number']} - likely duplicate billing."}
     if kind == "laterality_mismatch":
-        line = rng.choice([l for l in free if any(m in ("RT", "LT") for m in l["modifiers"])])
+        line = _pick(rng, [l for l in free if any(m in ("RT", "LT") for m in l["modifiers"])], keeps_room)
         busy.add(line["line_number"])
         correct = list(line["modifiers"])
         line["modifiers"] = ["LT" if m == "RT" else "RT" if m == "LT" else m for m in line["modifiers"]]
@@ -345,17 +407,23 @@ def _plant_ub(rng, f, kind, busy):
 def plant_issues(rng, fields, meta, kinds):
     """Plant the given issue types (mutating `fields`) and return their records.
 
-    The caller must make sure every kind is in candidates(fields, meta) and that the
+    The caller must make sure that can_plant(fields, meta, kinds) holds and that the
     kinds are compatible(); the builder retries claims until that holds.
     """
-    cands = candidates(fields, meta)
-    missing = [k for k in kinds if k not in cands]
-    if missing:
-        raise ValueError(f"{fields['claim_id']}: cannot plant {missing}")
+    if not can_plant(fields, meta, kinds):
+        raise ValueError(f"{fields['claim_id']}: cannot plant {kinds}")
     order = sorted(kinds, key=lambda k: (k != "duplicate_service_line", k == "total_charge_mismatch"))
-    plant = _plant_cms if fields["form_type"] == "CMS-1500" else _plant_ub
-    busy = set()
-    records = [{"type": k, **plant(rng, fields, k, busy)} for k in order]
+    form = fields["form_type"]
+    plant = _plant_cms if form == "CMS-1500" else _plant_ub
+    busy, records = set(), []
+    for i, kind in enumerate(order):
+        free = [l for l in fields["service_lines"] if l["line_number"] not in busy]
+
+        def keeps_room(line, free=free, later=order[i + 1:]):
+            """Planting on `line` still leaves a line of its own for every issue after this one."""
+            return lines_suffice(form, [l for l in free if l is not line], later)
+
+        records.append({"type": kind, **plant(rng, fields, kind, busy, keeps_room)})
     # a line insertion may have shifted service_lines indexes recorded before it - it never
     # does here because the duplicate is applied first, but verify every record anyway
     for r in records:

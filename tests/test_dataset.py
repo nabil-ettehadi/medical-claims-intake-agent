@@ -765,3 +765,69 @@ def test_medicare_single_dose_drug_modifiers():
                 assert "JW" in lines[i + 1]["modifiers"] and (l["units"] + lines[i + 1]["units"]) % 50 == 0
             else:
                 assert "JZ" in l["modifiers"]
+
+
+class _FirstChoice:
+    """A stand-in for the random generator that always takes the first option."""
+
+    def choice(self, seq):
+        return seq[0]
+
+    def randint(self, a, b):
+        return a
+
+    def random(self):
+        return 0.0
+
+
+def test_planting_never_takes_a_line_a_later_issue_needs():
+    """Two issues on one claim: the duplicate (planted first) must leave the only RT/LT line
+    to the laterality issue, even when its first draw lands on that line."""
+    from generator.issues import plant_issues
+    fields, meta = next(copy.deepcopy(c) for c in CMS if len(c[0]["service_lines"]) in (2, 3, 4, 5)
+                        and not c[1]["planted_issues"]
+                        and [any(m in ("RT", "LT") for m in l["modifiers"]) for l in c[0]["service_lines"]].count(True) == 1)
+    lines = fields["service_lines"]
+    lines.sort(key=lambda l: not any(m in ("RT", "LT") for m in l["modifiers"]))    # the RT/LT line first
+    for i, line in enumerate(lines, start=1):
+        line["line_number"] = i
+    records = plant_issues(_FirstChoice(), fields, meta, ["duplicate_service_line", "laterality_mismatch"])
+    lines_used = [r["field_path"].split("]")[0] for r in records]
+    assert [r["type"] for r in records] == ["duplicate_service_line", "laterality_mismatch"]
+    assert len(set(lines_used)) == 2 and records[1]["field_path"] == "service_lines[0].modifiers"
+
+
+def test_issues_that_cannot_each_have_a_line_are_refused():
+    from generator.issues import can_plant, plant_issues, scenario_can_carry_all
+    fields, meta = next(copy.deepcopy(c) for c in CMS if len(c[0]["service_lines"]) == 1
+                        and not c[1]["planted_issues"]
+                        and any(m in ("RT", "LT") for m in c[0]["service_lines"][0]["modifiers"]))
+    assert can_plant(fields, meta, ["laterality_mismatch"])
+    assert not can_plant(fields, meta, ["laterality_mismatch", "diagnosis_pointer_out_of_range"])
+    with pytest.raises(ValueError):
+        plant_issues(_FirstChoice(), fields, meta, ["laterality_mismatch", "diagnosis_pointer_out_of_range"])
+    # planning: the one-line UB-04 knee MRI cannot take laterality with another line-level issue
+    mri = SCENARIOS["op_mri_knee"]
+    assert scenario_can_carry_all(mri, ["laterality_mismatch", "missing_insured_id"])
+    assert not scenario_can_carry_all(mri, ["laterality_mismatch", "line_date_outside_statement_period"])
+    assert not scenario_can_carry_all(mri, ["laterality_mismatch", "duplicate_service_line"])
+
+
+@pytest.mark.parametrize("seed,rate", [(1, 0.4), (2, 0.6), (3, 0.6), (5, 0.6), (8, 0.6)])
+def test_other_seeds_build_every_claim(seed, rate):
+    """Other seeds and a high planted-issue rate (in memory, nothing written): every claim builds,
+    and two issues on one claim never share a service line. Seed 1 at 0.4 once crashed on a
+    duplicate line planted on the only RT/LT line."""
+    from generator.dataset import build_document
+    cfg = copy.deepcopy(CFG)
+    cfg["dataset"]["seed"] = seed
+    cfg["dataset"]["n_cms1500"], cfg["dataset"]["n_ub04"] = 300, 200
+    cfg["difficulty"]["planted_issue_rate"] = rate
+    pairs = 0
+    for doc in plan_documents(cfg):
+        fields, meta = build_document(doc, cfg)
+        paths = [i["field_path"].split("]")[0] for i in meta["planted_issues"]
+                 if i["field_path"].startswith("service_lines[")]
+        assert len(paths) == len(set(paths)), (seed, doc["index"], meta["planted_issues"])
+        pairs += len(meta["planted_issues"]) == 2
+    assert pairs > 10
