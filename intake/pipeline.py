@@ -2,31 +2,32 @@
 
     process_claim(client, claim_id)  ->  IntakeResult
 
-    0. SORT     which form: CMS-1500 or UB-04; a page    forms.py
+    1. SORT     which form: CMS-1500 or UB-04; a page    forms.py
                 that is neither goes to a person
-    1. READ     the whole claim                          extractor.py  (Step 3)
-    2. CHECK    it against rules                         checks.py     (Step 5)
-    3. RE-READ  the flagged boxes, blind; code decides   reread.py     (Step 6)
-    4. VERIFY   every value against an independent       verify.py     (Step 7)
+    2. READ     the whole claim                          extractor.py  (Step 3)
+    3. CHECK    it against rules                         checks.py     (Step 5)
+    4. RE-READ  the flagged boxes, blind; code decides   reread.py     (Step 6)
+    5. VERIFY   every value against an independent       verify.py     (Step 7)
                 reading: the text layer, or a second
                 blind reading of a scan
-    5. DECIDE   confidence per value; accept the claim,  review.py     (Step 7)
+    6. DECIDE   confidence per value; accept the claim,  review.py     (Step 7)
                 or send it to a person with a short list
 
 A UB-04 takes the same steps with its own modules (extractor_ub04.py,
 checks_ub04.py, reread_ub04.py, verify_ub04.py) and its own chosen setup
 (config.UB04_VIEW and UB04_EFFORT).
 
-The LLM model only reads (steps 1, 3 and, for scans, 4). Code sorts, checks
+The LLM model only reads (steps 2, 4 and, for scans, 5). Code sorts, checks
 and decides; a person approves anything in doubt.
 
 A claim that arrives as an electronic 837 file needs no reading:
 process_x12_claim checks and decides a claim that x12_reader.py has read.
 front_door.py takes any file (PDF, picture, 837) and sends each claim the
-right way.
+right way. cli.py runs it from a terminal, on a file or a folder.
 """
 
 import json
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -51,6 +52,17 @@ from intake.x12_reader import FileProblem, Segment, X12Claim
 # Where a claim came from: the output's "source" ("837P" and "837I" for an electronic claim; X12 for
 # an X12 file no claim could be read from)
 PDF, SCANNED_PDF, IMAGE, X12 = "PDF", "scanned PDF", "image", "X12"
+
+# The steps process_claim reports while it works. A Progress is called twice for each step that runs: with
+# the step alone when it starts, and with the step and its result when it ends (sort: the FormGuess, read:
+# the extraction, check: the flags, re-read: the RereadResult, verify: the Evidence). The decision is the
+# result of process_claim itself.
+SORT, READ, CHECK, REREAD, VERIFY = "Sort", "Read", "Check", "Re-read", "Verify"
+Progress = Callable[..., None]
+
+
+def no_progress(step: str, result=None) -> None:
+    """The default Progress: reports nothing."""
 
 
 @dataclass
@@ -84,10 +96,13 @@ class IntakeResult:
 
 
 def process_claim(client, claim_id: str, *, view: str | None = None, effort: str | None = None,
-                  model: str = MODEL, audit_rate: float = AUDIT_RATE) -> IntakeResult:
+                  model: str = MODEL, audit_rate: float = AUDIT_RATE,
+                  progress: Progress = no_progress) -> IntakeResult:
     """Sort, read, check, re-read, verify and decide, for one claim. `view` and `effort` default to
-    the setup chosen for the claim's form."""
+    the setup chosen for the claim's form. `progress` is told each step as it starts and ends."""
+    progress(SORT)
     form = detect_form(pdf_path(claim_id))
+    progress(SORT, form)
     if form.form not in (CMS1500, UB04):  # no guessing: a person looks at it
         item = ReviewItem(READING_DOUBT, LOW, f"form not recognized: {form.reason}", [], {})
         scanned = form.scores and form.method == "picture"   # page 1 was read, and has no text layer
@@ -102,18 +117,26 @@ def process_claim(client, claim_id: str, *, view: str | None = None, effort: str
         extract, checks, reread_flagged, verify_claim = extract_claim, run_checks, reread_claim, verify
         view, effort = view or DEFAULT_VIEW, effort or DEFAULT_EFFORT
 
+    progress(READ)
     extraction = extract(client, claim_id, view=view, effort=effort, model=model)
+    progress(READ, extraction)
     if not extraction.ok:
         item = ReviewItem(READING_DOUBT, LOW, f"the claim could not be read: {extraction.error}", [], {})
         return IntakeResult(claim_id, extraction, [], None, None, ClaimReview(REVIEW, [item], {}), form, source)
 
+    progress(CHECK)
     flags = checks(extraction.claim, extraction.problems)
+    progress(CHECK, flags)
     reread = None
     if flags:
+        progress(REREAD)
         reread = reread_flagged(client, claim_id, extraction.raw.model_dump(), extraction.claim,
                                 extraction.problems, flags, model=model, effort=effort)
+        progress(REREAD, reread)
     claim = reread.claim if reread else extraction.claim
+    progress(VERIFY)
     evidence = verify_claim(client, claim_id, model=model, effort=effort)
+    progress(VERIFY, evidence)
     review = review_claim(claim, reread.flags if reread else flags, reread.outcomes if reread else [], evidence,
                           claim_id=claim_id, audit_rate=audit_rate)
     return IntakeResult(claim_id, extraction, flags, reread, evidence, review, form, source)

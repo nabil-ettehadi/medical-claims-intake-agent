@@ -122,26 +122,73 @@ python -m venv .venv
 pip install -r requirements.txt          # exact versions: requirements-lock.txt
 ```
 
-**Read an electronic claim** (free, no API key):
+**Read claims from a terminal.** Give the command one claim file, or a folder of them (`incoming` below):
 
-```python
-from intake.front_door import process_file
-
-result = process_file("data/x12/claim_0034.837")[0]   # a file can hold several claims
-print(result.decision)                                # "accept" or "review"
-for item in result.review.items:                      # what a person should look at, and why
-    print(item.kind, item.paths, item.reason)
-print(result.claim.model_dump_json(indent=2))         # the claim as structured data
+```bash
+python -m intake data/x12/claim_0034.837           # an electronic claim: free, no API key
+python -m intake data/x12 --out outputs/x12        # every claim file in a folder (300 837 files: free, a few seconds)
+python -m intake incoming --dry-run                # each file's format, form, route and cost: nothing is sent
+python -m intake incoming                          # PDFs, scans and pictures: asks before it calls the LLM model
 ```
 
-**Read a PDF, a scan or a picture** (calls the LLM model, about $0.05 to $0.45 a claim). Copy `.env.example`
-to `.env` and put an Anthropic API key in it, then:
+A PDF, a scan or a picture is read by the LLM model, for about $0.05 to $0.45 a claim: copy `.env.example`
+to `.env` and put an Anthropic API key in it first. The command says what each file is and which way it
+goes, then each step as it happens. A run on a digital CMS-1500 and a 2-page scanned UB-04:
+
+```
+Looking at 2 files (by code, nothing is sent)
+2 of 2 files will be sent to the LLM model over the Claude API. Estimated cost: about $0.47.
+Continue? [y/N] y
+
+[1/2] claim_0005.pdf
+  Format     digital PDF, 1 page
+  Route      the LLM model reads it, code checks it
+  1 Sort     code  CMS-1500 (professional claim)
+  2 Read     LLM   every box read (15.2 s)
+  3 Check    code  no problem found
+  4 Re-read  -     not needed
+  5 Verify   code  every value confirmed by the PDF's text layer
+  6 Decide   code  ACCEPTED: every value has high confidence
+  Cost       $0.061, 1 LLM call, 16 s
+  Saved      outputs/claims/claim_0005
+
+[2/2] claim_0201.pdf
+  Format     scanned or faxed PDF, 2 pages
+  Route      the LLM model reads it, code checks it
+  1 Sort     code  UB-04 (institutional claim)
+  2 Read     LLM   every box read (18.6 s)
+  3 Check    code  no problem found
+  4 Re-read  -     not needed
+  5 Verify   LLM   every value confirmed by a second reading (57.1 s)
+  6 Decide   code  ACCEPTED: every value has high confidence
+  Cost       $0.378, 6 LLM calls, 76 s
+  Saved      outputs/claims/claim_0201
+
+Done: 2 claims, 2 accepted, 0 for a person. LLM cost: $0.439.
+Summary: outputs/claims/summary.csv
+```
+
+Each claim gets a folder in `--out` (default `outputs/claims`): `claim.json` holds the claim as data, with
+the confidence of each value and the decision, and a claim that goes to a person also gets `review.md`, with
+what to check (and a close-up of each box, or for an 837 file its segments). `summary.csv` has one row per
+claim. `--verbose` adds which check flagged which box and each LLM call's tokens, time and cost;
+`--max-cost 2.00` sends no other file once that much is spent; `--yes` does not ask. The screen never shows
+a value read from a claim.
+
+**From Python**, the same: `run_intake` ([intake/cli.py](intake/cli.py)) takes a file or a folder, and
+`process_file` ([intake/front_door.py](intake/front_door.py)) one file, with no screen:
 
 ```python
 from intake.front_door import process_file
 from intake.llm import get_client
 
-result = process_file("data/pdfs/claim_0034.pdf", get_client(), folder="outputs/claims")[0]
+result = process_file("data/x12/claim_0034.837")[0]   # an 837 file: no client needed (a batch file gives several)
+print(result.decision)                                # "accept" or "review"
+for item in result.review.items:                      # what a person should look at, and why
+    print(item.kind, item.paths, item.reason)
+print(result.claim.model_dump_json(indent=2))         # the claim as structured data
+
+result = process_file("data/pdfs/claim_0034.pdf", get_client(), folder="outputs/claims")[0]   # costs money
 print(result.decision, f"${result.cost:.3f}")
 ```
 
@@ -170,6 +217,7 @@ python -m intake.final_eval report       # writes results/final_eval.md (free, a
 ```
 intake/                     <- the agent
   front_door.py             <- start here: any claim file in, one checked result per claim out
+  cli.py, __main__.py       <- the command, python -m intake: files through the front door, each step on screen
   pipeline.py               <- the six steps for one claim
   forms.py                  <- 1. sort
   extractor*.py             <- 2. read (with raw_schema*.py, normalize*.py and schema*.py)

@@ -192,6 +192,38 @@ and goes to a person; some real fax sizes, such as A4-length pages, would go to 
 claim's id is the file's name (`name#1`, `name#2`, ... for the claims of a batch), and each result says
 where the claim came from (`source`: 837P, 837I, PDF, scanned PDF or image).
 
+## The command
+
+`python -m intake <file or folder>` ([intake/cli.py](../intake/cli.py)) takes claim files through the front
+door one at a time, and prints a short line for each step as it happens: first the file's format and the
+route it takes, then each step, whether code or the LLM model did it and what came of it, then the decision,
+the cost and where the results went. The screen never shows a value read from a claim, only file names, box
+names and counts. Before anything is sent, code looks at every file (its format, form and route, and about
+what it will cost), and the command asks before it calls the LLM model. `--dry-run` stops there, and
+`--max-cost` sends no other file once that much is spent. A file that fails is reported and the others go
+on. A key the API refuses, an account with no credit left, or three files for the LLM model failing one
+after another stop the run.
+
+A run must not lose what was paid for, or what a person wrote:
+
+- A file's results are written in a work folder first, from a copy of the file as it was looked at. They
+  replace what an earlier run of the file left only once they are complete, so a run that fails or is
+  stopped loses no earlier result.
+- A claim folder is replaced only if it holds just the files the agent wrote there, unchanged (its
+  `.claim-intake` file lists them, with their SHA-256). A person's notes, or a review sheet someone typed
+  in, are never removed: that file is refused, and the others go on.
+- Results the LLM model was paid for that cannot be saved in their folder (a full disk, say) go to
+  `errors.log`, and their cost is counted. A path too long for the system fails before anything is sent.
+- A file that changes after it was looked at is not sent, and a second run to the same output folder is
+  refused while one runs.
+- Ctrl+C lets the file under way finish, then stops the run; a second Ctrl+C stops at once. On Windows, a
+  Ctrl+C takes effect when the reply under way arrives.
+
+Run through the command, the 210 PDFs of the final evaluation give the same results as in the evaluation
+(its saved replies answer the same requests), and the 300 837 files the same results as the front door gave
+before the command was added. Two dev claims run for real, a digital CMS-1500 and a 2-page scanned UB-04, had every
+printed value right (75 of 75, and 164 of 164) and were accepted, for $0.44 in all.
+
 ## Final evaluation on held-out claims
 
 The whole agent ([intake/final_eval.py](../intake/final_eval.py)) ran on the 210 claims of the eval split, with

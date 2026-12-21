@@ -7,6 +7,7 @@ what the LLM model would receive shows which file the route read, at no cost.
 
 import base64
 import ctypes
+import hashlib
 import io
 import json
 import struct
@@ -24,11 +25,12 @@ from PIL import Image, TiffImagePlugin
 from PIL.PngImagePlugin import PngInfo
 
 from intake.checks import run_checks
-from intake import verify, verify_ub04
+from intake import front_door, pipeline, verify, verify_ub04
 from intake.config import REPO_ROOT, claim_file, dev_claim_ids, manifest, pdf_path
+from intake.forms import CMS1500, FormGuess
 from intake.front_door import LETTER, MARK, PDF_FILE, PICTURE, X12_FILE, picture_pdf, process_file, sniff
 from intake.pipeline import IMAGE, PDF, SCANNED_PDF, X12, to_json, write_x12_review_sheet
-from intake.review import ACCEPT, CLAIM_PROBLEM, FILE_PROBLEM, HIGH, LOW, REVIEW, review_electronic_claim
+from intake.review import ACCEPT, CLAIM_PROBLEM, FILE_PROBLEM, HIGH, LOW, REVIEW, ClaimReview, review_electronic_claim
 from intake.schema import Cms1500Claim
 from intake.schema_ub04 import Ub04Claim
 from intake.x12_reader import FileProblem, read_837
@@ -305,7 +307,7 @@ def test_a_picture_takes_the_pdf_route_as_a_pdf_of_its_pixels(tmp_path):
 def test_the_result_says_where_the_claim_came_from(tmp_path, monkeypatch):
     seen = {}
 
-    def fake_process_claim(client, claim_id):
+    def fake_process_claim(client, claim_id, progress):
         from intake.pipeline import IntakeResult
         from intake.review import ClaimReview
         seen[claim_id] = pdf_path(claim_id)
@@ -436,7 +438,7 @@ def test_a_transparent_background_becomes_white(tmp_path):
 def test_a_picture_that_cannot_be_made_a_pdf_is_refused(data, words, tmp_path):
     made = tmp_path / "a.pdf"
     reason = picture_pdf(data, made)
-    assert reason and words in reason and not made.exists()
+    assert reason and words in reason and not made.exists() and " at 0x" not in reason   # no address in memory
 
 
 def test_a_refused_picture_goes_to_a_person(tmp_path):
@@ -665,6 +667,82 @@ def test_a_folder_the_front_door_did_not_make_is_never_removed(tmp_path):
     with pytest.raises(ValueError, match="not a folder this agent made"):
         process_file(path, folder=out)
     assert (out / "archive" / "notes.txt").exists()
+
+
+def test_a_marked_folder_holding_a_file_the_agent_did_not_write_is_never_removed(tmp_path):
+    path, out = tmp_path / "acct.837", tmp_path / "out"
+    path.write_bytes(PLANTED_BREAK)
+    process_file(path, folder=out)
+    (out / "acct" / "notes.txt").write_text("a reviewer's notes")
+    with pytest.raises(ValueError, match="notes.txt, which this agent did not write"):
+        process_file(path, folder=out)
+    assert sorted(p.name for p in (out / "acct").iterdir()) == [MARK, "notes.txt", "review.md"]
+
+
+def test_a_folder_whose_name_differs_only_in_case_is_never_taken_or_removed(tmp_path, monkeypatch):
+    """On a disk that ignores case, where the system's own names do not (macOS): Acct is acct."""
+    monkeypatch.setattr(front_door.os.path, "normcase", lambda name: name)
+    path, out = tmp_path / "acct.837", tmp_path / "out"
+    (out / "Acct").mkdir(parents=True)
+    (out / "Acct" / "notes.txt").write_text("someone's notes")
+    path.write_bytes(PLANTED_BREAK)
+    with pytest.raises(ValueError, match="but for case"):
+        front_door.old_folders(out, "acct")
+    with pytest.raises(ValueError):          # on Windows check_name sees it first: out/acct resolves to out/Acct
+        process_file(path, folder=out)
+    assert [p.name for p in (out / "Acct").iterdir()] == ["notes.txt"]
+
+
+@pytest.mark.parametrize("name", ["a\nb.837", "b\udc80.pdf"])
+def test_a_name_with_a_control_character_or_no_valid_text_is_refused_unread(name, tmp_path):
+    with pytest.raises(ValueError, match="control character"):
+        process_file(tmp_path / name)                      # the file does not exist: it is not even read
+
+
+def test_a_review_sheet_that_cannot_be_written_gives_back_the_result(tmp_path, monkeypatch):
+    def full_disk(*args, **kwargs):
+        raise OSError(28, "No space left on device")
+
+    monkeypatch.setattr(front_door, "write_review_sheet", full_disk)
+    monkeypatch.setattr(front_door, "process_claim", lambda client, name, progress: pipeline.IntakeResult(
+        name, None, [], None, None, ClaimReview(REVIEW, [], {}), FormGuess(CMS1500, "test", "a stand-in")))
+    path = tmp_path / "acct.pdf"
+    path.write_bytes(b"%PDF-1.4 a stand-in")
+    with pytest.raises(front_door.NotWritten) as error:
+        process_file(path, client=object(), folder=tmp_path / "out")
+    assert [r.claim_id for r in error.value.results] == ["acct"] and isinstance(error.value.__cause__, OSError)
+
+
+def test_a_claim_folder_lists_the_files_the_agent_wrote_in_it(tmp_path):
+    path = tmp_path / "acct.837"
+    path.write_bytes(PLANTED_BREAK)
+    process_file(path, folder=tmp_path / "out")
+    sheet = tmp_path / "out" / "acct" / "review.md"
+    assert (tmp_path / "out" / "acct" / MARK).read_text(encoding="utf-8").splitlines() == [
+        front_door.MARK_NOTE, f"{hashlib.sha256(sheet.read_bytes()).hexdigest()}  review.md"]
+
+
+def test_a_claim_folder_an_earlier_version_made_is_left_alone(tmp_path):
+    folder = tmp_path / "out" / "acct"
+    folder.mkdir(parents=True)
+    (folder / MARK).write_text("Made by the claim intake front door: removed when a file with this name is processed "
+                               "again.\n", encoding="utf-8")
+    (folder / "review.md").write_text("an earlier sheet")
+    path = tmp_path / "acct.837"
+    path.write_bytes(PLANTED_BREAK)
+    with pytest.raises(front_door.Refused, match="an earlier version of the agent made it"):
+        process_file(path, folder=tmp_path / "out")
+    assert (folder / "review.md").read_text() == "an earlier sheet"
+
+
+def test_a_file_the_agent_writes_only_on_another_route_is_a_persons(tmp_path):
+    path = tmp_path / "acct.837"
+    path.write_bytes(PLANTED_BREAK)
+    process_file(path, folder=tmp_path / "out")
+    (tmp_path / "out" / "acct" / "acct.pdf").write_bytes(b"%PDF-1.4 marked up")   # an 837 claim has no such PDF
+    with pytest.raises(front_door.Refused, match="acct.pdf, which this agent did not write"):
+        process_file(path, folder=tmp_path / "out")
+    assert (tmp_path / "out" / "acct" / "acct.pdf").read_bytes() == b"%PDF-1.4 marked up"
 
 
 def test_the_front_door_marks_the_folders_it_makes(tmp_path):
