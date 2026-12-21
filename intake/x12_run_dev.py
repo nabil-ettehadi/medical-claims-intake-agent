@@ -15,7 +15,7 @@ still carries. What is measured, for each dev file taken through front_door.proc
   - silent errors    a wrong value on a claim that is accepted
 
 Success criteria, fixed before running: every value right, every planted issue to a person, no false
-alarm, no silent error. Only dev claims are read: the eval claims' 837 files wait for the final run.
+alarm, no silent error. Only dev claims are read here: final_eval.py measures the eval claims' 837 files.
 """
 
 import json

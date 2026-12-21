@@ -22,12 +22,12 @@ Success criteria:
   - the text-layer readers: no false alarm on the eval digital claims (plain code, no LLM model: the
     unit tests check it on every digital claim of the dataset, eval included)
   - the 837 files: every value right, every planted issue a check can see goes to a person, no false
-    alarm, no silent error (as on the PDF claims: code-list and billing-rule problems are the claim
-    scrubber's work, Project 2)
+    alarm, no silent error (as on the PDF claims: the intake extracts what the claim says; finding
+    code-list and billing-rule problems is future work)
 The random audit (config.AUDIT_RATE) sends a few accepted claims to a person by chance; it is set aside
-when grading, so that it cannot hide a silent error. A criterion that is missed is reported as it is:
-running the eval again after a fix would grade the agent on claims it was fixed for. The report is made
-once every claim is done, with the code the claims were run with.
+when grading, so that it cannot hide a silent error. The eval split is not for tuning: an agent changed
+because of these results would be graded on claims it was fixed for. The report needs every claim done,
+and the agent's code the claims were run with.
 
 What keeps the run from wasting money:
   - every reply is saved the moment it arrives, under the fingerprint of its request (replies/). A
@@ -675,7 +675,7 @@ def report_lines(folder: Path, claim_ids: list[str], title: str, *, x12: dict | 
                       fates["caught"], fates["claim reviewed"], fates["silent"],
                       f"${statistics.mean(g['cost'] for g in group):.3f}" if group else "-",
                       f"{statistics.mean(timed):.1f} s" if timed else "-"])
-    lines += _table(["Claims", "Claims", "Accepted (no person)", "Printed values right, first reading",
+    lines += _table(["Group", "Claims", "Accepted (no person)", "Printed values right, first reading",
                      "Printed values right, output", "Invented values", "Wrong values", "Caught",
                      "Claim reviewed", "Silent", "Cost per claim", "Time per claim"], table)
     spent = sum(r["cost"] for r in replies.values())
@@ -708,12 +708,13 @@ def report_lines(folder: Path, claim_ids: list[str], title: str, *, x12: dict | 
     # ---- who goes to a person, and why -----------------------------------------------------------
     reviewed = [g for g in graded if g["decision"] == REVIEW]
     needless = [g for g in reviewed if not g["wrong"] and not g["printed_error"]]
+    both = sum(bool(g["wrong"] and g["printed_error"]) for g in reviewed)
     kinds = Counter(item["kind"] for g in reviewed for item in g["output"]["review_items"] if item["kind"] != AUDIT)
     lines += ["", "## Claims sent to a person", "",
               f"{len(reviewed)} of {len(graded)} claims: {sum(g['printed_error'] for g in reviewed)} have an error "
               f"printed on them that a check can see, {sum(bool(g['wrong']) for g in reviewed)} have a wrong "
-              f"value, and {len(needless)} have "
-              f"neither. Review items: " + ", ".join(f"{n} {k}" for k, n in sorted(kinds.items())) + ". The "
+              f"value{f' ({both} of them both)' if both else ''}, and {len(needless)} have "
+              f"neither. Review items: " + ", ".join(f"{n} {k}{'s' if n != 1 else ''}" for k, n in sorted(kinds.items())) + ". The "
               f"random audit also picked {sum(g['audited'] for g in graded)} accepted claims.", ""]
     lines += _table(["Claim", "Group", "Wrong values", "Review items", "What they say", "Lowest confidence"],
                     [_review_row(g) for g in reviewed])
@@ -747,16 +748,16 @@ def report_lines(folder: Path, claim_ids: list[str], title: str, *, x12: dict | 
             n_seen, n_seen_to_person = n["planted a check can see"], n["planted a check can see, to a person"]
             lines += [f"{sum(not_checkable.values())} of the planted issues are of kinds no check looks for ("
                       + ", ".join(f"{count} {kind}" for kind, count in sorted(not_checkable.items()))
-                      + "): code-list and billing-rule problems, the work of the claim scrubber (Project 2), as on "
-                      f"the PDF claims. {n_seen_to_person} of the {n_seen} planted issues a check can see go to a "
-                      "person.", ""]
+                      + "): code-list and billing-rule problems, outside the scope of the intake (finding them is "
+                      f"future work), as on the PDF claims. {n_seen_to_person} of the {n_seen} planted issues a "
+                      "check can see go to a person.", ""]
         lines += x12_run_dev.details(x12, heading="###")
     return lines, met
 
 
 def check_report(folder: Path, claim_ids: list[str], allow_missing: bool) -> None:
-    """The report is made once, when every claim is done, and with the agent's code the claims were run
-    with: it runs the checks, the text-layer readers and the 837 reader again."""
+    """Stop unless every claim is done and the agent's code is the one the claims were run with: the
+    report runs the checks, the text-layer readers and the 837 reader again."""
     settings_path = folder / "settings.json"
     if not settings_path.exists():
         raise SystemExit(f"No evaluation in {folder}: run it first.")
@@ -767,8 +768,8 @@ def check_report(folder: Path, claim_ids: list[str], allow_missing: bool) -> Non
     missing = [c for c in claim_ids if not (folder / "claims" / f"{c}.json").exists()]
     if missing and not allow_missing:
         raise SystemExit(f"{len(missing)} of {len(claim_ids)} claims have no result yet: run them first "
-                         "(python -m intake.final_eval run). The results are looked at once, when every claim "
-                         "is done; if some claim can never be run, --allow-missing reports it as missing.")
+                         "(python -m intake.final_eval run). The report covers the whole split; if some claim "
+                         "can never be run, --allow-missing reports it as missing.")
 
 
 def cmd_report(args) -> None:

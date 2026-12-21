@@ -531,3 +531,14 @@ def test_the_claims_sent_to_a_person_have_one_row_each(tmp_path):
     rows = [line for line in section if line.startswith(f"| {UB_SCAN} |")]
     assert len(rows) == 1
     assert "| 2 reading doubt | a second reading disagrees (x2) | low |" in rows[0]
+
+
+def test_a_claim_with_a_printed_error_and_a_wrong_value_is_named_as_both(tmp_path):
+    raw = printed(CMS_PRINTED_ERROR)
+    raw["patient"]["account_number"] = change_last(raw["patient"]["account_number"])
+    fakes = {CMS_PRINTED_ERROR: raw}
+    claims = [CMS_PRINTED_ERROR, CMS_DIGITAL]
+    run(claims, tmp_path, lambda c: ReaderFake(c, first=fakes.get(c)))
+    lines, _ = final_eval.report_lines(tmp_path, claims, "Dry run", x12=None)
+    assert any(line.startswith("1 of 2 claims: 1 have an error printed on them that a check can see, 1 have a wrong "
+                               "value (1 of them both), and 0 have neither. ") for line in lines)

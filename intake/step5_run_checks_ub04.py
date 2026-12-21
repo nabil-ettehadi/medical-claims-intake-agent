@@ -60,7 +60,7 @@ def caught_by(value, flags: list[Flag]) -> set:
 
 
 def unasked_values(claim_id: str) -> set:
-    """What a claim prints in the boxes outside the v1 field list that sit next to boxes we read:
+    """What a claim prints in the boxes outside our field list that sit next to boxes we read:
     FL66 (the ICD version, "0"), FL70 (patient's reason for visit), FL72 (external cause) and
     FL81CC (a qualifier and a code, e.g. B3 and a taxonomy code)."""
     fields = json.loads(ground_truth_path(claim_id).read_text(encoding="utf-8"))["fields"]
@@ -91,7 +91,7 @@ def correct_claims_report(claim_ids: list[str]) -> list[str]:
         for issue in planted:
             by = sorted({f.rule for f in flags if any(touches(issue["field_path"], p) for p in f.paths)})
             if issue["field_path"].split(".")[0].split("[")[0] not in in_scope:
-                result = "not checked (box not extracted in v1)"
+                result = "not checked (a box the agent does not read)"
             else:
                 total += 1
                 found += bool(by)
@@ -172,7 +172,7 @@ def saved_misreads_report(claim_ids: list[str]) -> list[str]:
               "",
               "### Values read from a box outside the field list",
               "",
-              "The v1 field list leaves out FL66 (the ICD version, \"0\" on every claim), FL70 (patient's "
+              "The field list leaves out FL66 (the ICD version, \"0\" on every claim), FL70 (patient's "
               "reason for visit), FL72 (external cause) and FL81CC (a qualifier and a code). A reader sometimes "
               "puts what they print into a neighbouring field we do read: FL70's code into the admitting "
               "diagnosis (FL69), the \"0\" into a POA indicator or as an extra diagnosis, FL81CC into an "
@@ -368,8 +368,8 @@ def main() -> None:
         "## What the checks cannot see",
         "",
         "A misread that still looks valid and agrees with every other box: a changed letter in a name or "
-        "street, a changed digit in a birth date, an ID or a code that keeps its shape (027034Z read as "
-        "0270342). Step 7 (confidence and human review) covers those.",
+        "street, a changed digit in a birth date, an ID or a diagnosis code that "
+        "keeps its shape. Step 7 (confidence and human review) covers those.",
     ]
     markdown = "\n".join(lines) + "\n"
     RESULTS_DIR.mkdir(exist_ok=True)

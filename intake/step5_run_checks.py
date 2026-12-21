@@ -69,7 +69,7 @@ def correct_claims_report(claim_ids: list[str]) -> list[str]:
         for issue in planted:
             by = sorted({f.rule for f in flags if any(touches(issue["field_path"], p) for p in f.paths)})
             if issue["field_path"].split(".")[0].split("[")[0] not in in_scope:
-                result = "not checked (box not extracted in v1)"
+                result = "not checked (a box the agent does not read)"
             else:
                 total += 1
                 found += bool(by)

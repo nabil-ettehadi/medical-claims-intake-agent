@@ -307,7 +307,7 @@ def cmd_report(_args) -> None:
                       sum(len(r["wrong"]) for r in group),
                       sum(caught(r, p) == "silent" for r in group for p in r["wrong"]),
                       f"${statistics.mean(r['cost'] for r in group):.3f}" if group else "-"])
-    lines += _table(["Claims", "Claims", "Accepted (straight through)", "Wrong values", "Silent errors",
+    lines += _table(["Group", "Claims", "Accepted (straight through)", "Wrong values", "Silent errors",
                      "Cost per claim"], table)
     lines += ["", f"- Silent errors: **{silent}** (must be 0).",
               f"- Claims with an error printed on them sent to a person: **{printed_reviewed}/{len(printed)}** "
