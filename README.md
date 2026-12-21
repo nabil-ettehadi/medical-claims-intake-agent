@@ -1,18 +1,16 @@
-# Synthetic US Medical Claims Dataset (CMS-1500 & UB-04)
+# Claim Intake Agent for US Medical Claims (CMS-1500 and UB-04)
 
-A reproducible generator and a ready-made dataset of **300 synthetic, realistic US medical
-insurance claims**, each with a JSON answer key: 200 digital PDFs and 100 scanned or faxed
-copies that are images only, as paper claims arrive in practice. Every claim also comes as an
-electronic **X12 837** file (837P / 837I), the HIPAA standard format, with its own answer key.
-It is built for developing
-and evaluating **document-extraction / agentic AI systems** on the kind of documents that health
-insurers and hospital revenue-cycle teams process every day.
+An agentic system that reads paper medical claims (PDFs, scans, faxes and pictures) and turns them into
+checked, structured data. An LLM model reads the form. Code checks every value, has doubtful boxes read
+again, and compares the result with a second reading made without seeing the first. A claim is accepted
+only when every value holds up. Otherwise it goes to a person, with a short list of what to look at.
 
-> **All data is synthetic.** No real patients, no protected health information (PHI). Names,
-> addresses, member IDs, NPIs and tax IDs are randomly generated. NPIs pass the official
-> check-digit rule but are not meant to belong to any real provider. Phone numbers use the
-> 555-01xx range reserved for fiction. Payer *names* are real organizations, used for realism only.
-> Their claim addresses and most IDs are made up.
+**On 210 held-out synthetic claims, it accepted 176 (84%) with no wrong value on any of them. All 11 wrong
+values left in its output were on claims it sent to a person. A claim took 15 seconds and cost $0.13 on
+average.**
+
+It covers the two standard US claim forms. A third format, the electronic X12 837 file, has a route of
+its own that needs no LLM model.
 
 | CMS-1500 (professional claim) | UB-04 (institutional claim) |
 |---|---|
@@ -22,222 +20,206 @@ Scanned (left) and faxed (right) claims, top of the page:
 
 ![A scanned and a faxed CMS-1500](docs/images/sample_scan_fax.png)
 
-**Roadmap:** three agentic AI projects will be built on this dataset (claim intake, claim
-scrubbing, claims Q&A). See **[docs/PROJECTS.md](docs/PROJECTS.md)**.
+> **All data in this repository is synthetic.** There are no real patients and no protected health
+> information (PHI). See [The dataset](#the-dataset).
 
----
+## How it works
 
-## Dataset at a glance
+```mermaid
+flowchart TD
+    IN["Claim file"] --> DOOR{"Front door:<br/>what is this file?"}
+    DOOR -->|"PDF, scan, fax or picture"| SORT["1 · SORT<br/>CMS-1500 or UB-04?<br/><i>code</i>"]
+    SORT --> READ["2 · READ<br/>the whole claim<br/><i>LLM model</i>"]
+    READ --> CHECK["3 · CHECK<br/>the values against rules<br/><i>code</i>"]
+    CHECK -->|"boxes flagged"| REREAD["4 · RE-READ<br/>close-ups of those boxes, blind<br/><i>LLM model</i>"]
+    CHECK -->|"nothing flagged"| VERIFY
+    REREAD --> VERIFY["5 · VERIFY<br/>every value against a second reading<br/><i>digital PDF: code, from the text layer<br/>scan or fax: LLM model, from close-ups</i>"]
+    VERIFY --> DECIDE{"6 · DECIDE<br/><i>code</i>"}
+    DOOR -->|"X12 837 file"| X12["READ and CHECK<br/>the electronic claim<br/><i>code, no LLM model</i>"]
+    X12 --> DECIDE
+    DECIDE -->|"every value has<br/>high confidence"| OK(["Accepted"])
+    DECIDE -->|"any doubt"| PERSON(["A person reviews it:<br/>what to check, and where"])
+    SORT -->|"neither form"| PERSON
+    DOOR -->|"anything else"| PERSON
+```
 
-| | CMS-1500 | UB-04 | Total |
-|---|---:|---:|---:|
-| Documents | 167 | 133 | **300** |
-| Digital PDFs (text layer) | 120 | 80 | 200 |
-| Scanned or faxed (images only) | 47 | 53 | 100 |
-| Dev / eval split | 50 / 117 | 40 / 93 | **90 / 210** |
-| Scanned or faxed share, dev / eval | 28% / 28% | 40% / 40% | |
-| Scans / faxes, mild-moderate-heavy | 8-9-6 / 8-10-6 | 9-11-7 / 9-10-7 | 17-20-13 / 17-20-13 |
-| Settings | physician offices, urgent care, telehealth, labs, hospital-based physicians | 79 inpatient stays, 54 outpatient (ED, imaging, endoscopy, chemo, observation, PT, dialysis, lab) | all 58 scenario templates used |
-| Payers: Medicare / Medicare Advantage / Medicaid / Commercial / TRICARE | 40 / 24 / 33 / 63 / 7 | 32 / 18 / 27 / 51 / 5 | 75 distinct payer names |
-| Difficulty: easy / moderate / hard | 67 / 75 / 25 | 53 / 60 / 20 | |
-| Multi-page claims | 26 | 17 | 43 |
-| With secondary insurance | 19 | 15 | 34 |
-| With planted billing problems | 17 docs (19 problems) | 13 docs (15 problems) | 30 docs (10%), all 19 problem types |
+| Step | What happens | Done by |
+|---|---|---|
+| 1. Sort | Compares page 1 with a reference picture of each form, and checks that every later page is the same form ([forms.py](intake/forms.py)) | Code |
+| 2. Read | Copies every value exactly as printed, into a fixed structure; code then converts the formats ([extractor.py](intake/extractor.py), [extractor_ub04.py](intake/extractor_ub04.py)) | LLM model |
+| 3. Check | 13 checks for a CMS-1500 and 21 for a UB-04: formats, required boxes, and boxes that must agree ([checks.py](intake/checks.py), [checks_ub04.py](intake/checks_ub04.py)) | Code |
+| 4. Re-read | Reads each flagged box once more from a close-up, without being told the first reading or why it was flagged; code decides which reading stands ([reread.py](intake/reread.py), [reread_ub04.py](intake/reread_ub04.py)) | LLM model, then code |
+| 5. Verify | Gives every value a second reading, made without seeing the first: from the PDF's text layer, or from close-ups of a scan ([verify.py](intake/verify.py), [verify_ub04.py](intake/verify_ub04.py)) | Code or LLM model |
+| 6. Decide | Gives each value high, medium or low confidence, and accepts the claim or sends it to a person; a random 2% of accepted claims also goes to a person, to keep measuring the errors nobody sees ([review.py](intake/review.py)) | Code |
 
-**What makes it realistic**
-- **Real, current code sets:** ICD-10-CM diagnoses, ICD-10-PCS inpatient procedures, CPT/HCPCS with
-  modifiers (25, 26, 33, 59, 95, GP, PT, QW, SL, JA, JW/JZ, RT/LT, ESRD G/V modifiers), NUBC revenue codes,
-  type-of-bill codes, place-of-service codes, present-on-admission indicators, MS-DRGs,
-  value/occurrence/condition codes and **NDCs verified against the FDA NDC Directory, DailyMed and
-  the CMS NDC-HCPCS crosswalk** (December 2026).
-- **Clinically coherent claims:** each claim comes from a scenario template (e.g. *type 2 diabetes
-  follow-up*, *well-child visit with vaccines*, *elective total knee replacement*, *monthly dialysis*),
-  so diagnoses, procedures, laterality, units, ages, sex and payer all fit together.
-- **ICD-10-CM coding conventions:** combination codes (diabetes + CKD -> E11.22, hypertension +
-  CKD -> I12.x, + heart failure -> I11.0 / I13.0), Excludes1 pairs, no symptom codes alongside the
-  definitive diagnosis, severe sepsis only with organ dysfunction, POA-exempt codes left blank.
-- **Realistic scheduling and coverage:** office visits, elective admissions and therapy on business
-  days (no weekends or US federal holidays); dialysis three times a week for a calendar month;
-  coordination of benefits (own plan before a spouse's, the birthday rule for children); the same
-  hospital or practice always has the same NPI, tax ID and address.
-- **Real-world form conventions:**
-  - ICD-10 codes printed without decimal points; dollars and cents in separate columns.
-  - Medicare-primary claims leave box 4 blank and print `NONE` in box 11; Medigap crossovers print
-    `SAME` and the COBA ID in item 9; dual eligibles carry `MCD` + Medicaid ID in box 10d.
-  - Multi-page claims carry totals on the last page only.
-  - EPSDT indicator, Vaccines-for-Children (SL, $0.00) vaccine lines, CLIA numbers for lab tests.
-  - UB-04 revenue codes in ascending order; corrected claims (TOB xx7) with a claim-change reason code.
-  - Prior authorizations, NDC drug lines, and admission and discharge hours.
-- **Realistic payer mix:** Original Medicare (with the right regional contractor, the MAC, for each
-  state, and Part A vs Part B), Medicare Advantage, state Medicaid programs and Medicaid managed-care
-  plans, commercial insurers (UnitedHealthcare, Aetna, Cigna, local BCBS plans, marketplace plans) and TRICARE.
-- **Scanned and faxed copies:** a third of the claims are image-only PDFs with no text layer.
-  Scans are grayscale at 150-200 dpi with JPEG compression, lens blur, sensor noise, uneven
-  lighting, faded toner, skew and shift. Faxes are black and white at 204 x 196 dpi ("fine") or
-  204 x 98 dpi ("standard"), with speckle, broken strokes, noisy scan lines and the sending
-  machine's header line. Each comes at three severities; even "heavy" keeps every value legible,
-  so the answer keys stay exact.
-- **Planted problems** like those a claims-review team catches: wrong totals, deleted or non-billable ICD-10
-  codes, bad NPI check digits, missing member IDs, duplicate lines, laterality conflicts,
-  room-days vs length-of-stay mismatches, missing DRGs and more.
+Three rules shape the design:
 
----
+- **The model reads, code decides, people approve.** The LLM model never decides whether a claim is accepted.
+- **Copy, don't fix.** If a claim is printed with a mistake, the agent records what is printed and sends the
+  claim to a person. It does not correct it.
+- **The worst error is the one nobody sees**: a wrong value on an accepted claim. When in doubt, the agent
+  sends the claim to a person, even if that costs some work.
+
+**Scope.** This is a claim intake agent: its job is to get the data out of a medical claim correctly. It
+flags what its checks can see, such as a total that does not add up or a missing member ID. Judging whether
+a claim is coded and billed correctly is a separate job (see [Future work](#future-work)).
+
+The design of each part, and what it measured on the development claims, is in
+[docs/PROJECTS.md](docs/PROJECTS.md).
+
+## Results
+
+The final evaluation ran the whole agent on the 210 claims of the held-out eval split. The LLM model
+is Claude Opus 5.5 at low effort. The model, the way it sees a page and its effort level were chosen on 90
+other claims (the dev split).
+
+| Claims | Accepted without a person | Printed values right | Wrong values, all caught | Wrong values on accepted claims | Cost per claim | Time per claim |
+|---|---:|---:|---:|---:|---:|---:|
+| CMS-1500, digital (84) | 81 (96%) | 5,777 of 5,777 | 0 | **0** | $0.061 | 8.0 s |
+| CMS-1500, scanned or faxed (33) | 27 (82%) | 2,480 of 2,482 | 2 | **0** | $0.175 | 19.5 s |
+| UB-04, digital (56) | 50 (89%) | 5,737 of 5,737 | 0 | **0** | $0.091 | 8.8 s |
+| UB-04, scanned or faxed (37) | 18 (49%) | 3,684 of 3,693 | 9 | **0** | $0.282 | 35.8 s |
+| **All (210)** | **176 (84%)** | **17,678 of 17,689** | **11** | **0** | **$0.126** | **15.0 s** |
+
+- **34 claims went to a person.** 14 have an error printed on them that a check can see (all 14 such claims
+  were found), 8 have a wrong value (one of them has both), and 13 have nothing wrong.
+- **UB-04 scans are the weak spot.** Only 18 of 37 were accepted. Of the 19 sent to a person, 6 have a wrong
+  value, 4 have a printed error, and 9 have nothing wrong: two readings disagreed, or the re-read had
+  changed a value. The agent stays safe on them, but it saves less work.
+- **Zero is a measurement, not a guarantee.** With 0 errors on 176 accepted claims, the true rate on claims
+  like these could still be as high as about 1.7% (95% confidence).
+- The random audit is set aside in these numbers, so that it cannot hide an error. The text-layer readers
+  are plain code, and the tests run them on every digital claim of the dataset, eval claims included.
+
+Every claim sent to a person and every wrong value is listed in
+[results/final_eval.md](results/final_eval.md). The development measurements are in [results/](results/).
+
+### Electronic claims (X12 837)
+
+Most US claims travel as X12 837 files. They are already structured, so plain code reads them
+([x12_reader.py](intake/x12_reader.py)), with no LLM model and no cost, and they go through the same checks.
+They are supported so that the agent covers the main claim formats.
+
+On the 837 files of the same 210 claims, all 24,419 values are right, 196 claims are accepted, and there are
+no false alarms. The files carry 24 planted errors in the boxes the agent reads. All 14 that a check can see
+go to a person. The other 10 are coding and billing problems, such as a deleted diagnosis code or a
+duplicate line, which are outside the scope of the intake: no check looks for them, on either route.
+
+## The dataset
+
+Real claims hold PHI, and HIPAA restricts who may see it and where it may go. Real claims can't be published
+in a repository or sent to a model API without the right agreements, so the agent is built and measured on
+**300 synthetic claims** made for it:
+
+- 167 CMS-1500 and 133 UB-04 claims: 200 digital PDFs and 100 simulated scans and faxes, from mild to heavy
+  damage. Each one also comes as an X12 837 file.
+- A generator builds each claim from one of 58 clinical scenarios, with real code sets (ICD-10, CPT/HCPCS,
+  revenue codes), matching diagnoses and procedures, and realistic payers and prices.
+- The form is drawn from the answer key, so every value on the page has an exact correct answer.
+- About 10% of the claims carry planted billing problems, such as a wrong total or a missing member ID.
+
+How the claims are made, what is in them and their limits: [docs/DATASET.md](docs/DATASET.md).
 
 ## Quick start
 
-Requires **Python 3.11+**.
+Requires **Python 3.12+**.
 
 ```bash
-git clone <this repo>
-cd Insurance_billing_project
+git clone https://github.com/nabil-ettehadi/insurance-claims-agent.git
+cd insurance-claims-agent
 python -m venv .venv
 # Windows:  .venv\Scripts\activate      macOS/Linux:  source .venv/bin/activate
 pip install -r requirements.txt          # exact versions: requirements-lock.txt
 ```
 
-The dataset is already committed in `data/`. To regenerate it:
+**Read an electronic claim** (free, no API key):
 
-```bash
-python -m generator build                # builds data/ from config.toml (about 40 s, mostly the scans)
-python -m pytest -q                      # 3,000+ checks, incl. byte-for-byte reproducibility
+```python
+from intake.front_door import process_file
+
+result = process_file("data/x12/claim_0034.837")[0]   # a file can hold several claims
+print(result.decision)                                # "accept" or "review"
+for item in result.review.items:                      # what a person should look at, and why
+    print(item.kind, item.paths, item.reason)
+print(result.claim.model_dump_json(indent=2))         # the claim as structured data
 ```
 
-Change the dev/eval split without touching any document:
+**Read a PDF, a scan or a picture** (calls the LLM model, about $0.05 to $0.45 a claim). Copy `.env.example`
+to `.env` and put an Anthropic API key in it, then:
 
-```bash
-python -m generator split --n-dev 80 --seed 3   # or edit [split] in config.toml and run `split`
+```python
+from intake.front_door import process_file
+from intake.llm import get_client
+
+result = process_file("data/pdfs/claim_0034.pdf", get_client(), folder="outputs/claims")[0]
+print(result.decision, f"${result.cost:.3f}")
 ```
 
-`--n-dev` sets the number of digital dev documents. Scanned and faxed documents are split by the
-exact dev counts in `[scanned]`, so that dev and eval get the same scanned share.
+This claim is printed with a wrong total and no member ID, so it goes to a person. A claim that does gets a
+review sheet in `folder`, with a close-up of each box to check.
 
-Render pages to PNG for a quick look (written to the git-ignored `previews/`):
+**Run the tests** (free, no API key; about 5 minutes):
 
 ```bash
-python tools/render_previews.py claim_0001 claim_0002
+python -m pytest -q                      # 7,000+ tests
 ```
 
----
+**Run the evaluations.** The `intake/step*.py` scripts build and measure each part on the dev claims, and
+`intake/final_eval.py` runs the final evaluation. The commands that call the API say so in the script's
+description. The replies of the LLM model are not in the repository, so steps 5 to 7 need the Step 4 runs
+first (about $48 for all of them). The final evaluation costs about $26 and does not need them:
+
+```bash
+python -m intake.x12_run_dev             # the 837 route on the dev claims (free)
+python -m intake.final_eval run          # the whole agent on the eval claims (COSTS MONEY)
+python -m intake.final_eval report       # writes results/final_eval.md (free, after the run)
+```
 
 ## Repository layout
 
 ```
-config.toml                 <- every knob: counts, seeds, difficulty mix, payer mix, error rate, split, scans
-generator/
-  __main__.py               <- CLI: `python -m generator build | split`
-  dataset.py                <- plans quotas, builds every claim, writes PDFs/JSON/manifest
-  builder.py                <- turns a scenario into a structured claim (the answer key)
-  issues.py                 <- plants realistic billing problems and records them
-  split.py                  <- stratified dev/eval split (digital and scanned documents separately)
-  identity.py               <- synthetic people, addresses, providers, NPIs (Luhn), EINs
-  reference/
-    codes.py                <- ICD-10-CM/PCS, CPT/HCPCS, revenue, POS, modifiers, NDCs, charges
-    scenarios.py            <- 58 clinical scenario templates (professional, inpatient, outpatient)
-    payers.py               <- payer catalog, member-ID formats, secondary-coverage rules
-    geography.py            <- cities/ZIPs, Medicare MAC per state, Medicaid programs & plans
-  render/
-    cms1500.py, ub04.py     <- draw the official form layouts (reportlab)
-    common.py               <- drawing + print-formatting helpers
-    scan.py                 <- scanner and fax models: clean PDF -> image-only PDF
-    x12_837.py              <- the electronic version: an X12 837P / 837I file and its answer key
-tests/test_dataset.py       <- PDF-vs-answer-key (two-way), coding-rule, consistency and reproducibility tests
-tests/test_x12_837.py       <- 837 files: X12 validation (pyx12), answer-key differences, envelope
-tools/render_previews.py    <- PDF -> PNG previews
-docs/SCHEMA.md              <- answer-key schema, box/FL mapping, X12 837 mapping, issue types
-docs/X12_837_MAPPING.md     <- where each box goes in the 837 files, and where the two formats differ
-docs/PROJECTS.md            <- the three agent projects built on this dataset
-data/
-  pdfs/claim_0001.pdf ...   <- the documents: 0001-0200 digital (selectable text), 0201-0300 scanned or faxed
-  ground_truth/claim_0001.json ...
-  x12/claim_0001.837, claim_0001.json ...  <- the same claims as X12 837 files, and their answer keys
-  manifest.csv              <- one row per document: split, form, source (digital/scan/fax), degradation,
-                               scenario, payer, difficulty, issues ...
-  splits/dev.txt, eval.txt
+intake/                     <- the agent
+  front_door.py             <- start here: any claim file in, one checked result per claim out
+  pipeline.py               <- the six steps for one claim
+  forms.py                  <- 1. sort
+  extractor*.py             <- 2. read (with raw_schema*.py, normalize*.py and schema*.py)
+  checks*.py                <- 3. check
+  reread*.py, crops.py      <- 4. re-read, from close-ups (form_layout*.py: where each box is)
+  verify*.py                <- 5. verify
+  review.py                 <- 6. decide
+  x12_reader.py             <- the reader of X12 837 files
+  config.py, llm.py         <- the model, its settings and prices; the API client
+  evaluate.py, step*.py     <- the scorer, and one script per development step
+  final_eval.py             <- the final evaluation
+results/                    <- every measurement, as a report
+docs/
+  PROJECTS.md               <- how each part of the agent works, and what it measured
+  DATASET.md                <- how the claims are made, and what is in them
+  SCHEMA.md                 <- the answer keys, field by field
+  X12_837_MAPPING.md        <- where each box goes in an 837 file
+data/                       <- the 300 claims (PDF and 837), their answer keys and the dev/eval split
+generator/, config.toml     <- the code and settings that make the claims
+tests/                      <- tests of the agent, the dataset and the evaluations (no API calls)
+tools/render_previews.py    <- PDF pages to PNG, for a quick look
 ```
 
-## Answer keys
+Files with `_ub04` in the name are the UB-04 version of a step. The others are for the CMS-1500 or for both.
 
-Each `data/ground_truth/claim_XXXX.json` has:
+## Limitations
 
-- **`fields`**: every value printed on the form, normalized (ISO dates, dotted ICD-10 codes, numbers
-  for money, structured names). This is what an extraction agent should output.
-- **`metadata`**: what is *not* on the form: scenario, difficulty, payer category, descriptions of
-  every printed code and **`planted_issues`** (location, `field_path` into `fields`, printed value,
-  correct value, explanation). Scanned and faxed claims also have **`capture`** (source, severity,
-  resolution in dpi).
+- **Measured on synthetic claims only.** The scans and faxes are simulated, with no handwriting, stamps or
+  folds. Real claims would need their own evaluation, and an agreement with the API provider that covers PHI.
+- **The box positions fit this dataset's drawing of the two forms.** The text-layer readings and the close-ups
+  depend on them, so claims printed by other software would need checking first.
+- **Core boxes only**: who the patient, insured, payer and providers are, the diagnoses, procedures, service
+  lines and amounts. The other boxes of the forms are not read.
+- **Two readings can share a misread.** If both are wrong in the same way and no check fails, a wrong value
+  would be accepted. It did not happen in the final evaluation, but it can.
+- **Letter-size pages only.** A picture file with another page shape goes to a person, but the page size of a
+  PDF is not checked.
 
-Full field reference, form-box mapping and X12 837P/837I mapping: **[docs/SCHEMA.md](docs/SCHEMA.md)**.
+## Future work
 
-Each `data/x12/claim_XXXX.837` is the same claim as an X12 837 file (5010: an 837P for a CMS-1500,
-an 837I for a UB-04). Its answer key `data/x12/claim_XXXX.json` holds the fields an intake agent
-reads, as a correct reading of the 837 gives them. A few values differ from the paper form, because
-the two formats follow different rules (for example, an 837 has no element for a room rate and
-requires a 9-digit ZIP code for the billing provider). Each difference is listed in the key's
-`metadata.differences_from_paper`, with its rule: see
-**[docs/X12_837_MAPPING.md](docs/X12_837_MAPPING.md)**.
-
-Suggested evaluation: compare an agent's JSON output to `fields` field-by-field (exact match after
-normalization for codes, IDs and dates; numeric tolerance for money). Report accuracy per field group
-(patient, payer, diagnoses, service lines, totals), per difficulty and for digital vs scanned or faxed
-claims. Separately, measure how many
-`planted_issues` the agent flags.
-
-## Configuration and reproducibility
-
-Everything is driven by `config.toml`: document counts, the service-date window, difficulty mix,
-payer mix, planted-issue rate, the split and the scanned claims. The same config always produces
-**byte-identical** files, including the manifest and split files (tested, with the library versions
-pinned in `requirements-lock.txt`: image encoding and rendering can differ between versions). Changing counts or mixes
-re-plans the dataset, so commit the version you evaluate on. The scanned claims are planned from
-their own seed, so changing `[scanned]` never alters a digital claim or its split (tested).
-`config.toml` is validated before a build.
-
-## Limitations (by design or scope)
-
-- Code tables are a curated subset (~120 ICD-10-CM, 14 ICD-10-PCS, ~115 CPT/HCPCS, 57 revenue codes), not
-  full code sets. Descriptions are paraphrased, not official CPT descriptors.
-- MS-DRGs come from a simplified CC/MCC rule (with per-scenario CC exclusions), not a certified
-  grouper. Charges are plausible chargemaster prices, not any real provider's.
-- Vaccine choices follow a simplified ACIP schedule by age; NCCI edits are modeled only for the
-  code pairs that appear (e.g. 97140 + 97530 -> modifier 59).
-- UB-04 FL51 (health plan ID) is filled for commercial and Medicare Advantage payers only, and
-  FL57 (other provider ID) is left blank.
-- Scans and faxes are simulated from the clean render (blur, noise, skew, compression, black-and-white
-  conversion), not captured from paper. There is no handwriting, stamps, staples, folds or stains,
-  and the form is not printed in drop-out red ink as real CMS-1500 stock is.
-- Forms are faithful re-drawings of the CMS-1500 (02/12) and UB-04 layouts, not the official
-  printed stock.
-- The 837 files follow the published 5010 structure (checked with pyx12) and X12's public
-  interpretations of its usage rules. The X12 implementation guides themselves are sold and were
-  not used, so a few usage notes could not be checked (see docs/X12_837_MAPPING.md). Each file
-  holds one claim, sent by the billing provider straight to the primary payer.
-
-## Version history
-
-- **1.3.0**: adds the electronic version of every claim: an X12 837P or 837I file (5010) with its
-  own answer key, in `data/x12/`. All 300 files pass X12 validation (pyx12), except the 5 with a
-  planted missing member ID, which fail on that ID only. The 837 writer draws no random numbers, so
-  the PDFs, answer keys, manifest and split are byte-identical to 1.2.0. The generator also no longer
-  fails when two planted issues would need the same service line (seen only with other seeds or
-  settings; the committed claims are unchanged).
-- **1.2.0**: adds 100 scanned and faxed claims (claim_0201 to claim_0300) to dev and eval, with the
-  same scanned share in both, and the `source` and `degradation` manifest columns. The claim
-  generator itself is unchanged, so every answer key still records `generator_version` 1.1.0 and
-  the 200 digital documents and their split are byte-identical to 1.1.0.
-- **1.1.0**: full data-quality review by independent reviewers (form layout, CMS-1500 and UB-04
-  billing conventions, medical coding, data audit, code review) and NDC verification. Fixed:
-  ICD-10-CM combination codes and Excludes1 pairs, DRG numbers and CC/MCC flags, POA flags,
-  vaccine schedules, NDCs and NDC quantities, coordination of benefits, Medicare/Medigap/Medicaid
-  box rules, ESRD and repetitive billing, revenue-code order, corrected-claim codes, weekend and
-  holiday visits, provider identities, planted-issue bookkeeping and several layout collisions.
-  Added two-way PDF-vs-answer-key tests and coding-rule tests. A second independent audit of the
-  regenerated data then led to further fixes: severe-sepsis POA, uncomplicated-delivery length of
-  stay, discharge status vs SNF/IRF rules, credential-specific provider taxonomies, Medicare JW/JZ
-  drug-waste modifiers, CLIA state codes, no copays on preventive visits.
-- **1.0.0**: first release.
-
-## References
-
-- NUCC 1500 Claim Form Reference Instruction Manual: https://www.nucc.org
-- NUBC UB-04 / CMS-1450 data specifications: https://www.nubc.org
-- CMS ICD-10, HCPCS and Medicare claims-processing manuals: https://www.cms.gov
+- **Claim Scrubber Agent**: finds problems before the claim is submitted, such as wrong codes, duplicate
+  lines and services that do not match the diagnosis.
+- **Claims Copilot**: answers any question about a claim.

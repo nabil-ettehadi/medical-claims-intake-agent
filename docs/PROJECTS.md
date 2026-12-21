@@ -1,25 +1,35 @@
-# Projects built on this dataset
+# The Claim Intake Agent: how each part works, and what it measured
 
-Three agentic AI projects, built in order. Each one reuses the previous one's output:
-**read the claim → check it → answer questions about it**, all measured, with a human in the loop.
-All three live in this repo, share the data and the evaluation code, and get their own folder and
-results table.
+The agent turns a medical claim into checked, structured data. Its main work is **paper claims**: the
+CMS-1500 and the UB-04, as digital PDFs, scans, faxes or pictures of the form, read by an LLM model. X12 837
+files, the electronic format, are supported too, on a [route of their own](#electronic-claims-x12-837-and-the-front-door)
+that needs no LLM model. The [README](../README.md) has the overview and the final results. This page explains
+each part and the choices behind it.
 
-## 1. Claim Intake Agent (reads a claim and turns it into structured data)
+- **What it does:** reads a claim, checks it, reads doubtful boxes once more, compares every value with a second
+  reading, and gives each value a confidence. A claim with any doubt goes to a person.
+- **Scope:** extracting the data correctly. It reads the core boxes: who the patient and insured are, who pays,
+  why (diagnoses), what was done, where, when and by whom, how much, and the service lines. It flags what its
+  checks can see. Judging whether a claim is coded and billed correctly is [future work](#future-work).
+- **Rule:** the extractor records what is printed and does not fix it.
 
-- **Builds:** reads a claim into checked JSON, whether it comes as a PDF (digital, scanned or faxed), a
-  picture of the form or an electronic X12 837 file; a check, re-read and retry loop; per-field
-  confidence scores; low-confidence fields sent to a person.
-- **Skills:** structured outputs, tool use, self-correction, and an evaluation harness measuring
-  per-field accuracy, the share of claims that need no human touch, and cost and time per claim.
-- **Real-world match:** paper and electronic claim intake at insurers, third-party administrators and
-  workers' comp/auto insurers.
-- **Scope (v1):** the core fields first: who the patient and insured are, who pays, why (diagnoses),
-  what was done, where/when/by whom, how much, plus the service lines. Expand to every answer-key field
-  once v1 is validated.
-- **Rule:** the extractor records what is printed and does not fix it. Fixing errors is Project 2's job.
+**Design rules**
+- The model reads, code decides, people approve.
+- A code is checked against the published code list, never against the model's memory (procedure codes, ICD-10-PCS).
+- Choices are made on the 90 claims of the dev split. The final results are measured on the 210 claims of the
+  held-out eval split. How the claims were made: [DATASET.md](DATASET.md).
 
-### Configuration chosen on the dev set
+## Sorting the forms
+
+Code sorts every page before any call to the LLM model ([intake/forms.py](../intake/forms.py)). The ink of page
+1 is cleaned, lined up and compared with a reference picture of each form. The better match must be a good one
+and clearly better than the other. A digital PDF must also have the form's title in its text layer, and every
+later page must be the same form. Anything else goes to a person. All 90 dev claims are sorted right, and so are
+the 24 hardest of them when moved, shrunk, turned, stamped or written on (360 pictures). None of 336 pages that
+are not claim forms (letters, tables, other forms) is taken for one. Details:
+[results/form_detection_dev.md](../results/form_detection_dev.md).
+
+## Configuration chosen on the dev set
 
 The model, the input view and the effort level were chosen on the 50 dev CMS-1500 claims (36 digital,
 14 scanned or faxed), with one run per model, view and effort and the same prompt for every model.
@@ -35,9 +45,19 @@ Rule: accuracy first, then cost, then latency, with the model chosen on its pool
 lucky run cannot decide. **Chosen: Opus 5.5, pdf view, low effort**: every value right on all 50 claims,
 $0.061 and 7.6 s per claim. The page-image view was 7% cheaper but misread one diagnosis code on a heavy
 fax. Full tables (scanned, digital and all claims, per run): [results/step4_dev_summary.md](../results/step4_dev_summary.md).
-These are dev numbers, used for the choice only; the final results come from the held-out eval split.
 
-### Checks on the extracted claim
+The same choice was made for the UB-04, with its own prompts, on the 40 dev UB-04 claims (24 digital, 16
+scanned or faxed). Opus 5.5 again had the best accuracy pooled over its four runs: 99.93% (13 wrong values),
+against 99.83% (31) for Sonnet 5.5 and 99.01% (184) for Haiku 5.5. **Chosen: Opus 5.5, page-image view, low
+effort**: 4,633 of 4,634 printed values right, $0.094 and 9.2 s per claim. The form is read in two calls,
+side by side, one for the header boxes and one for the service lines, because one answer format for the
+whole form is too large for the API's structured outputs. Full tables:
+[results/step4_ub04_dev_summary.md](../results/step4_ub04_dev_summary.md).
+
+These are dev numbers, used for the choice only. The final results come from the held-out eval split
+([below](#final-evaluation-on-held-out-claims)).
+
+## Checks on the extracted claim
 
 Thirteen rule-based checks ([intake/checks.py](../intake/checks.py)) flag values to look at again: formats
 (ICD-10 shape, NPI check digit, ...), required boxes, and boxes that must agree (line charges and total,
@@ -45,10 +65,19 @@ box 6 and the patient and insured, box 1 and the payer, a ZIP code and its state
 be misread or printed wrong. On the 50 dev answer keys the checks raise no false alarm and find all 5
 printed errors in the extracted boxes. When one character of a correct reading is changed into a
 look-alike, they flag every changed NPI, 98% of changed charges, 21% of changed diagnosis codes and 16%
-of changed addresses; names and most IDs cannot be checked by rules. Details:
+of changed addresses. Payer and provider names and most IDs cannot be checked by rules. Details:
 [results/step5_dev_checks.md](../results/step5_dev_checks.md).
 
-### Blind re-read of flagged boxes
+The UB-04 has 21 checks of its own ([intake/checks_ub04.py](../intake/checks_ub04.py)), from Medicare's
+instructions for the form. Besides formats and required boxes, they look for boxes a claim should leave
+blank (an admitting diagnosis on an outpatient bill) and for boxes that must agree (room days and the
+length of the stay, service dates and the statement period, line charges and the total, ...). On the 40 dev
+answer keys they raise no false alarm and find all 3 printed errors in the boxes the agent reads. With one
+character changed into a look-alike, they flag every changed NPI, line charge and total, 94% of procedure
+codes, 23% of diagnosis codes and 18% of addresses, but no changed phone number, tax ID or patient control
+number. Details: [results/step5_ub04_dev_checks.md](../results/step5_ub04_dev_checks.md).
+
+## Blind re-read of flagged boxes
 
 When a check flags a box, the LLM model reads a close-up of just that box once more
 ([intake/reread.py](../intake/reread.py)), cut out of the page with a box map of the form and a margin
@@ -81,9 +110,9 @@ same way again in 6 of 8 re-reads), and one column of charges that the re-read i
 which the total check caught. Cost: $0.024 per flagged claim. Details:
 [results/step6_ub04_dev_reread.md](../results/step6_ub04_dev_reread.md).
 
-### Confidence per value and human review
+## Confidence per value and human review
 
-Most values cannot break any rule, so every value also gets an independent second reading
+Most values cannot break any rule, so every value also gets a second reading, made without seeing the first
 ([intake/verify.py](../intake/verify.py)). On a digital PDF it is the text layer, read by code from the
 box positions: free, and exact on all 120 digital CMS-1500 claims of the dataset. A scanned or faxed
 claim gets one more blind reading of every box from close-ups. Code then gives each value a confidence
@@ -98,7 +127,7 @@ audited by a person, to keep measuring the errors that pass every safeguard
 
 On the dev set, the chosen setup accepts 44 of 50 claims (33 of 36 digital, 11 of 14 scanned), with no
 wrong value on an accepted claim. All 4 claims with an error printed on them go to a person, and 2 go
-because the second reading misread a heavy fax. Across all 12 saved runs, including the weaker
+because the second reading misread a heavy fax and a heavy scan. Across all 12 saved runs, including the weaker
 readers, all 57 wrong values left after the re-read are caught, including the 50 that no check flags.
 Two readings can share a misread when the ink itself misleads: on one fax the G of "GA" prints as a C
 and both readings said "CA"; the ZIP code check (30309 is in Georgia) sends that claim to a person.
@@ -111,7 +140,7 @@ digital UB-04 claims of the dataset. The second reading of a scan asks for every
 requests, because one answer format for the whole form is too large for the API's structured outputs:
 one for boxes 1 to 41, one for boxes 50 to 79, and one per page of service lines, where every row comes
 with its printed row number. On the 16 scanned dev claims it was exact on 13. Two of the others misread
-a heavy scan (a stray space in an ID; a D and an 8 read as 0), which sends the claim to a person but
+a heavy fax (a stray space in an ID; a D and an 8 read as 0), which sends the claim to a person but
 never changes a value. The third is a misread shared with the first reading: the Z of procedure code
 027034Z prints like a 2, and both readings said 0270342. That is not a code, so a check against the
 CMS list of ICD-10-PCS codes ([intake/icd10_pcs.py](../intake/icd10_pcs.py)) flags it. That check raises
@@ -123,7 +152,7 @@ misread a box. Across all 12 saved runs, all 157 wrong values left after the re-
 including the 131 that no check flags. Cost per claim: $0.093 digital, $0.295 scanned ($0.194 for the
 second reading). Details: [results/step7_ub04_dev_review.md](../results/step7_ub04_dev_review.md).
 
-### Electronic claims (X12 837) and the front door
+## Electronic claims (X12 837) and the front door
 
 Most claims reach a payer as an X12 837 file, not on paper, and every claim of the dataset also comes as
 one: an 837P for a CMS-1500, an 837I for a UB-04 ([docs/X12_837_MAPPING.md](X12_837_MAPPING.md)). The
@@ -161,33 +190,41 @@ claims (36 pages), sent as picture files, come out pixel-identical. Both forms a
 paper and the close-ups assume it, so a picture without a letter page's shape (within 1%) is refused
 and goes to a person; some real fax sizes, such as A4-length pages, would go to a person this way. A
 claim's id is the file's name (`name#1`, `name#2`, ... for the claims of a batch), and each result says
-where the claim came from (`source`: X12, PDF, scanned PDF or image). The PDF route itself is
-unchanged: its saved outputs and reports are identical.
+where the claim came from (`source`: 837P, 837I, PDF, scanned PDF or image).
 
-## 2. Claim Scrubber Agent (finds problems before the claim is submitted)
+## Final evaluation on held-out claims
 
-- **Builds:** finds problems on a claim, explains each one and suggests a fix. It labels each problem
-  as a likely rejection or a likely denial, with the expected denial reason code (CARC). Code tools make
-  the rule decisions (code lookups, NPI check digit, CMS's public NCCI edit tables), and the LLM
-  handles judgment calls and writes the explanations. Later: a policy-based medical-necessity check
-  (does the pointed diagnosis support the service, per Medicare's public coverage code lists).
-- **Skills:** combining code-based checks with LLM judgment, and measuring issues caught against false
-  alarms, both on the answer keys and end to end on Project 1's output.
-- **Real-world match:** denial prevention at hospitals and billing companies, and payment integrity at
-  insurers.
-- **Data:** a separate set of deliberately broken claims, built when this project starts, so detection
-  rates are measured on enough examples. The committed `data/` stays untouched.
+The whole agent ([intake/final_eval.py](../intake/final_eval.py)) ran on the 210 claims of the eval split, with
+the setups chosen on the dev split. The random audit is set aside, so that it cannot hide an error.
 
-## 3. Claims Copilot (answers any question about a claim)
+| Claims | Accepted, dev | Accepted, eval | Wrong values, eval | On accepted claims | Cost per claim | Time per claim |
+|---|---:|---:|---:|---:|---:|---:|
+| CMS-1500, digital | 33 of 36 (92%) | 81 of 84 (96%) | 0 | 0 | $0.061 | 8.0 s |
+| CMS-1500, scanned or faxed | 11 of 14 (79%) | 27 of 33 (82%) | 2 | 0 | $0.175 | 19.5 s |
+| UB-04, digital | 22 of 24 (92%) | 50 of 56 (89%) | 0 | 0 | $0.091 | 8.8 s |
+| UB-04, scanned or faxed | 11 of 16 (69%) | 18 of 37 (49%) | 9 | 0 | $0.282 | 35.8 s |
+| All | 77 of 90 (86%) | 176 of 210 (84%) | 11 | 0 | $0.126 | 15.0 s |
 
-- **Builds:** answers questions about a claim by routing them to Projects 1 and 2 and a code-lookup
-  tool. It cites the box or form locator it used, and says "not on this form" instead of guessing.
-- **Skills:** multi-agent coordination, refusing to make things up, LLM-as-judge evaluation, tracing,
-  and a small demo UI.
-- **Real-world match:** assistants for insurance claims examiners and provider service teams.
+- **No wrong value on an accepted claim.** All 11 wrong values are pointed out to the person who gets the claim.
+  Five are line charges on two UB-04 scans, five are one misread character in a name, an address or an ID, and
+  one is a modifier left out.
+- **All 14 claims with a printed error that a check can see went to a person.**
+- **UB-04 scans are the weak spot**, and did worse than on the dev split. Of the 19 sent to a person, 6 have a
+  wrong value, 4 have a printed error and 9 have nothing wrong: two readings disagreed, or the re-read had
+  changed a value.
+- **On the 837 files of the same claims**, all 24,419 values are right and 196 of 210 claims are accepted, with no
+  false alarm. All 14 planted errors that a check can see went to a person. The files carry 10 more, of kinds no
+  check looks for (duplicate lines, invalid diagnosis codes, laterality, age and missing-DRG problems). These are
+  coding and billing problems, outside the scope of the intake. The PDFs of these claims carry them too.
 
-## Design rules for all three
+Every claim sent to a person and every wrong value: [results/final_eval.md](../results/final_eval.md).
 
-- The model reads, code decides, people approve.
-- Codes are looked up, never recalled from the model's memory.
-- Every result is measured on the held-out `eval` split and reported in a results table.
+## Future work
+
+- **Claim Scrubber Agent** (finds problems before the claim is submitted): explains each problem, suggests a fix,
+  and labels it as a likely rejection or a likely denial, with the expected denial reason code (CARC). Code makes
+  the rule decisions (code lookups, CMS's public NCCI edit tables), and the LLM model handles judgment calls and
+  writes the explanations. It needs its own set of claims with many more planted problems, so that detection
+  rates are measured on enough examples.
+- **Claims Copilot** (answers any question about a claim): uses the intake, the scrubber and a code-lookup tool,
+  cites the box each answer comes from, and says "not on this form" instead of guessing.

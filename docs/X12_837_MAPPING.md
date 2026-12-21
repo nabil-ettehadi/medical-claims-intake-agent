@@ -287,12 +287,14 @@ Written as printed, so the 837 has the same problems as the PDF, with two except
 The issue records are copied from the paper answer key, so their `location` still names the box
 (for example `Box 33a`).
 
-The others are valid X12 and are left for the checks to find: a total that does not add up, an
-invalid diagnosis code, an NPI with a wrong check digit, a duplicate line, a laterality mismatch, a
-diagnosis pointer with no diagnosis, a preventive code for the wrong age, room days or covered days
-that do not match the stay, a missing DRG, and a line date outside the statement period. A wrong total
-also breaks the 837's balancing rule (CLM02 equals the sum of the lines). pyx12 does not check it;
-the claim checks do.
+The others are valid X12. The claim checks find these: a total that does not add up, an NPI with a wrong
+check digit, a diagnosis pointer with no diagnosis, room days or covered days that do not match the stay,
+and a line date outside the statement period. A wrong total also breaks the 837's balancing rule (CLM02
+equals the sum of the lines). pyx12 does not check it; the claim checks do.
+
+No check of the intake agent looks for the rest, on the paper form or the 837: an invalid diagnosis code, a
+duplicate line, a laterality mismatch, a preventive code for the wrong age and a missing DRG. They are
+coding and billing problems, outside the scope of the intake.
 
 ## 9. Validation
 
@@ -304,7 +306,8 @@ fail, on NM109 only.
 
 The intake agent reads these files with [intake/x12_reader.py](../intake/x12_reader.py), the reverse of
 sections 2 to 4, and is measured against the answer keys of the dev split
-([results/x12_dev_837.md](../results/x12_dev_837.md)). It never guesses. Whatever it cannot map exactly
+([results/x12_dev_837.md](../results/x12_dev_837.md)) and of the held-out eval split
+([results/final_eval.md](../results/final_eval.md)). It never guesses. Whatever it cannot map exactly
 is a file problem that names the values and the segment it concerns, and the claim goes to a person:
 - the envelope: a missing or misplaced header or trailer, a wrong count or control number;
 - a loop or segment out of place, repeated where it may appear once, or unknown to the 837P or 837I;

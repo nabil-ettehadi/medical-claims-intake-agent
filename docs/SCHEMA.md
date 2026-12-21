@@ -5,10 +5,14 @@ Every document `data/pdfs/claim_XXXX.pdf` has an answer key
 
 ```json
 {
-  "fields":   { ... },   // every value printed on the form (what an agent should extract)
+  "fields":   { ... },   // every value printed on the form
   "metadata": { ... }    // generation details NOT printed on the form
 }
 ```
+
+The intake agent reads the core `fields`: the ones in [intake/schema.py](../intake/schema.py) (CMS-1500)
+and [intake/schema_ub04.py](../intake/schema_ub04.py) (UB-04). Both forms also have `claim_id`, `form_type`,
+`form_version` and `page_count`.
 
 ## Normalization rules
 
@@ -28,8 +32,7 @@ Converting the printed text into these formats is part of the extraction task, j
 | Check boxes | Booleans or the selected value | `"insurance_type": "MEDICARE"` |
 | Blank boxes | `null` (or `[]` for repeating fields) | |
 
-Values that are printed wrong on purpose (see [Planted issues](#planted-issues)) are stored
-**as printed**. The correct value is recorded in `metadata.planted_issues`.
+Planted errors (see [Planted issues](#planted-issues)) are stored **as printed**. The correct value is recorded in `metadata.planted_issues`.
 
 ---
 
@@ -166,6 +169,7 @@ Exempt codes have `"poa": null` (blank on the form).
 |---|---|
 | `scenario` | Clinical scenario template used (see `generator/reference/scenarios.py`) |
 | `setting` | `professional`, `inpatient` or `outpatient` |
+| `specialty` | CMS-1500 only: the medical specialty of the practice |
 | `difficulty` | `easy`, `moderate` or `hard` |
 | `payer_category`, `payer_subtype`, `payer_plan` | Primary payer category (`medicare`, `medicare_advantage`, `medicaid`, `commercial`, `tricare`) |
 | `secondary_payer`, `secondary_payer_category` | Secondary coverage (`medigap`, `medicaid`, `commercial`) or `null` |
@@ -173,13 +177,13 @@ Exempt codes have `"poa": null` (blank on the form).
 | `length_of_stay`, `drg_note` | Inpatient only |
 | `rendering_provider` | CMS-1500: name/NPI/taxonomy of the clinician (name is not printed in box 24) |
 | `code_descriptions` | Short descriptions of every code printed on the claim (ICD-10-CM, ICD-10-PCS, CPT/HCPCS, revenue codes); a planted invalid code is described as `INVALID CODE - …` |
-| `planted_issues` | List of deliberately planted problems (below) |
+| `planted_issues` | List of planted problems (below) |
 | `capture` | Scanned and faxed claims only: `source` (`scan` or `fax`), `severity` (`mild`, `moderate`, `heavy`) and `dpi` (horizontal, vertical) of the image-only PDF |
 | `has_planted_issues`, `generator_version`, `schema_version`, `synthetic`, `rng_key` | Bookkeeping |
 
 ## Planted issues
 
-About 10% of documents (per form type) contain one or two deliberate billing problems, the kind a
+About 10% of documents (per form type) contain one or two planted billing problems, the kind a
 claims-review team catches. Every type appears at least once. `field_path` points into `fields`
 and always resolves to `printed_value`; list items are addressed by index (`service_lines[3].units`,
 0-based) or, for value codes, by code (`value_codes[code=80].amount`). Two problems on one claim
