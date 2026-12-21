@@ -16,11 +16,11 @@ This is the FINAL schema: values in the answer key's formats (2026-09-09,
 S01.81XA, 38.88). The LLM model never sees it. It reads the form into the
 raw schema (raw_schema_ub04.py, values exactly as printed), and code converts.
 
-Scope (v1): the core form locators, the same scope as the CMS-1500's v1. Who
+Scope: the core form locators, the same scope as for the CMS-1500. Who
 billed (FL1, FL5, FL56), the patient (FL3, FL8-11), the stay (FL4, FL6,
 FL12-17), value codes (FL39-41), the service lines and totals (FL42-48), who
 pays (FL50-51, FL54) and for whom (FL58-62), why (FL67, FL69, FL71), the
-procedures (FL74) and the physicians (FL76-79). Left for later: condition,
+procedures (FL74) and the physicians (FL76-79). Not read: condition,
 occurrence and span codes (FL18-36), the responsible party (FL38), the line
 descriptions (FL43), prior authorization (FL63), remarks (FL80) and the rest.
 """

@@ -9,8 +9,8 @@ read as a 2) or printed wrong.
 icd10_pcs_codes.txt holds the codes of the CMS code files for fiscal years 2026
 (in use from October 1, 2025) and 2027 (from October 1, 2026), one per line,
 sorted: 79,296 codes. It has both years because a claim's dates can fall in
-either. Which year's codes apply to which date is a billing question for the
-Claim Scrubber (Project 2). The files are free from CMS (cms.gov, ICD-10):
+either. Which year's codes apply to which date is a billing question, left for
+future work. The files are free from CMS (cms.gov, ICD-10):
     https://www.cms.gov/files/zip/2026-icd-10-pcs-codes-file.zip
     https://www.cms.gov/files/zip/2027-icd-10-pcs-codes-file.zip
 To rebuild the list from them:

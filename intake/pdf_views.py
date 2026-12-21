@@ -7,7 +7,7 @@ Turns a claim PDF into the "views" a language model can read:
     text, plain      the characters, in drawing order   extract_text_pages(..., "plain")
     text, layout     the characters, spaced like page   extract_text_pages(..., "layout")
     page images      a picture of each page (PNG)       render_page_images(...)
-    the PDF itself   the raw file; Claude reads both    read_pdf_bytes(...)
+    the PDF itself   the raw file; the API gives both   read_pdf_bytes(...)
                      its text and an image of each page
 
 Section 4 packs a view into "content blocks", the format the API expects.
@@ -38,9 +38,9 @@ logging.getLogger("pypdf").setLevel(logging.ERROR)
 def read_pdf_bytes(pdf_path: Path) -> bytes:
     """The PDF file exactly as stored on disk.
 
-    Used when we send the whole PDF to Claude and let the API do the
-    reading (Claude's PDF support extracts the text AND renders each page
-    to an image on Anthropic's side).
+    Used when we send the whole PDF to the LLM model and let the API prepare
+    it (its PDF support extracts the text AND renders each page to an image
+    on Anthropic's side).
     """
     return Path(pdf_path).read_bytes()
 

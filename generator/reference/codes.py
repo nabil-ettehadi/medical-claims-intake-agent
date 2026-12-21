@@ -6,7 +6,7 @@ descriptions are our own paraphrases written for readability; they are NOT the
 official (copyrighted) CPT descriptors.
 
 Charges are synthetic "chargemaster" prices (what a provider bills, which is
-typically 2-4x what Medicare pays). They are deliberately in a realistic range
+typically 2-4x what Medicare pays). They are in a realistic range
 but are not tied to any real provider's prices.
 """
 

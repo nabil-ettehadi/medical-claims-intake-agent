@@ -16,7 +16,7 @@ Three kinds of checks:
   3. AGREE     two boxes contradict each other           (line charges vs total)
 
 Out of scope here: whether a code exists, or whether the billing makes sense
-(duplicate lines, age limits, ...). That is the Claim Scrubber's job (Project 2).
+(duplicate lines, age limits, ...). Finding those problems is future work.
 """
 
 import re

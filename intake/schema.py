@@ -4,19 +4,18 @@ This file answers one question: what exactly should the extractor give back?
 It is written as Pydantic models (Python classes that describe data), and
 those models do three jobs at once:
 
-  1. They tell CLAUDE what to produce. The SDK turns them into a JSON schema
-     and sends it with the request ("structured outputs"); the API then
-     guarantees the reply has exactly this shape. The `description=` texts
-     below are part of that schema, so they are instructions to the model:
-     write them as carefully as a prompt.
-  2. They VALIDATE what comes back (right types, no missing fields).
+  1. They DEFINE the output: every value, its name and its format. The LLM
+     model itself never sees this schema. It copies the values as printed
+     into the raw schema (raw_schema.py), and code (normalize.py) converts
+     them into this one.
+  2. They VALIDATE that result (right types, no missing fields).
   3. They read the ANSWER KEY. Field names and nesting copy
      data/ground_truth/*.json `fields`, so Step 4 can compare our output to
      the answer key path by path (e.g. `patient.name.last`).
 
-Scope (v1): the core fields only. Who the patient and insured are, who
+Scope: the core fields. Who the patient and insured are, who
 pays, why (diagnoses), what was done, where/when/by whom, how much, and the
-service lines. Other boxes come later, once v1 works.
+service lines. The other boxes of the form are not read.
 
 Design rules, each with a reason:
 
@@ -24,20 +23,22 @@ Design rules, each with a reason:
      whether a value is valid. The extractor records what is PRINTED, and
      real claims are sometimes printed wrong (an NPI with a bad check digit,
      a deleted ICD-10 code, a missing member ID). If the schema rejected
-     those, the model would be forced to "fix" them. Catching them is the
-     job of the checks (Step 5) and of Project 2.
+     those, the claim could not be recorded as printed. Catching them is the
+     job of the checks (Step 5); finding coding and billing problems is
+     future work.
   B. Every box may be blank, and blank is an answer we record. In Python a
-     blank box is None (like the answer key). Claude, however, writes an
-     empty string "" for a blank box, and we turn "" into None when we read
-     its reply. Why the detour: the API compiles our schema into a grammar
-     that constrains Claude's output, and it allows at most 16 fields of the
+     blank box is None (like the answer key). An LLM model, however, writes
+     an empty string "" for a blank box, so "" is accepted and turned into
+     None. That keeps this schema within the limits of the API's structured
+     outputs: the API compiles a schema into a grammar that constrains the
+     LLM model's output, and it allows at most 16 fields of the
      "this OR null" kind (a "union type") per request. Our schema has
      about 50 boxes that can be blank, so "" keeps it under the limit.
      Only 7 fields stay real unions: the 4 money/number fields and the 3
      boxes that can be blank as a whole (insured name, box 17, box 32).
-  C. No defaults: every field is required. The model must give an answer
-     for every box, even if the answer is "blank". Otherwise a field it
-     skipped and a box that was really empty would look the same.
+  C. No defaults: every field is required, even if its value is "blank".
+     Otherwise a field that was skipped and a box that was really empty
+     would look the same.
 
 Codes and IDs are strings, not numbers: place of service "02" would become 2,
 and ZIP "02139" would become 2139.
@@ -56,14 +57,14 @@ from intake.config import ground_truth_path
 
 
 def _blank_to_none(value):
-    """Claude writes "" for a blank box; Python stores None."""
+    """An LLM model writes "" for a blank box; Python stores None."""
     return None if value == "" else value
 
 
 # Annotated[type, extras...] attaches extra behavior to a type:
 #   str | None            -> what Python stores (None = blank box)
 #   BeforeValidator(...)  -> runs first on the incoming value: "" becomes None
-#   WithJsonSchema(...)   -> what Claude is shown: a plain string, no union
+#   WithJsonSchema(...)   -> what an LLM model is shown: a plain string, no union
 Text = Annotated[str | None, BeforeValidator(_blank_to_none), WithJsonSchema({"type": "string"})]
 
 
@@ -72,7 +73,7 @@ def Choice(*options: str):
 
     Literal[...] means "only these values". This is about shape, not
     correctness: the form physically offers only these boxes, so any other
-    value would be a misread. Claude may also answer "" (nothing checked).
+    value would be a misread. An LLM model may also answer "" (nothing checked).
     """
     return Annotated[
         Literal[options] | None,
@@ -93,9 +94,9 @@ NPI = f"10-digit NPI exactly as printed, even if it looks invalid. {BLANK}"
 
 
 class _Base(BaseModel):
-    # When we read an answer key, it has many more fields than v1 extracts.
-    # extra="ignore" quietly drops the ones not listed here. (What Claude sees
-    # is stricter: the SDK marks every object "additionalProperties: false".)
+    # When we read an answer key, it has many more fields than we extract.
+    # extra="ignore" quietly drops the ones not listed here. (What an LLM model
+    # sees is stricter: the SDK marks every object "additionalProperties: false".)
     model_config = ConfigDict(extra="ignore")
 
 

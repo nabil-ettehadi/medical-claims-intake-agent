@@ -20,7 +20,7 @@ Four kinds of checks:
   4. AGREE      boxes contradict each other                      (line charges vs the total)
 
 Out of scope, as for the CMS-1500: whether a code exists, and whether the
-billing makes sense. That is the Claim Scrubber's job (Project 2). One
+billing makes sense. Finding those problems is future work. One
 exception: a procedure code must be in the ICD-10-PCS code set (icd10_pcs.py).
 Its 7 characters have few shapes to check, and a misread often keeps the shape
 (027034Z read as 0270342), so the code set is the check that catches it.

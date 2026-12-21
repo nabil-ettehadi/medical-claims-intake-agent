@@ -60,7 +60,7 @@ def test_schema_stays_within_api_limits():
 
 
 def test_blank_boxes_written_as_empty_strings_become_none():
-    """Claude writes "" for a blank box (design rule B); Python must store None."""
+    """An LLM model writes "" for a blank box (design rule B); Python must store None."""
     name = schema.PersonName.model_validate_json(
         '{"last": "SMITH", "first": "JOHN", "middle_initial": "", "suffix": ""}'
     )

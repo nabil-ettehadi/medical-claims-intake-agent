@@ -13,7 +13,7 @@ boxes, and Step 7 sends what's still unclear to a person.
 
 Important: this code fixes FORMAT, never CONTENT. "E1165" becomes "E11.65"
 whether or not E11.65 is a real diagnosis code; a bad NPI stays a bad NPI.
-Judging whether values are valid is Step 5 (checks) and Project 2.
+Judging whether values are valid is the job of the checks (Step 5).
 """
 
 import math

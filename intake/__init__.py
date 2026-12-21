@@ -1,14 +1,15 @@
-"""Project 1: Claim Intake Agent.
+"""The Claim Intake Agent.
 
-Reads a claim PDF and turns it into checked, structured data (JSON).
-See docs/PROJECTS.md for the goal and the step plan.
+Reads a medical claim (a CMS-1500 or UB-04 as a PDF, scan, fax or picture, or an X12 837 file) and
+turns it into checked, structured data. See README.md for the results and docs/PROJECTS.md for how
+each part works and what it measured.
 
-Modules so far:
+Modules, in the order they were built (the first two to read: front_door.py and pipeline.py):
     config.py           - paths, model name, prices (one place to change settings)
     pdf_views.py        - building block 1, the loader: PDF -> text or page images
-    llm.py              - creates the Claude client and turns token usage into dollars
+    llm.py              - creates the LLM model's client and turns token usage into dollars
     step1_views.py      - Step 1a: save the three "views" of a claim to look at (no API)
-    step1_first_call.py - Step 1b: ask Claude the same questions with each view
+    step1_first_call.py - Step 1b: ask the LLM model the same questions with each view
     schema.py           - building block 2: the output schema for a CMS-1500 claim
     step2_schema.py     - Step 2: check the schema against the answer keys (no API)
     raw_schema.py       - building block 3a: what the LLM model returns (values as printed)
@@ -45,4 +46,10 @@ Modules so far:
     step6_run_reread_ub04.py - Step 6 for the UB-04: does the re-read fix misreads, and never do harm? (dev set)
     verify_ub04.py      - an independent reading of every UB-04 value: text layer, or a second reading
     step7_run_review_ub04.py - Step 7 for the UB-04: does confidence-based review stop silent errors? (dev set)
+    icd10_pcs.py        - is a procedure code in the ICD-10-PCS code set? (used by the UB-04 checks)
+    icd10_pcs_codes.txt - the CMS list of ICD-10-PCS codes it looks them up in
+    x12_reader.py       - reads the claims of an X12 837 file: plain code, no LLM model
+    x12_run_dev.py      - measures the 837 route on the dev claims' 837 files (no API calls)
+    front_door.py       - any claim file in: PDF, picture or 837, each sent the right way
+    final_eval.py       - the final evaluation of the whole agent on the held-out eval claims
 """

@@ -20,7 +20,7 @@ Two differences, both forced by the size of the UB-04:
   1. Two schemas, two calls. Before the LLM model writes, the API compiles the
      schema into a grammar that holds its output to the schema, and it
      refuses a grammar above an internal size limit ("The compiled grammar is
-     too large"). One schema with every v1 value of the UB-04 is above it, in
+     too large"). One schema with every UB-04 value we read is above it, in
      every shape we tried. So the claim is read twice: once for the header
      boxes (RawUb04Header) and once for the service lines and their totals
      (RawUb04Lines). The two calls ask for different values, so no value is

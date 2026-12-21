@@ -7,7 +7,7 @@ These tests check that
   * every PDF shows every value of its answer key, and prints nothing that is
     not in the answer key (two-way check on the typed text),
   * the data is internally consistent (totals, dates, codes, NPIs, ages ...)
-    EXCEPT where a problem was deliberately planted and documented,
+    EXCEPT where a problem was planted and documented,
   * the claims follow real-world coding and billing rules (ICD-10-CM
     combination codes, business days, coordination of benefits, Medicare /
     Medicaid conventions, ESRD billing, stable provider identities ...),
@@ -295,7 +295,7 @@ def test_cms_total_only_on_last_page(fields, meta, tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# internal consistency (unless a problem was planted on purpose)
+# internal consistency (unless a problem was planted)
 # ---------------------------------------------------------------------------
 @pytest.mark.parametrize("fields,meta", CLAIMS, ids=ids(CLAIMS))
 def test_planted_issue_records_resolve(fields, meta):

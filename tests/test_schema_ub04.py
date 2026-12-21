@@ -29,7 +29,7 @@ UB04_IDS = sorted(
     if json.loads(p.read_text())["fields"]["form_type"] == "UB-04"
 )
 
-# The v1 field list, as approved: every value the extractor returns, one entry per field
+# The field list: every value the extractor returns, one entry per field
 # ([] stands for every item of a list).
 V1_FIELDS = [
     "billing_provider.name", "billing_provider.address.line1", "billing_provider.address.city",
@@ -194,7 +194,7 @@ def test_the_two_calls_ask_for_different_values():
     assert not set(RawUb04Header.model_fields) & set(RawUb04Lines.model_fields)
 
 
-# Every form locator of the approved v1 field list, as the descriptions name it.
+# Every form locator of the field list, as the descriptions name it.
 V1_FORM_LOCATORS = [
     "FL1 ", "FL3a", "FL3b", "FL4 ", "FL5 ", "FL6 ", "FL8b", "FL9a", "FL9b", "FL9c", "FL9d", "FL10", "FL11",
     "FL12", "FL13", "FL14", "FL15", "FL16", "FL17", "FL39", "FL42", "FL44", "FL45", "FL46", "FL47", "FL48",

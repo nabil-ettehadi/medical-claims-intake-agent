@@ -1,4 +1,4 @@
-"""Step 1b: ask Claude the same questions about a claim, once per view.
+"""Step 1b: ask the LLM model the same questions about a claim, once per view.
 
 Run from the repo root:
     python -m intake.step1_first_call --count-only      # free: token counts only
@@ -7,7 +7,7 @@ Run from the repo root:
 
 What it does, for each claim:
   A. Counts the input tokens each view costs (the count_tokens endpoint is free).
-  B. Sends each view + the same 7 questions to Claude, and prints the
+  B. Sends each view + the same 7 questions to the LLM model, and prints the
      answers next to the answer key, with time and cost per call.
 
 What to look for:
@@ -91,7 +91,7 @@ def build_content(claim_id: str, view: str) -> list[dict]:
 
 
 # =============================================================================
-# 3. Calling Claude
+# 3. Calling the LLM model
 # =============================================================================
 
 
@@ -106,19 +106,19 @@ def count_input_tokens(client, content: list[dict]) -> int:
 
 
 def ask_claude(client, content: list[dict]):
-    """One request to Claude. Returns (answer_text, response, seconds)."""
+    """One request to the LLM model. Returns (answer_text, response, seconds)."""
     start = time.perf_counter()
     response = client.beta.messages.create(
         model=MODEL,
-        # The most tokens Claude may write (thinking + answer). Generous on
-        # purpose: hitting the limit cuts the answer off mid-sentence.
+        # The most tokens the LLM model may write (thinking + answer).
+        # Generous, because hitting the limit cuts the answer off mid-sentence.
         max_tokens=16000,
         system=SYSTEM_PROMPT,
         messages=[{"role": "user", "content": content}],
         # Effort = how hard the model thinks (low/medium/high/xhigh/max).
         # Reading 7 boxes is easy, so "low" keeps it fast and cheap.
         output_config={"effort": "low"},
-        # Safety net: if Claude's safety filters wrongly decline a request
+        # Safety net: if the API's safety filters wrongly decline a request
         # (rare, but medical text can trigger it), the API retries on a
         # fallback model in the same call instead of failing. This needs the
         # beta endpoint (client.beta.messages) and the beta flag below.

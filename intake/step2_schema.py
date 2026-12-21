@@ -5,8 +5,7 @@ Run from the repo root:
 
 It does four things:
   1. Saves the schema twice to outputs/step2/: as Pydantic writes it, and as
-     the SDK will send it to Claude (so you can see what the model reads),
-     and checks it stays within the API's structured-output limits.
+     the SDK would send it to an LLM model, and checks it stays within the API's structured-output limits.
   2. Loads every dev CMS-1500 answer key through the schema. If one fails,
      the SCHEMA is wrong (the answer keys are the reference), so we fix it.
   3. Checks nothing is lost on the way: each value that comes out of the
@@ -34,9 +33,9 @@ EXAMPLE_CLAIM = "claim_0006"
 # flatten() now lives in evaluate.py (Step 4), the module that grades these paths.
 
 # =============================================================================
-# 2. Save the schema (what Claude will see) and check the API limits
+# 2. Save the schema (as an LLM model would see it) and check the API limits
 # =============================================================================
-# The API compiles the schema into a grammar that constrains Claude's output.
+# The API compiles the schema into a grammar that constrains the LLM model's output.
 # Its documented limits per request (Dec 2026):
 #   - at most 16 fields with a union type ("anyOf", e.g. "number OR null")
 #   - at most 24 optional fields (fields not listed as "required")

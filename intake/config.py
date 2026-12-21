@@ -54,7 +54,8 @@ UB04_EFFORT = "low"
 
 # Human review (Step 7): the share of ACCEPTED claims sent to a person anyway,
 # picked at random. It is how a live operation measures the errors that pass
-# every safeguard. Measurements on the dataset set it to 0.
+# every safeguard. The dev measurements leave it out, and the final evaluation
+# sets it aside when grading.
 AUDIT_RATE = 0.02
 
 # Price per 1 million tokens (input, output), in US dollars (Anthropic price
@@ -148,7 +149,7 @@ def manifest() -> dict[str, dict]:
 
 
 def dev_cms1500_claim_ids() -> list[str]:
-    """The dev claims that are CMS-1500 forms, digital and scanned or faxed (UB-04 comes in Step 8)."""
+    """The dev claims that are CMS-1500 forms, digital and scanned or faxed."""
     rows = manifest()
     return [c for c in dev_claim_ids() if rows[c]["form_type"] == "CMS-1500"]
 
