@@ -26,22 +26,39 @@ Scanned (left) and faxed (right) claims, top of the page:
 ## How it works
 
 ```mermaid
-flowchart TD
-    IN["Claim file"] --> DOOR{"Front door:<br/>what is this file?"}
-    DOOR -->|"PDF, scan, fax or picture"| SORT["1 · SORT<br/>CMS-1500 or UB-04?<br/><i>code</i>"]
-    SORT --> READ["2 · READ<br/>the whole claim<br/><i>LLM model</i>"]
-    READ --> CHECK["3 · CHECK<br/>the values against rules<br/><i>code</i>"]
-    CHECK -->|"boxes flagged"| REREAD["4 · RE-READ<br/>close-ups of those boxes, blind<br/><i>LLM model</i>"]
-    CHECK -->|"nothing flagged"| VERIFY
-    REREAD --> VERIFY["5 · VERIFY<br/>every value against a second reading<br/><i>digital PDF: code, from the text layer<br/>scan or fax: LLM model, from close-ups</i>"]
-    VERIFY --> DECIDE{"6 · DECIDE<br/><i>code</i>"}
-    DOOR -->|"X12 837 file"| X12["READ and CHECK<br/>the electronic claim<br/><i>code, no LLM model</i>"]
+flowchart LR
+    PAPER(["<b>Paper claim</b><br/>PDF, scan, fax"]) --> SORT["<b>1 · Sort</b><br/>which form?"]
+    SORT --> READ["LLM CALL<br/><b>2 · Read</b><br/>every value"]
+    READ --> LOOP
+    subgraph LOOP["<b>Self-check loop</b> (one round)"]
+        direction TB
+        CHECK["<b>3 · Check</b><br/>against the rules"]
+        CHECK -->|"looks wrong"| REREAD["LLM CALL<br/><b>4 · Re-read</b><br/>those boxes, close up"]
+        REREAD -->|"check again"| CHECK
+    end
+    LOOP --> VERIFY["LLM CALL for scans<br/><b>5 · Verify</b><br/>a second reading"]
+    VERIFY --> DECIDE{"<b>6 · Decide</b><br/>any doubt?"}
+    EDI(["<b>Electronic claim</b><br/>X12 837 file"]) --> X12["<b>Read and check</b><br/>no LLM needed"]
     X12 --> DECIDE
-    DECIDE -->|"every value has<br/>high confidence"| OK(["Accepted"])
-    DECIDE -->|"any doubt"| PERSON(["A person reviews it:<br/>what to check, and where"])
-    SORT -->|"neither form"| PERSON
-    DOOR -->|"anything else"| PERSON
+    DECIDE -->|"no"| OK(["<b>Accepted</b>"])
+    DECIDE -->|"yes"| PERSON(["<b>A person</b><br/>reviews it"])
+
+    classDef llm fill:#6D28D9,stroke:#C4B5FD,stroke-width:2px,color:#FFFFFF
+    classDef llmScans fill:#6D28D9,stroke:#C4B5FD,stroke-width:3px,stroke-dasharray:6 4,color:#FFFFFF
+    classDef code fill:#334155,stroke:#94A3B8,stroke-width:1px,color:#FFFFFF
+    classDef person fill:#9A3412,stroke:#FDBA74,stroke-width:2px,color:#FFFFFF
+    classDef accepted fill:#166534,stroke:#86EFAC,stroke-width:2px,color:#FFFFFF
+    class READ,REREAD llm
+    class VERIFY llmScans
+    class PAPER,EDI,SORT,CHECK,X12,DECIDE code
+    class PERSON person
+    class OK accepted
+    style LOOP fill:none,stroke:#8B5CF6,stroke-width:3px,stroke-dasharray:8 5
 ```
+
+**Purple**: the LLM model is called (dashed border: only for scans and faxes; a digital PDF is verified by code from
+its text layer). **Gray**: plain code. **Orange**: a person. A file that is not recognized, or a page that is neither
+form, also goes to a person.
 
 | Step | What happens | Done by |
 |---|---|---|
