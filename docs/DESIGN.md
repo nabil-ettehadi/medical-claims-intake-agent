@@ -304,5 +304,10 @@ Choices the measurements ruled out, and limits that shaped the design:
   rates are measured on enough examples.
 - **Claims Copilot** (answers any question about a claim): uses the intake, the scrubber and a code-lookup tool,
   cites the box each answer comes from, and says "not on this form" instead of guessing.
-- **Lower cost per claim.** Not yet evaluated: the API's batch processing (at a discount, for claim queues that
-  can wait) and prompt caching of the instructions that every request of a step repeats.
+- **A second reader that is not the same LLM.** On a scan, both readings come from the same LLM, so they can
+  make the same mistake (a correlated error, as with 027034Z above). A different model or an OCR engine as the
+  second reader would make a shared mistake less likely. It needs its own measurement on the dev scans.
+- **Lower cost per claim, and more claims per hour.** Not yet evaluated: the API's batch processing (at a
+  discount, for claim queues that can wait), prompt caching of the instructions that every request of a step
+  repeats, and reading several claims at once (the command reads one claim at a time: at 15 s per claim, about
+  4 hours per 1,000 claims).

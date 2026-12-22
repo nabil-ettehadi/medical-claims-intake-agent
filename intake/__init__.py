@@ -46,3 +46,5 @@ UB-04 what its twin does for the CMS-1500):
 The scripts that measured each part on the dev claims, and the final evaluation, are in evals/: the
 agent never imports them.
 """
+
+__version__ = "1.0.0"  # also in pyproject.toml and CITATION.cff: tests/test_layout.py checks they agree

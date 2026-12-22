@@ -8,7 +8,7 @@ multi-page UB-04 claims are printed in practice.
 
 from reportlab.pdfgen.canvas import Canvas
 
-from .common import (SHADE, Sheet, fmt_mmddyy, fmt_mmddyyyy, name_lfm, nodot, phone_parts,
+from .common import (SHADE, Sheet, fmt_mmddyy, fmt_mmddyyyy, name_lfm, nodot,
                      split_money, PAGE_H)
 
 X0, X1 = 18, 594

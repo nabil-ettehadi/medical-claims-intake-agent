@@ -181,7 +181,10 @@ def test_several_transactions_and_groups_in_one_file():
 def test_several_billing_providers_in_one_transaction():
     a, b = segments_of(text_of(P_SELF)), segments_of(text_of(P_DEPENDENT))
     hl_a = [s for s in a if s.startswith("HL*")]
-    first_hl = lambda segs: segs.index(next(s for s in segs if s.startswith("HL*")))
+
+    def first_hl(segs):
+        return segs.index(next(s for s in segs if s.startswith("HL*")))
+
     body_b = b[first_hl(b): -3]
     offset = len(hl_a)
     renumbered = []

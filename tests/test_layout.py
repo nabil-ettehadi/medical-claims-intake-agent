@@ -3,9 +3,11 @@ generator (generator/), so a copy of intake/ alone, as the installed command has
 installed command (pyproject.toml) carries all of intake/ and what it needs."""
 
 import ast
+import re
 import sys
 import tomllib
 
+from intake import __version__
 from intake.config import REPO_ROOT
 
 
@@ -49,3 +51,9 @@ def test_the_installed_command_carries_every_file_of_the_agent():
     assert setuptools["packages"] == ["intake"] and "cli.py" in {path.name for path in files}
     assert all(path.is_file() for path in files)   # no subfolder: setuptools would leave it out
     assert sorted(path.name for path in files if path.suffix != ".py") == sorted(setuptools["package-data"]["intake"])
+
+
+def test_the_package_the_installed_command_and_the_citation_have_one_version_number():
+    project = tomllib.loads((REPO_ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
+    citation = re.search(r"^version: (\S+)$", (REPO_ROOT / "CITATION.cff").read_text(encoding="utf-8"), re.M)
+    assert __version__ == project["version"] == citation.group(1)

@@ -21,7 +21,7 @@ import httpx2
 import pypdf
 import pytest
 
-from intake import cli, pipeline
+from intake import __version__, cli, pipeline
 from intake.cli import CannotRun, Meter, look_at, main, run_intake
 from intake.config import REPO_ROOT, dev_claim_ids, manifest, pdf_path
 from intake.forms import CMS1500, UB04
@@ -1157,3 +1157,10 @@ def test_the_installed_command_calls_itself_claim_intake(monkeypatch, capsys):
     with pytest.raises(SystemExit) as stop:
         cli.installed()
     assert stop.value.code == 0 and capsys.readouterr().out.startswith("usage: claim-intake ")
+
+
+def test_the_command_says_its_version(capsys):
+    with pytest.raises(SystemExit) as stop:
+        main(["--version"], prog="claim-intake")
+    assert stop.value.code == 0
+    assert capsys.readouterr().out == f"claim-intake {__version__}\n"

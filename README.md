@@ -24,8 +24,8 @@ It covers the two standard US claim forms. A third format, the electronic X12 83
 its own that needs no LLM.
 
 **Built with:** Python 3.12+ · Anthropic Claude API (Claude Opus 5.5: native PDF and image input, structured
-outputs) · Pydantic v2 · pypdf, PDFium, NumPy, Pillow, ReportLab · pytest (7,000+ tests) · GitHub Actions CI
-(Linux and Windows)
+outputs) · Pydantic v2 · pypdf, PDFium, NumPy, Pillow, ReportLab · pytest (7,000+ tests) · Ruff · GitHub
+Actions CI (Linux and Windows)
 
 **Techniques:** document AI with a multimodal LLM (vision on PDFs and page images, no separate OCR step) ·
 structured outputs constrained by a JSON schema · Pydantic validation and normalization · deterministic rule
@@ -251,7 +251,8 @@ claim as data, with the confidence of each value and the decision, and a claim t
 `review.md`, with what to check (and a close-up of each box, or for an 837 file its segments). `summary.csv` has
 one row per claim of the run; a `summary.csv` the command did not write is never replaced. `--verbose` adds
 which check flagged which box and each LLM call's tokens, time and cost; `--max-cost 2.00` sends no other file
-once that much is spent; `--yes` does not ask. The screen never shows a value read from a claim.
+once that much is spent; `--yes` does not ask; `--version` prints the version. The screen never shows a value
+read from a claim.
 
 **From Python**, the same: `run_intake` ([intake/cli.py](intake/cli.py)) takes a file or a folder, and
 `process_file` ([intake/front_door.py](intake/front_door.py)) one file, with no screen:
@@ -283,6 +284,7 @@ does:
 ```bash
 python -m pytest -q
 python -m pytest -q -n auto              # after: pip install pytest-xdist
+ruff check .                             # the lint check the CI runs (after: pip install ruff==0.17.8)
 ```
 
 Windows is the reference platform: the dataset and every measurement were made there. The tests that pin page

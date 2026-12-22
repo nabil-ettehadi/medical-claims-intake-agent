@@ -21,7 +21,7 @@ cd medical-claims-intake-agent
 python -m venv .venv
 # Windows:  .venv\Scripts\activate      Git Bash:  source .venv/Scripts/activate
 # macOS/Linux:  source .venv/bin/activate
-pip install -r requirements-lock.txt pytest-xdist==3.9.0
+pip install -r requirements-lock.txt pytest-xdist==3.9.0 ruff==0.17.8
 ```
 
 ## Before a pull request
@@ -30,6 +30,7 @@ pip install -r requirements-lock.txt pytest-xdist==3.9.0
   and Windows. Windows is the reference platform: the dataset and the measurements were made there, and the
   PDFs do not embed their standard fonts, which other systems render with other fonts. So the tests that pin
   page images run on Windows only ([tests/pictures.py](tests/pictures.py)).
+- Run the lint check: `ruff check .`. Its rules are in `pyproject.toml`, and the CI runs it too.
 - A change to what the agent sends to the LLM (a prompt, an answer format, the model or its settings)
   changes the measured results in `results/`. Say so in the pull request, and what you measured: the
   evaluations call the API and cost money (see

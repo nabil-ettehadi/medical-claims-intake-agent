@@ -56,7 +56,7 @@ from typing import BinaryIO
 
 import anthropic
 
-from intake import verify, verify_ub04
+from intake import __version__, verify, verify_ub04
 from intake.checks import CHECKS
 from intake.checks_ub04 import CHECKS as UB04_CHECKS
 from intake.crops import is_scanned
@@ -1102,6 +1102,8 @@ def main(argv: list[str] | None = None, prog: str = "python -m intake") -> int:
     parser.add_argument("--max-cost", type=float, metavar="DOLLARS",
                         help="send no other file to the LLM once this much is spent")
     parser.add_argument("--yes", action="store_true", help="do not ask before using the LLM, which costs money")
+    parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}",
+                        help="show the agent's version and exit")
     args = parser.parse_args(argv)
     try:
         run = run_intake(args.source, args.out, verbose=args.verbose, dry_run=args.dry_run, max_cost=args.max_cost,

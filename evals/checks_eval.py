@@ -21,7 +21,6 @@ credit, and neither does a flag elsewhere (the blind re-read reads only the flag
 import json
 from collections import Counter
 from datetime import datetime
-from pathlib import Path
 
 from evals.model_selection import MODEL_NAMES, RESULTS_DIR, MODEL_SELECTION_DIR, load_run
 from intake.checks import CHECKS, UNREADABLE, Flag, run_checks, touches

@@ -1,6 +1,5 @@
 """Tests for intake/icd10_pcs.py: the ICD-10-PCS code set the UB-04 checks use."""
 
-import io
 import zipfile
 
 import pytest

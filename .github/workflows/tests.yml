@@ -1,7 +1,7 @@
-# The tests, on Linux and Windows, at every push to main and every pull request. No API key is used or needed:
-# every request to the LLM in the tests is answered by a fake or a saved reply. The tests that pin page
-# images run on Windows only, the reference platform, where the dataset and the measurements were made
-# (tests/pictures.py): -rs lists them elsewhere.
+# The tests, on Linux and Windows, and a lint check (ruff), at every push to main and every pull request. No
+# API key is used or needed: every request to the LLM in the tests is answered by a fake or a saved reply. The
+# tests that pin page images run on Windows only, the reference platform, where the dataset and the
+# measurements were made (tests/pictures.py): -rs lists them elsewhere.
 name: tests
 
 on:
@@ -47,5 +47,23 @@ jobs:
         run: python -m pytest -n auto -rs
       - name: Install the command
         run: python -m pip install .
+      - name: Show the installed command's version
+        run: claim-intake --version
       - name: Run the installed command on an electronic claim
         run: claim-intake data/x12/claim_0034.837 --out ci-check
+
+  lint:
+    name: Lint (ruff)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install ruff
+        run: python -m pip install ruff==0.17.8
+      - name: Run the lint check (its rules are in pyproject.toml)
+        run: ruff check .

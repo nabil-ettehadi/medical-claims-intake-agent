@@ -290,7 +290,6 @@ def test_a_column_with_misnumbered_rows_leaves_the_service_lines_without_a_secon
 
 def test_fl78_and_fl79_are_read_one_by_one():
     fields = fields_of(OUTPATIENT)
-    key = load_ub04_answer_key(OUTPATIENT)
     plans = plan_second_reading(OUTPATIENT)
     replies = [truthful_answers(plan, printed(OUTPATIENT)) for plan in plans]
     items = plans[1].items  # the bottom of the form

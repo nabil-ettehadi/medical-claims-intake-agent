@@ -379,7 +379,7 @@ def test_codes_are_valid(fields, meta):
             letters = "ABCDEFGHIJKL"[:len(dx)]
             if not planted(meta, "diagnosis_pointer_out_of_range"):
                 assert all(p in letters for p in l["diagnosis_pointers"])
-                assert all(not dx[letters.index(p)][0] in "VWXY" for p in l["diagnosis_pointers"])
+                assert all(dx[letters.index(p)][0] not in "VWXY" for p in l["diagnosis_pointers"])
     else:
         dx = all_dx(fields) + [e["code"] for e in fields["external_cause_codes"]]
         procs = [l["hcpcs"] for l in fields["service_lines"] if l["hcpcs"]]
