@@ -41,7 +41,7 @@ from tests.test_review import PartsClient, perfect_replies
 # cb2e588427c5 and ec142fa50ec7, as their reports record). The re-read and
 # second-reading requests did not change; their prompt fingerprint covers the
 # whole extraction schema, so it changed too. Today's code therefore refuses to
-# rebuild those dev reports; the code of commit 30a1871 still rebuilds them.
+# rebuild those dev reports; the code of commit caed285 still rebuilds them.
 # The page pictures are hashed pixel by pixel, as rendered on Windows with the
 # pinned pypdfium2 and Pillow. Other systems draw the forms' fonts differently
 # (tests/pictures.py), so the requests with page pictures are checked on Windows.
