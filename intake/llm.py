@@ -10,9 +10,10 @@ import hashlib
 import io
 import json
 import os
+from pathlib import Path
 
 import anthropic
-from dotenv import load_dotenv
+from dotenv import dotenv_values, load_dotenv
 from PIL import Image
 
 from intake.config import MODEL, PRICES_PER_MTOK, REPO_ROOT
@@ -23,18 +24,29 @@ from intake.config import MODEL, PRICES_PER_MTOK, REPO_ROOT
 
 
 def get_client() -> anthropic.Anthropic:
-    """A Claude API client that uses the key in the repo's .env file.
+    """A Claude API client, with the key from the environment or a .env file.
 
     The key lives in .env (git-ignored), never in the code: code gets
     pushed to GitHub, and a key on GitHub is a stolen key within minutes.
-    load_dotenv() copies the lines of .env into this program's environment
-    variables, and anthropic.Anthropic() reads ANTHROPIC_API_KEY from there.
+    anthropic.Anthropic() reads ANTHROPIC_API_KEY from the environment
+    variables, where the first of these puts it:
+      1. the environment itself;
+      2. the repository's .env, when the code runs from a copy of the
+         repository: load_dotenv() copies its lines into the environment;
+      3. the ANTHROPIC_API_KEY line of a .env in the current folder, for the
+         installed command (claim-intake). That line only: a .env someone
+         else left in a folder must not send the key to another server
+         (ANTHROPIC_BASE_URL).
     """
     load_dotenv(REPO_ROOT / ".env")
     if not os.environ.get("ANTHROPIC_API_KEY"):
+        key = dotenv_values(Path.cwd() / ".env").get("ANTHROPIC_API_KEY")
+        if key:
+            os.environ["ANTHROPIC_API_KEY"] = key
+    if not os.environ.get("ANTHROPIC_API_KEY"):
         raise SystemExit(
-            "ANTHROPIC_API_KEY is not set. Copy .env.example to .env (in the "
-            "repo root) and put your key from the Claude Console in it."
+            "ANTHROPIC_API_KEY is not set. Set it in the environment, or write ANTHROPIC_API_KEY=<your key> "
+            "in a .env file in the current folder (or in the repository's root folder, as .env.example shows)."
         )
     # The SDK already retries rate-limit and server errors (2 retries by
     # default), so we don't write our own retry loop.

@@ -1113,3 +1113,18 @@ def test_the_command_itself(inbox, tmp_path):
                           env={**os.environ, "ANTHROPIC_API_KEY": "", "ANTHROPIC_BASE_URL": "http://127.0.0.1:9"})
     assert done.returncode == 0 and done.stderr == "" and "NEEDS A PERSON: 2 items to check" in done.stdout
     assert saved(tmp_path / "out", "claim_0034")["decision"] == REVIEW
+
+
+def test_the_results_go_to_outputs_claims_in_the_current_folder_by_default(inbox, tmp_path, monkeypatch, capsys):
+    path = put(inbox, "claim_0034", kind="837")
+    monkeypatch.chdir(tmp_path)
+    assert cli.DEFAULT_OUT == cli.Path("outputs", "claims") and main([str(path)]) == 0
+    assert saved(tmp_path / "outputs" / "claims", "claim_0034")["decision"] == REVIEW
+    assert f"Saved {cli.Path('outputs', 'claims', 'claim_0034')}" in lines_of(capsys.readouterr().out)
+
+
+def test_the_installed_command_calls_itself_claim_intake(monkeypatch, capsys):
+    monkeypatch.setattr(sys, "argv", ["claim-intake", "--help"])
+    with pytest.raises(SystemExit) as stop:
+        cli.installed()
+    assert stop.value.code == 0 and capsys.readouterr().out.startswith("usage: claim-intake ")

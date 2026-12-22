@@ -58,7 +58,6 @@ import anthropic
 from intake import verify, verify_ub04
 from intake.checks import CHECKS
 from intake.checks_ub04 import CHECKS as UB04_CHECKS
-from intake.config import OUTPUT_DIR
 from intake.crops import is_scanned
 from intake.forms import CMS1500, UB04, detect_form
 from intake.front_door import (MARK, PICTURE, X12_FILE, NotWritten, Refused, check_name, claim_folder, old_folders,
@@ -71,7 +70,7 @@ from intake.schema_ub04 import Ub04Claim
 from intake.verify import TEXT_LAYER
 from intake.x12_reader import read_837
 
-DEFAULT_OUT = OUTPUT_DIR / "claims"   # git-ignored
+DEFAULT_OUT = Path("outputs", "claims")   # in the folder the command runs in (git-ignored in the repository)
 SUMMARY, ERRORS = "summary.csv", "errors.log"
 WORK = ".work"         # in the output folder: the work folder, where a file's results are written first
 WORK_OLD = ".old"      # in the output folder: the earlier results they replace, while they are replaced (a name no
@@ -1068,16 +1067,16 @@ def _quiet_stdout() -> None:
         pass
 
 
-def main(argv: list[str] | None = None) -> int:
+def main(argv: list[str] | None = None, prog: str = "python -m intake") -> int:
     """The command line. Returns the exit code: 0 every file was processed, 1 some were not, 2 the run could not
     start."""
     parser = argparse.ArgumentParser(
-        prog="python -m intake",
+        prog=prog,
         description="Read medical claims (X12 837 files, PDFs, scans, faxes, pictures) into checked data. Every claim "
                     "is accepted, or sent to a person with a list of what to check.")
     parser.add_argument("source", metavar="FILE_OR_FOLDER", help="a claim file, or a folder with claim files")
     parser.add_argument("--out", default=DEFAULT_OUT, metavar="FOLDER",
-                        help="where the results go (default: outputs/claims in the repository)")
+                        help="where the results go (default: outputs/claims in the current folder)")
     parser.add_argument("--verbose", action="store_true",
                         help="also show which checks flagged which boxes, and each LLM call's tokens, time and cost")
     parser.add_argument("--dry-run", action="store_true",
@@ -1100,3 +1099,8 @@ def main(argv: list[str] | None = None) -> int:
         if _Terminal.lost:
             _quiet_stdout()
     return 1 if run.failed or run.not_started else 0
+
+
+def installed() -> int:
+    """The installed command, claim-intake (pyproject.toml): main() under that name."""
+    return main(prog="claim-intake")
