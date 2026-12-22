@@ -24,6 +24,7 @@ from intake.review import ACCEPT, AUDIT, CLAIM_PROBLEM, READING_DOUBT, REVIEW
 from intake.schema import load_answer_key
 from intake.schema_ub04 import load_ub04_answer_key
 from tests.fake_readers import ReaderFake, message, printed
+from tests.pictures import measured_pictures
 from tests.test_setups import PROMPTS, STEP4_REQUESTS, STEP6_REQUEST, STEP7_REQUEST
 
 ROWS = manifest()
@@ -124,16 +125,24 @@ def test_the_eval_sends_the_requests_of_the_setups_chosen_on_dev(real_setup):
     s = real_setup
     assert s[f"{CMS1500} extraction request_fingerprint"] == STEP4_REQUESTS[(MODEL, "pdf", "low")]
     assert s[f"{CMS1500} extraction prompt_fingerprint"] == PROMPTS["extractor"]
-    assert s[f"{CMS1500} re-read request_fingerprint"] == STEP6_REQUEST
-    assert s[f"{CMS1500} second reading request_fingerprint"] == STEP7_REQUEST
     assert s[f"{CMS1500} re-read prompt_fingerprint"] == s[f"{CMS1500} second reading prompt_fingerprint"] \
         == PROMPTS["reread"]
-    assert {key: s[f"{UB04} {key}"] for key in UB04_FINGERPRINTS} == UB04_FINGERPRINTS
+    prompts = {key: value for key, value in UB04_FINGERPRINTS.items() if key.endswith(" prompt_fingerprint")}
+    assert {key: s[f"{UB04} {key}"] for key in prompts} == prompts
     for form, view in ((CMS1500, "pdf"), (UB04, "image")):
         assert (s[f"{form} extraction model"], s[f"{form} extraction view"], s[f"{form} extraction effort"]) == \
                (MODEL, view, "low")
         assert s[f"{form} re-read effort"] == s[f"{form} second reading effort"] == "low"
     assert s["audit_rate"] == AUDIT_RATE
+
+
+@measured_pictures
+def test_the_eval_sends_the_page_pictures_of_the_setups_chosen_on_dev(real_setup):
+    """The requests with page pictures: the CMS-1500 re-read and second reading, and every UB-04 request."""
+    s = real_setup
+    assert s[f"{CMS1500} re-read request_fingerprint"] == STEP6_REQUEST
+    assert s[f"{CMS1500} second reading request_fingerprint"] == STEP7_REQUEST
+    assert {key: s[f"{UB04} {key}"] for key in UB04_FINGERPRINTS} == UB04_FINGERPRINTS
 
 
 # =============================================================================

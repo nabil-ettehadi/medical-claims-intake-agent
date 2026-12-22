@@ -28,6 +28,7 @@ from intake.normalize import to_claim
 from intake.pdf_views import to_base64
 from intake.schema import load_answer_key
 from intake.verify import plan_second_reading, read_text_layer, second_reading
+from tests.pictures import measured_pictures
 from tests.test_review import PartsClient, perfect_replies
 
 # =============================================================================
@@ -42,8 +43,8 @@ from tests.test_review import PartsClient, perfect_replies
 # whole extraction schema, so it changed too. Today's code therefore refuses to
 # rebuild those dev reports; the code of commit 30a1871 still rebuilds them.
 # The page pictures are hashed pixel by pixel, as rendered on Windows with the
-# pinned pypdfium2 and Pillow: another system could render a pixel differently,
-# and these tests would then fail (the safe side).
+# pinned pypdfium2 and Pillow. Other systems draw the forms' fonts differently
+# (tests/pictures.py), so the requests with page pictures are checked on Windows.
 # If one of these tests fails, the CMS-1500 request changed, and results made
 # before no longer describe the code: run them again. Never update the numbers
 # here without saying which saved results they leave behind.
@@ -78,13 +79,15 @@ def test_the_cms1500_prompts_are_unchanged():
     assert reread.prompt_fingerprint() == PROMPTS["reread"]
 
 
-@pytest.mark.parametrize("model, view, effort", sorted(STEP4_REQUESTS))
+@pytest.mark.parametrize("model, view, effort", [
+    pytest.param(*setup, marks=measured_pictures if setup[1] == "image" else ()) for setup in sorted(STEP4_REQUESTS)])
 def test_the_cms1500_extraction_requests_are_unchanged(model, view, effort):
     setup = step4_run_eval.run_setup(view, effort, model)
     assert setup == {"model": model, "view": view, "effort": effort, "prompt_fingerprint": PROMPTS["extractor"],
                      "request_fingerprint": STEP4_REQUESTS[(model, view, effort)]}
 
 
+@measured_pictures
 def test_the_cms1500_re_read_and_second_reading_requests_are_unchanged():
     common = {"model": MODEL, "effort": DEFAULT_EFFORT, "prompt_fingerprint": PROMPTS["reread"]}
     assert step6_run_reread.setup() == {**common, "request_fingerprint": STEP6_REQUEST}
@@ -103,7 +106,7 @@ class CapturingClient:
         raise RuntimeError("captured, not sent")
 
 
-@pytest.mark.parametrize("view", ["pdf", "image", "layout"])
+@pytest.mark.parametrize("view", ["pdf", pytest.param("image", marks=measured_pictures), "layout"])
 def test_the_extractor_sends_exactly_the_requests_that_are_fingerprinted(view):
     client = CapturingClient()
     claims = [step4_run_eval.FINGERPRINT_CLAIM] + ([] if view == "layout" else [step4_run_eval.FINGERPRINT_SCAN])

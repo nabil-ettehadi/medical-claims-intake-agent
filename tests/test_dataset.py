@@ -40,6 +40,7 @@ from generator.render.common import name_lfm, phone_parts, split_money
 from generator.render.scan import HEADER_IN, MARGIN_IN, PROFILES, WORK_DPI, _rng, degrade_pdf, placement
 from generator.render.ub04 import render_ub04
 from generator.split import assign_split, scanned_counts, split_records
+from tests.pictures import MEASURED_SYSTEM
 
 ROOT = Path(__file__).resolve().parents[1]
 CFG = load_config(ROOT / "config.toml")
@@ -161,11 +162,21 @@ def _hashes(folder):
 
 @pytest.mark.slow
 def test_committed_data_is_reproducible(tmp_path, monkeypatch):
-    """Rebuilding from config.toml must reproduce every committed data file byte-for-byte."""
+    """Rebuilding from config.toml must reproduce every committed data file byte-for-byte. The scans and faxes
+    are drawn from the digital PDFs with the system's fonts (tests/pictures.py), so they are compared on Windows,
+    where they were made; elsewhere only their names are."""
     cfg = load_config(ROOT / "config.toml")
     monkeypatch.chdir(tmp_path)               # output_dir is relative, like in the committed build
     build_dataset(cfg, verbose=False)
-    assert _hashes(tmp_path / cfg["dataset"]["output_dir"]) == _hashes(DATA)
+    built, committed = _hashes(tmp_path / cfg["dataset"]["output_dir"]), _hashes(DATA)
+    if not MEASURED_SYSTEM:
+        assert built.keys() == committed.keys()
+        scans = {(ROOT / row["pdf_path"]).relative_to(DATA).as_posix()
+                 for row in MANIFEST if row["source"] != "digital"}
+        assert len(scans) == 100
+        built, committed = ({path: digest for path, digest in hashes.items() if path not in scans}
+                            for hashes in (built, committed))
+    assert built == committed
 
 
 @pytest.mark.slow

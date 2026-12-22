@@ -26,12 +26,14 @@ from intake.config import MODEL, UB04_EFFORT, UB04_VIEW, manifest, pdf_path
 from intake.extractor_ub04 import Ub04ExtractionResult
 from intake.forms import CMS1500, MIN_MARGIN, MIN_SIMILARITY, UB04, FormGuess, detect_form
 from intake.review import REVIEW
+from tests.pictures import measured_pictures
 
 DEV = {claim_id: row for claim_id, row in manifest().items() if row["split"] == "dev"}
 DIGITAL_CMS, DIGITAL_UB = "claim_0170", "claim_0023"
 SCANNED_CMS, SCANNED_UB = "claim_0248", "claim_0201"
 
 
+@measured_pictures
 def test_the_saved_reference_pictures_are_the_ones_the_digital_dev_claims_make():
     saved = json.loads(forms.TEMPLATES_PATH.read_text(encoding="utf-8"))
     assert saved["claims"] == {CMS1500: 36, UB04: 24}

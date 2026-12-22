@@ -1,5 +1,6 @@
 # The tests, on Linux and Windows, at every push and pull request. No API key is used or needed: every request
-# to the LLM model in the tests is answered by a fake or a saved reply.
+# to the LLM model in the tests is answered by a fake or a saved reply. The tests that pin page pictures run on
+# Windows only, where the dataset and the measurements were made (tests/pictures.py): -rs lists them elsewhere.
 name: tests
 
 on:
@@ -41,7 +42,7 @@ jobs:
       - name: Install the pinned packages
         run: python -m pip install -r requirements-lock.txt pytest-xdist==3.9.0
       - name: Run the tests (pytest-xdist runs them on every core of the runner)
-        run: python -m pytest -n auto
+        run: python -m pytest -n auto -rs
       - name: Install the command
         run: python -m pip install .
       - name: Run the installed command on an electronic claim
