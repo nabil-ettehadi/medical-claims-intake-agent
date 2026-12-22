@@ -7,7 +7,8 @@ body:
       value: >-
         **Never paste real claim data, patient data (PHI) or an API key here.** Show the problem with a claim of
         the dataset (`data/`), or describe it without the values. The command's screen never shows a value read
-        from a claim, so its lines can be copied.
+        from a claim, but it shows file names: its lines can be copied once any file name that could identify a
+        patient is replaced.
   - type: textarea
     id: what-happened
     attributes:

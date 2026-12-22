@@ -41,7 +41,7 @@ files with other separators or without line breaks.
 | Segment or loop | Content |
 |---|---|
 | ISA, GS, ST | Envelope. Sender: a made-up submitter ID of the billing provider. Receiver: the primary payer's ID. Date: the day the claim was sent (section 6), time 12:00. Control numbers: the claim number. ISA15 is `T` (test data), as the claims are synthetic. GS08 and ST03 name the version. |
-| BHT | `BHT*0019*00*CLAIM0207*20260722*1200*CH`: an original claim, chargeable. |
+| BHT | `BHT*0019*00*CLAIM0207*20260806*1200*CH`: an original claim, chargeable. |
 | 1000A | Submitter: the billing provider. Its EDI contact is an e-mail (`EDI@EXAMPLE.COM`), so the billing provider's phone has its own place in 2010AA. |
 | 1000B | Receiver: the primary payer. |
 | 2000A (HL 20) | Billing provider level. PRV holds the taxonomy code when the form prints one (box 33b, FL81). |

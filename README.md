@@ -16,7 +16,7 @@ when every value holds up. Otherwise it goes to a person, with a short list of w
 values left in its output were on claims it sent to a person. A claim took 15 seconds and cost $0.13 on
 average.**
 
-![A real run of the command on two claims. For each claim, its format and route, then each step (whether code or the LLM model did it, and what came of it), then the decision, the cost and where the results went.](docs/images/terminal.svg)
+![The command on two claims, with the costs and times of a real run. For each claim, its format and route, then each step (whether code or the LLM model did it, and what came of it), then the decision, the cost and where the results went.](docs/images/terminal.svg)
 
 It covers the two standard US claim forms. A third format, the electronic X12 837 file, has a route of
 its own that needs no LLM model.
@@ -77,13 +77,13 @@ is not recognized, or a page that is neither form, also goes to a person.
 | 3. Check | 13 checks for a CMS-1500 and 21 for a UB-04: formats, required boxes, and boxes that must agree ([checks.py](intake/checks.py), [checks_ub04.py](intake/checks_ub04.py)) | Code |
 | 4. Re-read | Reads each flagged box once more from a close-up, without being told the first reading or why it was flagged; code decides which reading stands ([reread.py](intake/reread.py), [reread_ub04.py](intake/reread_ub04.py)) | LLM model, then code |
 | 5. Verify | Gives every value a second reading, made without seeing the first: from the PDF's text layer, or from close-ups of a scan ([verify.py](intake/verify.py), [verify_ub04.py](intake/verify_ub04.py)) | Code or LLM model |
-| 6. Decide | Gives each value high, medium or low confidence, and accepts the claim or sends it to a person; a random 2% of accepted claims also goes to a person, to keep measuring the errors nobody sees ([review.py](intake/review.py)) | Code |
+| 6. Decide | Gives each value high, medium or low confidence, and accepts the claim or sends it to a person; 2% of accepted claims, picked by a hash of the claim id, also go to a person, to keep measuring the errors nobody sees ([review.py](intake/review.py)) | Code |
 
 Three rules shape the design:
 
 - **The model reads, code decides, people approve.** The LLM model never decides whether a claim is accepted.
-- **Copy, don't fix.** If a claim is printed with a mistake, the agent records what is printed and sends the
-  claim to a person. It does not correct it.
+- **Copy, don't fix.** If a claim is printed with a mistake, the agent records what is printed. It does not
+  correct it: a mistake that a check can see sends the claim to a person.
 - **The worst error is the one nobody sees**: a wrong value on an accepted claim. When in doubt, the agent
   sends the claim to a person, even if that costs some work.
 
@@ -169,11 +169,14 @@ Or a copy of the repository, with the dataset, the evaluations and the tests:
 git clone https://github.com/nabil-ettehadi/medical-claims-intake-agent.git
 cd medical-claims-intake-agent
 python -m venv .venv
-# Windows:  .venv\Scripts\activate      macOS/Linux:  source .venv/bin/activate
+# Windows:  .venv\Scripts\activate      Git Bash:  source .venv/Scripts/activate
+# macOS/Linux:  source .venv/bin/activate
 pip install -r requirements.txt          # exact versions: requirements-lock.txt
+pip install -e .                         # the command claim-intake
 ```
 
-In a copy of the repository, `python -m intake` is the same command as `claim-intake`.
+In a copy of the repository, `python -m intake` is the same command as `claim-intake`, and needs no
+`pip install -e .`.
 
 ## Use
 
@@ -181,7 +184,8 @@ Give the command one claim file, or a folder of them (`incoming` below):
 
 ```bash
 claim-intake data/x12/claim_0034.837          # an electronic claim: free, no API key
-claim-intake data/x12 --out outputs/x12       # every claim file in a folder (300 837 files: free, a few seconds)
+claim-intake data/x12 --out outputs/x12       # every claim file in a folder: 300 837 files, free (the .json
+                                              # answer keys beside them are skipped)
 claim-intake incoming --dry-run               # each file's format, form, route and cost: nothing is sent
 claim-intake incoming                         # PDFs, scans and pictures: asks before it calls the LLM model
 ```
@@ -194,9 +198,9 @@ each file is and which way it goes, then each step as it happens, as in the pict
 Each claim gets a folder in `--out` (default `outputs/claims` in the current folder): `claim.json` holds the
 claim as data, with the confidence of each value and the decision, and a claim that goes to a person also gets
 `review.md`, with what to check (and a close-up of each box, or for an 837 file its segments). `summary.csv` has
-one row per claim. `--verbose` adds which check flagged which box and each LLM call's tokens, time and cost;
-`--max-cost 2.00` sends no other file once that much is spent; `--yes` does not ask. The screen never shows a
-value read from a claim.
+one row per claim of the run; a `summary.csv` the command did not write is never replaced. `--verbose` adds
+which check flagged which box and each LLM call's tokens, time and cost; `--max-cost 2.00` sends no other file
+once that much is spent; `--yes` does not ask. The screen never shows a value read from a claim.
 
 **From Python**, the same: `run_intake` ([intake/cli.py](intake/cli.py)) takes a file or a folder, and
 `process_file` ([intake/front_door.py](intake/front_door.py)) one file, with no screen:
@@ -211,12 +215,13 @@ for item in result.review.items:                      # what a person should loo
     print(item.kind, item.paths, item.reason)
 print(result.claim.model_dump_json(indent=2))         # the claim as structured data
 
-result = process_file("data/pdfs/claim_0034.pdf", get_client(), folder="outputs/claims")[0]   # costs money
+result = process_file("data/pdfs/claim_0034.pdf", get_client(), folder="outputs/review")[0]   # costs money
 print(result.decision, f"${result.cost:.3f}")
 ```
 
-This claim is printed with a wrong total and no member ID, so it goes to a person. A claim that does gets a
-review sheet in `folder`, with a close-up of each box to check.
+This claim is printed with a wrong total and no member ID, so it goes to a person. A claim that goes to a
+person gets a review sheet in `folder`, with a close-up of each box to check. (Give `process_file` a folder of
+its own: in the command's output folder, it would replace a claim's folder with one that has no `claim.json`.)
 
 ## Run the tests and the evaluations
 
@@ -230,12 +235,13 @@ python -m pytest -q -n auto              # after: pip install pytest-xdist
 ```
 
 The dataset and every measurement were made on Windows, so the tests that pin their page pictures run on
-Windows only ([tests/pictures.py](tests/pictures.py)). On Linux and macOS, pytest skips them and says why.
+Windows only ([tests/pictures.py](tests/pictures.py)). On Linux and macOS, pytest skips them (`-rs` says why).
 
 The `evals/step*.py` scripts build and measure each part on the dev claims, and `evals/final_eval.py` runs
 the final evaluation. The commands that call the API say so in the script's description. The replies of the
-LLM model are not in the repository, so steps 5 to 7 need the Step 4 runs first (about $48 for all of them).
-The final evaluation costs about $26 and does not need them:
+LLM model are not in the repository, so steps 5 to 7 need the Step 4 runs first (about $48 for all of them),
+and steps 6 and 7 make calls of their own (about $8 more). The final evaluation costs about $26 and does not
+need them:
 
 ```bash
 python -m evals.x12_run_dev              # the 837 route on the dev claims (free)
@@ -274,7 +280,8 @@ generator/, config.toml     <- the code and settings that make the claims
 tests/                      <- tests of the agent, the dataset and the evaluations (no API calls)
 tools/render_previews.py    <- PDF pages to PNG, for a quick look
 pyproject.toml              <- the installable command, claim-intake
-.github/                    <- the tests on Linux and Windows, run at every push (CI), and the issue forms
+.github/                    <- the tests on Linux and Windows, run at every push to main and every pull request
+                               (CI), and the issue forms
 ```
 
 Files with `_ub04` in the name are the UB-04 version of a step. The others are for the CMS-1500 or for both.
@@ -284,9 +291,21 @@ Files with `_ub04` in the name are the UB-04 version of a step. The others are f
 - **Measured on synthetic claims only.** The scans and faxes are simulated, with no handwriting, stamps or
   folds. Real claims would need their own evaluation, and an agreement with the API provider that covers PHI.
 - **The box positions fit this dataset's drawing of the two forms.** The text-layer readings and the close-ups
-  depend on them, so claims printed by other software would need checking first.
+  depend on them, so claims printed by other software would need checking first. A PDF whose text layer holds
+  nothing typed in Courier, the typeface of this dataset's values (another program's PDF, or a scan made
+  searchable), gets no second reading and goes to a person with every value to check. A secured (encrypted) PDF
+  goes to a person unread.
 - **Core boxes only**: who the patient, insured, payer and providers are, the diagnoses, procedures, service
   lines and amounts. The other boxes of the forms are not read.
+- **A corrected or void CMS-1500 reads like a new claim.** Box 22 (the resubmission code and the original
+  claim's number) is not read, and an 837P file's claim frequency code (CLM05-3) and original claim number
+  (`REF*F8`) are not kept. On a UB-04 the type of bill (FL4) still says so, but FL64 (the original claim's
+  number) is not read.
+- **One claim per PDF.** A PDF that holds two claims of the same form, one after the other, is read as one
+  claim of several pages.
+- **A claim's own text reaches the LLM model.** Words printed on a claim that read like instructions (prompt
+  injection) could change a reading. The checks still apply, and a digital PDF is verified by code from its text
+  layer, but on a scan both readings come from the LLM model.
 - **Two readings can share a misread.** If both are wrong in the same way and no check fails, a wrong value
   would be accepted. It did not happen in the final evaluation, but it can.
 - **Letter-size pages only.** A picture file with another page shape goes to a person, but the page size of a

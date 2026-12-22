@@ -20,7 +20,7 @@ that run's screen. claim_0204 and claim_0084 are held-out claims of the
 electronic claim: code reads it, so it runs for free, and you can make this example yourself:
 
 ```bash
-claim-intake data/x12/claim_0034.837 --out my_results
+claim-intake data/x12/claim_0034.837          # writes outputs/claims/claim_0034/
 ```
 
 Like every claim in this repository, these are synthetic: there is no real patient data or protected health

@@ -15,7 +15,8 @@ each part and the choices behind it.
 
 **Design rules**
 - The model reads, code decides, people approve.
-- A code is checked against the published code list, never against the model's memory (procedure codes, ICD-10-PCS).
+- A code is looked up in a published code list, never in the model's memory: the UB-04's procedure codes are
+  looked up in the CMS list of ICD-10-PCS codes. The other codes are checked for their format only.
 - Choices are made on the 90 claims of the dev split. The final results are measured on the 210 claims of the
   held-out eval split. How the claims were made: [DATASET.md](DATASET.md).
 
@@ -100,8 +101,9 @@ boxes that first readings sometimes copy from: the patient's reason for visit (b
 admitting diagnosis, the ICD version "0" (box 66) read as a diagnosis, the taxonomy code of box 81 read
 as a physician. A flagged list item whose box comes back blank, at the end of its list, is removed.
 Because a box read blank proves little, a change may never blank or remove a value that no check
-flagged, a list may not get shorter, and an item is never removed from the middle of a list. On the
-110 flagged claim reads of the 12 saved UB-04 dev runs, the re-read fixed 174 of 190 misreads and
+flagged, a list re-read as a whole may not come back shorter, and an item is never removed from the
+middle of a list. On the 110 flagged claim reads of the 12 saved UB-04 dev runs, the re-read fixed 174
+of 190 misreads and
 confirmed all 60 errors printed on the claims, without changing a correct value anywhere on a claim;
 the wrong values on those claim reads, flagged or not, fell from 318 to 146. The misreads left go to a
 person: a table the first reading put one row off (fixing only the flagged values would leave the claim
@@ -114,15 +116,17 @@ which the total check caught. Cost: $0.024 per flagged claim. Details:
 
 Most values cannot break any rule, so every value also gets a second reading, made without seeing the first
 ([intake/verify.py](../intake/verify.py)). On a digital PDF it is the text layer, read by code from the
-box positions: free, and exact on all 120 digital CMS-1500 claims of the dataset. A scanned or faxed
-claim gets one more blind reading of every box from close-ups. Code then gives each value a confidence
+box positions: free, and exact on all 120 digital CMS-1500 claims of the dataset. (A PDF whose text layer
+holds nothing typed in Courier, the typeface of this dataset's values, has no second reading, so it goes to
+a person with every value to check.) A scanned or faxed claim gets one more blind reading of every box
+from close-ups. Code then gives each value a confidence
 ([intake/review.py](../intake/review.py)): **high** when no check fails and the second reading agrees,
 **medium** when the re-read changed it, **low** when a check still fails or the readings disagree. A
 claim is accepted only if every value is high; otherwise it goes to a person with a short list of what
 to check and a close-up of each box. An error that the text layer proves is printed on the form is
-labeled a claim problem, to send back to the provider. A small random share of accepted claims is
-audited by a person, to keep measuring the errors that pass every safeguard
-([intake/config.py](../intake/config.py)). The whole agent for one claim is
+labeled a claim problem, to send back to the provider. A small share of accepted claims (2%, picked by a
+hash of the claim id, so a claim is always or never picked) is audited by a person, to keep measuring the
+errors that pass every safeguard ([intake/config.py](../intake/config.py)). The whole agent for one claim is
 [intake/pipeline.py](../intake/pipeline.py).
 
 On the dev set, the chosen setup accepts 44 of 50 claims (33 of 36 digital, 11 of 14 scanned), with no
@@ -145,11 +149,12 @@ never changes a value. The third is a misread shared with the first reading: the
 027034Z prints like a 2, and both readings said 0270342. That is not a code, so a check against the
 CMS list of ICD-10-PCS codes ([intake/icd10_pcs.py](../intake/icd10_pcs.py)) flags it. That check raises
 no false alarm on the dev answer keys, and it catches 94% of procedure codes with one character changed
-into a look-alike, up from 12%. On the dev set the chosen setup accepts 33 of 40 claims (22 of 24
-digital, 11 of 16 scanned), with no wrong value on an accepted claim. Both claims with an error printed
-on them go to a person, and 5 go with nothing wrong on them, mostly because a second reading of a scan
-misread a box. Across all 12 saved runs, all 157 wrong values left after the re-read are caught,
-including the 131 that no check flags. Cost per claim: $0.093 digital, $0.295 scanned ($0.194 for the
+into a look-alike, up from 12% (21 of 179) when only the format was checked. On the dev set the chosen
+setup accepts 33 of 40 claims (22 of 24 digital, 11 of 16 scanned), with no wrong value on an accepted
+claim. Both claims with an error printed on them go to a person, and 5 go with nothing wrong on them,
+mostly because a second reading of a scan misread a box. Across all 12 saved runs, all 157 wrong values
+left after the re-read are caught, including the 131 that no check flags. Cost per claim: $0.093
+digital, $0.295 scanned ($0.194 for the
 second reading). Details: [results/step7_ub04_dev_review.md](../results/step7_ub04_dev_review.md).
 
 ## Electronic claims (X12 837) and the front door
@@ -182,8 +187,9 @@ empty or malformed value, a code with no box) and check that the reader reports 
 wrong value. Details: [results/x12_dev_837.md](../results/x12_dev_837.md).
 
 The front door ([intake/front_door.py](../intake/front_door.py)) takes any file and tells what it is
-from its content, not its name. An 837 file goes to the reader and a PDF to the PDF route. A picture
-(TIFF, PNG or JPEG, as a scanner or a fax server sends it) is made a PDF, one letter page per picture
+from its content, not its name. An 837 file goes to the reader and a PDF to the PDF route; a secured
+(encrypted) PDF goes to a person, because the agent does not decrypt it. A picture (TIFF, PNG or JPEG,
+as a scanner or a fax server sends it) is made a PDF, one letter page per picture
 with every pixel unchanged (a JPEG goes in as it is, any other picture without loss), and then takes
 the scanned route. Anything else goes to a person. The page pictures of the 30 scanned and faxed dev
 claims (36 pages), sent as picture files, come out pixel-identical. Both forms are printed on letter
@@ -226,8 +232,9 @@ printed value right (75 of 75, and 164 of 164) and were accepted, for $0.44 in a
 
 ## Final evaluation on held-out claims
 
-The whole agent ([evals/final_eval.py](../evals/final_eval.py)) ran on the 210 claims of the eval split, with
-the setups chosen on the dev split. The random audit is set aside, so that it cannot hide an error.
+The whole agent ran on the 210 claims of the eval split, with the setups chosen on the dev split
+([evals/final_eval.py](../evals/final_eval.py) runs it). The random audit is set aside, so that it cannot
+hide an error.
 
 | Claims | Accepted, dev | Accepted, eval | Wrong values, eval | On accepted claims | Cost per claim | Time per claim |
 |---|---:|---:|---:|---:|---:|---:|
@@ -272,7 +279,8 @@ Choices the measurements ruled out, and limits that shaped the design:
   most IDs cannot be checked by rules. That is why every value also gets a second reading.
 - **A second reading alone.** Two readings can share a misread when the ink misleads: the Z of procedure code
   027034Z prints like a 2, and both readings said 0270342. Looking codes up in the CMS list of ICD-10-PCS codes
-  catches 94% of procedure codes with one character changed into a look-alike, up from 12%.
+  catches 94% of procedure codes with one character changed into a look-alike, up from 12% (21 of 179) when
+  only the format was checked.
 - **Scanned and faxed UB-04 claims** remain the weak spot: 18 of 37 were accepted in the final evaluation,
   against 11 of 16 on the dev claims. No wrong value was accepted on them, but they save less work.
 

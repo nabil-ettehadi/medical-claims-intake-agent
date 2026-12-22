@@ -1,6 +1,6 @@
 # Contributing
 
-Bug reports, questions and proposals are welcome as
+Bug reports and proposals are welcome as
 [issues](https://github.com/nabil-ettehadi/medical-claims-intake-agent/issues), and changes as pull requests.
 
 ## Never share real patient data
@@ -8,7 +8,8 @@ Bug reports, questions and proposals are welcome as
 This repository holds synthetic claims only. Never put real claims, patient data or protected health
 information (PHI) in an issue, a pull request, a test or a commit, and never an API key. To show a problem, use
 a claim of the dataset (`data/`), or describe it without the values. The command's screen never shows a value
-read from a claim, so its lines can be copied.
+read from a claim, but it shows file names: its lines can be copied once any file name that could identify a
+patient is replaced.
 
 ## Set up
 
@@ -18,7 +19,8 @@ Requires Python 3.12+:
 git clone https://github.com/nabil-ettehadi/medical-claims-intake-agent.git
 cd medical-claims-intake-agent
 python -m venv .venv
-# Windows:  .venv\Scripts\activate      macOS/Linux:  source .venv/bin/activate
+# Windows:  .venv\Scripts\activate      Git Bash:  source .venv/Scripts/activate
+# macOS/Linux:  source .venv/bin/activate
 pip install -r requirements-lock.txt pytest-xdist==3.9.0
 ```
 
@@ -32,7 +34,7 @@ pip install -r requirements-lock.txt pytest-xdist==3.9.0
   evaluations call the API and cost money (see
   [Run the tests and the evaluations](README.md#run-the-tests-and-the-evaluations)).
 - `intake/` never imports `evals/` or `generator/` (a test checks it), so the installed command runs on its own.
-- Files use LF line endings (`.gitattributes` sees to it) and lines of at most 120 characters.
+- Files use LF line endings (`.gitattributes` sees to it), and new lines have at most 120 characters.
 
 ## Security
 
