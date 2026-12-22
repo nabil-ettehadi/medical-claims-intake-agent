@@ -69,8 +69,8 @@ Every wrong value on these claims, flagged or not, before and after the re-read.
 | haiku_image_low | claim_0164 | facility_npi | 2722769363 | (blank) | (blank) | fixed |
 | haiku_image_low | claim_0186 | npi | ZZ207Q00000X | 2710033350 | 2710033350 | fixed |
 | haiku_image_low | claim_0198 | required | (blank) | GROUP HEALTH PLAN | GROUP HEALTH PLAN | fixed |
-| haiku_image_low | claim_0225 | unreadable | read as '40 00 | 00' | 40.0 | 40.0 | fixed |
-| haiku_image_low | claim_0225 | unreadable | read as '101 00 | 00' | 101.0 | 101.0 | fixed |
+| haiku_image_low | claim_0225 | unreadable | read as '40 00 \| 00' | 40.0 | 40.0 | fixed |
+| haiku_image_low | claim_0225 | unreadable | read as '101 00 \| 00' | 101.0 | 101.0 | fixed |
 | haiku_image_low | claim_0240 | facility_npi | 2201071349 | (blank) | (blank) | fixed |
 | haiku_image_low | claim_0286 | facility_npi | 2915157665 | (blank) | (blank) | fixed |
 | haiku_image_low | claim_0294 | facility_npi | 2780486314 | (blank) | (blank) | fixed |
@@ -95,7 +95,7 @@ Every wrong value on these claims, flagged or not, before and after the re-read.
 | haiku_pdf_medium | claim_0158 | insurance_type | insurance_type=CHAMPVA; name=BLUE CROSS A.. | insurance_type=GROUP HEALTH..; name=BLUE CROSS A.. | insurance_type=GROUP HEALTH..; name=BLUE CROSS A.. | fixed |
 | haiku_pdf_medium | claim_0164 | insurance_type | insurance_type=CHAMPVA; name=UNITEDHEALTH.. | insurance_type=GROUP HEALTH..; name=UNITEDHEALTH.. | insurance_type=GROUP HEALTH..; name=UNITEDHEALTH.. | fixed |
 | haiku_pdf_medium | claim_0198 | insurance_type | insurance_type=CHAMPVA; name=AETNA MEDICARE | insurance_type=GROUP HEALTH..; name=AETNA MEDICARE | insurance_type=GROUP HEALTH..; name=AETNA MEDICARE | fixed |
-| haiku_pdf_medium | claim_0248 | unreadable | read as '3 | ' | (blank) | (blank) | fixed |
+| haiku_pdf_medium | claim_0248 | unreadable | read as '3 \| ' | (blank) | (blank) | fixed |
 | haiku_pdf_medium | claim_0252 | facility_npi | 2073432637 | (blank) | (blank) | fixed |
 | haiku_pdf_medium | claim_0270 | diagnosis_format | 279.84 | Z79.84 | Z79.84 | fixed |
 | haiku_pdf_medium | claim_0270 | diagnosis_format | 279.4 | Z79.4 | Z79.4 | fixed |

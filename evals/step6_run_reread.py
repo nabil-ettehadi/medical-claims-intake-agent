@@ -407,8 +407,10 @@ def _values(values: dict, paths: list) -> str:
 
 
 def _table(header: list[str], rows: list[list]) -> list[str]:
+    """A markdown table. A | in a cell (an unreadable value read as '40 00 | 00') is escaped, or it would start
+    a new cell."""
     return ["| " + " | ".join(header) + " |", "|" + "---|" * len(header)] + \
-           ["| " + " | ".join(str(c) for c in row) + " |" for row in rows]
+           ["| " + " | ".join(str(c).replace("|", "\\|") for c in row) + " |" for row in rows]
 
 
 MISREAD_RESULTS = ["fixed", "changed, still wrong", "same misread again", "unstable", "not re-read"]
