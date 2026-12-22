@@ -2,7 +2,8 @@
 
 [![tests](https://github.com/nabil-ettehadi/medical-claims-intake-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/nabil-ettehadi/medical-claims-intake-agent/actions/workflows/tests.yml)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)](pyproject.toml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Code license: MIT](https://img.shields.io/badge/code%20license-MIT-green)](LICENSE)
+[![Data license: CC BY 4.0](https://img.shields.io/badge/data%20license-CC%20BY%204.0-lightgrey)](data/LICENSE)
 
 Many US medical claims still arrive on paper: PDFs, scans, faxes and pictures of the two standard claim forms.
 Before a claim can be paid, every box on it must become data, and a misread member ID, code or amount can get
@@ -23,7 +24,8 @@ its own that needs no LLM model.
 
 > **No real patient data.** No real claims, patient data or protected health information (PHI) were used to
 > build, test or evaluate this system. Every claim was made by the generator in this repository, and the whole
-> dataset, with its dev and eval split, is here for anyone to use ([the dataset](#the-dataset)).
+> dataset, with its dev and eval split, is here for anyone to use under the CC BY 4.0 license
+> ([the dataset](#the-dataset)).
 >
 > **Never send real patient data through this tool** unless the LLM API you use is covered by a Business
 > Associate Agreement (BAA) and set up for HIPAA. This is a caution, not legal advice.
@@ -150,9 +152,11 @@ claims as PDFs ([data/pdfs](data/pdfs)) and as 837 files ([data/x12](data/x12)),
 ([data/ground_truth](data/ground_truth), and [data/x12](data/x12) for the 837 files), and the split
 ([data/splits](data/splits)): 90 dev claims, used to build and tune the agent, and 210 held-out eval claims,
 kept for the final evaluation. [data/manifest.csv](data/manifest.csv) describes each claim: its split, form,
-scan or fax damage, scenario and planted problems. The dataset is under the MIT license, like the code, so
-another way of reading claims can be measured on the same held-out claims and compared with the results here.
-If you use it, [CITATION.cff](CITATION.cff) says how to cite it.
+scan or fax damage, scenario and planted problems. Another way of reading claims can be measured on the same
+held-out claims and compared with the results here. The dataset is under the Creative Commons Attribution 4.0
+license ([CC BY 4.0](data/LICENSE)): anyone may share and adapt it, also commercially, with credit to its
+author. [data/LICENSE](data/LICENSE) says how to credit it, and [CITATION.cff](CITATION.cff) how to cite this
+work.
 
 | CMS-1500 (professional claim) | UB-04 (institutional claim) |
 |---|---|
@@ -284,7 +288,7 @@ docs/
   SCHEMA.md                 <- the answer keys, field by field
   X12_837_MAPPING.md        <- where each box goes in an 837 file
   images/                   <- the pictures of this page, and the scripts that draw the diagram and the screen
-data/                       <- the 300 claims (PDF and 837), their answer keys and the dev/eval split
+data/                       <- the 300 claims (PDF and 837), their answer keys and the dev/eval split (CC BY 4.0)
 generator/, config.toml     <- the code and settings that make the claims
 tests/                      <- tests of the agent, the dataset and the evaluations (no API calls)
 tools/render_previews.py    <- PDF pages to PNG, for a quick look
@@ -332,6 +336,7 @@ Files with `_ub04` in the name are the UB-04 version of a step. The others are f
 
 ## License, citation and contributing
 
-MIT: see [LICENSE](LICENSE). [CITATION.cff](CITATION.cff) says how to cite this work, and
-[CONTRIBUTING.md](CONTRIBUTING.md) how to report a problem or propose a change. Never put real claim data in an
-issue, and report a security problem privately ([SECURITY.md](SECURITY.md)).
+The repository is under the MIT license ([LICENSE](LICENSE)), except the dataset in [data/](data), which is
+under the Creative Commons Attribution 4.0 license ([data/LICENSE](data/LICENSE)). [CITATION.cff](CITATION.cff)
+says how to cite this work, and [CONTRIBUTING.md](CONTRIBUTING.md) how to report a problem or propose a change.
+Never put real claim data in an issue, and report a security problem privately ([SECURITY.md](SECURITY.md)).

@@ -19,6 +19,11 @@ the right agreements. Synthetic claims can be shared, and their answer keys are 
 > **Never send real patient data through the agent** unless the LLM API you use is covered by a Business
 > Associate Agreement (BAA) and set up for HIPAA. This is a caution, not legal advice.
 
+**License.** The dataset, every file in [data/](../data), is under the Creative Commons Attribution 4.0
+license (CC BY 4.0): anyone may share and adapt it, also commercially, with credit to its author.
+[data/LICENSE](../data/LICENSE) holds the license and says how to credit the dataset. The generator that
+builds it is code, under the repository's MIT license ([LICENSE](../LICENSE)).
+
 | CMS-1500 (professional claim) | UB-04 (institutional claim) |
 |---|---|
 | ![CMS-1500 sample](images/sample_cms1500.png) | ![UB-04 sample](images/sample_ub04.png) |
@@ -160,6 +165,7 @@ data/
   manifest.csv              <- one row per document: split, form, source (digital/scan/fax), degradation,
                                scenario, payer, difficulty, issues ...
   splits/dev.txt, eval.txt
+  LICENSE                   <- CC BY 4.0, for every file in data/ (written by hand: the build does not make it)
 ```
 
 ## Answer keys

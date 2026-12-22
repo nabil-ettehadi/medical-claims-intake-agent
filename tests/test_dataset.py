@@ -162,13 +162,14 @@ def _hashes(folder):
 
 @pytest.mark.slow
 def test_committed_data_is_reproducible(tmp_path, monkeypatch):
-    """Rebuilding from config.toml must reproduce every committed data file byte-for-byte. The scans and faxes
-    are drawn from the digital PDFs with the system's fonts (tests/pictures.py), so they are compared on Windows,
-    where they were made; elsewhere only their names are."""
+    """Rebuilding from config.toml must reproduce every committed data file byte-for-byte, except the dataset's
+    license, which is not built. The scans and faxes are drawn from the digital PDFs with the system's fonts
+    (tests/pictures.py), so they are compared on Windows, where they were made; elsewhere only their names are."""
     cfg = load_config(ROOT / "config.toml")
     monkeypatch.chdir(tmp_path)               # output_dir is relative, like in the committed build
     build_dataset(cfg, verbose=False)
     built, committed = _hashes(tmp_path / cfg["dataset"]["output_dir"]), _hashes(DATA)
+    del committed["LICENSE"]                  # the dataset's license (CC BY 4.0), written by hand
     if not MEASURED_SYSTEM:
         assert built.keys() == committed.keys()
         scans = {(ROOT / row["pdf_path"]).relative_to(DATA).as_posix()

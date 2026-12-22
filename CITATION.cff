@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software or its dataset, please cite it as below."
 type: software
 title: "Claim Intake Agent for US Medical Claims (CMS-1500 and UB-04)"
 abstract: >-
@@ -7,6 +7,7 @@ abstract: >-
   scans, faxes and pictures, read by an LLM model, and X12 837 files, read by code. Code checks every value, a
   second reading confirms each value of a form, and a claim with any doubt goes to a person. Built and measured
   on 300 synthetic claims: on the 210 held-out claims, it accepted 84% with no wrong value on an accepted claim.
+  The code is under the MIT license; the synthetic dataset (data/) is under CC BY 4.0 (data/LICENSE).
 authors:
   - family-names: Ettehadi
     given-names: Nabil
