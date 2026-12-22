@@ -15,7 +15,7 @@ from evals.step7_run_review_ub04 import caught, never_flagged
 from intake import pipeline
 from intake.checks import Flag
 from intake.checks_ub04 import run_ub04_checks
-from intake.config import dev_ub04_claim_ids, ground_truth_path, has_text_layer, manifest, pdf_path
+from intake.config import claim_file, dev_ub04_claim_ids, ground_truth_path, has_text_layer, manifest, pdf_path
 from intake.crops import MAX_EDGE, fits
 from intake.extractor_ub04 import Ub04ExtractionResult
 from intake.form_layout_ub04 import LINE_COLUMNS, LINES_PER_PAGE
@@ -26,12 +26,13 @@ from intake.reread import FlagOutcome, page_count
 from intake.reread_ub04 import HEADER_ITEMS, LISTS, REMOVED, plan_reread
 from intake.review import ACCEPT, CLAIM_PROBLEM, HIGH, LOW, MEDIUM, READING_DOUBT, REVIEW, review_claim
 from intake.schema_ub04 import load_ub04_answer_key
-from intake.verify import SECOND_READING, TEXT_LAYER
+from intake.verify import SECOND_READING, TEXT_LAYER, NoTypedText
 from intake.verify_ub04 import (TOP_BOXES, blank_raw, disagreements, plan_items, plan_second_reading,
                                 read_text_layer, second_reading, text_layer)
 from tests.test_normalize_ub04 import printed_as_on_form
 from tests.test_reread_ub04 import (FAX, INPATIENT, OUTPATIENT, PRINTED_ERRORS, TWO_PAGES, FakeClient,
                                     _every_slot_filled, misread, printed, truthful_answers)
+from tests.test_review import typed_in_helvetica
 
 SCANNED_PRINTED_ERRORS = "claim_0300"  # a scan with room units that don't fill the stay (printed that way)
 SCANS = [c for c in dev_ub04_claim_ids() if not has_text_layer(c)]
@@ -147,6 +148,17 @@ def test_text_layer_evidence_agrees_with_the_answer_key():
     evidence = text_layer(INPATIENT)
     assert evidence.kind == TEXT_LAYER and evidence.problems == []
     assert disagreements(load_ub04_answer_key(INPATIENT), evidence) == {}
+
+
+def test_a_digital_ub04_with_nothing_typed_in_courier_goes_to_a_person(tmp_path):
+    pdf = typed_in_helvetica(pdf_path(INPATIENT), tmp_path / "helvetica.pdf")
+    with pytest.raises(NoTypedText):
+        read_text_layer(pdf)
+    with claim_file(INPATIENT, pdf):
+        evidence = text_layer(INPATIENT)
+    assert evidence.kind == TEXT_LAYER and evidence.claim is None and "Courier" in evidence.error
+    review = review_claim(load_ub04_answer_key(INPATIENT), [], [], evidence)
+    assert review.decision == REVIEW and set(review.confidence.values()) == {LOW}
 
 
 @pytest.mark.parametrize("change, path", [

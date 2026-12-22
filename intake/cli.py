@@ -19,7 +19,8 @@ as one.)
 What a run leaves in the output folder:
     <claim id>/claim.json    the claim as data, with the confidence of each value and the decision
     <claim id>/review.md     for a claim a person must look at: what to check, with close-ups
-    summary.csv              one row for each claim of this run (the next run replaces it)
+    summary.csv              one row for each claim of this run (the next run replaces it: a summary.csv
+                             this command did not write is not replaced, and the run is refused)
     errors.log               the details of what failed, if anything did (each run adds to it)
 
 A file's results are written in the work folder <out>/.work first, from a copy of the file as it was looked
@@ -60,8 +61,8 @@ from intake.checks import CHECKS
 from intake.checks_ub04 import CHECKS as UB04_CHECKS
 from intake.crops import is_scanned
 from intake.forms import CMS1500, UB04, detect_form
-from intake.front_door import (MARK, PICTURE, X12_FILE, NotWritten, Refused, check_name, claim_folder, old_folders,
-                               picture_pdf, process_file, seal, sniff)
+from intake.front_door import (MARK, PDF_FILE, PICTURE, X12_FILE, NotWritten, Refused, check_name, claim_folder,
+                               is_secured, old_folders, picture_pdf, process_file, seal, sniff)
 from intake.llm import cost_in_dollars, get_client
 from intake.pipeline import CHECK, READ, REREAD, SORT, VERIFY, IntakeResult, to_json
 from intake.reread import page_count
@@ -188,6 +189,8 @@ def _what_it_is(path: Path, data: bytes) -> FileLook:
     kind = sniff(data)
     if kind is None:
         return FileLook(path, kind, "not recognized: not an X12 837 file, a PDF or a picture (TIFF, PNG, JPEG)")
+    if kind == PDF_FILE and is_secured(path):
+        return FileLook(path, kind, "secured (encrypted) PDF, which this agent does not read")
     if kind == X12_FILE:
         claims = read_837(data).claims
         if not claims:
@@ -612,7 +615,7 @@ def run_intake(source: Path | str, output_dir: Path | str = DEFAULT_OUT, *, verb
     verbose     also print which checks flagged which boxes, and each LLM call
     dry_run     only print what each file is, its route and about what it costs: nothing is sent or saved
     max_cost    once this many dollars are spent, no other file goes to the LLM model (the one being read is
-                finished, so the total can end a little higher)
+                finished, so the total can pass the limit by up to what one claim costs)
     yes         do not ask before the LLM model is used
     client      the LLM model's client (default: llm.get_client(), only if a file needs it)
 
@@ -642,6 +645,9 @@ def run_intake(source: Path | str, output_dir: Path | str = DEFAULT_OUT, *, verb
     estimate = f"about ${sum(look.estimate for look in for_llm):.2f}"
     if dry_run:
         return _dry_run(looks, len(for_llm), estimate)
+    if not _summary_of_this_command(out / SUMMARY):
+        raise CannotRun(f"{out / SUMMARY} was not written by this command, so it is not replaced: move it, or "
+                        "choose another output folder (--out)")
 
     if for_llm:
         if client is None:
@@ -668,6 +674,18 @@ def run_intake(source: Path | str, output_dir: Path | str = DEFAULT_OUT, *, verb
     finally:
         _empty(work)
         _release(work, lock)
+
+
+def _summary_of_this_command(path: Path) -> bool:
+    """Whether a run may replace `path`: there is no such file, or it is empty, or its first line is the
+    summary's header row (as this command writes it; a spreadsheet program may end the line with \\r\\n or put a
+    byte order mark before it)."""
+    try:
+        with path.open("rb") as f:
+            first = f.readline(1000)
+    except OSError:   # no such file, or one that cannot be read: opening it to write says why (CannotRun)
+        return True
+    return first == b"" or first.removeprefix(b"\xef\xbb\xbf").rstrip(b"\r\n") == ",".join(COLUMNS).encode()
 
 
 def _work_folder(out: Path) -> tuple[Path, BinaryIO]:

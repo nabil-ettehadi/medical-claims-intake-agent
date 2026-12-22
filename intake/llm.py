@@ -16,7 +16,8 @@ import anthropic
 from dotenv import dotenv_values, load_dotenv
 from PIL import Image
 
-from intake.config import MODEL, PRICES_PER_MTOK, REPO_ROOT
+from intake.config import (CACHE_READ_SHARE, CACHE_WRITE_SHARE, FALLBACK_PRICES_PER_MTOK, MODEL, PRICES_PER_MTOK,
+                           REPO_ROOT, UNKNOWN_PRICES_PER_MTOK)
 
 # =============================================================================
 # 1. The client
@@ -66,9 +67,23 @@ def cost_in_dollars(usage, model: str = MODEL) -> float:
                          thinking, which is billed as output. With adaptive
                          thinking the LLM model decides how much to think,
                          sometimes not at all.
+    usage.iterations     each attempt of the call. A request `model` declines
+                         can be answered by a fallback model in the same call
+                         (extractor.py): the counts above are then the
+                         answer's only, and each attempt is billed at the
+                         prices of the model that ran it (config.py).
     """
-    price_input, price_output = PRICES_PER_MTOK[model]
-    return (usage.input_tokens * price_input + usage.output_tokens * price_output) / 1_000_000
+    attempts = getattr(usage, "iterations", None) or [usage]
+    return sum(_attempt_cost(attempt, getattr(attempt, "model", None) or model) for attempt in attempts)
+
+
+def _attempt_cost(attempt, model: str) -> float:
+    prices = PRICES_PER_MTOK | FALLBACK_PRICES_PER_MTOK
+    price_input, price_output = prices.get(model, UNKNOWN_PRICES_PER_MTOK)
+    cache_read = (getattr(attempt, "cache_read_input_tokens", None) or 0) * CACHE_READ_SHARE.get(model, 0.1)
+    cache_write = (getattr(attempt, "cache_creation_input_tokens", None) or 0) * CACHE_WRITE_SHARE
+    return ((attempt.input_tokens + cache_read + cache_write) * price_input
+            + attempt.output_tokens * price_output) / 1_000_000
 
 
 # =============================================================================

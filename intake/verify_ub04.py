@@ -34,7 +34,7 @@ from intake.reread import Item, RereadPlan, page_count
 from intake.reread_ub04 import (HEADER_ITEMS, LISTS, MONEY_COLUMNS, _blank, build_plan, column_item, header_item,
                                 list_item, whole_list_item)
 from intake.schema_ub04 import Ub04Claim
-from intake.verify import SECOND_READING, TEXT_LAYER, Evidence, _text, ask, typed_runs
+from intake.verify import SECOND_READING, TEXT_LAYER, Evidence, NoTypedText, _text, ask, typed_runs
 from intake.verify import disagreements as _disagreements
 
 # =============================================================================
@@ -55,8 +55,11 @@ def _filled(items: list[dict]) -> list[dict]:
 
 
 def read_text_layer(pdf) -> RawUb04Claim:
-    """The claim as typed on a digital PDF, read by position: no LLM model involved."""
+    """The claim as typed on a digital PDF, read by position: no LLM model involved. NoTypedText if nothing on
+    it is typed in Courier."""
     runs = typed_runs(pdf)
+    if not runs:
+        raise NoTypedText()
     n_pages = page_count(str(pdf))
     first = [r for r in runs if r.page == 0]  # every page repeats the header boxes
     last = [r for r in runs if r.page == n_pages - 1]
@@ -207,7 +210,10 @@ def second_reading(client, claim_id: str, *, model: str = MODEL, effort: str = U
 
 
 def text_layer(claim_id: str) -> Evidence:
-    raw = read_text_layer(pdf_path(claim_id))
+    try:
+        raw = read_text_layer(pdf_path(claim_id))
+    except NoTypedText as error:   # no independent reading: the claim goes to a person (review.py)
+        return Evidence(TEXT_LAYER, error=str(error))
     claim, problems = to_ub04_claim(raw)
     return Evidence(TEXT_LAYER, claim, problems, raw=raw.model_dump())
 

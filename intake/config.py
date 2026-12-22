@@ -72,6 +72,22 @@ MODELS = list(PRICES_PER_MTOK)
 # Claude Haiku 5.5 has none: the docs say not to send the parameter to it.
 SERVER_FALLBACK_MODELS = {"claude-opus-5-5", "claude-sonnet-5-5"}
 
+# The models a declined request can then be answered by, in the same call.
+# Each attempt is billed at the prices of the model that ran it. A model in
+# neither list is counted at UNKNOWN_PRICES_PER_MTOK: high, so that a cost
+# limit errs on the safe side.
+FALLBACK_PRICES_PER_MTOK = {
+    "claude-opus-5": (5.00, 25.00),     # for claude-opus-5-5
+    "claude-opus-4-8": (5.00, 25.00),   # for claude-opus-5-5
+    "claude-sonnet-5": (2.00, 10.00),   # for claude-sonnet-5-5
+}
+UNKNOWN_PRICES_PER_MTOK = (10.00, 50.00)
+# A cache read costs this share of the input price (0.1 on the models not
+# listed); a cache write, 1.25 times it (5-minute cache). No request here asks
+# for caching, but a fallback attempt reports its fallback credit as cache reads.
+CACHE_READ_SHARE = {"claude-opus-5-5": 0.05, "claude-sonnet-5-5": 0.05}
+CACHE_WRITE_SHARE = 1.25
+
 # The default model's prices (Step 1 uses these).
 PRICE_PER_MTOK_INPUT, PRICE_PER_MTOK_OUTPUT = PRICES_PER_MTOK[MODEL]
 

@@ -33,7 +33,8 @@ from intake.review import ACCEPT, AUDIT, HIGH, REVIEW, ClaimReview, ReviewItem
 from tests import test_reread
 from tests.fake_readers import ReaderFake
 from tests.test_final_eval import CMS_DIGITAL, CMS_PRINTED_ERROR, CMS_SCAN, UB_DIGITAL, UB_SCAN, api_error, change_last
-from tests.test_front_door import CLEAN_I, CLEAN_P, PLANTED_BREAK, X12_DIR, two_claims
+from tests.test_front_door import CLEAN_I, CLEAN_P, PLANTED_BREAK, X12_DIR, secured, two_claims
+from tests.test_review import typed_in_helvetica
 
 ROWS = manifest()
 REQUEST = httpx2.Request("POST", "https://api.anthropic.com/v1/messages")
@@ -228,6 +229,15 @@ def test_a_reading_that_was_cut_off_goes_to_a_person(inbox, tmp_path, capsys):
     assert "2 Read     LLM   no usable reading" in screen and "3 Check" not in screen
     assert "6 Decide   code  NEEDS A PERSON: 1 item to check" in screen
     assert run.results[0].decision == REVIEW and saved(tmp_path / "out", CMS_DIGITAL)["claim"] is None
+
+
+def test_a_digital_pdf_typed_in_another_font_goes_to_a_person(inbox, tmp_path, capsys):
+    typed_in_helvetica(pdf_path(CMS_DIGITAL), inbox / f"{CMS_DIGITAL}.pdf")
+    run = run_intake(inbox, tmp_path / "out", yes=True, client=Readers(CMS_DIGITAL))
+    lines = lines_of(capsys.readouterr().out)
+    assert run.failed == {} and [result.decision for result in run.results] == [REVIEW]
+    assert "5 Verify code no usable answer from the PDF's text layer" in lines
+    assert "Courier" in saved(tmp_path / "out", CMS_DIGITAL)["review_items"][0]["reason"]
 
 
 @pytest.mark.parametrize("claim_id", [CMS_PRINTED_ERROR, UB_SCAN])
@@ -443,8 +453,9 @@ def test_one_file_that_is_no_claim_goes_to_a_person_for_free(inbox, tmp_path, ca
     other.write_bytes(b"not a claim")
     x12 = inbox / "dental.837"
     x12.write_bytes((X12_DIR / f"{CLEAN_P}.837").read_bytes().replace(b"005010X222A1", b"005010X224A2"))
+    locked = secured(pdf_path(CMS_DIGITAL), inbox / "secured.pdf")
     for path, words in [(damaged, "PDF, but not clearly a CMS-1500 or a UB-04 form"), (other, "not recognized"),
-                        (x12, "X12 file with no 837P or 837I claim")]:
+                        (x12, "X12 file with no 837P or 837I claim"), (locked, "secured (encrypted) PDF")]:
         assert main([str(path), "--out", str(tmp_path / "out")]) == 0       # no key and no question
         screen = capsys.readouterr().out
         assert words in screen and "to a person: no LLM call, no cost" in screen and "NEEDS A PERSON" in screen
@@ -612,6 +623,24 @@ def test_a_summary_that_cannot_be_written_stops_the_run_before_anything_is_sent(
     with pytest.raises(CannotRun, match="cannot be written"):
         run_intake(put(inbox, CMS_DIGITAL), tmp_path / "out", yes=True, client=client)
     assert client.asked == []
+
+
+def test_a_summary_this_command_did_not_write_is_left_alone_and_nothing_is_sent(inbox, tmp_path):
+    (tmp_path / "out").mkdir()
+    (tmp_path / "out" / "summary.csv").write_bytes(b"name,amount\nJANE,12\n")
+    client = Readers(CMS_DIGITAL)
+    with pytest.raises(CannotRun, match="not written by this command"):
+        run_intake(put(inbox, CMS_DIGITAL), tmp_path / "out", yes=True, client=client)
+    assert client.asked == [] and [p.name for p in (tmp_path / "out").iterdir()] == ["summary.csv"]
+    assert (tmp_path / "out" / "summary.csv").read_bytes() == b"name,amount\nJANE,12\n"
+
+
+@pytest.mark.parametrize("start", [b"", b"\xef\xbb\xbf" + ",".join(cli.COLUMNS).encode() + b"\r\nx.837,x\r\n"])
+def test_an_empty_summary_or_one_of_an_earlier_run_is_replaced(start, inbox, tmp_path):
+    (tmp_path / "out").mkdir()
+    (tmp_path / "out" / "summary.csv").write_bytes(start)      # the second as a spreadsheet program saves it
+    run_intake(put(inbox, CLEAN_P, kind="837"), tmp_path / "out")
+    assert [row["claim_id"] for row in rows_of(tmp_path / "out")] == [CLEAN_P]
 
 
 def test_a_folder_of_someone_else_is_left_alone_and_the_others_go_on(inbox, tmp_path, capsys):

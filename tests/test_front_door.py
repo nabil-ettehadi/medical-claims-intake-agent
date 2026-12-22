@@ -292,6 +292,25 @@ def test_a_pdf_or_a_picture_needs_the_llm_client(tmp_path):
         process_file(path)
 
 
+def secured(source: Path, target: Path) -> Path:
+    """A copy of a PDF secured with no password to open it (RC4, which pypdf writes without another library)."""
+    writer = pypdf.PdfWriter(clone_from=pypdf.PdfReader(source))
+    writer.encrypt(user_password="", owner_password="owner", algorithm="RC4-128")
+    writer.write(target)
+    return target
+
+
+def test_a_secured_pdf_goes_to_a_person_with_no_llm_call(tmp_path):
+    path = secured(pdf_path(DIGITAL_CMS), tmp_path / "secured.pdf")
+    client = RecordingClient()
+    [result] = process_file(path, client, folder=tmp_path / "out")
+    out = to_json(result)
+    assert client.requests == [] and out["source"] == PDF and out["decision"] == REVIEW and out["claim"] is None
+    [item] = out["review_items"]
+    assert item["kind"] == FILE_PROBLEM and "secured (encrypted)" in item["reason"]
+    assert (tmp_path / "out" / "secured" / "review.md").exists()
+
+
 def test_a_picture_takes_the_pdf_route_as_a_pdf_of_its_pixels(tmp_path):
     x = list(pypdf.PdfReader(pdf_path(SCANNED_CMS)).pages[0]["/Resources"]["/XObject"].values())[0].get_object()
     path = tmp_path / "scan.jpg"

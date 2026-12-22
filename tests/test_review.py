@@ -6,11 +6,13 @@ No API calls: a fake client answers like a perfect reader, or not.
 import csv
 import json
 
+import pypdf
 import pytest
+from pypdf.generic import NameObject
 
 from intake import pipeline
 from intake.checks import Flag, run_checks
-from intake.config import DEFAULT_EFFORT, DEFAULT_VIEW, MODEL, has_text_layer, pdf_path
+from intake.config import DEFAULT_EFFORT, DEFAULT_VIEW, MODEL, claim_file, has_text_layer, pdf_path
 from intake.crops import MAX_EDGE, fits
 from intake.extractor import ExtractionResult
 from intake.forms import CMS1500
@@ -20,8 +22,8 @@ from intake.reread import FlagOutcome, all_items, page_count
 from intake.review import (ACCEPT, AUDIT, CLAIM_PROBLEM, HIGH, LOW, MEDIUM, READING_DOUBT, REVIEW, audited,
                            review_claim)
 from intake.schema import load_answer_key
-from intake.verify import (SECOND_READING, TEXT_LAYER, Evidence, blank_raw, disagreements, plan_second_reading,
-                           read_text_layer, second_reading, text_layer)
+from intake.verify import (SECOND_READING, TEXT_LAYER, Evidence, NoTypedText, blank_raw, disagreements,
+                           plan_second_reading, read_text_layer, second_reading, text_layer)
 from tests.test_reread import CLEAN, PRINTED_ERRORS, FakeClient, misread, printed, truthful_answers
 
 SCANNED = "claim_0248"   # heavy scan, 1 page
@@ -52,6 +54,30 @@ def test_the_text_layer_reader_reads_every_digital_claim_exactly_as_printed():
 def test_text_layer_evidence_agrees_with_the_answer_key():
     evidence = text_layer(CLEAN)
     assert evidence.kind == TEXT_LAYER and evidence.problems == [] and disagreements(load_answer_key(CLEAN), evidence) == {}
+
+
+def typed_in_helvetica(source, target):
+    """A copy of a digital claim with its values typed in Helvetica, as other billing software may type them."""
+    writer = pypdf.PdfWriter(clone_from=pypdf.PdfReader(source))
+    for page in writer.pages:
+        for font in page["/Resources"]["/Font"].values():
+            font = font.get_object()
+            if "Courier" in str(font.get("/BaseFont", "")):
+                font[NameObject("/BaseFont")] = NameObject("/Helvetica")
+    writer.write(target)
+    return target
+
+
+def test_a_digital_pdf_with_nothing_typed_in_courier_goes_to_a_person(tmp_path):
+    pdf = typed_in_helvetica(pdf_path(CLEAN), tmp_path / "helvetica.pdf")
+    with pytest.raises(NoTypedText):
+        read_text_layer(pdf)
+    with claim_file(CLEAN, pdf):
+        evidence = text_layer(CLEAN)
+    assert evidence.kind == TEXT_LAYER and evidence.claim is None and "Courier" in evidence.error
+    review = review_claim(load_answer_key(CLEAN), [], [], evidence)
+    assert review.decision == REVIEW and set(review.confidence.values()) == {LOW}
+    assert "Courier" in review.items[0].reason
 
 
 @pytest.mark.parametrize("change, path", [

@@ -141,6 +141,15 @@ def test_a_byte_order_mark_and_blank_lines_before_the_isa_are_allowed():
     assert all_problems(f) == [] and dump(f) == truth(P_SELF)
 
 
+@pytest.mark.parametrize("end", [b"\x1a", b"\r\n\x1a", b"\x1a\r\n"])
+def test_the_end_of_file_mark_older_systems_add_is_allowed(end):
+    text = text_of(P_SELF)
+    f = read_837(text.encode("ascii") + end)                 # Ctrl+Z (0x1A) after the last segment
+    assert all_problems(f) == [] and dump(f) == truth(P_SELF)
+    cut = read_837(text[: text.index("\nLX*2") + 4].encode("ascii") + end)   # but a file cut short still says so
+    assert any("middle of a segment" in p.reason for p in cut.problems)
+
+
 # =============================================================================
 # 3. Many claims in one file
 # =============================================================================

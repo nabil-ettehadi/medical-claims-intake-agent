@@ -150,8 +150,8 @@ def separators(text: str) -> tuple[Separators, list[str]]:
 def split_segments(text: str, seps: Separators, problems: list[FileProblem]) -> list[Segment]:
     """The file's segments. Line breaks between segments are allowed and dropped."""
     pieces = text.split(seps.terminator)
-    tail = pieces.pop()  # what follows the last terminator: only line breaks or spaces
-    segments = []
+    tail = pieces.pop()  # what follows the last terminator: only line breaks or spaces, and the end-of-file mark
+    segments = []        # (Ctrl+Z, 0x1A) older systems add
     for piece in pieces:
         raw = piece.strip("\r\n")
         if not raw:
@@ -166,7 +166,7 @@ def split_segments(text: str, seps: Separators, problems: list[FileProblem]) -> 
             problems.append(FileProblem(f"segment {position} holds a character outside the X12 character set "
                                         f"({', '.join(f'0x{ord(ch):02X}' for ch in odd)})", segment=position))
         segments.append(Segment(position, elements, raw, seps.component))
-    if tail.strip():
+    if tail.strip().rstrip("\x1a").strip():
         problems.append(FileProblem("the file ends in the middle of a segment, without its terminator: it may "
                                     "be cut short", segment=len(segments) + 1))
     return segments

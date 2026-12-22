@@ -11,7 +11,8 @@ A file's content says what it is, not its name:
                                                checked and decided (pipeline.process_x12_claim).
                                                Code only: no LLM model, no cost.
     a PDF              %PDF                    the PDF route (pipeline.process_claim): sort, read,
-                                               check, re-read, verify, decide
+                                               check, re-read, verify, decide. A secured
+                                               (encrypted) PDF: a person looks at it
     anything else                              not recognized: a person looks at it
 
 A claim's id is the file's name without its extension (claim_0034 for claim_0034.txt). An 837 file
@@ -45,8 +46,8 @@ from reportlab.pdfgen.canvas import Canvas
 
 from intake.config import claim_file
 from intake.forms import CMS1500, UB04
-from intake.pipeline import (IMAGE, X12, IntakeResult, Progress, file_problems_review, no_progress, process_claim,
-                             process_x12_claim, write_review_sheet, write_x12_review_sheet)
+from intake.pipeline import (IMAGE, PDF, X12, IntakeResult, Progress, file_problems_review, no_progress,
+                             process_claim, process_x12_claim, write_review_sheet, write_x12_review_sheet)
 from intake.review import FILE_PROBLEM, LOW, REVIEW, ClaimReview, ReviewItem
 from intake.x12_reader import is_x12, read_837
 
@@ -87,6 +88,18 @@ def sniff(data: bytes) -> str | None:
     if b"%PDF-" in data[:1024]:  # the PDF standard allows the header anywhere in the first 1024 bytes
         return PDF_FILE
     return None
+
+
+SECURED = "the PDF is secured (encrypted): this agent reads only PDFs without security, so run a copy saved without it"
+
+
+def is_secured(pdf: Path) -> bool:
+    """Whether a PDF is secured (encrypted), even with no password to open it: this agent does not decrypt a
+    PDF, so a person looks at it."""
+    try:
+        return pypdf.PdfReader(pdf).is_encrypted
+    except Exception:   # a damaged file: detect_form says so
+        return False
 
 
 def process_file(path: Path | str, client=None, *, folder: Path | None = None,
@@ -141,6 +154,8 @@ def _routed(name: str, data: bytes, kind: str | None, pdf: Path, client, folder:
     if kind is None:
         return [_not_read(name, None, "the file was not recognized: it is not an X12 837 file, a PDF or a "
                           "picture (TIFF, PNG, JPEG)", folder)]
+    if kind == PDF_FILE and is_secured(pdf):
+        return [_not_read(name, PDF, SECURED, folder)]
     if kind == PICTURE:
         if folder is not None:
             claim_folder(folder, name)

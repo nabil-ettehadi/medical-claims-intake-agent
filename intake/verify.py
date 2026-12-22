@@ -51,6 +51,14 @@ TEXT_LAYER, SECOND_READING = "text layer", "second reading"
 # Courier, so the typed values can be told apart from the form itself.
 
 
+class NoTypedText(ValueError):
+    """A digital PDF with no text typed in Courier (made by other software, or a scan with a searchable text
+    layer): its text layer cannot be read by position."""
+
+    def __init__(self):
+        super().__init__("the PDF's text layer holds no text typed in Courier, so it cannot be read by position")
+
+
 @dataclass(frozen=True)
 class Run:
     """One piece of typed text: where it starts, and what it says."""
@@ -113,8 +121,11 @@ def _block(runs: list[Run], region: Region) -> tuple[str, dict]:
 
 
 def read_text_layer(pdf) -> RawCms1500Claim:
-    """The claim as typed on a digital PDF, read by position: no LLM model involved."""
+    """The claim as typed on a digital PDF, read by position: no LLM model involved. NoTypedText if nothing on
+    it is typed in Courier."""
     runs = typed_runs(pdf)
+    if not runs:
+        raise NoTypedText()
     first = [r for r in runs if r.page == 0]
     last_page = max(r.page for r in runs)
     last = [r for r in runs if r.page == last_page]
@@ -310,7 +321,10 @@ def second_reading(client, claim_id: str, *, model: str = MODEL, effort: str = D
 
 
 def text_layer(claim_id: str) -> Evidence:
-    raw = read_text_layer(pdf_path(claim_id))
+    try:
+        raw = read_text_layer(pdf_path(claim_id))
+    except NoTypedText as error:   # no independent reading: the claim goes to a person (review.py)
+        return Evidence(TEXT_LAYER, error=str(error))
     claim, problems = to_claim(raw)
     return Evidence(TEXT_LAYER, claim, problems, raw=raw.model_dump())
 

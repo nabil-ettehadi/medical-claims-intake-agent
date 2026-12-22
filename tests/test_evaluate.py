@@ -16,6 +16,7 @@ from types import SimpleNamespace
 import anthropic
 import httpx2
 import pytest
+from anthropic.types.beta import BetaUsage
 
 from evals.evaluate import (
     MISSING, blank_reader_baseline, breakdown, compare_runs, field_group, field_type, flatten,
@@ -270,6 +271,31 @@ def test_each_model_is_priced_at_its_own_rate():
     assert cost_in_dollars(usage, "claude-opus-5-5") == pytest.approx(24.00)
     assert cost_in_dollars(usage, "claude-sonnet-5-5") == pytest.approx(12.00)
     assert cost_in_dollars(usage, "claude-haiku-5-5") == pytest.approx(0.60)
+
+
+def attempt(kind: str, model: str | None, tokens_in: int, tokens_out: int, cache_read: int = 0) -> dict:
+    return {"type": kind, "model": model, "input_tokens": tokens_in, "output_tokens": tokens_out,
+            "cache_read_input_tokens": cache_read, "cache_creation_input_tokens": 0}
+
+
+def test_each_attempt_of_a_call_is_priced_at_the_rate_of_the_model_that_ran_it():
+    """A request the requested model declines can be answered by a fallback model in the same call: the top-level
+    counts are then the answer's only, and usage.iterations has every attempt."""
+    def usage(*attempts):
+        return BetaUsage.model_validate({"input_tokens": 1_000_000, "output_tokens": 1_000_000,
+                                         "iterations": list(attempts)})
+
+    one = usage(attempt("message", None, 1_000_000, 1_000_000))   # as every reply of this project came
+    declined_then_answered = usage(attempt("message", "claude-opus-5-5", 1_000_000, 100_000),
+                                   attempt("fallback_message", "claude-opus-4-8", 1_000_000, 1_000_000))
+    credit = usage(attempt("message", "claude-opus-5-5", 1_000_000, 0),
+                   attempt("fallback_message", "claude-opus-5", 0, 1_000_000, cache_read=1_000_000))
+    unknown = usage(attempt("message", "claude-opus-5-5", 0, 0),
+                    attempt("fallback_message", "claude-new", 0, 1_000_000))
+    assert cost_in_dollars(one, "claude-opus-5-5") == pytest.approx(24.00)
+    assert cost_in_dollars(declined_then_answered, "claude-opus-5-5") == pytest.approx(4.00 + 2.00 + 5.00 + 25.00)
+    assert cost_in_dollars(credit, "claude-opus-5-5") == pytest.approx(4.00 + 0.50 + 25.00)
+    assert cost_in_dollars(unknown, "claude-opus-5-5") == pytest.approx(50.00)    # counted high
 
 
 def test_the_whole_claim_is_timed_not_just_the_api_call(tmp_path):
