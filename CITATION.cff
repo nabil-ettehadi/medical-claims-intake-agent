@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Claim Intake Agent for US Medical Claims (CMS-1500 and UB-04)"
+abstract: >-
+  An LLM agent that extracts structured data from US medical insurance claims: CMS-1500 and UB-04 forms as PDFs,
+  scans, faxes and pictures, read by an LLM model, and X12 837 files, read by code. Code checks every value, a
+  second reading confirms each value of a form, and a claim with any doubt goes to a person. Built and measured
+  on 300 synthetic claims: on the 210 held-out claims, it accepted 84% with no wrong value on an accepted claim.
+authors:
+  - family-names: Ettehadi
+    given-names: Nabil
+version: 1.0.0
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/nabil-ettehadi/medical-claims-intake-agent"
+keywords:
+  - llm
+  - agentic-ai
+  - document-extraction
+  - information-extraction
+  - structured-output
+  - human-in-the-loop
+  - healthcare
+  - health-insurance
+  - medical-claims
+  - medical-billing
+  - cms-1500
+  - ub-04
+  - edi-837

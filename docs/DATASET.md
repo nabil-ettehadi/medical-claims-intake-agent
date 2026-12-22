@@ -9,11 +9,15 @@ as an electronic **X12 837** file (837P or 837I), the HIPAA standard format, wit
 and where it may go, so real claims cannot be published in a repository or sent to a model API without
 the right agreements. Synthetic claims can be shared, and their answer keys are exact.
 
-> **All data is synthetic.** No real patients, no protected health information (PHI). Names,
-> addresses, member IDs, NPIs and tax IDs are randomly generated. NPIs pass the official
+> **All data is synthetic.** No real claims, patient data or protected health information (PHI) were
+> used to build, test or evaluate this system. Every claim was made by the generator in this repository.
+> Names, addresses, member IDs, NPIs and tax IDs are randomly generated. NPIs pass the official
 > check-digit rule but are not meant to belong to any real provider. Phone numbers use the
 > 555-01xx range reserved for fiction. Payer *names* are real organizations, used for realism only.
 > Their claim addresses and most IDs are made up.
+>
+> **Never send real patient data through the agent** unless the LLM API you use is covered by a Business
+> Associate Agreement (BAA) and set up for HIPAA. This is a caution, not legal advice.
 
 | CMS-1500 (professional claim) | UB-04 (institutional claim) |
 |---|---|
@@ -94,12 +98,17 @@ A generator ([generator/](../generator/)) makes every claim in the same order:
 
 ## Build it again
 
-The dataset is already committed in `data/`. After the setup in the [README](../README.md#quick-start):
+The dataset is already committed in `data/`. After the setup of a copy of the repository in the
+[README](../README.md#install):
 
 ```bash
 python -m generator build                               # builds data/ from config.toml (about 40 s, mostly the scans)
 python -m pytest -q tests/test_dataset.py tests/test_x12_837.py   # about 4,900 checks, incl. byte-for-byte reproducibility
 ```
+
+The rebuild is byte-for-byte on Windows, where the dataset was made. The scans and faxes are drawn from the
+digital PDFs by PDFium, with the fonts the system has (the PDFs do not embed theirs), so on Linux or macOS they
+come out slightly different. Every other file comes out the same on Linux too: the CI checks it.
 
 Change the dev/eval split without touching any document:
 

@@ -194,14 +194,14 @@ where the claim came from (`source`: 837P, 837I, PDF, scanned PDF or image).
 
 ## The command
 
-`python -m intake <file or folder>` ([intake/cli.py](../intake/cli.py)) takes claim files through the front
-door one at a time, and prints a short line for each step as it happens: first the file's format and the
-route it takes, then each step, whether code or the LLM model did it and what came of it, then the decision,
-the cost and where the results went. The screen never shows a value read from a claim, only file names, box
-names and counts. Before anything is sent, code looks at every file (its format, form and route, and about
-what it will cost), and the command asks before it calls the LLM model. `--dry-run` stops there, and
-`--max-cost` sends no other file once that much is spent. A file that fails is reported and the others go
-on. A key the API refuses, an account with no credit left, or three files for the LLM model failing one
+`claim-intake <file or folder>` ([intake/cli.py](../intake/cli.py); `python -m intake` in a copy of the
+repository) takes claim files through the front door one at a time, and prints a short line for each step as it
+happens: first the file's format and the route it takes, then each step, whether code or the LLM model did it and
+what came of it, then the decision, the cost and where the results went. The screen never shows a value read from
+a claim, only file names, box names and counts. Before anything is sent, code looks at every file (its format,
+form and route, and about what it will cost), and the command asks before it calls the LLM model. `--dry-run`
+stops there, and `--max-cost` sends no other file once that much is spent. A file that fails is reported and the
+others go on. A key the API refuses, an account with no credit left, or three files for the LLM model failing one
 after another stop the run.
 
 A run must not lose what was paid for, or what a person wrote:
@@ -250,6 +250,31 @@ the setups chosen on the dev split. The random audit is set aside, so that it ca
   coding and billing problems, outside the scope of the intake. The PDFs of these claims carry them too.
 
 Every claim sent to a person and every wrong value: [results/final_eval.md](../results/final_eval.md).
+
+## What did not work
+
+Choices the measurements ruled out, and limits that shaped the design:
+
+- **Cheaper models.** Sonnet 5.5 cost half as much per claim as Opus 5.5, and Haiku 5.5 about a thirtieth, but
+  on the 50 dev CMS-1500 claims they left 16 and 59 wrong values over four runs each, against 2
+  ([above](#configuration-chosen-on-the-dev-set)).
+- **The text layer as the input.** On digital PDFs the LLM model read it as accurately as the page, but a scan or
+  a fax has no text layer, and the input must work for every claim. On a digital PDF it became the second
+  reading instead, read by code.
+- **Page pictures for the CMS-1500.** Rendered at 144 dpi, lower than the 150 to 204 dpi of the scans and faxes,
+  they led the LLM model to read the Z of a diagnosis code as a 2 on a heavy fax, in both runs. The PDF itself,
+  sent as it is, was read right. (For the UB-04, page pictures were the most accurate view, and it uses them.)
+- **One request for a whole UB-04.** One answer format for the whole form is too large for the API's structured
+  outputs, so the form is read in two calls (the header boxes and the service lines), and its second reading in
+  a few.
+- **Rules alone.** With one character changed into a look-alike, the CMS-1500 checks flag every changed NPI and
+  98% of changed charges, but only 21% of changed diagnosis codes and 16% of changed addresses, and names and
+  most IDs cannot be checked by rules. That is why every value also gets a second reading.
+- **A second reading alone.** Two readings can share a misread when the ink misleads: the Z of procedure code
+  027034Z prints like a 2, and both readings said 0270342. Looking codes up in the CMS list of ICD-10-PCS codes
+  catches 94% of procedure codes with one character changed into a look-alike, up from 12%.
+- **Scanned and faxed UB-04 claims** remain the weak spot: 18 of 37 were accepted in the final evaluation,
+  against 11 of 16 on the dev claims. No wrong value was accepted on them, but they save less work.
 
 ## Future work
 

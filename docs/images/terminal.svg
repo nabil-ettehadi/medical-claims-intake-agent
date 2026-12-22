@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="964" height="692" viewBox="0 0 964 692" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14">
+<title>The command on two claims: each step, whether code or the LLM model did it, and the decision</title>
+<rect x="0.5" y="0.5" width="963" height="691" rx="8" fill="#0D1117" stroke="#30363D"/>
+<path d="M0.5 34 V8.5 a8 8 0 0 1 8 -8 H955.5 a8 8 0 0 1 8 8 V34 Z" fill="#161B22"/>
+<line x1="0.5" y1="34" x2="963.5" y2="34" stroke="#30363D"/>
+<circle cx="20" cy="17.0" r="6" fill="#FF5F56"/>
+<circle cx="40" cy="17.0" r="6" fill="#FFBD2E"/>
+<circle cx="60" cy="17.0" r="6" fill="#27C93F"/>
+<text x="22" y="70" xml:space="preserve" fill="#E6EDF3"><tspan fill="#7EE787">$</tspan> claim-intake incoming --max-cost 1.00</text>
+<text x="22" y="90" xml:space="preserve" fill="#E6EDF3">Looking at 2 files (by code, nothing is sent)</text>
+<text x="22" y="110" xml:space="preserve" fill="#E6EDF3">2 of 2 files will be sent to the LLM model over the Claude API. Estimated cost: about $0.47. Limit: $1.00.</text>
+<text x="22" y="130" xml:space="preserve" fill="#E6EDF3">Continue? [y/N] y</text>
+<text x="22" y="170" xml:space="preserve" fill="#E6EDF3">[1/2] claim_0005.pdf</text>
+<text x="22" y="190" xml:space="preserve" fill="#E6EDF3">  Format     digital PDF, 1 page</text>
+<text x="22" y="210" xml:space="preserve" fill="#E6EDF3">  Route      the LLM model reads it, code checks it</text>
+<text x="22" y="230" xml:space="preserve" fill="#E6EDF3">  1 Sort     code  CMS-1500 (professional claim)</text>
+<text x="22" y="250" xml:space="preserve" fill="#E6EDF3">  2 Read     LLM   every box read (15.2 s)</text>
+<text x="22" y="270" xml:space="preserve" fill="#E6EDF3">  3 Check    code  no problem found</text>
+<text x="22" y="290" xml:space="preserve" fill="#E6EDF3">  4 Re-read  -     not needed</text>
+<text x="22" y="310" xml:space="preserve" fill="#E6EDF3">  5 Verify   code  every value confirmed by the PDF&#x27;s text layer</text>
+<text x="22" y="330" xml:space="preserve" fill="#E6EDF3">  6 Decide   code  ACCEPTED: every value has high confidence</text>
+<text x="22" y="350" xml:space="preserve" fill="#E6EDF3">  Cost       $0.061, 1 LLM call, 16 s</text>
+<text x="22" y="370" xml:space="preserve" fill="#E6EDF3">  Saved      outputs/claims/claim_0005</text>
+<text x="22" y="410" xml:space="preserve" fill="#E6EDF3">[2/2] claim_0201.pdf</text>
+<text x="22" y="430" xml:space="preserve" fill="#E6EDF3">  Format     scanned or faxed PDF, 2 pages</text>
+<text x="22" y="450" xml:space="preserve" fill="#E6EDF3">  Route      the LLM model reads it, code checks it</text>
+<text x="22" y="470" xml:space="preserve" fill="#E6EDF3">  1 Sort     code  UB-04 (institutional claim)</text>
+<text x="22" y="490" xml:space="preserve" fill="#E6EDF3">  2 Read     LLM   every box read (18.6 s)</text>
+<text x="22" y="510" xml:space="preserve" fill="#E6EDF3">  3 Check    code  no problem found</text>
+<text x="22" y="530" xml:space="preserve" fill="#E6EDF3">  4 Re-read  -     not needed</text>
+<text x="22" y="550" xml:space="preserve" fill="#E6EDF3">  5 Verify   LLM   every value confirmed by a second reading (57.1 s)</text>
+<text x="22" y="570" xml:space="preserve" fill="#E6EDF3">  6 Decide   code  ACCEPTED: every value has high confidence</text>
+<text x="22" y="590" xml:space="preserve" fill="#E6EDF3">  Cost       $0.378, 6 LLM calls, 76 s</text>
+<text x="22" y="610" xml:space="preserve" fill="#E6EDF3">  Saved      outputs/claims/claim_0201</text>
+<text x="22" y="650" xml:space="preserve" fill="#E6EDF3">Done: 2 claims, 2 accepted, 0 for a person. LLM cost: $0.439.</text>
+<text x="22" y="670" xml:space="preserve" fill="#E6EDF3">Summary: outputs/claims/summary.csv</text>
+</svg>

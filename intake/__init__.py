@@ -1,7 +1,7 @@
 """The Claim Intake Agent.
 
 Reads a medical claim (a CMS-1500 or UB-04 as a PDF, scan, fax or picture, or an X12 837 file) and
-turns it into checked, structured data. See README.md for the results and docs/PROJECTS.md for how
+turns it into checked, structured data. See README.md for the results and docs/DESIGN.md for how
 each part works and what it measured.
 
 Modules, in the order they were built (the first two to read: front_door.py and pipeline.py):

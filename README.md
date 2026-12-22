@@ -1,27 +1,64 @@
 # Claim Intake Agent for US Medical Claims (CMS-1500 and UB-04)
 
-An agentic system that reads paper medical claims (PDFs, scans, faxes and pictures) and turns them into
-checked, structured data. An LLM model reads the form. Code checks every value, has doubtful boxes read
-again, and compares the result with a second reading made without seeing the first. A claim is accepted
-only when every value holds up. Otherwise it goes to a person, with a short list of what to look at.
+[![tests](https://github.com/nabil-ettehadi/medical-claims-intake-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/nabil-ettehadi/medical-claims-intake-agent/actions/workflows/tests.yml)
+[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+Many US medical claims still arrive on paper: PDFs, scans, faxes and pictures of the two standard claim forms.
+Before a claim can be paid, every box on it must become data, and a misread member ID, code or amount can get
+the claim rejected or paid wrong.
+
+This agent does that reading. An LLM model reads the form. Code checks every value, has doubtful boxes read
+again, and compares the result with a second reading made without seeing the first. A claim is accepted only
+when every value holds up. Otherwise it goes to a person, with a short list of what to look at.
 
 **On 210 held-out synthetic claims, it accepted 176 (84%) with no wrong value on any of them. All 11 wrong
 values left in its output were on claims it sent to a person. A claim took 15 seconds and cost $0.13 on
 average.**
 
+![A real run of the command on two claims. For each claim, its format and route, then each step (whether code or the LLM model did it, and what came of it), then the decision, the cost and where the results went.](docs/images/terminal.svg)
+
 It covers the two standard US claim forms. A third format, the electronic X12 837 file, has a route of
 its own that needs no LLM model.
 
-| CMS-1500 (professional claim) | UB-04 (institutional claim) |
-|---|---|
-| ![CMS-1500 sample](docs/images/sample_cms1500.png) | ![UB-04 sample](docs/images/sample_ub04.png) |
+> **No real patient data.** No real claims, patient data or protected health information (PHI) were used to
+> build, test or evaluate this system. Every claim was made by the generator in this repository
+> ([the dataset](#the-dataset)).
+>
+> **Never send real patient data through this tool** unless the LLM API you use is covered by a Business
+> Associate Agreement (BAA) and set up for HIPAA. This is a caution, not legal advice.
 
-Scanned (left) and faxed (right) claims, top of the page:
+## Try it (5 minutes)
 
-![A scanned and a faxed CMS-1500](docs/images/sample_scan_fax.png)
+Requires Python 3.12+ and [pipx](https://pipx.pypa.io) (or see [Install](#install)). No API key is needed for
+this:
 
-> **All data in this repository is synthetic.** There are no real patients and no protected health
-> information (PHI). See [The dataset](#the-dataset).
+```bash
+git clone https://github.com/nabil-ettehadi/medical-claims-intake-agent.git
+cd medical-claims-intake-agent
+pipx install .                                # installs the command claim-intake
+claim-intake data/x12/claim_0034.837          # an electronic claim, read by code: free
+```
+
+This claim goes to a person, and `outputs/claims/claim_0034/review.md` says why: a missing member ID, and a
+total that does not add up. [examples/](examples/) shows five claims and what the agent made of them, from
+PDFs read by the LLM model to an 837 file.
+
+A PDF, a scan or a picture costs about $0.05 to $0.45 to read. With an Anthropic API key in a `.env` file in
+the current folder (one line, `ANTHROPIC_API_KEY=...`, as in [.env.example](.env.example)):
+
+```bash
+claim-intake data/pdfs/claim_0005.pdf         # a digital CMS-1500: about $0.06, once you say yes
+```
+
+## What it is not
+
+- **Not a certified billing, claims or payment product**, and not tested on real claims: every number here
+  comes from synthetic ones.
+- **Not a judge of coding or billing.** It gets the data out of a claim; whether the claim is coded and billed
+  correctly is a separate job ([Future work](#future-work)).
+- **Not HIPAA compliance by itself.** Whether a deployment may handle PHI depends on where it runs, and on
+  agreements such as a BAA with the LLM API provider.
 
 ## How it works
 
@@ -54,8 +91,8 @@ Three rules shape the design:
 flags what its checks can see, such as a total that does not add up or a missing member ID. Judging whether
 a claim is coded and billed correctly is a separate job (see [Future work](#future-work)).
 
-The design of each part, and what it measured on the development claims, is in
-[docs/PROJECTS.md](docs/PROJECTS.md).
+The design of each part, what it measured on the development claims, and what did not work are in
+[docs/DESIGN.md](docs/DESIGN.md).
 
 ## Results
 
@@ -108,72 +145,58 @@ in a repository or sent to a model API without the right agreements, so the agen
 - The form is drawn from the answer key, so every value on the page has an exact correct answer.
 - About 10% of the claims carry planted billing problems, such as a wrong total or a missing member ID.
 
+| CMS-1500 (professional claim) | UB-04 (institutional claim) |
+|---|---|
+| ![CMS-1500 sample](docs/images/sample_cms1500.png) | ![UB-04 sample](docs/images/sample_ub04.png) |
+
+Scanned (left) and faxed (right) claims, top of the page:
+
+![A scanned and a faxed CMS-1500](docs/images/sample_scan_fax.png)
+
 How the claims are made, what is in them and their limits: [docs/DATASET.md](docs/DATASET.md).
 
-## Quick start
+## Install
 
-Requires **Python 3.12+**.
+Requires **Python 3.12+**. The command alone, with [pipx](https://pipx.pypa.io):
 
 ```bash
-git clone https://github.com/nabil-ettehadi/insurance-claims-agent.git
-cd insurance-claims-agent
+pipx install git+https://github.com/nabil-ettehadi/medical-claims-intake-agent
+```
+
+Or a copy of the repository, with the dataset, the evaluations and the tests:
+
+```bash
+git clone https://github.com/nabil-ettehadi/medical-claims-intake-agent.git
+cd medical-claims-intake-agent
 python -m venv .venv
 # Windows:  .venv\Scripts\activate      macOS/Linux:  source .venv/bin/activate
 pip install -r requirements.txt          # exact versions: requirements-lock.txt
 ```
 
-**Read claims from a terminal.** Give the command one claim file, or a folder of them (`incoming` below):
+In a copy of the repository, `python -m intake` is the same command as `claim-intake`.
+
+## Use
+
+Give the command one claim file, or a folder of them (`incoming` below):
 
 ```bash
-python -m intake data/x12/claim_0034.837           # an electronic claim: free, no API key
-python -m intake data/x12 --out outputs/x12        # every claim file in a folder (300 837 files: free, a few seconds)
-python -m intake incoming --dry-run                # each file's format, form, route and cost: nothing is sent
-python -m intake incoming                          # PDFs, scans and pictures: asks before it calls the LLM model
+claim-intake data/x12/claim_0034.837          # an electronic claim: free, no API key
+claim-intake data/x12 --out outputs/x12       # every claim file in a folder (300 837 files: free, a few seconds)
+claim-intake incoming --dry-run               # each file's format, form, route and cost: nothing is sent
+claim-intake incoming                         # PDFs, scans and pictures: asks before it calls the LLM model
 ```
 
-A PDF, a scan or a picture is read by the LLM model, for about $0.05 to $0.45 a claim: copy `.env.example`
-to `.env` and put an Anthropic API key in it first. The command says what each file is and which way it
-goes, then each step as it happens. A run on a digital CMS-1500 and a 2-page scanned UB-04:
+A PDF, a scan or a picture is read by the LLM model, for about $0.05 to $0.45 a claim. That needs an Anthropic
+API key: `ANTHROPIC_API_KEY` in the environment, or in a `.env` file in the folder the command runs in (copy
+[.env.example](.env.example)). `.env` is git-ignored, and a key must never be committed. The command says what
+each file is and which way it goes, then each step as it happens, as in the picture at the top.
 
-```
-Looking at 2 files (by code, nothing is sent)
-2 of 2 files will be sent to the LLM model over the Claude API. Estimated cost: about $0.47.
-Continue? [y/N] y
-
-[1/2] claim_0005.pdf
-  Format     digital PDF, 1 page
-  Route      the LLM model reads it, code checks it
-  1 Sort     code  CMS-1500 (professional claim)
-  2 Read     LLM   every box read (15.2 s)
-  3 Check    code  no problem found
-  4 Re-read  -     not needed
-  5 Verify   code  every value confirmed by the PDF's text layer
-  6 Decide   code  ACCEPTED: every value has high confidence
-  Cost       $0.061, 1 LLM call, 16 s
-  Saved      outputs/claims/claim_0005
-
-[2/2] claim_0201.pdf
-  Format     scanned or faxed PDF, 2 pages
-  Route      the LLM model reads it, code checks it
-  1 Sort     code  UB-04 (institutional claim)
-  2 Read     LLM   every box read (18.6 s)
-  3 Check    code  no problem found
-  4 Re-read  -     not needed
-  5 Verify   LLM   every value confirmed by a second reading (57.1 s)
-  6 Decide   code  ACCEPTED: every value has high confidence
-  Cost       $0.378, 6 LLM calls, 76 s
-  Saved      outputs/claims/claim_0201
-
-Done: 2 claims, 2 accepted, 0 for a person. LLM cost: $0.439.
-Summary: outputs/claims/summary.csv
-```
-
-Each claim gets a folder in `--out` (default `outputs/claims`): `claim.json` holds the claim as data, with
-the confidence of each value and the decision, and a claim that goes to a person also gets `review.md`, with
-what to check (and a close-up of each box, or for an 837 file its segments). `summary.csv` has one row per
-claim. `--verbose` adds which check flagged which box and each LLM call's tokens, time and cost;
-`--max-cost 2.00` sends no other file once that much is spent; `--yes` does not ask. The screen never shows
-a value read from a claim.
+Each claim gets a folder in `--out` (default `outputs/claims` in the current folder): `claim.json` holds the
+claim as data, with the confidence of each value and the decision, and a claim that goes to a person also gets
+`review.md`, with what to check (and a close-up of each box, or for an 837 file its segments). `summary.csv` has
+one row per claim. `--verbose` adds which check flagged which box and each LLM call's tokens, time and cost;
+`--max-cost 2.00` sends no other file once that much is spent; `--yes` does not ask. The screen never shows a
+value read from a claim.
 
 **From Python**, the same: `run_intake` ([intake/cli.py](intake/cli.py)) takes a file or a folder, and
 `process_file` ([intake/front_door.py](intake/front_door.py)) one file, with no screen:
@@ -195,16 +218,24 @@ print(result.decision, f"${result.cost:.3f}")
 This claim is printed with a wrong total and no member ID, so it goes to a person. A claim that does gets a
 review sheet in `folder`, with a close-up of each box to check.
 
-**Run the tests** (free, no API key; about 5 minutes):
+## Run the tests and the evaluations
+
+The tests are free and need no API key: 7,000+ of them, about 7 minutes in one process. With
+[pytest-xdist](https://pypi.org/project/pytest-xdist/) installed, `-n auto` runs them on every core, as the CI
+does:
 
 ```bash
-python -m pytest -q                      # 7,000+ tests
+python -m pytest -q
+python -m pytest -q -n auto              # after: pip install pytest-xdist
 ```
 
-**Run the evaluations.** The `evals/step*.py` scripts build and measure each part on the dev claims, and
-`evals/final_eval.py` runs the final evaluation. The commands that call the API say so in the script's
-description. The replies of the LLM model are not in the repository, so steps 5 to 7 need the Step 4 runs
-first (about $48 for all of them). The final evaluation costs about $26 and does not need them:
+The dataset and every measurement were made on Windows, so the tests that pin their page pictures run on
+Windows only ([tests/pictures.py](tests/pictures.py)). On Linux and macOS, pytest skips them and says why.
+
+The `evals/step*.py` scripts build and measure each part on the dev claims, and `evals/final_eval.py` runs
+the final evaluation. The commands that call the API say so in the script's description. The replies of the
+LLM model are not in the repository, so steps 5 to 7 need the Step 4 runs first (about $48 for all of them).
+The final evaluation costs about $26 and does not need them:
 
 ```bash
 python -m evals.x12_run_dev              # the 837 route on the dev claims (free)
@@ -217,7 +248,7 @@ python -m evals.final_eval report        # writes results/final_eval.md (free, a
 ```
 intake/                     <- the agent
   front_door.py             <- start here: any claim file in, one checked result per claim out
-  cli.py, __main__.py       <- the command, python -m intake: files through the front door, each step on screen
+  cli.py, __main__.py       <- the command (claim-intake, or python -m intake): files through the front door
   pipeline.py               <- the six steps for one claim
   forms.py                  <- 1. sort
   extractor*.py             <- 2. read (with raw_schema*.py, normalize*.py and schema*.py)
@@ -231,16 +262,19 @@ evals/                      <- the measurements: never imported by the agent
   evaluate.py, step*.py     <- the scorer, and one script per development step
   final_eval.py             <- the final evaluation
 results/                    <- every measurement, as a report
+examples/                   <- five claims, and what the agent made of them
 docs/
-  PROJECTS.md               <- how each part of the agent works, and what it measured
+  DESIGN.md                 <- how each part of the agent works, what it measured, and what did not work
   DATASET.md                <- how the claims are made, and what is in them
   SCHEMA.md                 <- the answer keys, field by field
   X12_837_MAPPING.md        <- where each box goes in an 837 file
-  images/                   <- the pictures of this page, and the script that draws the diagram
+  images/                   <- the pictures of this page, and the scripts that draw the diagram and the screen
 data/                       <- the 300 claims (PDF and 837), their answer keys and the dev/eval split
 generator/, config.toml     <- the code and settings that make the claims
 tests/                      <- tests of the agent, the dataset and the evaluations (no API calls)
 tools/render_previews.py    <- PDF pages to PNG, for a quick look
+pyproject.toml              <- the installable command, claim-intake
+.github/                    <- the tests on Linux and Windows, run at every push (CI), and the issue forms
 ```
 
 Files with `_ub04` in the name are the UB-04 version of a step. The others are for the CMS-1500 or for both.
@@ -257,9 +291,19 @@ Files with `_ub04` in the name are the UB-04 version of a step. The others are f
   would be accepted. It did not happen in the final evaluation, but it can.
 - **Letter-size pages only.** A picture file with another page shape goes to a person, but the page size of a
   PDF is not checked.
+- **Measured on Windows.** The PDFs use the standard fonts Helvetica and Courier without embedding them, and
+  PDFium, which draws the page pictures, draws them with the fonts the system has. So on Linux and macOS, the
+  pictures of a digital claim (a UB-04 is read from them, and the close-ups are cut from them) differ slightly
+  from the measured ones, and the results there were not measured.
 
 ## Future work
 
 - **Claim Scrubber Agent**: finds problems before the claim is submitted, such as wrong codes, duplicate
   lines and services that do not match the diagnosis.
 - **Claims Copilot**: answers any question about a claim.
+
+## License, citation and contributing
+
+MIT: see [LICENSE](LICENSE). [CITATION.cff](CITATION.cff) says how to cite this work, and
+[CONTRIBUTING.md](CONTRIBUTING.md) how to report a problem or propose a change. Never put real claim data in an
+issue, and report a security problem privately ([SECURITY.md](SECURITY.md)).

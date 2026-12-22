@@ -1,0 +1,30 @@
+name: Feature request
+description: Something the agent could do, or do better
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        **Never paste real claim data, patient data (PHI) or an API key here.** Show the problem with a claim of
+        the dataset (`data/`), or describe it without the values. The command's screen never shows a value read
+        from a claim, so its lines can be copied.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What you are trying to do, and what gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+    validations:
+      required: true
+  - type: checkboxes
+    id: no-real-data
+    attributes:
+      label: No real patient data
+      options:
+        - label: This issue holds no real claim data, no PHI and no API key.
+          required: true

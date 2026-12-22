@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/nabil-ettehadi/medical-claims-intake-agent/security/advisories/new
+    about: Privately, through GitHub's private vulnerability reporting, never in a public issue.
