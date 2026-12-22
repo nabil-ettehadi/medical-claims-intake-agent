@@ -22,8 +22,8 @@ It covers the two standard US claim forms. A third format, the electronic X12 83
 its own that needs no LLM model.
 
 > **No real patient data.** No real claims, patient data or protected health information (PHI) were used to
-> build, test or evaluate this system. Every claim was made by the generator in this repository
-> ([the dataset](#the-dataset)).
+> build, test or evaluate this system. Every claim was made by the generator in this repository, and the whole
+> dataset, with its dev and eval split, is here for anyone to use ([the dataset](#the-dataset)).
 >
 > **Never send real patient data through this tool** unless the LLM API you use is covered by a Business
 > Associate Agreement (BAA) and set up for HIPAA. This is a caution, not legal advice.
@@ -144,6 +144,15 @@ in a repository or sent to a model API without the right agreements, so the agen
   revenue codes), matching diagnoses and procedures, and realistic payers and prices.
 - The form is drawn from the answer key, so every value on the page has an exact correct answer.
 - About 10% of the claims carry planted billing problems, such as a wrong total or a missing member ID.
+
+**The whole dataset is in this repository, for anyone to use.** Every result here was measured on it: the 300
+claims as PDFs ([data/pdfs](data/pdfs)) and as 837 files ([data/x12](data/x12)), their answer keys
+([data/ground_truth](data/ground_truth), and [data/x12](data/x12) for the 837 files), and the split
+([data/splits](data/splits)): 90 dev claims, used to build and tune the agent, and 210 held-out eval claims,
+kept for the final evaluation. [data/manifest.csv](data/manifest.csv) describes each claim: its split, form,
+scan or fax damage, scenario and planted problems. The dataset is under the MIT license, like the code, so
+another way of reading claims can be measured on the same held-out claims and compared with the results here.
+If you use it, [CITATION.cff](CITATION.cff) says how to cite it.
 
 | CMS-1500 (professional claim) | UB-04 (institutional claim) |
 |---|---|
