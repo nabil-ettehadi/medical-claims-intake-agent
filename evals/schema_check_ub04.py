@@ -1,10 +1,10 @@
-"""Step 2 for the UB-04: the schemas, checked against the answer keys and the API.
+"""The UB-04 schemas, checked against the answer keys and the API.
 
-    python -m evals.step2_schema_ub04 check   # free: shape and API limits, the dev answer keys, one example
-    python -m evals.step2_schema_ub04 probe   # a few cents: does the API accept both raw schemas?
+    python -m evals.schema_check_ub04 check   # free: shape and API limits, the dev answer keys, one example
+    python -m evals.schema_check_ub04 probe   # a few cents: does the API accept both raw schemas?
 
 check
-  1. Saves the schemas to outputs/step2_ub04/: the final one, and the two raw
+  1. Saves the schemas to outputs/schema_check_ub04/: the final one, and the two raw
      ones (header boxes, service lines) as the API receives them. Checks that
      the raw ones stay within the API's documented limits (no union-type
      field, no optional field) and are flat: no $ref, and no object except
@@ -14,12 +14,12 @@ check
   3. Counts the values per claim and prints one claim, flattened.
 
 probe
-  Before the LLM model writes anything, the API compiles the schema into a
+  Before the LLM writes anything, the API compiles the schema into a
   grammar that constrains its output, and refuses a schema it cannot compile
   (a refused call is not billed). One small call per schema and model sends
   the raw schema the way the extractor will, with no claim attached, and asks
   for an empty claim. The reply must parse into its raw schema. Results:
-  outputs/step2_ub04/probe.json.
+  outputs/schema_check_ub04/probe.json.
 """
 
 import argparse
@@ -28,14 +28,14 @@ import time
 
 import anthropic
 
-from evals.step2_schema import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS
+from evals.schema_check import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS
 from intake.claim_paths import flatten
 from intake.config import MODELS, OUTPUT_DIR, SERVER_FALLBACK_MODELS, dev_ub04_claim_ids, ground_truth_path
 from intake.llm import cost_in_dollars, get_client
 from intake.raw_schema_ub04 import RawUb04Header, RawUb04Lines, api_schema
 from intake.schema_ub04 import Ub04Claim, load_ub04_answer_key
 
-OUT_DIR = OUTPUT_DIR / "step2_ub04"
+OUT_DIR = OUTPUT_DIR / "schema_check_ub04"
 EXAMPLE_CLAIM = "claim_0053"  # a dev inpatient stay: value codes, procedures, an operating physician
 RAW_MODELS = {"header": RawUb04Header, "lines": RawUb04Lines}  # one call each
 

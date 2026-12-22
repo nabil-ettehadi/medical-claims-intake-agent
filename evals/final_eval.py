@@ -10,7 +10,7 @@
     run --replies-from FOLDER       # a new evaluation that starts with the replies saved in FOLDER
 
 No choice about the agent was made on the eval split (data/splits/eval.txt, 210 claims): every setup was
-chosen, and the LLM model's readings measured, on the dev split. Here each eval claim's PDF goes through
+chosen, and the LLM's readings measured, on the dev split. Here each eval claim's PDF goes through
 the front door (front_door.process_file), exactly as the agent ships: sort, read, check, re-read, verify
 and decide, with the setups chosen on dev (config.py). Each claim's 837 file goes through the front door
 too (free).
@@ -19,15 +19,15 @@ Success criteria:
   - no silent error (a wrong value on a claim accepted with no person looking at it), for each form,
     digital and scanned
   - every claim with an error printed on it that a check can see goes to a person
-  - the text-layer readers: no false alarm on the eval digital claims (plain code, no LLM model: the
+  - the text-layer readers: no false alarm on the eval digital claims (plain code, no LLM: the
     unit tests check it on every digital claim of the dataset, eval included)
   - the 837 files: every value right, every planted issue a check can see goes to a person, no false
     alarm, no silent error (as on the PDF claims: the intake extracts what the claim says; finding
     code-list and billing-rule problems is future work)
-The random audit (config.AUDIT_RATE) sends a few accepted claims to a person by chance; it is set aside
-when grading, so that it cannot hide a silent error. The eval split is not for tuning: an agent changed
-because of these results would be graded on claims it was fixed for. The report needs every claim done,
-and the agent's code the claims were run with.
+The random audit (config.AUDIT_RATE) sends a few accepted claims to a person anyway, picked by a hash of
+the claim id; it is set aside when grading, so that it cannot hide a silent error. The eval split is not
+for tuning: an agent changed because of these results would be graded on claims it was fixed for. The
+report needs every claim done, and the agent's code the claims were run with.
 
 What keeps the run from wasting money:
   - every reply is saved the moment it arrives, under the fingerprint of its request (replies/). A
@@ -65,10 +65,10 @@ import anthropic
 from anthropic._models import construct_type  # how the SDK builds a reply (anthropic pinned in requirements.txt)
 from anthropic.types.beta import BetaMessage
 
-from evals import (step4_run_eval, step4_run_eval_ub04, step6_run_reread, step6_run_reread_ub04,
-                   step7_run_review, step7_run_review_ub04, x12_run_dev)
+from evals import (model_selection, model_selection_ub04, reread_eval, reread_eval_ub04,
+                   review_eval, review_eval_ub04, x12_run_dev)
 from evals.evaluate import MISSING, score_claim
-from evals.step4_run_eval import RESULTS_DIR, check_setup
+from evals.model_selection import RESULTS_DIR, check_setup
 from intake import verify, verify_ub04
 from intake.checks import run_checks, touches
 from intake.checks_ub04 import run_ub04_checks
@@ -140,14 +140,14 @@ def pilot_ids(claim_ids: list[str]) -> list[str]:
 
 
 def setup() -> dict:
-    """Everything that decides what the LLM model is asked, for both forms: the model, effort, view and
+    """Everything that decides what the LLM is asked, for both forms: the model, effort, view and
     fingerprints of each step (from the step runners, which fingerprint the same request builders the
     pipeline calls), and the audit rate. One level of keys, so that a difference names its setting."""
     steps = {
-        CMS1500: {"extraction": step4_run_eval.run_setup(DEFAULT_VIEW, DEFAULT_EFFORT, MODEL),
-                  "re-read": step6_run_reread.setup(), "second reading": step7_run_review.setup()},
-        UB04: {"extraction": step4_run_eval_ub04.run_setup(UB04_VIEW, UB04_EFFORT, MODEL),
-               "re-read": step6_run_reread_ub04.setup(), "second reading": step7_run_review_ub04.setup()},
+        CMS1500: {"extraction": model_selection.run_setup(DEFAULT_VIEW, DEFAULT_EFFORT, MODEL),
+                  "re-read": reread_eval.setup(), "second reading": review_eval.setup()},
+        UB04: {"extraction": model_selection_ub04.run_setup(UB04_VIEW, UB04_EFFORT, MODEL),
+               "re-read": reread_eval_ub04.setup(), "second reading": review_eval_ub04.setup()},
     }
     flat = {f"{form} {step} {key}": value for form, by_step in steps.items()
             for step, settings in by_step.items() for key, value in settings.items()}
@@ -193,7 +193,7 @@ def reply_cost(usage, served_model: str | None) -> float:
 
 
 class ReplyStore:
-    """Every reply of the LLM model, saved the moment it arrives, in folder/<request fingerprint>.json.
+    """Every reply of the LLM, saved the moment it arrives, in folder/<request fingerprint>.json.
 
     The fingerprint (llm.request_fingerprint) covers every setting and every word and picture of the
     request, so a saved reply answers exactly that request. `spent` is what the saved replies cost.
@@ -229,7 +229,7 @@ class ReplyStore:
 class ClaimClient:
     """The client the steps of one claim call (client.beta.messages.create).
 
-    A request with a saved reply gets it back with no API call; any other goes to the LLM model, and
+    A request with a saved reply gets it back with no API call; any other goes to the LLM, and
     its reply is saved before the steps see it. Either way the steps get the reply as read back from
     the file, so a claim run again from saved replies is decided exactly as the first time. It is read
     back the way the SDK builds a reply from the API (construct_type: a field the SDK does not know is
@@ -436,10 +436,10 @@ def cmd_run(args) -> None:
 
 # The saved dev runs of the chosen setups: first reading, re-read, second reading (scans only).
 DEV_RUNS = {
-    CMS1500: (OUTPUT_DIR / "step4" / "opus_pdf_low" / "claims", OUTPUT_DIR / "step6" / "rereads" / "opus_pdf_low",
-              OUTPUT_DIR / "step7" / "second_readings"),
-    UB04: (OUTPUT_DIR / "step4_ub04" / "opus_image_low" / "claims",
-           OUTPUT_DIR / "step6_ub04" / "rereads" / "opus_image_low", OUTPUT_DIR / "step7_ub04" / "second_readings"),
+    CMS1500: (OUTPUT_DIR / "model_selection" / "opus_pdf_low" / "claims", OUTPUT_DIR / "reread_eval" / "rereads" / "opus_pdf_low",
+              OUTPUT_DIR / "review_eval" / "second_readings"),
+    UB04: (OUTPUT_DIR / "model_selection_ub04" / "opus_image_low" / "claims",
+           OUTPUT_DIR / "reread_eval_ub04" / "rereads" / "opus_image_low", OUTPUT_DIR / "review_eval_ub04" / "second_readings"),
 }
 
 
@@ -612,6 +612,17 @@ def _table(header: list, rows: list) -> list[str]:
            ["| " + " | ".join(str(c) for c in row) + " |" for row in rows]
 
 
+def _cut(text: str, limit: int = 100) -> str:
+    """The text, or as many of its first words as fit in `limit` characters, then "…" (a short table cell)."""
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:=(") + "…"
+
+
+def _plural(n: int, word: str) -> str:
+    return f"{n} {word}{'' if n == 1 else 's'}"
+
+
 def _pct(part: int, whole: int) -> str:
     return f"{part}/{whole} ({part / whole:.1%})" if whole else "-"
 
@@ -624,9 +635,9 @@ def _review_row(g: dict) -> list:
     they say, each different reason once with how many items give it."""
     items = [item for item in g["output"]["review_items"] if item["kind"] != AUDIT]
     kinds = Counter(item["kind"] for item in items)
-    reasons = Counter(item["reason"][:100] for item in items)
+    reasons = Counter(_cut(item["reason"]) for item in items)
     return [g["claim_id"], f"{g['form']} {g['capture']}", len(g["wrong"]),
-            ", ".join(f"{n} {kind}" for kind, n in sorted(kinds.items())),
+            ", ".join(_plural(n, kind) for kind, n in sorted(kinds.items())),
             "; ".join(reason + (f" (x{n})" if n > 1 else "") for reason, n in reasons.items()),
             min((item["confidence"] for item in items), key=CONFIDENCE_ORDER.index)]
 
@@ -647,8 +658,9 @@ def report_lines(folder: Path, claim_ids: list[str], title: str, *, x12: dict | 
         "Each claim's PDF taken through the front door (`intake/front_door.py`), exactly as the agent ships: "
         "sort, read, check, re-read, verify and decide. A claim is **accepted** when every value has high "
         "confidence; otherwise it goes to a person with a short list of what to check. A **silent error** is "
-        "a wrong value on an accepted claim. The random audit (a few accepted claims sent to a person by "
-        "chance) is set aside here, so that it cannot hide a silent error.",
+        "a wrong value on an accepted claim. The random audit (a few accepted claims sent to a person anyway, "
+        "picked by a hash of the claim id) is set aside here: a claim that only the audit sends to a person is "
+        "graded as accepted, so that the audit cannot hide a silent error.",
         "",
         f"Setup: {s[f'{CMS1500} extraction model']}; CMS-1500 {s[f'{CMS1500} extraction view']} view, "
         f"{s[f'{CMS1500} extraction effort']} effort; UB-04 {s[f'{UB04} extraction view']} view, "
@@ -676,12 +688,13 @@ def report_lines(folder: Path, claim_ids: list[str], title: str, *, x12: dict | 
                       fates["caught"], fates["claim reviewed"], fates["silent"],
                       f"${statistics.mean(g['cost'] for g in group):.3f}" if group else "-",
                       f"{statistics.mean(timed):.1f} s" if timed else "-"])
-    lines += _table(["Group", "Claims", "Accepted (no person)", "Printed values right, first reading",
-                     "Printed values right, output", "Invented values", "Wrong values", "Caught",
+    lines += _table(["Group", "Claims", "Accepted (straight-through)", "Printed values right, first reading",
+                     "Printed values right, output", "Hallucinated values", "Wrong values", "Caught",
                      "Claim reviewed", "Silent", "Cost per claim", "Time per claim"], table)
     spent = sum(r["cost"] for r in replies.values())
     other_model = sum(r["served_model"] != r["model"] for r in replies.values())
-    lines += ["", f"*Wrong values*: in the agent's output, against the answer key. *Caught*: a review item points "
+    lines += ["", f"*Hallucinated values*: a value written where the form is blank, or for a line that does not "
+                  f"exist. *Wrong values*: in the agent's output, against the answer key. *Caught*: a review item points "
                   f"at the value. *Claim reviewed*: the claim goes to a person for another reason. *Silent*: the "
                   f"claim is accepted. Spent: ${spent:.2f} for {len(replies)} replies"
                   + (f", {other_model} of them from another model (fallback)." if other_model else ".")]
@@ -699,7 +712,7 @@ def report_lines(folder: Path, claim_ids: list[str], title: str, *, x12: dict | 
     lines += [f"- Claims with an error printed on them that a check can see, sent to a person: "
               f"{printed_to_person}/{len(printed)} (must be all)",
               f"- Text-layer readers, values differing from the answer key on the digital claims: CMS-1500 "
-              f"{false_alarms[CMS1500]}, UB-04 {false_alarms[UB04]} (must be 0; plain code, no LLM model: the "
+              f"{false_alarms[CMS1500]}, UB-04 {false_alarms[UB04]} (must be 0; plain code, no LLM: the "
               f"unit tests check this on every digital claim of the dataset too)"]
     if x12 is not None:
         lines.append(f"- 837 files: every value right, every planted issue a check can see sent to a person, no false "
@@ -715,7 +728,7 @@ def report_lines(folder: Path, claim_ids: list[str], title: str, *, x12: dict | 
               f"{len(reviewed)} of {len(graded)} claims: {sum(g['printed_error'] for g in reviewed)} have an error "
               f"printed on them that a check can see, {sum(bool(g['wrong']) for g in reviewed)} have a wrong "
               f"value{f' ({both} of them both)' if both else ''}, and {len(needless)} have "
-              f"neither. Review items: " + ", ".join(f"{n} {k}{'s' if n != 1 else ''}" for k, n in sorted(kinds.items())) + ". The "
+              f"neither. Review items: " + ", ".join(_plural(n, k) for k, n in sorted(kinds.items())) + ". The "
               f"random audit also picked {sum(g['audited'] for g in graded)} accepted claims.", ""]
     lines += _table(["Claim", "Group", "Wrong values", "Review items", "What they say", "Lowest confidence"],
                     [_review_row(g) for g in reviewed])
@@ -742,7 +755,7 @@ def report_lines(folder: Path, claim_ids: list[str], title: str, *, x12: dict | 
         lines += ["", "## The same claims as 837 files", "",
                   f"Each claim's 837 file ({n['837P files']} 837P, {n['837I files']} 837I) taken through the front "
                   "door: read by `intake/x12_reader.py`, checked by the same checks, decided by "
-                  "`review.review_electronic_claim`. Free: no LLM model.", "",
+                  "`review.review_electronic_claim`. Free: no LLM.", "",
                   *x12_run_dev.summary_table(x12, checkable=True), ""]
         not_checkable = Counter(kind for _, kind in x12["not_checkable"])
         if not_checkable:

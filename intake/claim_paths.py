@@ -51,7 +51,7 @@ def align(truth: dict, ours: dict) -> tuple[dict, dict]:
     referring_provider.qualifier, .name and .npi instead. Without aligning,
     the two sides share no path and the result is a confusing mix of
     <missing> rows. After aligning, the answer key side has those three paths
-    set to None, so the report shows 3 invented values: clear and countable.
+    set to None, so the report shows 3 hallucinated values: clear and countable.
     """
 
     def expand(side: dict, other: dict) -> dict:

@@ -118,7 +118,7 @@ ANGLES = sorted(np.round(np.arange(-4.0, 4.01, 0.2), 1), key=abs)  # degrees tri
 
 @dataclass
 class Page:
-    picture: Image.Image                     # in shades of grey, one pixel per point, stretched to letter
+    picture: Image.Image                     # in shades of gray, one pixel per point, stretched to letter
     text: list[tuple[str, float, float]]     # its text layer (see page_text); empty for a scan or a fax
 
 
@@ -162,11 +162,11 @@ def ink_of(image: Image.Image) -> np.ndarray:
     """Where the ink is: True or False for each pixel.
 
     The darkness of a pixel is how much darker it is than the paper around it
-    (the brightest value nearby, smoothed): so a scan's grey paper is not ink.
+    (the brightest value nearby, smoothed): so a scan's gray paper is not ink.
     Ink is darker than NOISE, and at least half as dark as the page's typical
     ink (the median darkness of its dark pixels). The median, not the darkest
     pixel: a black stamp or barcode on a faded scan must not hide the form's
-    grey print.
+    gray print.
     """
     page = np.asarray(image)
     brightest = Image.fromarray(_brightest_around(page))
@@ -179,11 +179,11 @@ def ink_of(image: Image.Image) -> np.ndarray:
 
 
 def remove_dark_edges(image: Image.Image) -> tuple[Image.Image, float]:
-    """(the page with the dark bands at its edges painted the paper's grey, that grey).
+    """(the page with the dark bands at its edges painted the paper's gray, that gray).
 
     A scanner lid or a fax leaves dark bands at the edges: rows or columns, from
-    the edge inward, that are mostly darker than 60% of the paper's grey (the
-    paper is what most of a page is: its median grey).
+    the edge inward, that are mostly darker than 60% of the paper's gray (the
+    paper is what most of a page is: its median gray).
     """
     page = np.asarray(image).copy()
     paper = float(np.median(page))
@@ -273,7 +273,7 @@ def best_fit(page_profile: np.ndarray, form_profile: np.ndarray) -> tuple[float,
 
 def ink_grid(ink: np.ndarray, sx: float = 1.0, dx: float = 0.0, sy: float = 1.0, dy: float = 0.0) -> np.ndarray | None:
     """The ink lined up with a form (form point (x, y) is page point (sx * x + dx, sy * y + dy)),
-    blurred and averaged over squares of CELL points: 88 x 68 numbers, centred and scaled to
+    blurred and averaged over squares of CELL points: 88 x 68 numbers, centered and scaled to
     length 1 (None: no ink)."""
     picture = Image.fromarray((ink * 255).astype(np.uint8))
     if (sx, dx, sy, dy) != (1.0, 0.0, 1.0, 0.0):
@@ -438,10 +438,10 @@ def detect_form(pdf: Path) -> FormGuess:
 
 def cmd_templates(_args) -> None:
     built, claims = build_templates(), dev_digital_claims()
-    about = ("Reference pictures of the two claim forms, from page 1 of the digital dev claims of each form: "
+    about = ("Reference images of the two claim forms, from page 1 of the digital dev claims of each form: "
              f"the average share of ink in each row ({PAGE_H}) and each column ({PAGE_W}), smoothed, and the "
              f"average ink grid ({PAGE_H // CELL} rows x {PAGE_W // CELL} columns of {CELL}-point squares, "
-             "centred, length 1). Rebuild: python -m intake.forms templates")
+             "centered, length 1). Rebuild: python -m intake.forms templates")
     saved = {"about": about, "claims": {form: len(claims[form]) for form in FORMS},
              "templates": {form: {part: np.round(values, 6).tolist() for part, values in built[form].items()}
                            for form in FORMS}}

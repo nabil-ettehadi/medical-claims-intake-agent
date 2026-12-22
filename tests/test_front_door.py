@@ -2,7 +2,7 @@
 pipeline.process_x12_claim). Dev claims only; no API calls.
 
 The PDF route is tested with a client that records the request it is asked to send and then stops:
-what the LLM model would receive shows which file the route read, at no cost.
+what the LLM would receive shows which file the route read, at no cost.
 """
 
 import base64
@@ -111,7 +111,7 @@ def test_sniff_goes_by_the_content():
 
 
 # =============================================================================
-# 2. An 837 file: no LLM model, one result per claim
+# 2. An 837 file: no LLM, one result per claim
 # =============================================================================
 
 
@@ -251,7 +251,7 @@ class Stop(Exception):
 
 
 class RecordingClient:
-    """Records the first request to the LLM model and stops there: nothing is sent."""
+    """Records the first request to the LLM and stops there: nothing is sent."""
 
     def __init__(self):
         self.requests = []

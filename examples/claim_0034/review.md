@@ -2,7 +2,7 @@
 
 An 837P file, claim 1 in the file (CLM01 'PT3890441').
 
-2 item(s) to check. Values with low confidence: 6.
+2 items to check. Values with low confidence: 6.
 
 ## 1. file problem: NM108 'MI' is sent without NM109 (the subscriber's member ID): NM108 and NM109 come in pairs, and the ID is required
 

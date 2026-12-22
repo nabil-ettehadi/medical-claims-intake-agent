@@ -1,29 +1,29 @@
-"""Step 7: does confidence-based review stop silent errors?
+"""Review evaluation: does confidence-based review stop silent errors?
 
-    python -m evals.step7_run_review estimate   # cost of the second readings (free)
-    python -m evals.step7_run_review run        # second reading of each scanned dev claim (COSTS MONEY)
-    python -m evals.step7_run_review report     # results/step7_dev_review.md (free)
+    python -m evals.review_eval estimate   # cost of the second readings (free)
+    python -m evals.review_eval run        # second reading of each scanned dev claim (COSTS MONEY)
+    python -m evals.review_eval report     # results/review_dev.md (free)
 
 A silent error is a wrong value on a claim that is ACCEPTED without a person
 looking at it: the error that costs the most, because nobody sees it.
 
-What is measured: every claim read of the saved Step 4 runs that read a
-picture of the page (pdf and image views, three models; the same 12 runs as
-Step 6), taken through the rest of the pipeline: the checks, the saved
-Step 6 re-reads, the independent reading, and the review decision.
+What is measured: every claim read of the saved model-selection runs that
+read a picture of the page (pdf and image views, three models; the same 12
+runs as the re-read evaluation), taken through the rest of the pipeline: the
+checks, the saved re-reads, the independent reading, and the review decision.
 
 The independent reading of a digital claim is its text layer (free). A
 scanned claim gets one second blind reading of every box; its questions
 never depend on a first reading, so ONE second reading per claim serves
 every run, exactly as it would in production.
 
-Success criteria, fixed before running:
+Success criteria:
   - the chosen setup (opus_pdf_low): no silent errors
   - the chosen setup: every claim with an error printed on it goes to a person
   - the text-layer reader agrees with every digital dev claim: no false alarms
 
 Every command first checks that the saved results still describe today's
-code (the Step 4 runs, the Step 6 re-reads, the second readings), and refuses
+code (the model-selection runs, the saved re-reads, the second readings), and refuses
 them otherwise.
 """
 
@@ -39,10 +39,10 @@ from types import SimpleNamespace
 import anthropic
 
 from evals.evaluate import score_claim
-from evals.step4_run_eval import RESULTS_DIR, STEP4_DIR, check_run, check_setup, git_commit
-from evals.step5_run_checks import flags_of_record
-from evals.step6_run_reread import CHOSEN_RUN, REREAD_VIEWS, Job, current, up_to_date
-from evals.step6_run_reread import check_saved as check_saved_rereads
+from evals.model_selection import RESULTS_DIR, MODEL_SELECTION_DIR, check_run, check_setup, git_commit
+from evals.checks_eval import flags_of_record
+from evals.reread_eval import CHOSEN_RUN, REREAD_VIEWS, Job, current, up_to_date
+from evals.reread_eval import check_saved as check_saved_rereads
 from intake.checks import Flag, run_checks, touches
 from intake.config import DEFAULT_EFFORT, MODEL, OUTPUT_DIR, PRICES_PER_MTOK, dev_cms1500_claim_ids, pdf_path
 from intake.crops import is_scanned
@@ -54,14 +54,14 @@ from intake.review import ACCEPT, AUDIT, REVIEW, review_claim
 from intake.schema import Cms1500Claim, load_answer_key
 from intake.verify import Evidence, disagreements, plan_second_reading, second_reading, text_layer
 
-STEP7_DIR = OUTPUT_DIR / "step7"
-READINGS_DIR = STEP7_DIR / "second_readings"
+REVIEW_EVAL_DIR = OUTPUT_DIR / "review_eval"
+READINGS_DIR = REVIEW_EVAL_DIR / "second_readings"
 EFFORT = DEFAULT_EFFORT
 
 
 # The request fingerprint covers the close-ups (which part of the page, at what
 # dpi, the pixels), max_tokens, the split into several requests and the fallback
-# setting (see step6_run_reread.setup).
+# setting (see reread_eval.setup).
 FINGERPRINT_CLAIM = "claim_0252"  # a faxed dev claim of 2 pages
 
 
@@ -74,12 +74,12 @@ def setup() -> dict:
 def check_saved() -> None:
     """Stop if the saved second readings were made with another setup than today's,
     or if there are saved second readings but no record of the setup that made them."""
-    settings_path = STEP7_DIR / "settings.json"
+    settings_path = REVIEW_EVAL_DIR / "settings.json"
     if settings_path.exists():
-        check_setup("outputs/step7", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], setup(),
+        check_setup("outputs/review_eval", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], setup(),
                     "Its second readings no longer describe this code: move the folder away and run them again.")
-    elif any(STEP7_DIR.glob("second_readings/*.json")):
-        raise SystemExit("outputs/step7 has saved second readings but no settings.json: nobody can tell which "
+    elif any(REVIEW_EVAL_DIR.glob("second_readings/*.json")):
+        raise SystemExit("outputs/review_eval has saved second readings but no settings.json: nobody can tell which "
                          "setup made them. Move the folder away and run them again.")
 
 
@@ -120,7 +120,7 @@ def run_one(client, claim_id: str) -> str:
             anthropic.PermissionDeniedError, anthropic.NotFoundError):
         raise  # our request or key is wrong: stop
     except anthropic.APIError as error:
-        with _print_lock, (STEP7_DIR / "api_errors.jsonl").open("a", encoding="utf-8") as f:
+        with _print_lock, (REVIEW_EVAL_DIR / "api_errors.jsonl").open("a", encoding="utf-8") as f:
             f.write(json.dumps({"claim_id": claim_id, "error": type(error).__name__, "message": str(error),
                                 "time": datetime.now().isoformat(timespec="seconds")}) + "\n")
         return f"{claim_id}  API ERROR, will be retried: {type(error).__name__}"
@@ -137,15 +137,15 @@ def run_one(client, claim_id: str) -> str:
 
 
 def cmd_run(args) -> None:
-    settings_path = STEP7_DIR / "settings.json"
+    settings_path = REVIEW_EVAL_DIR / "settings.json"
     now = setup()
     if settings_path.exists():
-        check_setup("outputs/step7", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], now,
+        check_setup("outputs/review_eval", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], now,
                     "Move it away to start over; never mix two setups.")
-    elif any(STEP7_DIR.glob("second_readings/*.json")):
+    elif any(REVIEW_EVAL_DIR.glob("second_readings/*.json")):
         check_saved()  # saved second readings without a settings.json: refuse
     else:
-        STEP7_DIR.mkdir(parents=True, exist_ok=True)
+        REVIEW_EVAL_DIR.mkdir(parents=True, exist_ok=True)
         settings_path.write_text(json.dumps({"setup": now, "git_commit": git_commit(),
                                              "started": datetime.now().isoformat(timespec="seconds")}, indent=2),
                                  encoding="utf-8")
@@ -163,7 +163,7 @@ def cmd_run(args) -> None:
         except BaseException:
             pool.shutdown(cancel_futures=True)
             raise
-    print("\nNext: python -m evals.step7_run_review report")
+    print("\nNext: python -m evals.review_eval report")
 
 
 # =============================================================================
@@ -207,15 +207,15 @@ def evidence_for(claim_id: str, cache: dict) -> Evidence | None:
 
 
 def finished(run: str, claim_id: str, record: dict):
-    """(final claim, final flags, Step 6 outcomes, Step 6 cost) of one saved claim read."""
+    """(final claim, final flags, re-read outcomes, re-read cost) of one saved claim read."""
     flags = flags_of_record(record)
     claim = Cms1500Claim.model_validate(record["claim"])
     if not flags:
         return claim, [], [], 0.0
     job = Job(run, claim_id, record, flags)
     if not up_to_date(job):
-        raise SystemExit(f"{run}/{claim_id} has no Step 6 re-read for its current flags: "
-                         "run `python -m evals.step6_run_reread run` first.")
+        raise SystemExit(f"{run}/{claim_id} has no saved re-read for its current flags: "
+                         "run `python -m evals.reread_eval run` first.")
     saved = current(job)  # the saved answers, decided by today's code
     outcomes = [FlagOutcome(Flag(o["rule"], o["paths"], o["message"]), o["status"], o["first"], o["second"])
                 for o in saved["outcomes"]]
@@ -229,12 +229,12 @@ def finished(run: str, claim_id: str, record: dict):
 
 
 def grade_all() -> list[dict]:
-    """Every first reading of the saved Step 4 runs, decided by today's code. The saved second
-    readings and re-reads must still describe today's code (and so must the Step 4 runs, below)."""
+    """Every first reading of the saved model-selection runs, decided by today's code. The saved second
+    readings and re-reads must still describe today's code (and so must the model-selection runs, below)."""
     check_saved()
     check_saved_rereads()
     dev, cache, rows = set(dev_cms1500_claim_ids()), {}, []
-    for run_dir in sorted(STEP4_DIR.iterdir()):
+    for run_dir in sorted(MODEL_SELECTION_DIR.iterdir()):
         if not run_dir.is_dir() or run_dir.name.split("_")[1] not in REREAD_VIEWS:
             continue
         _, records = check_run(run_dir)  # the first readings must still describe today's code
@@ -281,24 +281,24 @@ def _pct(part, whole):
 
 def cmd_report(_args) -> None:
     rows = grade_all()  # it first checks every saved result it uses
-    settings = json.loads((STEP7_DIR / "settings.json").read_text(encoding="utf-8"))
+    settings = json.loads((REVIEW_EVAL_DIR / "settings.json").read_text(encoding="utf-8"))
     readings = {c: json.loads((READINGS_DIR / f"{c}.json").read_text(encoding="utf-8"))
                 for c in scanned_dev_claims() if (READINGS_DIR / f"{c}.json").exists()}
     missing = len(scanned_dev_claims()) - len(readings)
 
     lines = [
-        "# Step 7: confidence and human review, on the dev set",
+        "# Confidence and human review, on the dev set",
         "",
         "Every value gets an independent second reading: the **text layer** of a digital PDF, read by code "
         "from the box positions (free), or a **second blind reading** of every box of a scanned claim "
         "(one API call). Code then gives each value a confidence: **high** (no check fails, the independent "
-        "reading agrees), **medium** (changed by the Step 6 re-read), **low** (a check still fails, or the "
+        "reading agrees), **medium** (changed by the blind re-read), **low** (a check still fails, or the "
         "independent reading disagrees). A claim is **accepted** only if every value is high; otherwise it "
         "goes to a person with a short list of what to check. A **silent error** is a wrong value on an "
         "accepted claim.",
         "",
         f"Second reading: {settings['setup']['model']}, {settings['setup']['effort']} effort, prompt fingerprint "
-        f"{settings['setup']['prompt_fingerprint']}. Generated by `python -m evals.step7_run_review report` "
+        f"{settings['setup']['prompt_fingerprint']}. Generated by `python -m evals.review_eval report` "
         f"on {datetime.now():%Y-%m-%d}.",
     ]
     if missing:
@@ -327,7 +327,7 @@ def cmd_report(_args) -> None:
         table.append([label, len(group), _pct(len(accepted), len(group)),
                       sum(len(r["wrong"]) for r in group), sum(caught(r, p) == "silent" for r in group for p in r["wrong"]),
                       f"${statistics.mean(r['cost'] for r in group):.3f}" if group else "-"])
-    lines += _table(["Group", "Claims", "Accepted (straight through)", "Wrong values", "Silent errors",
+    lines += _table(["Group", "Claims", "Accepted (straight-through)", "Wrong values", "Silent errors",
                      "Cost per claim"], table)
     lines += ["", f"- Silent errors: **{silent}** (must be 0).",
               f"- Claims with an error printed on them sent to a person: **{printed_reviewed}/{len(printed)}** "
@@ -343,7 +343,7 @@ def cmd_report(_args) -> None:
     # ---- all saved runs -----------------------------------------------------------
     lines += ["", "## Every saved run (stress test with weaker readers)", "",
               f"{len(rows)} claim reads from the {len({r['run'] for r in rows})} saved runs. Wrong values are "
-              "counted after the Step 6 re-read. *Caught*: a review item points at the value. *Claim "
+              "counted after the blind re-read. *Caught*: a review item points at the value. *Claim "
               "reviewed*: the claim goes to a person for another reason. *Silent*: the claim is accepted.", ""]
     table = []
     for reader in ("haiku", "sonnet", "opus", "all"):
@@ -359,7 +359,7 @@ def cmd_report(_args) -> None:
     # ---- the values the checks never flag -------------------------------------------
     gap = [(r, p) for r in rows for p in r["unflagged_first"]]
     lines += ["", "### The wrong values the checks never flag", "",
-              f"Before Step 7, every one of these {len(gap)} wrong values would have passed silently.", ""]
+              f"Without verification and review, all {len(gap)} of these wrong values would have passed silently.", ""]
     table = []
     for label, group in (("digital", [g for g in gap if not g[0]["scanned"]]),
                          ("scanned or faxed", [g for g in gap if g[0]["scanned"]]), ("**all**", gap)):
@@ -387,7 +387,7 @@ def cmd_report(_args) -> None:
 
     # ---- criteria --------------------------------------------------------------------
     passed = silent == 0 and printed_reviewed == len(printed) and n_false == 0
-    lines += ["", "## Success criteria (fixed before running)", "",
+    lines += ["", "## Success criteria", "",
               f"- Chosen setup, silent errors: {silent} (must be 0)",
               f"- Chosen setup, claims with printed errors sent to a person: {printed_reviewed}/{len(printed)} "
               "(must be all)",
@@ -396,21 +396,21 @@ def cmd_report(_args) -> None:
 
     markdown = "\n".join(lines) + "\n"
     RESULTS_DIR.mkdir(exist_ok=True)
-    (RESULTS_DIR / "step7_dev_review.md").write_text(markdown, encoding="utf-8", newline="\n")
+    (RESULTS_DIR / "review_dev.md").write_text(markdown, encoding="utf-8", newline="\n")
     for r in chosen:  # review sheets of the chosen setup, to look at (git-ignored)
-        write_review_sheet(r["claim_id"], r["review"], STEP7_DIR / "review_sheets" / r["claim_id"], form=CMS1500)
+        write_review_sheet(r["claim_id"], r["review"], REVIEW_EVAL_DIR / "review_sheets" / r["claim_id"], form=CMS1500)
     print(markdown)
-    print(f"Saved step7_dev_review.md to {RESULTS_DIR}; review sheets in {STEP7_DIR / 'review_sheets'}")
+    print(f"Saved review_dev.md to {RESULTS_DIR}; review sheets in {REVIEW_EVAL_DIR / 'review_sheets'}")
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Step 7: confidence and human review, on the dev set.")
+    parser = argparse.ArgumentParser(description="Confidence and human review, on the dev set.")
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("estimate", help="cost of the second readings of the scanned dev claims (free)")
     run = commands.add_parser("run", help="second reading of each scanned dev claim (COSTS MONEY)")
     run.add_argument("--workers", type=int, default=4)
     run.add_argument("--limit", type=int, help="only the first N (a cheap first check)")
-    commands.add_parser("report", help="grade every decision, write results/step7_dev_review.md (free)")
+    commands.add_parser("report", help="grade every decision, write results/review_dev.md (free)")
     args = parser.parse_args()
     {"estimate": cmd_estimate, "run": cmd_run, "report": cmd_report}[args.command](args)
 

@@ -13,7 +13,7 @@ from pathlib import Path
 # =============================================================================
 # 1. Folders
 # =============================================================================
-# Path(__file__) is this file; .parent is intake/; .parent again is the repo root.
+# The repo root: the folder above intake/.
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 DATA_DIR = REPO_ROOT / "data"
@@ -32,30 +32,32 @@ OUTPUT_DIR = REPO_ROOT / "outputs"
 # Claude Opus 5.5: Anthropic's current default model, and our default.
 MODEL = "claude-opus-5-5"
 
-# The input view and effort level the extractor uses by default. Chosen in
-# Step 4 on the 50 dev CMS-1500 claims, digital and scanned or faxed
-# (results/step4_dev_summary.md): Opus 5.5 had the highest accuracy pooled over
+# The input view and effort level the extractor uses by default. Chosen by
+# model selection on the 50 dev CMS-1500 claims, digital and scanned or faxed
+# (results/model_selection_dev.md): Opus 5.5 had the highest accuracy pooled over
 # its runs; within it, the native PDF view read every value right in both of
 # its runs (low and medium effort), including the scans and faxes, and low
 # effort was the cheaper and faster ($0.061 and 7.6 s per claim). The page-image
 # view was 7% cheaper but misread one value on a heavy fax (Z79.84 as 27984) in
-# both of its runs; it re-renders pages at 144 dpi, below the fax's 204 dpi.
+# both of its runs; it re-renders pages at 144 dpi, below the fax's 204 dpi
+# across the page.
 # Text views (plain, layout) cannot read scans: they need a text layer.
 DEFAULT_VIEW = "pdf"
 DEFAULT_EFFORT = "low"
 
-# The same choice for the UB-04, made in Step 4 on the 40 dev UB-04 claims
-# (results/step4_ub04_dev_summary.md), with its own prompts: Opus 5.5 again had
+# The same choice for the UB-04, made by model selection on the 40 dev UB-04 claims
+# (results/model_selection_ub04_dev.md), with its own prompts: Opus 5.5 again had
 # the highest accuracy pooled over its runs (99.93%); within it, the page-image
 # view at low effort was the most accurate (4,633 of 4,634 printed values right),
 # at $0.094 and 9.2 s per claim. The four Opus runs had 1 to 5 values wrong.
 UB04_VIEW = "image"
 UB04_EFFORT = "low"
 
-# Human review (Step 7): the share of ACCEPTED claims sent to a person anyway,
-# picked at random. It is how a live operation measures the errors that pass
-# every safeguard. The dev measurements leave it out, and the final evaluation
-# sets it aside when grading.
+# The audit: the share of ACCEPTED claims sent to a person anyway, picked by a
+# hash of the claim id (the same claim is always, or never, picked). It is how
+# a live operation measures the errors that pass every safeguard. The dev
+# measurements leave it out, and the final evaluation grades a claim that only
+# the audit sent to a person as accepted.
 AUDIT_RATE = 0.02
 
 # Price per 1 million tokens (input, output), in US dollars (Anthropic price
@@ -88,7 +90,7 @@ UNKNOWN_PRICES_PER_MTOK = (10.00, 50.00)
 CACHE_READ_SHARE = {"claude-opus-5-5": 0.05, "claude-sonnet-5-5": 0.05}
 CACHE_WRITE_SHARE = 1.25
 
-# The default model's prices (Step 1 uses these).
+# The default model's prices (compare_views.py uses these).
 PRICE_PER_MTOK_INPUT, PRICE_PER_MTOK_OUTPUT = PRICES_PER_MTOK[MODEL]
 
 # =============================================================================
@@ -131,12 +133,11 @@ def ground_truth_path(claim_id: str) -> Path:
 
 
 def dev_claim_ids() -> list[str]:
-    """The claims we are allowed to look at while developing (data/splits/dev.txt).
+    """The claims used during development (data/splits/dev.txt).
 
-    The eval claims (eval.txt) stay untouched until the final run. If we
-    tuned our prompts while looking at them, the final score would be
-    too optimistic: we would be grading ourselves on questions we had
-    already seen.
+    The eval claims (eval.txt) stay untouched until the final run: tuning
+    prompts or settings on them would make the final score optimistic
+    (test-set leakage).
     """
     lines = (SPLITS_DIR / "dev.txt").read_text().splitlines()
     return [line.strip() for line in lines if line.strip()]
@@ -154,7 +155,7 @@ def check_is_dev_claim(claim_id: str) -> None:
 def manifest() -> dict[str, dict]:
     """Every claim's row from data/manifest.csv, by claim id.
 
-    Columns used by Step 4: form_type, source (digital / scan / fax),
+    Columns used by model selection: form_type, source (digital / scan / fax),
     degradation (none / mild / moderate / heavy), difficulty (easy /
     moderate / hard), page_count, n_service_lines, has_planted_issues (the
     claim contains known printed errors). All values are text, as read

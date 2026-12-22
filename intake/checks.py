@@ -1,4 +1,4 @@
-"""Building block 5: rule-based checks on an extracted claim.
+"""Rule-based checks on an extracted claim.
 
     run_checks(claim, problems)  ->  list of Flags  (an empty list = nothing suspicious)
 
@@ -6,9 +6,10 @@ On a real claim there is no answer key, so these rules are the automatic
 warning that something is off. They are plain Python: free, instant, and the
 same claim always gives the same flags.
 
-A flag never says WHO is wrong. Either the LLM model misread the form, or the
+A flag never says WHO is wrong. Either the LLM misread the form, or the
 claim itself is printed that way. So a check only reports; it never changes a
-value. Step 6 re-reads the flagged boxes to tell the two cases apart.
+value. The blind re-read (reread.py) looks at the flagged boxes again to
+tell the two cases apart.
 
 Three kinds of checks:
   1. FORMAT    one value alone has an impossible shape   (NPI with a bad check digit)

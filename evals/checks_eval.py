@@ -1,8 +1,8 @@
-"""Step 5: measure the checks (intake/checks.py) on the dev claims. Free: no API calls.
+"""Measure the rule checks (intake/checks.py) on the dev claims. Free: no API calls.
 
-    python -m evals.step5_run_checks        # prints the report, saves results/step5_dev_checks.md
+    python -m evals.checks_eval        # prints the report, saves results/checks_dev.md
 
-It answers three questions, using the runs Step 4 saved in outputs/step4/:
+It answers three questions, using the model-selection runs saved in outputs/model_selection/:
 
   1. CORRECT CLAIMS  On the 50 answer keys (every value right), do the checks
                      stay quiet, except for the errors printed on the claims?
@@ -15,7 +15,7 @@ It answers three questions, using the runs Step 4 saved in outputs/step4/:
 
 A flag only counts when it is NEW and points at the wrong box: a check that
 already fires on the correct claim (because of a printed error) gets no
-credit, and neither does a flag elsewhere (Step 6 re-reads the flagged boxes).
+credit, and neither does a flag elsewhere (the blind re-read reads only the flagged boxes).
 """
 
 import json
@@ -23,7 +23,7 @@ from collections import Counter
 from datetime import datetime
 from pathlib import Path
 
-from evals.step4_run_eval import MODEL_NAMES, RESULTS_DIR, STEP4_DIR, load_run
+from evals.model_selection import MODEL_NAMES, RESULTS_DIR, MODEL_SELECTION_DIR, load_run
 from intake.checks import CHECKS, UNREADABLE, Flag, run_checks, touches
 from intake.config import DEFAULT_EFFORT, DEFAULT_VIEW, MODEL, dev_cms1500_claim_ids, ground_truth_path
 from intake.normalize import Problem, to_claim
@@ -45,7 +45,7 @@ def new_flags(flags: list[Flag], before: set) -> list[Flag]:
 
 
 def flags_of_record(record: dict) -> list[Flag]:
-    """Run the checks on one claim saved by Step 4."""
+    """Run the checks on one claim saved by a model-selection run."""
     claim = Cms1500Claim.model_validate(record["claim"])
     return run_checks(claim, [Problem(**p) for p in record["problems"]])
 
@@ -93,7 +93,7 @@ def correct_claims_report(claim_ids: list[str]) -> list[str]:
 
 
 # =============================================================================
-# 3. Saved misreads from the Step 4 runs
+# 3. Saved misreads from the model-selection runs
 # =============================================================================
 
 
@@ -101,7 +101,7 @@ def saved_misreads_report(claim_ids: list[str]) -> list[str]:
     key_flags = {c: flag_keys(run_checks(load_answer_key(c))) for c in claim_ids}
     by_model = {}  # model -> Counter of the numbers below
     by_rule = Counter()
-    run_dirs = [d for d in sorted(STEP4_DIR.iterdir()) if (d / "settings.json").exists()]
+    run_dirs = [d for d in sorted(MODEL_SELECTION_DIR.iterdir()) if (d / "settings.json").exists()]
     for run_dir in run_dirs:
         settings, records, scores = load_run(run_dir)
         n = by_model.setdefault(settings["setup"]["model"], Counter())
@@ -120,7 +120,7 @@ def saved_misreads_report(claim_ids: list[str]) -> list[str]:
                 n["wrong_caught"] += bool(rules)
                 by_rule.update(rules)
     lines = [
-        f"## 2. The wrong values in the {len(run_dirs)} saved Step 4 runs",
+        f"## 2. The wrong values in the {len(run_dirs)} saved model-selection runs",
         "",
         "A wrong value counts as caught when a new flag points at its box. Most of these errors are "
         "Haiku's: they test the checks, but they are not the errors the chosen setup would make.",
@@ -149,7 +149,7 @@ def saved_misreads_report(claim_ids: list[str]) -> list[str]:
 # =============================================================================
 
 # Characters a scan, a fax or a reader can mistake for each other: the usual
-# look-alikes, plus those seen in the Step 4 runs (Z/S, P/F, G/C, 1/2).
+# look-alikes, plus those seen in the model-selection runs (Z/S, P/F, G/C, 1/2).
 LOOK_ALIKES = "0O 0D 0Q 08 06 1I 1L 17 12 2Z 27 38 3B 49 5S 56 6G 68 8B 9G CG EF FP MN OD OQ UV ZS"
 SWAPS = {}
 for a, b in LOOK_ALIKES.split():
@@ -244,7 +244,7 @@ def _set(raw: dict, path: tuple, value: str) -> None:
 
 
 def one_character_test(claim_ids: list[str]) -> tuple[list[str], int]:
-    run_dir = STEP4_DIR / f"{MODEL.split('-')[1]}_{DEFAULT_VIEW}_{DEFAULT_EFFORT}"  # e.g. opus_pdf_low
+    run_dir = MODEL_SELECTION_DIR / f"{MODEL.split('-')[1]}_{DEFAULT_VIEW}_{DEFAULT_EFFORT}"  # e.g. opus_pdf_low
     _, records, scores = load_run(run_dir)
     base_claims = [c for c in claim_ids if c in scores and scores[c].perfect]
     noticed, changes = Counter(), Counter()
@@ -294,11 +294,11 @@ def main() -> None:
     claim_ids = dev_cms1500_claim_ids()
     one_char, _ = one_character_test(claim_ids)
     lines = [
-        "# Step 5: rule-based checks on the dev set",
+        "# Rule-based checks on the dev set",
         "",
         f"{len(CHECKS)} checks (intake/checks.py), plus values the converter could not read. A flag means "
         "\"look at this box again\": the form may be misread, or printed wrong. Dev CMS-1500 claims only; "
-        "no API calls. Generated by `python -m evals.step5_run_checks` "
+        "no API calls. Generated by `python -m evals.checks_eval` "
         f"on {datetime.now():%Y-%m-%d}.",
         "",
         *correct_claims_report(claim_ids),
@@ -310,14 +310,14 @@ def main() -> None:
         "## What the checks cannot see",
         "",
         "A misread that still looks valid and agrees with every other box: a changed letter in a name or "
-        "street, a changed digit in an account or group number. Step 7 (confidence and human review) "
-        "covers those.",
+        "street, a changed digit in an account or group number. Verification and human review "
+        "cover those.",
     ]
     markdown = "\n".join(lines) + "\n"
     RESULTS_DIR.mkdir(exist_ok=True)
-    (RESULTS_DIR / "step5_dev_checks.md").write_text(markdown, encoding="utf-8", newline="\n")
+    (RESULTS_DIR / "checks_dev.md").write_text(markdown, encoding="utf-8", newline="\n")
     print(markdown)
-    print(f"Saved step5_dev_checks.md to {RESULTS_DIR}")
+    print(f"Saved checks_dev.md to {RESULTS_DIR}")
 
 
 if __name__ == "__main__":

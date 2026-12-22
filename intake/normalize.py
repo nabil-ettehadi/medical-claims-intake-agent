@@ -1,19 +1,19 @@
-"""Building block 3b: convert raw printed values into the final schema.
+"""Normalization: convert raw printed values into the final schema.
 
     RawCms1500Claim (as printed)  --to_claim()-->  Cms1500Claim (answer-key formats)
 
 This is plain Python, no model: the same input always gives the same output,
-every rule is written down, and tests/test_normalize.py proves each one.
+every rule is written down, and tests/test_normalize.py tests each one.
 
 When a value can't be converted (a date like "13 45 26", money with letters
 in it), we do NOT guess and we do NOT stop the whole claim. We record a
 Problem for that one field, store None for it, and convert the rest. Later
-steps use the problems: Step 6 can ask the LLM model to re-read just those
-boxes, and Step 7 sends what's still unclear to a person.
+stages use the problems: the re-read can ask the LLM to read just those boxes
+again, and the review sends what is still unclear to a person.
 
 Important: this code fixes FORMAT, never CONTENT. "E1165" becomes "E11.65"
 whether or not E11.65 is a real diagnosis code; a bad NPI stays a bad NPI.
-Judging whether values are valid is the job of the checks (Step 5).
+Judging whether values are valid is the job of the checks (checks.py).
 """
 
 import math
@@ -38,7 +38,7 @@ class Problem:
     """One value we could not convert. Kept for re-reading or human review."""
 
     path: str     # where in the final claim, e.g. "service_lines[2].date_from"
-    raw: str      # what the LLM model read from the form
+    raw: str      # what the LLM read from the form
     message: str  # why we could not convert it
 
 
@@ -375,5 +375,5 @@ def to_claim(raw: RawCms1500Claim) -> tuple[Cms1500Claim, list[Problem]]:
             "npi": text(sf.npi),
         }
 
-    # Finally, let the Step 2 schema check the shape of what we built.
+    # Finally, let the output schema (schema.py) check the shape of what was built.
     return Cms1500Claim.model_validate(data), convert.problems

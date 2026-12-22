@@ -1,18 +1,19 @@
-"""Building block 3c: the extractor. One claim PDF in, one structured claim out.
+"""The extractor: one extraction call. One claim PDF in, one structured claim out.
 
-The whole pipeline for one claim, in four steps:
+The extraction of one claim, in four steps:
 
-    1. CALL     send the claim (in the chosen view) + the raw schema to the LLM model
-    2. STOP?    check why the LLM model stopped; anything but a normal end is a failure
+    1. CALL     send the claim (in the chosen view) + the raw schema to the LLM
+    2. STOP?    check why the LLM stopped; anything but a normal end is a failure
     3. VALIDATE parse its JSON reply into RawCms1500Claim (values as printed)
     4. CONVERT  normalize.to_claim() -> Cms1500Claim (final formats) + problems
 
 Every outcome, good or bad, comes back as an ExtractionResult, so a caller
-running every dev claim (Step 4) never crashes halfway: a failed claim is recorded
-with its error, and the run goes on.
+running every dev claim (model selection) never crashes halfway: a failed claim
+is recorded with its error, and the run goes on.
 
-This is a single LLM call, not an agent yet. The agentic part (check ->
-re-read -> retry) is Step 6, built on top of this function.
+pipeline.py wraps this call in the agent's self-check loop: rule checks, one
+blind re-read of the flagged boxes, and an independent second reading of every
+value, before code decides whether a person must look at the claim.
 """
 
 import time
@@ -64,7 +65,7 @@ class ExtractionResult:
     claim_id: str
     view: str
     model: str = MODEL
-    raw: RawCms1500Claim | None = None   # what the LLM model read (as printed)
+    raw: RawCms1500Claim | None = None   # what the LLM read (as printed)
     claim: Cms1500Claim | None = None    # the final, normalized claim
     problems: list[Problem] = field(default_factory=list)  # values we couldn't convert
     error: str | None = None             # set when the whole extraction failed
@@ -91,11 +92,11 @@ def extraction_request(
 ) -> dict:
     """The keyword arguments of the extraction call for one claim, built without calling the API.
 
-    Everything the LLM model receives is decided here; the runners fingerprint
+    Everything the LLM receives is decided here; the runners fingerprint
     this request (llm.request_fingerprint), so a saved result can be checked
     against the code that made it.
     """
-    # Safety net from Step 1: a wrongly declined request is retried on a
+    # Safety net: a wrongly declined request is retried on a
     # fallback model inside the same call. Only some models accept it
     # (Claude Haiku 5.5 doesn't), so it is added only for those.
     fallback = {}
@@ -109,12 +110,12 @@ def extraction_request(
         system=SYSTEM_PROMPT,
         messages=[{"role": "user", "content": content}],
         output_config={
-            # How hard the LLM model thinks (low ... max). Chosen on the dev set:
-            # see results/step4_dev_summary.md.
+            # How hard the LLM thinks (low ... max). Chosen on the dev set:
+            # see results/model_selection_dev.md.
             "effort": effort,
             # Structured outputs: the reply MUST be JSON matching this schema.
             # The API turns the schema into a grammar that constrains every
-            # token the LLM model writes, so the JSON can't be malformed.
+            # token the LLM writes, so the JSON can't be malformed.
             "format": {"type": "json_schema", "schema": RAW_JSON_SCHEMA},
         },
         **fallback,
@@ -147,11 +148,11 @@ def _extract(client, result: ExtractionResult, effort: str) -> None:
     result.output_tokens = response.usage.output_tokens
     result.cost = cost_in_dollars(response.usage, result.model)
 
-    # --- 2. STOP? (the allowlist from Step 1) ------------------------------
+    # --- 2. STOP? (only a normal end is a usable reply) --------------------
     # A cut-off ("max_tokens") or declined ("refusal") reply is not a usable
     # claim, even if part of the JSON came back.
     if response.stop_reason != "end_turn":
-        result.error = f"the LLM model stopped with stop_reason={response.stop_reason!r}"
+        result.error = f"the LLM stopped with stop_reason={response.stop_reason!r}"
         return
 
     # --- 3. VALIDATE -------------------------------------------------------

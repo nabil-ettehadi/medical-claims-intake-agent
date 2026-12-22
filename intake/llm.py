@@ -1,7 +1,7 @@
-"""Talking to the LLM model: the client, turning token usage into dollars, and
+"""Talking to the LLM: the client, turning token usage into dollars, and
 a fingerprint of what we send.
 
-Every module that calls the LLM model gets its client from get_client(), so
+Every module that calls the LLM gets its client from get_client(), so
 the API key handling lives in one place.
 """
 
@@ -27,8 +27,7 @@ from intake.config import (CACHE_READ_SHARE, CACHE_WRITE_SHARE, FALLBACK_PRICES_
 def get_client() -> anthropic.Anthropic:
     """A Claude API client, with the key from the environment or a .env file.
 
-    The key lives in .env (git-ignored), never in the code: code gets
-    pushed to GitHub, and a key on GitHub is a stolen key within minutes.
+    The key lives in .env (git-ignored), never in the code or the repository.
     anthropic.Anthropic() reads ANTHROPIC_API_KEY from the environment
     variables, where the first of these puts it:
       1. the environment itself;
@@ -63,9 +62,9 @@ def cost_in_dollars(usage, model: str = MODEL) -> float:
     """What one API call to `model` cost, from the `usage` object on the response.
 
     usage.input_tokens   tokens we sent (instructions + the claim)
-    usage.output_tokens  tokens the LLM model wrote, INCLUDING any hidden
+    usage.output_tokens  tokens the LLM wrote, INCLUDING any hidden
                          thinking, which is billed as output. With adaptive
-                         thinking the LLM model decides how much to think,
+                         thinking the LLM decides how much to think,
                          sometimes not at all.
     usage.iterations     each attempt of the call. A request `model` declines
                          can be answered by a fallback model in the same call
@@ -95,11 +94,11 @@ def _attempt_cost(attempt, model: str) -> float:
 
 
 def _describe(value):
-    """A request with each picture replaced by its size, colour mode and a hash of its pixels,
+    """A request with each picture replaced by its size, color mode and a hash of its pixels,
     and each PDF by a hash of its bytes.
 
     The pixels are hashed after decoding the PNG, so how the PNG was compressed
-    does not count; what the LLM model would see does: the page or the part of
+    does not count; what the LLM would see does: the page or the part of
     it, the dpi, the orientation.
     """
     if isinstance(value, dict):
@@ -122,7 +121,7 @@ def request_fingerprint(requests: list[dict], details=None) -> str:
     """A short hash of every setting of the requests: the model, max_tokens, the effort,
     the prompts, the output schema and every content block (see _describe for pictures).
     details: anything else that decides what is asked (for the re-read: where each
-    close-up was cut, which box each flagged value sends the LLM model to), as plain
+    close-up was cut, which box each flagged value sends the LLM to), as plain
     JSON values. Change any of them and the fingerprint changes."""
     text = json.dumps({"requests": [_describe(request) for request in requests], "details": details}, sort_keys=True)
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:12]

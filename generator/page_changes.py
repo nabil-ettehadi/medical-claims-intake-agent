@@ -1,9 +1,9 @@
 """What can happen to a claim's page on its way in, to check the form detector (intake/forms.py).
 
-A page can be printed off-centre or shrunk to fit, scanned a little crooked,
+A page can be printed off-center or shrunk to fit, scanned a little crooked,
 with the scanner lid's dark band at an edge; it can be stamped RECEIVED, carry
 a barcode label, or notes written in the margin. Each change below is applied
-to the picture of page 1 (grey, one pixel per point: 612 x 792), and the
+to the image of page 1 (gray, one pixel per point: 612 x 792), and the
 detector must still know the form.
 
     changed = CHANGES["stamp"](picture)
@@ -26,9 +26,9 @@ def moved(right: float, down: float):
     return lambda picture: _affine(picture, (1, 0, -right, 0, 1, -down))
 
 
-def shrunk(scale: float, about: str = "centre"):
-    """Printed at a scale (0.90: shrunk to 90%), about the centre of the page or its top-left corner."""
-    x, y = (PAGE_W / 2, PAGE_H / 2) if about == "centre" else (0, 0)
+def shrunk(scale: float, about: str = "center"):
+    """Printed at a scale (0.90: shrunk to 90%), about the center of the page or its top-left corner."""
+    x, y = (PAGE_W / 2, PAGE_H / 2) if about == "center" else (0, 0)
     return lambda picture: _affine(picture, (1 / scale, 0, x - x / scale, 0, 1 / scale, y - y / scale))
 
 
@@ -37,7 +37,7 @@ def turned(degrees: float):
     return lambda picture: picture.rotate(degrees, resample=Image.Resampling.BICUBIC, fillcolor=255)
 
 
-def dark_bands(depth: float, sides: str = "tblr", grey: int = 30):
+def dark_bands(depth: float, sides: str = "tblr", gray: int = 30):
     """Dark bands at the edges (t, b, l, r), depth points deep: a scanner lid, a fax border."""
     def change(picture):
         picture = picture.copy()
@@ -46,7 +46,7 @@ def dark_bands(depth: float, sides: str = "tblr", grey: int = 30):
         boxes = {"t": [0, 0, PAGE_W, k], "b": [0, PAGE_H - k, PAGE_W, PAGE_H],
                  "l": [0, 0, k, PAGE_H], "r": [PAGE_W - k, 0, PAGE_W, PAGE_H]}
         for side in sides:
-            draw.rectangle(boxes[side], fill=grey)
+            draw.rectangle(boxes[side], fill=gray)
         return picture
     return change
 
@@ -98,10 +98,10 @@ CHANGES = {
     "shrunk to 90%": shrunk(0.90),
     "shrunk to 90%, to the top left": shrunk(0.90, "top-left"),
     "turned 3 degrees": turned(3),
-    "dark bands 0.1in all round": dark_bands(7.2),
+    "dark bands 0.1in all around": dark_bands(7.2),
     "dark bands 0.25in, left and top": dark_bands(18, "lt"),
     "dark band 0.5in, left": dark_bands(36, "l"),
-    "grey band 0.25in, left": dark_bands(18, "l", grey=150),
+    "gray band 0.25in, left": dark_bands(18, "l", gray=150),
     "barcode": barcode,
     "stamp": stamp,
     "handwriting": handwriting,

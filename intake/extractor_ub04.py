@@ -1,4 +1,4 @@
-"""Building block 3c for the UB-04: the extractor. One claim PDF in, one structured UB-04 claim out.
+"""The UB-04 extractor: one claim PDF in, one structured UB-04 claim out.
 
 The same four steps as extractor.py (the CMS-1500's), except that step 1 is two
 calls: one schema with every UB-04 value is too large for the API
@@ -16,10 +16,10 @@ Both calls send the same system prompt and the same claim, in the same view,
 with the same model and effort; only the instruction and the schema differ.
 They run side by side, so a claim takes about as long as its slower call.
 
-Every outcome of the LLM model, good or bad, comes back as a
+Every outcome of the LLM, good or bad, comes back as a
 Ub04ExtractionResult, as in extractor.py. A call that fails at the API
-(network, overload) raises, as in extractor.py, for the whole claim: the Step 4
-runner then retries the claim, both calls. The other call may have finished and
+(network, overload) raises, as in extractor.py, for the whole claim: the
+model-selection runner then retries the claim, both calls. The other call may have finished and
 been paid for: the error carries the result so far as error.partial_result, so a
 runner can count that cost.
 """
@@ -69,7 +69,7 @@ CALLS = {
 # The raw schemas in the form the API receives them, computed once when the module is imported.
 RAW_JSON_SCHEMAS = {call: api_schema(model) for call, (model, _) in CALLS.items()}
 
-# The API errors on which a runner stops (run_one in evals/step4_run_eval.py): the request or the key is
+# The API errors on which a runner stops (run_one in evals/model_selection.py): the request or the key is
 # wrong, so every claim would fail the same way. A runner retries any other API error.
 STOPPING_ERRORS = (anthropic.BadRequestError, anthropic.AuthenticationError,
                    anthropic.PermissionDeniedError, anthropic.NotFoundError)
@@ -96,7 +96,7 @@ class Ub04ExtractionResult:
     claim_id: str
     view: str
     model: str = MODEL
-    raw: RawUb04Claim | None = None      # what the LLM model read (as printed), both replies
+    raw: RawUb04Claim | None = None      # what the LLM read (as printed), both replies
     claim: Ub04Claim | None = None       # the final, normalized claim
     problems: list[Problem] = field(default_factory=list)  # values we couldn't convert
     error: str | None = None             # set when the whole extraction failed
@@ -141,11 +141,11 @@ def extraction_requests(
 ) -> dict[str, dict]:
     """The keyword arguments of the two extraction calls for one claim, built without calling the API.
 
-    Everything the LLM model receives is decided here; the runners fingerprint
+    Everything the LLM receives is decided here; the runners fingerprint
     these requests (llm.request_fingerprint), so a saved result can be checked
     against the code that made it.
     """
-    # The safety net from Step 1, as in extractor.py: only some models accept it.
+    # The safety net, as in extractor.py: only some models accept it.
     fallback = {}
     if model in SERVER_FALLBACK_MODELS:
         fallback = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"}
@@ -209,12 +209,12 @@ def _extract(client, result: Ub04ExtractionResult, effort: str) -> None:
         error.partial_result = result  # the call that finished was paid for
         raise error
 
-    # --- 2. STOP? (the allowlist from Step 1) ------------------------------
+    # --- 2. STOP? (only a normal end is a usable reply) --------------------
     # A cut-off ("max_tokens") or declined ("refusal") reply is not usable,
     # even if part of the JSON came back.
     for call, outcome in result.calls.items():
         if outcome.stop_reason != "end_turn":
-            result.error = f"the LLM model stopped the {call} call with stop_reason={outcome.stop_reason!r}"
+            result.error = f"the LLM stopped the {call} call with stop_reason={outcome.stop_reason!r}"
             return
 
     # --- 3. VALIDATE -------------------------------------------------------

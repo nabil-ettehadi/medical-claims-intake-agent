@@ -1,9 +1,9 @@
-"""Building block 4: the scorer. Compares extracted claims with the answer keys.
+"""The scorer: compares extracted claims with the answer keys.
 
 No API calls and no files: plain functions that take an answer key and an
-extraction and say, value by value, what is right and what is wrong. Step 3
-uses them for one claim, Step 4 for a whole run, and Steps 5-7 will measure
-every change with the same yardstick.
+extraction and say, value by value, what is right and what is wrong. Every
+evaluation grades with them, from one claim (extract_one.py) to whole runs
+(model_selection.py) and the final evaluation (final_eval.py).
 
 How one claim is scored:
 
@@ -19,7 +19,8 @@ How one claim is scored:
 Two traps this module handles:
   - Blank boxes are "free points": most extractors leave a blank box blank.
     So we report accuracy on PRINTED values (boxes with something on them)
-    next to accuracy on ALL values, plus a count of INVENTED values.
+    next to accuracy on ALL values, plus a count of HALLUCINATED values (invented:
+    written where the form is blank, or for a line that does not exist).
   - Service lines are compared by position, so one skipped line shifts every
     later line. ClaimScore records both line counts so that shows as one cause.
 """
@@ -85,13 +86,13 @@ def field_type(path: str) -> str:
 
 
 # =============================================================================
-# 4. What the LLM model actually read for a value (for error analysis)
+# 4. What the LLM actually read for a value (for error analysis)
 # =============================================================================
 # The raw claim (raw_schema.py) stores values as printed, sometimes under a
 # different name: the final "payer.address.city" comes from the raw
 # "payer.address.city_state_zip", and "charges" from two columns. Showing the
 # raw text next to a wrong value tells us WHO made the mistake:
-#   raw text already wrong  -> the LLM model misread the form
+#   raw text already wrong  -> the LLM misread the form
 #   raw text right          -> our conversion code (normalize.py) got it wrong
 
 NAME_PARTS = ("last", "first", "middle_initial", "suffix")
@@ -128,7 +129,7 @@ class ValueResult:
     path: str
     expected: object    # the answer key; None = the box is blank on the form
     got: object         # the extraction; None = left blank; MISSING = no such path
-    printed_as: str = ""  # what the LLM model read, before conversion
+    printed_as: str = ""  # what the LLM read, before conversion
 
     @property
     def correct(self) -> bool:

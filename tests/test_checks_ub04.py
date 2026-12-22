@@ -1,4 +1,4 @@
-"""Tests for intake/checks_ub04.py (rule-based checks on a UB-04) and the Step 5 UB-04 helpers.
+"""Tests for intake/checks_ub04.py (rule-based checks on a UB-04) and the UB-04 checks evaluation helpers.
 
 As in test_checks.py: most tests start from a correct dev claim, break ONE
 thing, and expect exactly that check to fire, pointing at the right box. Then
@@ -11,7 +11,7 @@ import json
 import pytest
 
 from evals.evaluate import MISSING, ValueResult
-from evals.step5_run_checks_ub04 import (
+from evals.checks_eval_ub04 import (
     caught_by, chosen_run_name, field_label, filled_rows, final_boxes, item_path, raw_key, unasked_values,
 )
 from intake.checks import Flag
@@ -264,7 +264,7 @@ def test_discharge_status_is_not_required_on_a_clinic_bill():
 
 
 def test_a_blank_operating_physician_is_not_flagged():
-    c = claim()  # which procedures count as surgery is a judgement: FL77 is never required here
+    c = claim()  # which procedures count as surgery is a judgment: FL77 is never required here
     c.operating_provider = None
     assert fired(c) == []
 
@@ -326,7 +326,7 @@ def test_inpatient_boxes_are_fine_on_inpatient_and_hospice_bills():
 @pytest.mark.parametrize("hcpcs, flagged", [
     ("70450", True), ("73721", True), ("76700", True), ("78452", True), ("85025", True), ("99283", True),
     ("12002", False),  # a wound repair: CPT surgery
-    ("93458", False), ("92928", False),  # a heart catheterisation, a stent: invasive Medicine codes
+    ("93458", False), ("92928", False),  # a heart catheterization, a stent: invasive Medicine codes
     ("G0121", False), ("C9600", False), ("0449T", False),  # HCPCS Level II and Category III
     ("75710", False), ("77778", False),  # angiography, brachytherapy: not judged
 ])
@@ -550,7 +550,7 @@ def test_a_zip_must_belong_to_the_state():
 
 
 # =============================================================================
-# 5. The box mix-ups seen in the Step 4 runs, and the whole run
+# 5. The box mix-ups seen in the model-selection runs, and the whole run
 # =============================================================================
 
 
@@ -614,7 +614,7 @@ def test_every_planted_issue_in_an_extracted_box_is_found():
 
 
 # =============================================================================
-# 6. The Step 5 report's helpers
+# 6. The helpers of the checks report
 # =============================================================================
 
 

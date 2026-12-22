@@ -1,4 +1,4 @@
-"""Tests for Step 6 on the UB-04: the box map, the crops, and the blind re-read with its decision
+"""Tests for the UB-04 re-read: the box map, the crops, and the blind re-read with its decision
 rules, including the removal of a list item the first reading added. No API calls: a fake client
 answers like a perfect reader (the claim as printed), or as told.
 """
@@ -10,7 +10,7 @@ from types import SimpleNamespace
 import pypdfium2 as pdfium
 import pytest
 
-from evals.step6_run_reread_ub04 import grade, harmed
+from evals.reread_eval_ub04 import grade, harmed
 from intake import reread_ub04
 from intake.checks import UNREADABLE, Flag
 from intake.checks_ub04 import run_ub04_checks
@@ -282,7 +282,7 @@ def test_asking_a_whole_list_replaces_its_items():
     assert [i.target for i in plan_items(flags, raw, n_pages)] == [("list", "value_codes")]
 
 
-def test_the_questions_name_the_neighbouring_box():
+def test_the_questions_name_the_neighboring_box():
     raw, n_pages = first_raw(OUTPATIENT)
     flags = [Flag("x", [path], "") for path in ("admitting_diagnosis", "principal_diagnosis.poa",
                                                  "other_diagnoses[0].code", "other_providers[0].npi",
@@ -411,7 +411,7 @@ def test_fl81cc_read_as_an_other_physician_is_removed():
     assert result.claim == load_ub04_answer_key(OUTPATIENT) and result.flags == []
 
 
-def test_a_box_read_from_a_neighbour_and_blank_on_the_form_becomes_blank_as_a_whole():
+def test_a_box_read_from_a_neighbor_and_blank_on_the_form_becomes_blank_as_a_whole():
     def change(r):  # FL81CC's taxonomy code read as the principal procedure of an outpatient bill
         r["header"].update(principal_procedure_code="282N00000X")
     raw = misread(OUTPATIENT, change)
@@ -773,11 +773,11 @@ def test_a_scanned_claim_gets_the_scan_margin_and_a_digital_one_does_not():
 
 
 def _saved_job(tmp_path, monkeypatch, claim_id: str, first_raw: dict, *, stale_status=None):
-    """A Step 6 job for `first_raw`, with its re-read saved the way the runner saves it."""
+    """A re-read job for `first_raw`, with its re-read saved the way the runner saves it."""
     from dataclasses import asdict
 
-    from evals import step6_run_reread_ub04 as runner
-    monkeypatch.setattr(runner, "STEP6_UB04_DIR", tmp_path)
+    from evals import reread_eval_ub04 as runner
+    monkeypatch.setattr(runner, "REREAD_EVAL_UB04_DIR", tmp_path)
     claim, problems, flags = first_reading(first_raw)
     record = {"raw": first_raw, "claim": claim.model_dump(mode="json"), "problems": [asdict(p) for p in problems]}
     job = runner.Job("sonnet_image_low", claim_id, record, flags)

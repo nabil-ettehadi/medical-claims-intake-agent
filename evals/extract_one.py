@@ -1,18 +1,18 @@
-"""Step 3: extract ONE claim and compare it with the answer key, value by value.
+"""Extract one claim and compare it with the answer key, value by value.
 
 Run from the repo root:
-    python -m evals.step3_extract_one                       # claim_0006, default view and effort
-    python -m evals.step3_extract_one claim_0038            # the 2-page claim
-    python -m evals.step3_extract_one claim_0038 --effort high --mismatches-only
+    python -m evals.extract_one                       # claim_0006, default view and effort
+    python -m evals.extract_one claim_0038            # the 2-page claim
+    python -m evals.extract_one claim_0038 --effort high --mismatches-only
 
 Cost: one API call, roughly $0.05-0.15 depending on the claim and effort.
 
 It prints:
-  - tokens, time and cost of the call, and why the LLM model stopped
+  - tokens, time and cost of the call, and why the LLM stopped
   - any values the conversion code could not convert ("problems")
   - every value: answer key | extracted | ok?
-and saves to outputs/step3/<claim_id>/:
-  raw.json        what the LLM model read, exactly as printed
+and saves to outputs/extract_one/<claim_id>/:
+  raw.json        what the LLM read, exactly as printed
   claim.json      after conversion (the final output)
   problems.json   values that could not be converted
   response.json   the full API response
@@ -33,8 +33,8 @@ from intake.schema import load_answer_key
 # =============================================================================
 # 1. Comparing the extraction with the answer key
 # =============================================================================
-# The comparison itself lives in evaluate.py (Step 4), so one claim here and
-# claims in Step 4 are graded by exactly the same code.
+# The comparison itself lives in evaluate.py, so one claim here and the claims
+# of a whole run (model_selection.py) are graded by exactly the same code.
 
 
 def short(value, width: int) -> str:
@@ -72,7 +72,7 @@ def print_report(result, values, mismatches_only: bool) -> None:
 
 
 def save_outputs(result) -> None:
-    out_dir = OUTPUT_DIR / "step3" / result.claim_id
+    out_dir = OUTPUT_DIR / "extract_one" / result.claim_id
     out_dir.mkdir(parents=True, exist_ok=True)
     if result.raw is not None:
         (out_dir / "raw.json").write_text(result.raw.model_dump_json(indent=2), encoding="utf-8")

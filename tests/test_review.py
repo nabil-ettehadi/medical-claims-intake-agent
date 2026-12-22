@@ -1,4 +1,4 @@
-"""Tests for Step 7: the independent reading (text layer, second reading),
+"""Tests for verification and review: the independent reading (text layer, second reading),
 confidence and the review decision, and the whole pipeline for one claim.
 No API calls: a fake client answers like a perfect reader, or not.
 """
@@ -329,10 +329,17 @@ def test_box_of():
 
 
 def test_a_saved_second_reading_replays_to_the_same_evidence():
-    from evals.step7_run_review import ReplayClient
+    from evals.review_eval import ReplayClient
     evidence, _ = second(TWO_PAGE_SCAN)
     saved = {"served_model": evidence.served_model, "input_tokens": evidence.input_tokens,
              "output_tokens": evidence.output_tokens, "answers": evidence.answers, "error": None}
     replayed = second_reading(ReplayClient(saved), TWO_PAGE_SCAN)
     assert replayed.claim == evidence.claim and replayed.error is None
     assert replayed.cost == pytest.approx(evidence.cost)
+
+
+def test_a_review_sheet_counts_its_items_in_plain_english():
+    from types import SimpleNamespace
+    one, two = SimpleNamespace(items=["a"], low=["x", "y"]), SimpleNamespace(items=["a", "b"], low=[])
+    assert pipeline.items_to_check(one) == "1 item to check. Values with low confidence: 2."
+    assert pipeline.items_to_check(two) == "2 items to check. Values with low confidence: 0."

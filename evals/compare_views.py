@@ -1,16 +1,18 @@
-"""Step 1b: ask the LLM model the same questions about a claim, once per view.
+"""Compare the input views: ask the LLM the same questions about a claim, once per view.
 
 Run from the repo root:
-    python -m evals.step1_first_call --count-only      # free: token counts only
-    python -m evals.step1_first_call                   # real calls (well under $1 for both claims)
-    python -m evals.step1_first_call claim_0094 --views pdf image
+    python -m evals.compare_views --count-only      # free: token counts only
+    python -m evals.compare_views                   # real calls (well under $1 for both claims)
+    python -m evals.compare_views claim_0094 --views pdf image
 
 What it does, for each claim:
   A. Counts the input tokens each view costs (the count_tokens endpoint is free).
-  B. Sends each view + the same 7 questions to the LLM model, and prints the
-     answers next to the answer key, with time and cost per call.
+  B. Sends each view + the same 7 questions to the LLM, and prints the
+     answers next to the answer key, with time and cost per call. Each
+     reply is saved next to the claim's views, in
+     outputs/input_views/<claim_id>/answer_<view>.json.
 
-What to look for:
+Questions it answers:
   - Which views get the checkboxes (sex, insurance type, relationship) right?
   - Which views find the total on page 2 of claim_0038?
   - How much more does an image or a PDF cost than plain text?
@@ -21,7 +23,7 @@ import json
 import sys
 import time
 
-from evals.step1_views import DEFAULT_CLAIMS
+from evals.input_views import DEFAULT_CLAIMS
 from intake.config import (
     MODEL,
     OUTPUT_DIR,
@@ -91,7 +93,7 @@ def build_content(claim_id: str, view: str) -> list[dict]:
 
 
 # =============================================================================
-# 3. Calling the LLM model
+# 3. Calling the LLM
 # =============================================================================
 
 
@@ -105,18 +107,16 @@ def count_input_tokens(client, content: list[dict]) -> int:
     return result.input_tokens
 
 
-def ask_claude(client, content: list[dict]):
-    """One request to the LLM model. Returns (answer_text, response, seconds)."""
+def ask_llm(client, content: list[dict]):
+    """One request to the LLM. Returns (answer_text, response, seconds)."""
     start = time.perf_counter()
     response = client.beta.messages.create(
         model=MODEL,
-        # The most tokens the LLM model may write (thinking + answer).
-        # Generous, because hitting the limit cuts the answer off mid-sentence.
+        # Generous: hitting the limit would cut the answer off (thinking counts too).
         max_tokens=16000,
         system=SYSTEM_PROMPT,
         messages=[{"role": "user", "content": content}],
-        # Effort = how hard the model thinks (low/medium/high/xhigh/max).
-        # Reading 7 boxes is easy, so "low" keeps it fast and cheap.
+        # Reading 7 boxes is easy: low effort keeps it fast and cheap.
         output_config={"effort": "low"},
         # Safety net: if the API's safety filters wrongly decline a request
         # (rare, but medical text can trigger it), the API retries on a
@@ -127,10 +127,8 @@ def ask_claude(client, content: list[dict]):
     )
     seconds = time.perf_counter() - start
 
-    # Always check WHY the model stopped before using the answer.
-    # "end_turn" is the only normal ending: the model finished its answer.
-    # We test for the good case and flag EVERYTHING else, so a stop reason
-    # we didn't think of (or one the API adds later) can't slip through.
+    # "end_turn" is the only normal ending. Every other stop reason is flagged,
+    # including any the API adds later.
     if response.stop_reason == "refusal":
         return "(the model declined to answer)", response, seconds
     if response.stop_reason != "end_turn":
@@ -138,8 +136,7 @@ def ask_claude(client, content: list[dict]):
         print(f"    WARNING: unexpected stop_reason {response.stop_reason!r}; "
               f"the answer below may be incomplete")
 
-    # response.content is a list of blocks: "thinking" blocks (empty text by
-    # default) and "text" blocks (the answer). We keep the text ones.
+    # The answer is in the text blocks (the thinking blocks come back empty).
     answer = "".join(block.text for block in response.content if block.type == "text")
     return answer.strip(), response, seconds
 
@@ -169,11 +166,11 @@ def run_claim(client, claim_id: str, views: list[str], count_only: bool) -> floa
     for i, answer in enumerate(expected, start=1):
         print(f"    {i}. {answer}")
 
-    out_dir = OUTPUT_DIR / "step1" / claim_id
+    out_dir = OUTPUT_DIR / "input_views" / claim_id
     out_dir.mkdir(parents=True, exist_ok=True)
     spent = 0.0
     for view in views:
-        answer, response, seconds = ask_claude(client, contents[view])
+        answer, response, seconds = ask_llm(client, contents[view])
         cost = cost_in_dollars(response.usage)
         spent += cost
         print(

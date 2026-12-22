@@ -6,7 +6,7 @@ the reply store, read back, decided.
 
     ReaderFake   answers as if it read the claim as printed (a perfect reader), or as the raw claims
                  it is given (a faulty reader); a request it does not expect stops the run
-    ReplayFake   answers with the replies saved on the dev runs of the chosen setups (Steps 4, 6, 7)
+    ReplayFake   answers with the replies saved on the dev runs of the chosen setups
     BlankFake    answers every question blank, whatever it is asked; it reads no answer key
 """
 
@@ -36,7 +36,7 @@ from tests import test_reread, test_reread_ub04
 
 def message(text: str, model: str = MODEL, input_tokens: int = 2_000, output_tokens: int = 300,
             stop_reason: str = "end_turn") -> BetaMessage:
-    """A reply of the LLM model, as the SDK returns it."""
+    """A reply of the LLM, as the SDK returns it."""
     return BetaMessage.model_validate({
         "id": "msg_fake", "type": "message", "role": "assistant", "model": model,
         "content": [{"type": "text", "text": text}], "stop_reason": stop_reason, "stop_sequence": None,
@@ -121,10 +121,12 @@ class ReaderFake(_Fake):
 
 
 # The saved dev runs of the chosen setups (see final_eval.DEV_RUNS).
-STEP4 = {CMS1500: OUTPUT_DIR / "step4" / "opus_pdf_low", "UB-04": OUTPUT_DIR / "step4_ub04" / "opus_image_low"}
-STEP6 = {CMS1500: OUTPUT_DIR / "step6" / "rereads" / "opus_pdf_low",
-         "UB-04": OUTPUT_DIR / "step6_ub04" / "rereads" / "opus_image_low"}
-STEP7 = {CMS1500: OUTPUT_DIR / "step7" / "second_readings", "UB-04": OUTPUT_DIR / "step7_ub04" / "second_readings"}
+DEV_FIRST_READINGS = {CMS1500: OUTPUT_DIR / "model_selection" / "opus_pdf_low",
+                      "UB-04": OUTPUT_DIR / "model_selection_ub04" / "opus_image_low"}
+DEV_REREADS = {CMS1500: OUTPUT_DIR / "reread_eval" / "rereads" / "opus_pdf_low",
+               "UB-04": OUTPUT_DIR / "reread_eval_ub04" / "rereads" / "opus_image_low"}
+DEV_SECOND_READINGS = {CMS1500: OUTPUT_DIR / "review_eval" / "second_readings",
+                       "UB-04": OUTPUT_DIR / "review_eval_ub04" / "second_readings"}
 
 
 def _load(path: Path):
@@ -132,19 +134,19 @@ def _load(path: Path):
 
 
 class ReplayFake(_Fake):
-    """Answers with what the LLM model answered on the dev runs of the chosen setups, in the order the
-    pipeline asks: the first reading (Step 4: the saved replies), the re-read of the flagged boxes (Step 6:
-    the saved answers), then the second reading of a scan (Step 7). A request whose questions are not
+    """Answers with what the LLM answered on the dev runs of the chosen setups, in the order the
+    pipeline asks: the first reading (model selection), the re-read of the flagged boxes (the re-read
+    evaluation), then the second reading of a scan (the review evaluation). A request whose questions are not
     the ones the saved answer answers stops the run."""
 
     def __init__(self, claim_id: str):
         super().__init__(claim_id)
-        self.first = _load(STEP4[self.form] / "responses" / f"{claim_id}.json")
-        self.again = _load(STEP6[self.form] / f"{claim_id}.json")
+        self.first = _load(DEV_FIRST_READINGS[self.form] / "responses" / f"{claim_id}.json")
+        self.again = _load(DEV_REREADS[self.form] / f"{claim_id}.json")
         if self.form == CMS1500:
-            self.second = _load(STEP7[self.form] / f"{claim_id}.json")
+            self.second = _load(DEV_SECOND_READINGS[self.form] / f"{claim_id}.json")
         else:
-            self.second = _load(STEP7[self.form] / f"{claim_id}.responses.json")
+            self.second = _load(DEV_SECOND_READINGS[self.form] / f"{claim_id}.responses.json")
         self.again_used, self.second_used = False, 0
 
     def _answer(self, saved: dict, answers: dict, request: dict, tokens: bool) -> BetaMessage:

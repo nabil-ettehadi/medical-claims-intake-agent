@@ -1,6 +1,6 @@
 # Review: claim_0204
 
-2 item(s) to check. Values with low confidence: 2.
+2 items to check. Values with low confidence: 2.
 
 ## 1. reading doubt: a second reading disagrees
 

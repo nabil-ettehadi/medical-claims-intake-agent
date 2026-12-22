@@ -1,4 +1,4 @@
-"""Building block 6c: re-read the flagged boxes, blind, and let code decide.
+"""The blind re-read: read the flagged boxes again, blind, and let code decide.
 
     reread_claim(client, claim_id, first reading, flags)  ->  RereadResult
         1. RE-READ  the flagged boxes: one extra API call with close-ups of
@@ -9,7 +9,7 @@ The whole pipeline for one claim (read, check, re-read, verify, decide) is
 process_claim() in pipeline.py.
 
 Blind means the re-read is never told the first reading, the check that
-fired, or why. If it were ("the total should equal the lines"), the LLM model
+fired, or why. If it were ("the total should equal the lines"), the LLM
 might "fix" a total that is really printed wrong, and a real problem on the
 claim would disappear instead of reaching a person.
 
@@ -29,7 +29,7 @@ FINAL claim too: a flag is decided on the second reading, with every answer in
 place, but the final claim takes only the changed values, so its checks are run
 again, and a changed flag that fails there goes to a person as unstable.
 
-One round only, never a loop: re-asking until the checks pass would keep
+Bounded to one round: re-asking until the checks pass would keep
 pushing until a value that really is printed wrong gets "fixed".
 """
 
@@ -218,7 +218,7 @@ def _column_item(name: str, page: int, rows: int) -> Item:
 
 
 def all_items(n_pages: int) -> list[Item]:
-    """Questions for EVERY box of the claim: the second reading of a scanned claim (Step 7).
+    """Questions for EVERY box of the claim: the second reading of a scanned claim (verify.py).
 
     Nothing here depends on a first reading: the same claim always gets the
     same questions, so the second reading is independent of the first.
@@ -233,7 +233,7 @@ def all_items(n_pages: int) -> list[Item]:
 
 
 def prompt_fingerprint() -> str:
-    """A short hash of everything the re-read can tell the LLM model: the prompts,
+    """A short hash of everything the re-read can tell the LLM: the prompts,
     the wording of every question, the box names, and the raw-schema field
     descriptions the answers reuse. Change one word and it changes."""
     words = {
@@ -522,7 +522,7 @@ class RereadResult:
     claim_id: str
     outcomes: list[FlagOutcome] = field(default_factory=list)
     claim: Cms1500Claim | None = None   # first reading + the values the re-read changed
-    flags: list[Flag] = field(default_factory=list)  # the checks on that final claim, for Step 7
+    flags: list[Flag] = field(default_factory=list)  # the checks on that final claim, for the review
     answers: dict | None = None          # what the re-read returned, as printed
     error: str | None = None
     served_model: str | None = None
@@ -554,7 +554,7 @@ def reread_claim(client, claim_id: str, first_raw: dict, first_claim: Cms1500Cla
     result.input_tokens, result.output_tokens = response.usage.input_tokens, response.usage.output_tokens
     result.cost = cost_in_dollars(response.usage, model)
     if response.stop_reason != "end_turn":
-        return nothing_reread(f"the LLM model stopped with stop_reason={response.stop_reason!r}")
+        return nothing_reread(f"the LLM stopped with stop_reason={response.stop_reason!r}")
     try:
         answers = plan.answer_model.model_validate_json(
             "".join(block.text for block in response.content if block.type == "text"))

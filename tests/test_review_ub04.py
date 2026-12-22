@@ -1,4 +1,4 @@
-"""Tests for Step 7 on the UB-04: the text-layer reading, the second reading of a scan, confidence
+"""Tests for UB-04 verification and review: the text-layer reading, the second reading of a scan, confidence
 and the review decision, and the whole pipeline for one UB-04 claim.
 No API calls: a fake client answers like a perfect reader (the claim as printed), or as told.
 """
@@ -10,8 +10,8 @@ import pytest
 
 from generator.render.ub04 import render_ub04
 from evals.evaluate import score_claim
-from evals.step7_run_review import ReplayClient
-from evals.step7_run_review_ub04 import caught, never_flagged
+from evals.review_eval import ReplayClient
+from evals.review_eval_ub04 import caught, never_flagged
 from intake import pipeline
 from intake.checks import Flag
 from intake.checks_ub04 import run_ub04_checks
@@ -474,12 +474,12 @@ def test_box_of_ub04():
 
 
 # =============================================================================
-# 5. The Step 7 report's counting
+# 5. The review report's counting
 # =============================================================================
 
 
 def test_a_value_of_an_added_item_counts_as_flagged_when_any_box_of_the_item_is():
-    """As in Step 5: a diagnosis the reader added (its code flagged) has a POA that is wrong too; the
+    """As in the checks evaluation: a diagnosis the reader added (its code flagged) has a POA that is wrong too; the
     flag on the code covers the whole item, since the re-read looks at the item."""
     first = misread(INPATIENT, lambda raw: raw["header"]["other_diagnoses"].append({"code": "0", "poa": "Y"}))
     claim = claim_from(first)

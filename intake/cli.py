@@ -10,7 +10,7 @@ The same from Python:
     run = run_intake("claims", "results")           # run.results: one IntakeResult for each claim
 
 First code looks at every file (look_at): what it is, which form it holds and which way it will go. If the
-LLM model is needed, the run says how many files go to it and about what they cost, and asks before it sends
+LLM is needed, the run says how many files go to it and about what they cost, and asks before it sends
 anything. Then each file goes through the front door (front_door.process_file), and a line is printed for
 each step as it happens. Ctrl+C lets the file under way finish, then stops the run; a second Ctrl+C stops at
 once. (On Windows a Ctrl+C is seen once the reply under way arrives, and two presses while it is awaited count
@@ -85,7 +85,7 @@ COLUMNS = ["file", "claim_id", "source", "form", "decision", "items_to_check", "
            "problem"]
 FAILED, NOT_STARTED = "failed", "not started"   # in the summary's "decision", beside accept and review
 
-# What the LLM model costs for one claim, in dollars: (the first page, each further page), by form and by whether
+# What the LLM costs for one claim, in dollars: (the first page, each further page), by form and by whether
 # the claim is a scan (which is read a second time). The averages of the final evaluation, rounded.
 COSTS = {(CMS1500, False): (0.06, 0.03), (CMS1500, True): (0.16, 0.06),
          (UB04, False): (0.09, 0.05), (UB04, True): (0.26, 0.15)}
@@ -94,14 +94,14 @@ LOWEST_LIMIT = 0.01   # dollars: the lowest --max-cost
 # A wrong key, no credit, no access: every claim would fail the same way, so the run stops at once.
 STOP_AT_ONCE = (anthropic.AuthenticationError, anthropic.PaymentRequiredError, anthropic.PermissionDeniedError,
                 anthropic.NotFoundError)
-MAX_FAILED_IN_A_ROW = 3   # so many files for the LLM model failing one after another (a network down) stop it too
+MAX_FAILED_IN_A_ROW = 3   # so many files for the LLM failing one after another (a network down) stop it too
 
 FORM_NAMES = {CMS1500: "CMS-1500 (professional claim)", UB04: "UB-04 (institutional claim)"}
 X12_NAMES = {"837P": "X12 837P (electronic professional claim)", "837I": "X12 837I (electronic institutional claim)"}
 REREAD_WORDS = {"changed": "corrected", "confirmed": "read the same again", "unstable": "still in doubt",
                 "not re-read": "not read again"}   # what became of each problem (reread.FlagOutcome.status)
 BY_CODE = "plain code: no LLM call, no cost"
-BY_LLM = "the LLM model reads it, code checks it"
+BY_LLM = "the LLM reads it, code checks it"
 TO_A_PERSON = "to a person: no LLM call, no cost"
 CTRL_C_NOTE = ("\nCtrl+C: the file under way is finished and saved, then the run stops. Press Ctrl+C again to stop "
                "at once (a request already sent may then still be billed).\n")
@@ -116,7 +116,7 @@ class Changed(Exception):
 
 
 class NotAgreed(Exception):
-    """A request to the LLM model for a file that was not to go to it: it is not sent."""
+    """A request to the LLM for a file that was not to go to it: it is not sent."""
 
 
 class NotSaved(Exception):
@@ -156,13 +156,13 @@ class FileLook:
     route: str = TO_A_PERSON         # in words
     form: str | None = None          # of a PDF or a picture: CMS1500 or UB04
     pages: int = 0
-    scanned: bool = False            # no text layer: step 5 is a second reading by the LLM model
+    scanned: bool = False            # no text layer: verification is a second reading by the LLM
     error: Exception | None = None   # the file could not be opened
     digest: bytes | None = None      # SHA-256 of the file as it was looked at
 
     @property
     def reads(self) -> bool:
-        """Whether the LLM model reads it."""
+        """Whether the LLM reads it."""
         return self.form is not None
 
     @property
@@ -267,7 +267,7 @@ def check_names(files: list[Path], out: Path) -> None:
 
 
 # =============================================================================
-# 2. The LLM model's client, with a meter
+# 2. The LLM's client, with a meter
 # =============================================================================
 
 
@@ -282,7 +282,7 @@ class Call:
 class Meter:
     """The client the steps call (client.beta.messages.create). It passes each request on as it is, and counts
     what each reply cost: also the replies of a claim that fails later. A request for a file that was not to go
-    to the LLM model (`allowed`) is not sent."""
+    to the LLM (`allowed`) is not sent."""
 
     def __init__(self, inner):
         self.inner = inner
@@ -293,7 +293,7 @@ class Meter:
 
     def create(self, **request):
         if not self.allowed:
-            raise NotAgreed("this file was not to go to the LLM model")
+            raise NotAgreed("this file was not to go to the LLM")
         start = time.perf_counter()
         response = self.inner.beta.messages.create(**request)
         usage = response.usage
@@ -368,7 +368,7 @@ def _title(look: FileLook, number: int, of: int) -> str:
 class Screen:
     """Prints one file at a time: its format and route, a line for each step, the decision. `step` is the
     pipeline's Progress. Never a value of the claim: a check's title and the names of its boxes, not its message.
-    A step is marked LLM if it called the LLM model, code if it did not."""
+    A step is marked LLM if it called the LLM, code if it did not."""
 
     NUMBERS = {SORT: 1, READ: 2, CHECK: 3, REREAD: 4, VERIFY: 5}
 
@@ -561,7 +561,7 @@ def _in_words(error: BaseException) -> str:
     if isinstance(error, (Refused, Changed, NotWritable)):
         return str(error)        # names a file or a folder, never a value
     if isinstance(error, NotAgreed):
-        return "it changed after it was looked at and now needs the LLM model: not sent (run again)"
+        return "it changed after it was looked at and now needs the LLM: not sent (run again)"
     if isinstance(error, NotSaved):
         return (f"the results could not be saved ({type(error.__cause__).__name__}): "
                 + (f"they are in {ERRORS}" if error.in_log else "they are lost"))
@@ -614,10 +614,10 @@ def run_intake(source: Path | str, output_dir: Path | str = DEFAULT_OUT, *, verb
 
     verbose     also print which checks flagged which boxes, and each LLM call
     dry_run     only print what each file is, its route and about what it costs: nothing is sent or saved
-    max_cost    once this many dollars are spent, no other file goes to the LLM model (the one being read is
+    max_cost    once this many dollars are spent, no other file goes to the LLM (the one being read is
                 finished, so the total can pass the limit by up to what one claim costs)
-    yes         do not ask before the LLM model is used
-    client      the LLM model's client (default: llm.get_client(), only if a file needs it)
+    yes         do not ask before the LLM is used
+    client      the LLM's client (default: llm.get_client(), only if a file needs it)
 
     A file that fails is reported and the others go on. A wrong key, no credit, or MAX_FAILED_IN_A_ROW files
     failing one after another stop the run. Raises CannotRun if the run cannot start.
@@ -656,7 +656,7 @@ def run_intake(source: Path | str, output_dir: Path | str = DEFAULT_OUT, *, verb
             except SystemExit as error:   # no key
                 raise CannotRun(str(error)) from None
         what = "This file" if len(looks) == 1 else f"{len(for_llm)} of {len(looks)} files"
-        said = (f"{what} will be sent to the LLM model over the Claude API. Estimated cost: {estimate}."
+        said = (f"{what} will be sent to the LLM over the Claude API. Estimated cost: {estimate}."
                 + (f" Limit: {_dollars(max_cost)}." if max_cost is not None else ""))
         _say(said)
         if not yes and not _agreed(said):
@@ -823,7 +823,7 @@ def _dry_run(looks: list[FileLook], n_llm: int, estimate: str) -> Run:
             if text is not None:
                 _say(f"  {label:<11}{text}")
     _say()
-    _say(f"Dry run: nothing was sent or saved. {n_llm} of {_count(len(looks), 'file')} would go to the LLM model. "
+    _say(f"Dry run: nothing was sent or saved. {n_llm} of {_count(len(looks), 'file')} would go to the LLM. "
          f"Estimated cost: {estimate}.")
     return Run(failed={look.path.name: _in_words(look.error) for look in looks if look.error is not None})
 
@@ -898,9 +898,9 @@ def _process(looks: list[FileLook], out: Path, work: Path, meter: Meter, summary
                         stopped = (f"the earlier results of {_safe(look.path.name)} could not be put back: they are "
                                    f"in {_shown(stranded)}")
                     elif _no_access(error):
-                        stopped = "the LLM model cannot be used: every other file would fail the same way"
+                        stopped = "the LLM cannot be used: every other file would fail the same way"
                     elif failed_in_a_row >= MAX_FAILED_IN_A_ROW:
-                        stopped = f"{failed_in_a_row} files for the LLM model failed one after another"
+                        stopped = f"{failed_in_a_row} files for the LLM failed one after another"
                 else:
                     seconds, calls = time.perf_counter() - start, meter.calls[before:]
                     if look.reads:
@@ -1100,8 +1100,8 @@ def main(argv: list[str] | None = None, prog: str = "python -m intake") -> int:
     parser.add_argument("--dry-run", action="store_true",
                         help="only show what each file is, its route and its estimated cost: nothing is sent or saved")
     parser.add_argument("--max-cost", type=float, metavar="DOLLARS",
-                        help="send no other file to the LLM model once this much is spent")
-    parser.add_argument("--yes", action="store_true", help="do not ask before using the LLM model, which costs money")
+                        help="send no other file to the LLM once this much is spent")
+    parser.add_argument("--yes", action="store_true", help="do not ask before using the LLM, which costs money")
     args = parser.parse_args(argv)
     try:
         run = run_intake(args.source, args.out, verbose=args.verbose, dry_run=args.dry_run, max_cost=args.max_cost,

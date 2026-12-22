@@ -1,11 +1,12 @@
-"""Building block 5 for the UB-04: rule-based checks on an extracted UB-04 claim.
+"""Rule-based checks on an extracted UB-04 claim.
 
     run_ub04_checks(claim, problems)  ->  list of Flags  (an empty list = nothing suspicious)
 
 The same design as checks.py (see there): plain Python, free and instant. A
-flag says "look at this box again" and never changes a value: the LLM model
-may have misread the form, or the claim may be printed that way. Step 6
-re-reads the flagged boxes to tell the two cases apart.
+flag says "look at this box again" and never changes a value: the LLM
+may have misread the form, or the claim may be printed that way. The blind
+re-read (reread_ub04.py) looks at the flagged boxes again to tell the two
+cases apart.
 
 The rules come from Medicare's instructions for the form: Medicare Claims
 Processing Manual, chapter 25, section 75 ("FL 69: Required. For inpatient
@@ -327,7 +328,7 @@ def check_required(claim: Ub04Claim) -> Findings:
         if value is None or value == []:  # not `if not value`: a charge of 0.00 is filled in
             yield [path], f"required box {path} is blank"
     # Not checked: FL77 "Required when a surgical procedure code is listed". Which ICD-10-PCS
-    # codes count as surgical is a judgement (a bedside intubation is in the surgical section),
+    # codes count as surgical is a judgment (a bedside intubation is in the surgical section),
     # so a blank FL77 next to a procedure is not flagged.
 
 
@@ -361,7 +362,7 @@ def _is_not_a_procedure(hcpcs: str) -> bool:
     """A CPT code from a section with no surgical procedures: diagnostic radiology (70010-74999),
     ultrasound and fluoroscopy (76000-76999), nuclear medicine imaging (78012-78999), pathology and
     laboratory (80047-89398), or evaluation and management, the visits (99202-99499). Any other
-    code (a CPT surgery code, an invasive Medicine code such as a heart catheterisation, a HCPCS
+    code (a CPT surgery code, an invasive Medicine code such as a heart catheterization, a HCPCS
     Level II or Category III code) may be a procedure."""
     if not (hcpcs.isdigit() and len(hcpcs) == 5):
         return False
@@ -520,7 +521,7 @@ def check_dates(claim: Ub04Claim) -> Findings:
 
 def check_order(claim: Ub04Claim) -> Findings:
     """FL42: "the provider must list revenue codes in ascending numeric sequence" (an outpatient bill
-    repeats a code once per service date, so equal neighbours are fine). FL39-41: "codes are shown
+    repeats a code once per service date, so equal neighbors are fine). FL39-41: "codes are shown
     in ascending numeric sequence", filled row a (39a, 40a, 41a) before row b."""
     lines = claim.service_lines
     for i in range(len(lines) - 1):

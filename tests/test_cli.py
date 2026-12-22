@@ -135,7 +135,7 @@ def test_a_batch_file_gives_each_claim_its_folder_and_row(inbox, tmp_path, capsy
 
 
 # =============================================================================
-# 2. A claim the LLM model reads: one line for each step
+# 2. A claim the LLM reads: one line for each step
 # =============================================================================
 
 
@@ -144,10 +144,10 @@ def test_a_digital_claim_step_by_step(inbox, tmp_path, capsys):
     run = run_intake(path, out, yes=True, client=Readers(CMS_DIGITAL))
     lines = lines_of(capsys.readouterr().out)
     assert lines == [
-        "This file will be sent to the LLM model over the Claude API. Estimated cost: about $0.06.",
+        "This file will be sent to the LLM over the Claude API. Estimated cost: about $0.06.",
         path.name,
         "Format digital PDF, 1 page",
-        "Route the LLM model reads it, code checks it",
+        "Route the LLM reads it, code checks it",
         "1 Sort code CMS-1500",
         "2 Read LLM every box read",
         "3 Check code no problem found",
@@ -305,7 +305,7 @@ def test_anything_but_yes_sends_and_saves_nothing(answer, inbox, tmp_path, monke
     client = Readers(CMS_SCAN)
     run = run_intake(inbox, tmp_path / "out", client=client)
     shown = capsys.readouterr()
-    said = "1 of 2 files will be sent to the LLM model over the Claude API. Estimated cost: about $0.16."
+    said = "1 of 2 files will be sent to the LLM over the Claude API. Estimated cost: about $0.16."
     assert said in shown.out and "Nothing was sent or processed." in shown.out
     assert f"{said}\nContinue? [y/N] " in shown.err  # on stderr, with what it is about (stdout: no terminal)
     assert client.asked == [] and run.results == [] and len(run.not_started) == 2
@@ -353,7 +353,7 @@ def test_a_dry_run_sends_and_saves_nothing(inbox, tmp_path, capsys):
     pages = int(ROWS[UB_SCAN]["page_count"])
     assert "Form       UB-04 (institutional claim)" in screen and "Cost       about $0.06" in screen
     total = 0.06 + 0.26 + 0.15 * (pages - 1)
-    assert f"2 of 3 files would go to the LLM model. Estimated cost: about ${total:.2f}." in screen
+    assert f"2 of 3 files would go to the LLM. Estimated cost: about ${total:.2f}." in screen
     assert not (tmp_path / "out").exists()
 
 
@@ -509,7 +509,7 @@ def test_a_key_that_does_not_work_stops_the_run(error, words, inbox, tmp_path, c
     assert main_with(client, [str(inbox), "--out", str(tmp_path / "out"), "--yes"]) == 1
     screen = capsys.readouterr().out
     assert words in screen
-    assert "Stopped: the LLM model cannot be used: every other file would fail the same way." in screen
+    assert "Stopped: the LLM cannot be used: every other file would fail the same way." in screen
     assert set(client.asked) == {claims[0]}                    # the second claim was never sent
     assert [row["decision"] for row in rows_of(tmp_path / "out")] == ["failed", "not started"]
 
@@ -535,7 +535,7 @@ def test_three_failures_in_a_row_stop_the_run(inbox, tmp_path, capsys):
     down = anthropic.APIConnectionError(request=REQUEST)
     client = Readers(*claims, errors={c: down for c in claims if c != claims[1]})     # fails, works, fails x 3
     run = run_intake(inbox, tmp_path / "out", yes=True, client=client)
-    assert "Stopped: 3 files for the LLM model failed one after another." in capsys.readouterr().out
+    assert "Stopped: 3 files for the LLM failed one after another." in capsys.readouterr().out
     assert client.asked == claims and [r.claim_id for r in run.results] == [claims[1]]
     client = Readers(*claims, errors=dict.fromkeys(claims, down))
     run = run_intake(inbox, tmp_path / "out", yes=True, client=client)

@@ -111,9 +111,10 @@ python -m generator build                               # builds data/ from conf
 python -m pytest -q tests/test_dataset.py tests/test_x12_837.py   # about 4,900 checks, incl. byte-for-byte reproducibility
 ```
 
-The rebuild is byte-for-byte on Windows, where the dataset was made. The scans and faxes are drawn from the
-digital PDFs by PDFium, with the fonts the system has (the PDFs do not embed theirs), so on Linux or macOS they
-come out slightly different. Every other file comes out the same on Linux too: the CI checks it.
+Windows is the reference platform: the dataset was made there, and the rebuild is byte-for-byte on it. The
+scans and faxes are drawn from the digital PDFs by PDFium, with the fonts the system has (the PDFs do not embed
+theirs), so on Linux or macOS they come out slightly different. Every other file comes out the same on Linux
+too: the CI checks it.
 
 Change the dev/eval split without touching any document:
 

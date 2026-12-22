@@ -1,4 +1,4 @@
-"""Tests for intake/checks.py (rule-based checks) and the Step 5 test helpers.
+"""Tests for intake/checks.py (rule-based checks) and the helpers of the checks evaluation.
 
 Most tests start from a correct dev claim, break ONE thing, and expect exactly
 that check to fire, pointing at the right box. Then two tests over all dev
@@ -9,7 +9,7 @@ import json
 
 import pytest
 
-from evals.step5_run_checks import final_path, plausible_swaps
+from evals.checks_eval import final_path, plausible_swaps
 from intake.checks import CHECKS, STATES, Flag, run_checks, touches, valid_npi
 from intake.config import dev_cms1500_claim_ids, ground_truth_path, manifest
 from intake.normalize import Problem
@@ -190,7 +190,7 @@ def test_self_means_the_same_person():
 
 
 @pytest.mark.parametrize("box1, payer, ok", [
-    ("CHAMPVA", "UNITEDHEALTHCARE", False),            # the most common box 1 misread in Step 4
+    ("CHAMPVA", "UNITEDHEALTHCARE", False),            # the most common box 1 misread in model selection
     ("GROUP HEALTH PLAN", "CHAMPVA - VHA OFFICE OF COMMUNITY CARE", False),
     ("CHAMPVA", "VHA OFFICE OF COMMUNITY CARE", True),
     ("TRICARE", "TRICARE EAST REGION (HUMANA MILITARY)", True),
@@ -318,7 +318,7 @@ def test_every_planted_issue_in_an_extracted_box_is_found():
 
 
 # =============================================================================
-# 5. Step 5 test helpers
+# 5. Helpers of the checks evaluation
 # =============================================================================
 
 

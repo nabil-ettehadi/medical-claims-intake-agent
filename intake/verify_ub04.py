@@ -1,4 +1,4 @@
-"""Building block 7a for the UB-04: independent evidence for every value.
+"""Verification for the UB-04: independent evidence for every value.
 
 The same design as verify.py for the CMS-1500 (read its docstring first): many
 values cannot break any rule, so every value gets a second, independent
@@ -7,7 +7,7 @@ reading, and the two are compared.
     digital PDF   the text layer: code reads the typed text in each box, by
                   position (form_layout_ub04.py section 3): free
     scan or fax   no text layer: a second blind reading of EVERY box, from
-                  close-ups, with the questions of the Step 6 re-read
+                  close-ups, with the questions of the blind re-read
                   (reread_ub04.py)
 
     verify(client, claim_id)        ->  Evidence (a whole second claim)
@@ -55,7 +55,7 @@ def _filled(items: list[dict]) -> list[dict]:
 
 
 def read_text_layer(pdf) -> RawUb04Claim:
-    """The claim as typed on a digital PDF, read by position: no LLM model involved. NoTypedText if nothing on
+    """The claim as typed on a digital PDF, read by position: no LLM involved. NoTypedText if nothing on
     it is typed in Courier."""
     runs = typed_runs(pdf)
     if not runs:
@@ -99,12 +99,12 @@ def read_text_layer(pdf) -> RawUb04Claim:
 # =============================================================================
 # 2. The second reading of a scanned or faxed claim
 # =============================================================================
-# The questions of the Step 6 re-read, asked about every box: each header box,
+# The questions of the blind re-read, asked about every box: each header box,
 # each list as a whole ("every filled slot, in order", as the first reading is
 # asked), FL78 and FL79 one by one (two boxes), and every column of the
 # service-line table, page by page, all 22 rows with their printed numbers.
 #
-# A few requests, not one: before the LLM model writes, the API compiles the
+# A few requests, not one: before the LLM writes, the API compiles the
 # answer schema into a grammar, and refuses one above a size limit ("The
 # compiled grammar is too large", see raw_schema_ub04.py). Even the boxes
 # outside the service-line table are too many for one request. So two requests

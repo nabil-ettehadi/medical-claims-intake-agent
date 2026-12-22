@@ -1,6 +1,6 @@
 # Review: claim_0084
 
-1 item(s) to check. Values with low confidence: 11.
+1 item to check. Values with low confidence: 11.
 
 ## 1. claim problem: Line charges add up to the total (FL47): line charges add up to 21340.32, but the total is 21340.23
 

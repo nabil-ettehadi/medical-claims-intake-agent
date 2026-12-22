@@ -1,17 +1,17 @@
-"""Step 6: does the blind re-read fix misreads, and does it ever do harm?
+"""Re-read evaluation: does the blind re-read fix misreads, and does it ever do harm?
 
-    python -m evals.step6_run_reread previews   # close-ups of a digital, a scanned and a faxed claim (free)
-    python -m evals.step6_run_reread estimate   # what the paid run will cost (free)
-    python -m evals.step6_run_reread run        # re-read every flagged claim read (COSTS MONEY)
-    python -m evals.step6_run_reread report     # results/step6_dev_reread.md (free)
+    python -m evals.reread_eval previews   # close-ups of a digital, a scanned and a faxed claim (free)
+    python -m evals.reread_eval estimate   # what the paid run will cost (free)
+    python -m evals.reread_eval run        # re-read every flagged claim read (COSTS MONEY)
+    python -m evals.reread_eval report     # results/reread_dev.md (free)
 
-What is re-read: every claim read that the checks (Step 5) flag, in the
-saved Step 4 runs that read a picture of the page (pdf and image views, all
+What is re-read: every claim read that the rule checks flag, in the saved
+model-selection runs that read a picture of the page (pdf and image views, all
 three models, low and medium effort). Their first readings hold real
 misreads, and also the errors really printed on the claims. The re-read
 itself always uses the chosen setup: Opus 5.5 at low effort.
 
-Two tests, with the success criteria fixed before running:
+Two tests, with these success criteria:
   A  The chosen setup's own flags (opus_pdf_low). Each flagged value is
      printed on the claim as read, so each must be CONFIRMED.
   B  Every flagged claim read. How many misreads get fixed (reported), and
@@ -22,7 +22,7 @@ Two tests, with the success criteria fixed before running:
      a person, and never replaces one.
 
 Every command first checks that the saved results still describe today's
-code (the Step 4 runs, and the re-read setup), and refuses them otherwise.
+code (the model-selection runs, and the re-read setup), and refuses them otherwise.
 """
 
 import argparse
@@ -39,8 +39,8 @@ from types import SimpleNamespace
 import anthropic
 
 from evals.evaluate import score_claim
-from evals.step4_run_eval import RESULTS_DIR, STEP4_DIR, check_run, check_setup, git_commit
-from evals.step5_run_checks import flags_of_record
+from evals.model_selection import RESULTS_DIR, MODEL_SELECTION_DIR, check_run, check_setup, git_commit
+from evals.checks_eval import flags_of_record
 from intake.checks import CHECKS, UNREADABLE, Flag
 from intake.config import DEFAULT_EFFORT, MODEL, OUTPUT_DIR, PRICES_PER_MTOK, dev_cms1500_claim_ids, pdf_path
 from intake.crops import crop_box, is_scanned
@@ -51,7 +51,7 @@ from intake.reread import (MISSING, SYSTEM_PROMPT, every_question_plans, fingerp
                            plan_items, plan_reread, prompt_fingerprint, question_routes, reread_claim)
 from intake.schema import Cms1500Claim, load_answer_key
 
-STEP6_DIR = OUTPUT_DIR / "step6"
+REREAD_EVAL_DIR = OUTPUT_DIR / "reread_eval"
 REREAD_VIEWS = ("pdf", "image")  # the runs that read a picture of the page
 CHOSEN_RUN = "opus_pdf_low"      # the chosen setup: Test A
 EFFORT = DEFAULT_EFFORT          # the re-read uses the chosen setup: Opus 5.5, low effort
@@ -59,7 +59,7 @@ EFFORT = DEFAULT_EFFORT          # the re-read uses the chosen setup: Opus 5.5, 
 
 # The request fingerprint covers what the prompt fingerprint does not: the
 # close-ups (which part of the page, at what dpi, the pixels), max_tokens, the
-# fallback setting, and which box each flagged value sends the LLM model to. It
+# fallback setting, and which box each flagged value sends the LLM to. It
 # is taken on made-up flags that ask every kind of question the re-read can ask,
 # for a digital and a faxed claim (their close-ups have different margins),
 # through plan_reread: the function reread_claim sends.
@@ -77,23 +77,23 @@ def setup() -> dict:
 def check_saved() -> None:
     """Stop if the saved re-reads were made with another re-read setup than today's,
     or if there are saved re-reads but no record of the setup that made them."""
-    settings_path = STEP6_DIR / "settings.json"
+    settings_path = REREAD_EVAL_DIR / "settings.json"
     if settings_path.exists():
-        check_setup("outputs/step6", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], setup(),
+        check_setup("outputs/reread_eval", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], setup(),
                     "Its re-reads no longer describe this code: move the folder away and run them again.")
-    elif any(STEP6_DIR.glob("rereads/*/*.json")):
-        raise SystemExit("outputs/step6 has saved re-reads but no settings.json: nobody can tell which setup "
+    elif any(REREAD_EVAL_DIR.glob("rereads/*/*.json")):
+        raise SystemExit("outputs/reread_eval has saved re-reads but no settings.json: nobody can tell which setup "
                          "made them. Move the folder away and run them again.")
 
 
 # =============================================================================
-# 1. What to re-read: the flagged claim reads of the saved Step 4 runs
+# 1. What to re-read: the flagged claim reads of the saved model-selection runs
 # =============================================================================
 
 
 @dataclass
 class Job:
-    run: str            # the Step 4 run that made the first reading, e.g. haiku_pdf_low
+    run: str            # the model-selection run that made the first reading, e.g. haiku_pdf_low
     claim_id: str
     record: dict        # that run's saved result for this claim
     flags: list[Flag]
@@ -104,11 +104,11 @@ class Job:
 
 
 def saved_runs() -> dict[str, dict[str, dict]]:
-    """The saved Step 4 runs that read a picture of the page: run name -> its saved records by claim id.
+    """The saved model-selection runs that read a picture of the page: run name -> its saved records by claim id.
     The first readings must still describe today's code (check_run)."""
-    runs = [d for d in sorted(STEP4_DIR.iterdir()) if d.is_dir() and d.name.split("_")[1] in REREAD_VIEWS]
+    runs = [d for d in sorted(MODEL_SELECTION_DIR.iterdir()) if d.is_dir() and d.name.split("_")[1] in REREAD_VIEWS]
     if not any(d.name == CHOSEN_RUN for d in runs):
-        raise SystemExit(f"The Step 4 runs are missing from {STEP4_DIR}: run Step 4 first.")
+        raise SystemExit(f"The model-selection runs are missing from {MODEL_SELECTION_DIR}: run them first.")
     return {run_dir.name: check_run(run_dir)[1] for run_dir in runs}
 
 
@@ -125,7 +125,7 @@ def flagged_jobs(runs: dict[str, dict[str, dict]] | None = None) -> list[Job]:
 
 
 def saved_path(job: Job, folder: str = "rereads") -> Path:
-    return STEP6_DIR / folder / job.run / f"{job.claim_id}.json"
+    return REREAD_EVAL_DIR / folder / job.run / f"{job.claim_id}.json"
 
 
 def up_to_date(job: Job) -> bool:
@@ -173,7 +173,7 @@ PREVIEW_BOXES = ["1a", "21", "33", "24:charges", "24:diagnosis_pointers"]
 
 
 def cmd_previews(_args) -> None:
-    folder = STEP6_DIR / "previews"
+    folder = REREAD_EVAL_DIR / "previews"
     folder.mkdir(parents=True, exist_ok=True)
     for claim_id, kind in PREVIEW_CLAIMS.items():
         pdf = pdf_path(claim_id)
@@ -236,7 +236,7 @@ def run_one(client, job: Job) -> str:
             anthropic.PermissionDeniedError, anthropic.NotFoundError):
         raise  # our request or key is wrong: every call would fail the same way, so stop
     except anthropic.APIError as error:
-        with _print_lock, (STEP6_DIR / "api_errors.jsonl").open("a", encoding="utf-8") as f:
+        with _print_lock, (REREAD_EVAL_DIR / "api_errors.jsonl").open("a", encoding="utf-8") as f:
             f.write(json.dumps({"run": job.run, "claim_id": job.claim_id, "error": type(error).__name__,
                                 "message": str(error), "time": datetime.now().isoformat(timespec="seconds")}) + "\n")
         return f"{job.run}/{job.claim_id}  API ERROR, will be retried: {type(error).__name__}"
@@ -260,15 +260,15 @@ def run_one(client, job: Job) -> str:
 
 
 def cmd_run(args) -> None:
-    settings_path = STEP6_DIR / "settings.json"
+    settings_path = REREAD_EVAL_DIR / "settings.json"
     now = setup()
     if settings_path.exists():  # resuming: same setup only
-        check_setup("outputs/step6", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], now,
+        check_setup("outputs/reread_eval", json.loads(settings_path.read_text(encoding="utf-8"))["setup"], now,
                     "Move it away to start over; never mix two setups in one result.")
-    elif any(STEP6_DIR.glob("rereads/*/*.json")):
+    elif any(REREAD_EVAL_DIR.glob("rereads/*/*.json")):
         check_saved()  # saved re-reads without a settings.json: refuse
     else:
-        STEP6_DIR.mkdir(parents=True, exist_ok=True)
+        REREAD_EVAL_DIR.mkdir(parents=True, exist_ok=True)
         settings_path.write_text(json.dumps({"setup": now, "git_commit": git_commit(),
                                              "started": datetime.now().isoformat(timespec="seconds")}, indent=2),
                                  encoding="utf-8")
@@ -292,7 +292,7 @@ def cmd_run(args) -> None:
         except BaseException:
             pool.shutdown(cancel_futures=True)
             raise
-    print("\nNext: python -m evals.step6_run_reread report")
+    print("\nNext: python -m evals.reread_eval report")
 
 
 class ReplayClient:
@@ -312,7 +312,7 @@ class ReplayClient:
 def cmd_redecide(_args) -> None:
     """Re-apply the decision rules to the saved answers, after a fix to the decision code.
 
-    The LLM model's answers are what was measured; the decisions are plain code.
+    The LLM's answers are what was measured; the decisions are plain code.
     Replaying the saved answers gives the decisions the current code makes,
     without a new API call (and without a new, different sample).
     """
@@ -420,7 +420,7 @@ READERS = ["haiku", "sonnet", "opus"]
 
 def cmd_report(_args) -> None:
     check_saved()
-    settings = json.loads((STEP6_DIR / "settings.json").read_text(encoding="utf-8"))
+    settings = json.loads((REREAD_EVAL_DIR / "settings.json").read_text(encoding="utf-8"))
     runs = saved_runs()
     jobs = flagged_jobs(runs)
     saved = {(j.run, j.claim_id): current(j) for j in jobs if up_to_date(j)}  # decided by today's code
@@ -429,16 +429,16 @@ def cmd_report(_args) -> None:
     errors = [s for s in saved.values() if s["error"]]
 
     lines = [
-        "# Step 6: blind re-read of flagged boxes, on the dev set",
+        "# Blind re-read of flagged boxes, on the dev set",
         "",
-        "When a check flags a box, the LLM model reads close-ups of just the flagged boxes once more, **blind**: "
+        "When a check flags a box, the LLM reads close-ups of just the flagged boxes once more, **blind**: "
         "it is never told the first reading, the check, or why. Code then decides, flag by flag: the same "
         "value again is **confirmed** (a person still reviews it), a new value that passes the check is "
         "**changed** (kept with the first reading, lower confidence), a new value that still fails is "
-        "**unstable** (a person decides). One round only, never a loop.",
+        "**unstable** (a person decides). Bounded to one round, so cost and behavior stay predictable.",
         "",
         f"Re-read setup: {settings['setup']['model']}, {settings['setup']['effort']} effort, prompt fingerprint "
-        f"{settings['setup']['prompt_fingerprint']}. Generated by `python -m evals.step6_run_reread report` "
+        f"{settings['setup']['prompt_fingerprint']}. Generated by `python -m evals.reread_eval report` "
         f"on {datetime.now():%Y-%m-%d}.",
     ]
     if missing:
@@ -462,7 +462,7 @@ def cmd_report(_args) -> None:
     wrongly_fixed = sum(g.result == "wrongly fixed" for g in printed)
     correct_changed = sum(g.correct_changed for g in graded)
     lines += ["", "## Test B: every flagged claim read in the saved runs", "",
-              f"{len(saved)} flagged claim reads from the {len(runs)} saved Step 4 runs that read a picture "
+              f"{len(saved)} flagged claim reads from the {len(runs)} saved model-selection runs that read a picture "
               "of the page (pdf and image views; Haiku 5.5, Sonnet 5.5 and Opus 5.5; low and medium effort). The "
               f"first readings come from those runs; the re-read is always {settings['setup']['model']}. "
               f"{len(graded)} flags in all: {len(misreads)} on misread values, {len(printed)} on values read "
@@ -530,13 +530,13 @@ def cmd_report(_args) -> None:
               f"- Re-reads that failed (no usable answer, so every flag went to a person): {len(errors)}."]
     markdown = "\n".join(lines) + "\n"
     RESULTS_DIR.mkdir(exist_ok=True)
-    (RESULTS_DIR / "step6_dev_reread.md").write_text(markdown, encoding="utf-8", newline="\n")
+    (RESULTS_DIR / "reread_dev.md").write_text(markdown, encoding="utf-8", newline="\n")
     print(markdown)
-    print(f"Saved step6_dev_reread.md to {RESULTS_DIR}")
+    print(f"Saved reread_dev.md to {RESULTS_DIR}")
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Step 6: blind re-read of flagged boxes, on the dev set.")
+    parser = argparse.ArgumentParser(description="Blind re-read of flagged boxes, on the dev set.")
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("previews", help="close-ups of a digital, a scanned and a faxed claim (free)")
     commands.add_parser("estimate", help="what the paid run will cost (free)")
@@ -544,7 +544,7 @@ def main() -> None:
     run.add_argument("--workers", type=int, default=4, help="re-reads at the same time")
     run.add_argument("--limit", type=int, help="only the first N (a cheap first check)")
     commands.add_parser("redecide", help="apply the current decision code to the saved answers (free, no API)")
-    commands.add_parser("report", help="grade the re-reads, write results/step6_dev_reread.md (free)")
+    commands.add_parser("report", help="grade the re-reads, write results/reread_dev.md (free)")
     args = parser.parse_args()
     {"previews": cmd_previews, "estimate": cmd_estimate, "run": cmd_run, "redecide": cmd_redecide,
      "report": cmd_report}[args.command](args)

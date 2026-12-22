@@ -1,17 +1,17 @@
-"""Step 2: check the schema against the answer keys. No API calls, free.
+"""Check the output schema against the answer keys. No API calls, free.
 
 Run from the repo root:
-    python -m evals.step2_schema
+    python -m evals.schema_check
 
 It does four things:
-  1. Saves the schema twice to outputs/step2/: as Pydantic writes it, and as
-     the SDK would send it to an LLM model, and checks it stays within the API's structured-output limits.
+  1. Saves the schema twice to outputs/schema_check/: as Pydantic writes it, and as
+     the SDK would send it to an LLM, and checks it stays within the API's structured-output limits.
   2. Loads every dev CMS-1500 answer key through the schema. If one fails,
-     the SCHEMA is wrong (the answer keys are the reference), so we fix it.
+     the SCHEMA is wrong (the answer keys are the reference).
   3. Checks nothing is lost on the way: each value that comes out of the
      schema must equal the value in the answer key.
   4. Counts the values per claim (the "fields" that evaluate.py grades) and
-     prints one claim, flattened, so you can see what we'll compare.
+     prints one claim, flattened: the paths and values that get compared.
 """
 
 import json
@@ -30,12 +30,12 @@ EXAMPLE_CLAIM = "claim_0006"
 # Comparing two nested JSON objects is easiest when both are flattened into
 # one level of "path -> value" pairs:
 #     {"patient": {"name": {"last": "HUSSAIN"}}}  ->  {"patient.name.last": "HUSSAIN"}
-# flatten() lives in intake/claim_paths.py (the agent uses it too); evaluate.py (Step 4) grades these paths.
+# flatten() lives in intake/claim_paths.py (the agent uses it too); evaluate.py grades these paths.
 
 # =============================================================================
-# 2. Save the schema (as an LLM model would see it) and check the API limits
+# 2. Save the schema (as an LLM would see it) and check the API limits
 # =============================================================================
-# The API compiles the schema into a grammar that constrains the LLM model's output.
+# The API compiles the schema into a grammar that constrains the LLM's output.
 # Its documented limits per request (Dec 2026):
 #   - at most 16 fields with a union type ("anyOf", e.g. "number OR null")
 #   - at most 24 optional fields (fields not listed as "required")
@@ -60,7 +60,7 @@ def count_limited_fields(api_schema: dict) -> tuple[list[str], list[str]]:
 
 
 def save_schemas() -> None:
-    out_dir = OUTPUT_DIR / "step2"
+    out_dir = OUTPUT_DIR / "schema_check"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     pydantic_schema = Cms1500Claim.model_json_schema()

@@ -25,7 +25,7 @@ from intake.schema import load_answer_key
 from intake.schema_ub04 import load_ub04_answer_key
 from tests.fake_readers import ReaderFake, message, printed
 from tests.pictures import measured_pictures
-from tests.test_setups import PROMPTS, STEP4_REQUESTS, STEP6_REQUEST, STEP7_REQUEST
+from tests.test_setups import PROMPTS, EXTRACTION_REQUESTS, REREAD_REQUEST, SECOND_READING_REQUEST
 
 ROWS = manifest()
 URL = "https://api.anthropic.com/v1/messages"
@@ -112,8 +112,8 @@ def test_the_run_takes_every_cms1500_claim_before_the_ub04_claims_in_list_order(
                [c for c in claim_ids if ROWS[c]["form_type"] == form]
 
 
-# The UB-04 requests the dev runs of the chosen setup were made with (outputs/step4_ub04/opus_image_low,
-# step6_ub04, step7_ub04: their settings.json record exactly these, checked 2026-12-17).
+# The UB-04 requests the dev runs of the chosen setup were made with (outputs/model_selection_ub04/opus_image_low,
+# reread_eval_ub04, review_eval_ub04: their settings.json record exactly these, checked 2026-12-17).
 UB04_FINGERPRINTS = {
     "extraction prompt_fingerprint": "1a8ad947a046", "extraction request_fingerprint": "8159dc28a69b",
     "re-read prompt_fingerprint": "1189ddb2a15c", "re-read request_fingerprint": "344c2062c461",
@@ -123,7 +123,7 @@ UB04_FINGERPRINTS = {
 
 def test_the_eval_sends_the_requests_of_the_setups_chosen_on_dev(real_setup):
     s = real_setup
-    assert s[f"{CMS1500} extraction request_fingerprint"] == STEP4_REQUESTS[(MODEL, "pdf", "low")]
+    assert s[f"{CMS1500} extraction request_fingerprint"] == EXTRACTION_REQUESTS[(MODEL, "pdf", "low")]
     assert s[f"{CMS1500} extraction prompt_fingerprint"] == PROMPTS["extractor"]
     assert s[f"{CMS1500} re-read prompt_fingerprint"] == s[f"{CMS1500} second reading prompt_fingerprint"] \
         == PROMPTS["reread"]
@@ -140,8 +140,8 @@ def test_the_eval_sends_the_requests_of_the_setups_chosen_on_dev(real_setup):
 def test_the_eval_sends_the_page_pictures_of_the_setups_chosen_on_dev(real_setup):
     """The requests with page pictures: the CMS-1500 re-read and second reading, and every UB-04 request."""
     s = real_setup
-    assert s[f"{CMS1500} re-read request_fingerprint"] == STEP6_REQUEST
-    assert s[f"{CMS1500} second reading request_fingerprint"] == STEP7_REQUEST
+    assert s[f"{CMS1500} re-read request_fingerprint"] == REREAD_REQUEST
+    assert s[f"{CMS1500} second reading request_fingerprint"] == SECOND_READING_REQUEST
     assert {key: s[f"{UB04} {key}"] for key in UB04_FINGERPRINTS} == UB04_FINGERPRINTS
 
 
@@ -491,7 +491,7 @@ def test_a_planted_issue_no_check_looks_for_is_counted_apart(tmp_path, monkeypat
     assert (m["n"]["planted in scope"], m["n"]["planted a check can see"], m["n"]["planted to a person"]) == (1, 0, 0)
     assert not x12_run_dev.passed(m) and x12_run_dev.passed_checkable(m)
     assert m["planted_rows"] == ["| claim_0005 | invalid_diagnosis_code | `diagnosis_codes[0]` | "
-                                 "MISSED (no check looks for this) |"]
+                                 "out of intake scope (code-list or billing rule; no check looks for it) |"]
     assert "| Planted issues a check can see, to a person | 0 of 0 |" in x12_run_dev.summary_table(m, checkable=True)
     assert len(x12_run_dev.summary_table(m)) + 1 == len(x12_run_dev.summary_table(m, checkable=True))
 
@@ -540,7 +540,21 @@ def test_the_claims_sent_to_a_person_have_one_row_each(tmp_path):
     section = lines[lines.index("## Claims sent to a person"):lines.index("## Every wrong value in the output")]
     rows = [line for line in section if line.startswith(f"| {UB_SCAN} |")]
     assert len(rows) == 1
-    assert "| 2 reading doubt | a second reading disagrees (x2) | low |" in rows[0]
+    assert "| 2 reading doubts | a second reading disagrees (x2) | low |" in rows[0]
+
+
+def test_a_long_reason_is_cut_at_a_word_and_a_count_has_its_plural():
+    npi = ("NPI has 10 digits and a valid check digit: 2069706450 is not a valid NPI (10 digits with a correct "
+           "check digit)")
+    assert final_eval._cut(npi) == ("NPI has 10 digits and a valid check digit: 2069706450 is not a valid NPI "
+                                    "(10 digits with a correct…")
+    changed = "changed by the re-read: the first reading was admitting_diagnosis = 'S01.81XA', type_of_bill = '0131'"
+    assert final_eval._cut(changed) == ("changed by the re-read: the first reading was admitting_diagnosis = "
+                                        "'S01.81XA', type_of_bill…")
+    assert final_eval._cut("a second reading disagrees") == "a second reading disagrees"
+    assert final_eval._cut("x" * 99 + " " + "y" * 50) == "x" * 99 + "…"
+    assert (final_eval._plural(1, "reading doubt"), final_eval._plural(19, "reading doubt")) == (
+        "1 reading doubt", "19 reading doubts")
 
 
 def test_a_claim_with_a_printed_error_and_a_wrong_value_is_named_as_both(tmp_path):

@@ -1,6 +1,6 @@
-"""The RAW schemas of a UB-04: what the LLM model returns, every value as printed.
+"""The RAW schemas of a UB-04: what the LLM returns, every value as printed.
 
-    PDF --(LLM model, 2 calls)--> RawUb04Header + RawUb04Lines --(code converts)--> Ub04Claim (schema_ub04.py)
+    PDF --(LLM, 2 calls)--> RawUb04Header + RawUb04Lines --(code converts)--> Ub04Claim (schema_ub04.py)
                                   "090926"                                          "2026-09-09"
                                   "S0181XA"                                         "S01.81XA"
                                   "38" + "88"                                       38.88
@@ -17,7 +17,7 @@ The same rules as the CMS-1500's raw schema (raw_schema.py, see there why):
 
 Two differences, both forced by the size of the UB-04:
 
-  1. Two schemas, two calls. Before the LLM model writes, the API compiles the
+  1. Two schemas, two calls. Before the LLM writes, the API compiles the
      schema into a grammar that holds its output to the schema, and it
      refuses a grammar above an internal size limit ("The compiled grammar is
      too large"). One schema with every UB-04 value we read is above it, in
@@ -31,7 +31,7 @@ Two differences, both forced by the size of the UB-04:
      api_schema() writes each list's item object in place of its $ref. Only
      the items of a list are objects.
 
-Class docstrings and field descriptions are part of the schemas the LLM model
+Class docstrings and field descriptions are part of the schemas the LLM
 reads, so they are written as instructions to it.
 """
 

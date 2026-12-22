@@ -1,17 +1,17 @@
-"""Step 4 for the UB-04: run the extractor on every dev UB-04 claim and score it.
+"""Model selection for the UB-04: run the extractor on every dev UB-04 claim and score it.
 
-The same harness as step4_run_eval.py (the CMS-1500's), for the UB-04
+The same harness as model_selection.py (the CMS-1500's), for the UB-04
 extractor, which reads each claim in two calls (extractor_ub04.py). Its runs
-are saved apart, in outputs/step4_ub04/, and its summary in
-results/step4_ub04_dev_summary.md and .csv: each form gets its own choice of
+are saved apart, in outputs/model_selection_ub04/, and its summary in
+results/model_selection_ub04_dev.md and .csv: each form gets its own choice of
 model, view and effort.
 
-    python -m evals.step4_run_eval_ub04 run opus_pdf_low --model claude-opus-5-5 --view pdf --effort low
-    python -m evals.step4_run_eval_ub04 score opus_pdf_low                  # free, repeat any time
-    python -m evals.step4_run_eval_ub04 compare opus_pdf_low haiku_pdf_low  # free
-    python -m evals.step4_run_eval_ub04 summary                             # free: every run
+    python -m evals.model_selection_ub04 run opus_pdf_low --model claude-opus-5-5 --view pdf --effort low
+    python -m evals.model_selection_ub04 score opus_pdf_low                  # free, repeat any time
+    python -m evals.model_selection_ub04 compare opus_pdf_low haiku_pdf_low  # free
+    python -m evals.model_selection_ub04 summary                             # free: every run
 
-run      extracts every dev UB-04 claim and saves EVERYTHING to outputs/step4_ub04/<run>/:
+run      extracts every dev UB-04 claim and saves EVERYTHING to outputs/model_selection_ub04/<run>/:
            settings.json        model, view, effort, prompt and request fingerprints
                                 (both calls), git commit, date
            claims/<id>.json     raw values, final claim, problems, tokens, cost and
@@ -56,7 +56,7 @@ from evals.evaluate import (
     UB04_FIELD_GROUPS, UB04_GROUP_ORDER, ClaimScore, Tally, blank_reader_baseline, breakdown, compare_runs,
     field_group, field_type, score_claim,
 )
-from evals.step4_run_eval import (
+from evals.model_selection import (
     EFFORTS, MODEL_NAMES, RESULTS_DIR, SUBSETS, _complete, _incomplete_note, _order, _rate, _short, _table,
     capture, check_comparable, check_setup, choose, git_commit, pooled_by_model,
 )
@@ -72,19 +72,19 @@ from intake.normalize_ub04 import printed_as, raw_flat_of, to_ub04_claim
 from intake.raw_schema_ub04 import RawUb04Claim
 from intake.schema_ub04 import load_ub04_answer_key
 
-STEP4_UB04_DIR = OUTPUT_DIR / "step4_ub04"
+MODEL_SELECTION_UB04_DIR = OUTPUT_DIR / "model_selection_ub04"
 VIEWS = ["pdf", "image"]  # the views that read scanned claims too
 FORM = "UB-04"
 
 # =============================================================================
 # 1. Run settings: what a number means
 # =============================================================================
-# As in step4_run_eval.py, every run stores its setup, and a run is resumed or
+# As in model_selection.py, every run stores its setup, and a run is resumed or
 # reported only while today's code would send the same requests.
 
 
 def prompt_fingerprint() -> str:
-    """A short hash of everything the LLM model is told, in both calls: the
+    """A short hash of everything the LLM is told, in both calls: the
     system prompt, and each call's instruction and schema (field descriptions
     are instructions too). Change one word and the fingerprint changes."""
     calls = {call: [instruction, RAW_JSON_SCHEMAS[call]] for call, (_, instruction) in CALLS.items()}
@@ -129,7 +129,7 @@ def _log_api_error(run_dir: Path, claim_id: str, error: anthropic.APIError) -> f
 def run_one(client, claim_id: str, setup: dict, run_dir: Path) -> str:
     """Extract one claim (two calls) and save the result. Returns a one-line progress message.
 
-    Three outcomes, as in step4_run_eval.run_one:
+    Three outcomes, as in model_selection.run_one:
       ok         a claim came back: saved and scored later
       failed     a reply was unusable (cut off, refused, invalid): saved and
                  counted as a failure, with the cost of both calls
@@ -182,13 +182,13 @@ def run_one(client, claim_id: str, setup: dict, run_dir: Path) -> str:
 
 def estimated_cost(model: str) -> float:
     """A rough cost per claim before running: ~15,300 tokens in and ~2,700 out for the two calls
-    (the averages of the two claims of the Step 3 trial)."""
+    (the averages of the two trial claims of extract_one_ub04.py)."""
     price_input, price_output = PRICES_PER_MTOK[model]
     return (15_300 * price_input + 2_700 * price_output) / 1_000_000
 
 
 def cmd_run(args) -> None:
-    run_dir = STEP4_UB04_DIR / args.run
+    run_dir = MODEL_SELECTION_UB04_DIR / args.run
     setup = run_setup(args.view, args.effort, args.model)
 
     # Resuming? Then the setup must be the same as when the run started.
@@ -232,7 +232,7 @@ def cmd_run(args) -> None:
             pool.shutdown(cancel_futures=True)  # stop the claims not started yet
             raise
 
-    print(f"\nNext: python -m evals.step4_run_eval_ub04 score {args.run}")
+    print(f"\nNext: python -m evals.model_selection_ub04 score {args.run}")
 
 
 # =============================================================================
@@ -243,7 +243,7 @@ def cmd_run(args) -> None:
 def check_run(run_dir: Path) -> tuple[dict, dict[str, dict]]:
     """(settings, saved records by claim id) of a UB-04 run that still describes today's code.
 
-    The two free checks of step4_run_eval.check_run: the run's setup (prompts
+    The two free checks of model_selection.check_run: the run's setup (prompts
     and requests) must be the one today's code uses, and today's
     normalize_ub04.py must convert every saved reading into exactly the final
     claim and problems that were saved.
@@ -312,7 +312,7 @@ def build_report(run_name: str, settings: dict, records: dict, scores: dict[str,
     out = []
     say = out.append
 
-    say(f"=== Step 4 evaluation, UB-04: {run_name} ===")
+    say(f"=== Model selection run, UB-04: {run_name} ===")
     say(f"Setup: {setup['model']} | view {setup['view']} | effort {setup['effort']} | "
         f"prompt {setup['prompt_fingerprint']} | request {setup['request_fingerprint']} | "
         f"code {settings['git_commit']} | started {settings['started']}")
@@ -337,7 +337,8 @@ def build_report(run_name: str, settings: dict, records: dict, scores: dict[str,
     say(f"  Printed values correct    {str(total.printed):<22} boxes with something printed: THE main number")
     say(f"  All values correct        {str(total.all_values):<22} also counts blank boxes left blank")
     say(f"  Blank-box baseline        {str(baseline):<22} an extractor that leaves EVERY box blank")
-    say(f"  Invented values           {total.invented:<22} a value written where the form is blank")
+    say(f"  Hallucinated values       {total.invented:<22} a value written where the form is blank, or for a line "
+        "that does not exist")
     say(f"  Perfect claims            {f'{perfect}/{len(claim_ids)}':<22} every value right "
         "(failed or not run = not perfect)")
     say(f"  Service-line count wrong  {len(line_count_wrong):<22} claims (a wrong count shifts every later line)")
@@ -424,7 +425,7 @@ def write_wrong_values(path: Path, scores: dict[str, ClaimScore]) -> None:
 
 
 def cmd_score(args) -> None:
-    run_dir = STEP4_UB04_DIR / args.run
+    run_dir = MODEL_SELECTION_UB04_DIR / args.run
     settings, records, scores = load_run(run_dir)
     report = build_report(args.run, settings, records, scores, api_errors(run_dir))
     print("\n".join(report))
@@ -439,8 +440,8 @@ def cmd_score(args) -> None:
 
 
 def cmd_compare(args) -> None:
-    settings_a, records_a, a = load_run(STEP4_UB04_DIR / args.run_a)
-    settings_b, records_b, b = load_run(STEP4_UB04_DIR / args.run_b)
+    settings_a, records_a, a = load_run(MODEL_SELECTION_UB04_DIR / args.run_a)
+    settings_b, records_b, b = load_run(MODEL_SELECTION_UB04_DIR / args.run_b)
     both = sorted(a.keys() & b.keys())
     if not both:
         raise SystemExit(f"Runs '{args.run_a}' and '{args.run_b}' have no extracted claim in common: "
@@ -482,7 +483,7 @@ def subset_claims(subset: str) -> list[str]:
 
 def run_summary(run_dir: Path) -> list[dict]:
     """The averages for one run: one row per claim subset (scanned, digital, all).
-    The rows have the keys of step4_run_eval.run_summary, so its selection rule applies as it is."""
+    The rows have the keys of model_selection.run_summary, so its selection rule applies as it is."""
     settings, records, scores = load_run(run_dir)
     setup = settings["setup"]
     errors = api_errors(run_dir)
@@ -517,7 +518,7 @@ def run_summary(run_dir: Path) -> list[dict]:
             "value_accuracy": printed.rate,  # pooled over all printed values (micro average)
             "avg_claim_accuracy": statistics.mean(map(claim_accuracy, sub_scores.values())) if sub_scores else nan,
             "perfect_claims": sum(s.perfect for s in sub_scores.values()),
-            "invented_values": sum(v.invented for v in values),
+            "hallucinated_values": sum(v.invented for v in values),
             "line_count_wrong": sum(not s.lines_match for s in sub_scores.values()),
             "avg_cost": statistics.mean(r["cost"] for r in rec) if rec else nan,
             "total_cost": sum(r["cost"] for r in rec),
@@ -529,7 +530,7 @@ def run_summary(run_dir: Path) -> list[dict]:
             "avg_output_tokens": statistics.mean(r["output_tokens"] for r in rec) if rec else nan,
             "calls_made": len(calls),
             "calls_with_thinking": sum(c["thinking"] for c in calls),
-            # wrong PRINTED values by field, for the pooled table (invented values are counted on their own)
+            # wrong PRINTED values by field, for the pooled table (hallucinated values are counted on their own)
             "_errors": Counter(field_type(v.path) for v in values if v.printed and not v.correct),
         })
     return rows
@@ -537,7 +538,7 @@ def run_summary(run_dir: Path) -> list[dict]:
 
 def _subset_table(rows: list[dict]) -> list[str]:
     lines = [
-        "| Model | View | Effort | Value accuracy | Avg claim accuracy | Perfect claims | Invented values "
+        "| Model | View | Effort | Value accuracy | Avg claim accuracy | Perfect claims | Hallucinated values "
         "| Avg cost / claim | Avg latency / claim | Max latency | Calls with thinking |",
         "|---|---|---|---|---|---|---|---|---|---|---|",
     ]
@@ -545,7 +546,7 @@ def _subset_table(rows: list[dict]) -> list[str]:
         lines.append(
             f"| {MODEL_NAMES.get(r['model'], r['model'])} | {r['view']} | {r['effort']}{_incomplete_note(r)} "
             f"| {_rate(r['printed_values_right'], r['printed_values_total'])} | {r['avg_claim_accuracy']:.2%} "
-            f"| {r['perfect_claims']}/{r['claims_expected']} | {r['invented_values']} | ${r['avg_cost']:.4f} "
+            f"| {r['perfect_claims']}/{r['claims_expected']} | {r['hallucinated_values']} | ${r['avg_cost']:.4f} "
             f"| {r['avg_latency_s']:.1f} s | {r['max_latency_s']:.1f} s "
             f"| {r['calls_with_thinking']}/{r['calls_made']} |"
         )
@@ -561,14 +562,14 @@ def summary_markdown(rows: list[dict]) -> str:
     incomplete = [r for r in every_claim if not _complete(r)]
     spent = sum(r["total_cost"] + r["api_error_cost"] for r in every_claim)
     lines = [
-        "# Step 4 for the UB-04: choosing the model, input view and effort on the dev set",
+        "# Model selection for the UB-04: choosing the model, input view and effort on the dev set",
         "",
         f"The dev split has {counts['all']} UB-04 claims: {counts['digital']} digital PDFs and "
         f"{counts['scanned']} scanned or faxed claims, which are page images only (no text layer). The extractor "
         "reads each claim in two calls, side by side: one for the header boxes, one for the service lines and "
         "their totals. Each run extracts every claim with one setup: one run per model, view and effort, and "
         f"the same prompts for every model (fingerprint {', '.join(prompts)}). Generated by "
-        f"`python -m evals.step4_run_eval_ub04 summary` on {datetime.now():%Y-%m-%d} from the saved runs.",
+        f"`python -m evals.model_selection_ub04 summary` on {datetime.now():%Y-%m-%d} from the saved runs.",
         "",
         "These are DEV-split numbers, used to choose the configuration. The final results come from one run "
         "of the chosen configuration on the held-out eval split.",
@@ -613,7 +614,7 @@ def summary_markdown(rows: list[dict]) -> str:
         pooled_note,
         "",
         "| Model | Runs | Scanned or faxed | Digital PDFs | All claims | Wrong values (all) "
-        "| Claim reads with an error (all) | Invented values (all) | Avg cost / claim | Avg latency / claim "
+        "| Claim reads with an error (all) | Hallucinated values (all) | Avg cost / claim | Avg latency / claim "
         "| Most common wrong values (field and count) |",
         "|---|---|---|---|---|---|---|---|---|---|---|",
     ]
@@ -631,7 +632,7 @@ def summary_markdown(rows: list[dict]) -> str:
         "",
         "## Selection rule: accuracy first, then cost, then latency",
         "",
-        "The rule of the CMS-1500 (results/step4_dev_summary.md): the model is chosen on its accuracy over "
+        "The rule of the CMS-1500 (results/model_selection_dev.md): the model is chosen on its accuracy over "
         "all claims, pooled over its runs (more data, less noise), then the most accurate, cheapest and fastest "
         "view and effort within that model. A configuration is chosen only once every run is complete: every "
         "claim extracted, none failed, none answered by a fallback model. Otherwise a run with a failed claim "
@@ -646,15 +647,15 @@ def summary_markdown(rows: list[dict]) -> str:
         f"get {blank_box.rate:.1%} of ALL values right.",
         "- **Avg claim accuracy**: each claim's printed-value accuracy, averaged over the claims (macro average).",
         "- **Perfect claims**: claims with every value right.",
-        "- **Invented values**: a value written where the form is blank.",
+        "- **Hallucinated values**: a value written where the form is blank, or for a line that does not exist.",
         "- **Avg cost / claim**: both calls, from the token counts the API returns, at each model's list price. "
         "Token counts are in the CSV.",
         "- **Latency / claim**: wall-clock seconds for one claim end to end (prepare the input, the two API calls "
         "side by side, validate, convert), with 4 claims processed in parallel.",
-        "- **Views**: pdf sends the PDF file itself; image sends page images rendered at 144 dpi, lower than "
-        "the 150 to 204 dpi of the scans and faxes.",
+        "- **Views**: pdf sends the PDF file itself; image sends page images rendered at 144 dpi, below the "
+        "scans' 150 to 200 dpi and the faxes' 204 dpi across the page.",
         "- **Calls with thinking**: how many calls (two per claim) returned a thinking block. At these effort "
-        "levels the LLM model often answers without thinking.",
+        "levels the LLM often answers without thinking.",
         "- **Uncertainty**: these are small samples. Zero errors in n claims still allows an error on up to "
         "~3/n of claims at 95% confidence (the rule of three): "
         + ", ".join(f"~{3 / counts[s]:.0%} for {phrase.format(n=counts[s])}"
@@ -669,19 +670,19 @@ def summary_markdown(rows: list[dict]) -> str:
 
 
 def cmd_summary(args) -> None:
-    run_dirs = [d for d in sorted(STEP4_UB04_DIR.iterdir()) if (d / "settings.json").exists()]
+    run_dirs = [d for d in sorted(MODEL_SELECTION_UB04_DIR.iterdir()) if (d / "settings.json").exists()]
     rows = sorted((row for d in run_dirs for row in run_summary(d)), key=_order)
-    check_comparable(rows, "outputs/step4_ub04")
+    check_comparable(rows, "outputs/model_selection_ub04")
     RESULTS_DIR.mkdir(exist_ok=True)
     markdown = summary_markdown(rows)
-    (RESULTS_DIR / "step4_ub04_dev_summary.md").write_text(markdown, encoding="utf-8", newline="\n")
-    with (RESULTS_DIR / "step4_ub04_dev_summary.csv").open("w", newline="", encoding="utf-8") as f:
+    (RESULTS_DIR / "model_selection_ub04_dev.md").write_text(markdown, encoding="utf-8", newline="\n")
+    with (RESULTS_DIR / "model_selection_ub04_dev.csv").open("w", newline="", encoding="utf-8") as f:
         fields = [k for k in rows[0] if not k.startswith("_")]
         writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore", lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     print(markdown)
-    print(f"Saved step4_ub04_dev_summary.md and step4_ub04_dev_summary.csv to {RESULTS_DIR}")
+    print(f"Saved model_selection_ub04_dev.md and model_selection_ub04_dev.csv to {RESULTS_DIR}")
 
 
 # =============================================================================
@@ -691,7 +692,7 @@ def cmd_summary(args) -> None:
 
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-    parser = argparse.ArgumentParser(description="Step 4: evaluate the extractor on the dev UB-04 claims.")
+    parser = argparse.ArgumentParser(description="Model selection: evaluate the extractor on the dev UB-04 claims.")
     commands = parser.add_subparsers(dest="command", required=True)
 
     run = commands.add_parser("run", help="extract every dev UB-04 claim (COSTS MONEY)")

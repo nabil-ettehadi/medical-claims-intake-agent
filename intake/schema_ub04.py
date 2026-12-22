@@ -13,7 +13,7 @@ same design rules (see there):
   - Shape, not correctness: a value that looks wrong is still a value.
 
 This is the FINAL schema: values in the answer key's formats (2026-09-09,
-S01.81XA, 38.88). The LLM model never sees it. It reads the form into the
+S01.81XA, 38.88). The LLM never sees it. It reads the form into the
 raw schema (raw_schema_ub04.py, values exactly as printed), and code converts.
 
 Scope: the core form locators, the same scope as for the CMS-1500. Who

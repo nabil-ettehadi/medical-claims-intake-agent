@@ -17,9 +17,9 @@ For example:
 - a value read from a claim shown on screen (the command shows only file names, box names and counts);
 - a dependency with a known vulnerability that affects the agent.
 
-The agent is not certified to handle PHI ([What it is not](README.md#what-it-is-not)). Whether a deployment may
-handle it depends on where it runs, and on agreements such as a Business Associate Agreement (BAA) with the LLM
-API provider.
+The agent is not certified to handle PHI ([Scope and intended use](README.md#scope-and-intended-use)).
+Whether a deployment may handle it depends on where it runs, and on agreements such as a Business Associate
+Agreement (BAA) with the LLM API provider.
 
 ## Supported versions
 

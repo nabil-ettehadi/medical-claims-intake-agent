@@ -1,4 +1,4 @@
-"""Tests for Step 6: the box map, the crops and their margins, and the blind
+"""Tests for the re-read: the box map, the crops and their margins, and the blind
 re-read with its decision rules. No API calls: a fake client answers.
 
 The fake client answers like a perfect reader (the claim as printed), or
@@ -13,7 +13,7 @@ from types import SimpleNamespace
 import pypdfium2 as pdfium
 import pytest
 
-from evals.step6_run_reread import grade
+from evals.reread_eval import grade
 from intake import reread
 from intake.checks import UNREADABLE, Flag, run_checks
 from intake.checks import run_checks as checks_run  # the real checks, when a test replaces run_checks
@@ -112,7 +112,7 @@ ALL_REGIONS = list(BOXES) + [f"24:{c}" for c in BOX24_COLUMNS]
 
 
 def _moved(x, y, angle_deg, dx, dy, scale):
-    """Where a point lands after a scan turns the page about its centre, scales it and shifts it."""
+    """Where a point lands after a scan turns the page about its center, scales it and shifts it."""
     cx, cy, a = PAGE_W / 2, PAGE_H / 2, math.radians(angle_deg)
     u, v = (x - cx) * scale, (y - cy) * scale
     nx, ny = cx + u * math.cos(a) - v * math.sin(a) + dx, cy + u * math.sin(a) + v * math.cos(a) + dy
@@ -471,7 +471,7 @@ def test_prompt_fingerprint_changes_with_any_word(monkeypatch):
 
 
 # =============================================================================
-# 6. Grading the re-reads against the answer keys (Step 6 report)
+# 6. Grading the re-reads against the answer keys (the re-read report)
 # =============================================================================
 
 
@@ -506,11 +506,11 @@ def test_grade_counts_the_harm_we_must_never_see():
 
 
 def _saved_job(tmp_path, monkeypatch, first_raw: dict, answer_raw: dict | None = None, *, stale_status=None):
-    """A Step 6 job for `first_raw`, with its re-read saved the way the runner saves it."""
+    """A re-read job for `first_raw`, with its re-read saved the way the runner saves it."""
     from dataclasses import asdict
 
-    from evals import step6_run_reread as runner
-    monkeypatch.setattr(runner, "STEP6_DIR", tmp_path)
+    from evals import reread_eval as runner
+    monkeypatch.setattr(runner, "REREAD_EVAL_DIR", tmp_path)
     claim, problems, flags = first_reading(first_raw)
     record = {"raw": first_raw, "claim": claim.model_dump(mode="json"), "problems": [asdict(p) for p in problems]}
     job = runner.Job("haiku_image_low", CLEAN, record, flags)
@@ -557,10 +557,10 @@ def test_a_saved_failure_replays_as_not_re_read(tmp_path, monkeypatch):
     assert [o["status"] for o in replayed["outcomes"]] == ["not re-read"] and replayed["error"] == "the reply was cut off"
 
 
-def test_step7_uses_the_replayed_decision_and_refuses_a_stale_re_read(tmp_path, monkeypatch):
-    from evals import step7_run_review
+def test_review_eval_uses_the_replayed_decision_and_refuses_a_stale_re_read(tmp_path, monkeypatch):
+    from evals import review_eval
     runner, job = _saved_job(tmp_path, monkeypatch, misread(CLEAN, wrong_diagnosis), stale_status="unstable")
-    claim, flags, outcomes, cost = step7_run_review.finished(job.run, CLEAN, job.record)
+    claim, flags, outcomes, cost = review_eval.finished(job.run, CLEAN, job.record)
     assert [o.status for o in outcomes] == ["changed"] and flags == [] and cost > 0
     assert claim.diagnosis_codes[0] == "L57.0"
     first_raw = misread(CLEAN, lambda raw: (wrong_diagnosis(raw), raw["payer"]["address"].update(
@@ -568,5 +568,5 @@ def test_step7_uses_the_replayed_decision_and_refuses_a_stale_re_read(tmp_path, 
     _, other = _saved_job(tmp_path / "other", monkeypatch, misread(CLEAN, wrong_diagnosis))
     record = {**other.record, "raw": first_raw}
     record["claim"] = first_reading(first_raw)[0].model_dump(mode="json")  # now also a zip_state flag
-    with pytest.raises(SystemExit, match="no Step 6 re-read for its current flags"):
-        step7_run_review.finished(other.run, CLEAN, record)
+    with pytest.raises(SystemExit, match="no saved re-read for its current flags"):
+        review_eval.finished(other.run, CLEAN, record)

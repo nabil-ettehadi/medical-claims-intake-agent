@@ -1,10 +1,10 @@
-"""Tests for the Step 4 scorer and harness. No API calls, free.
+"""Tests for the scorer and the model-selection harness. No API calls, free.
 
 If the scorer is wrong, every number after it is wrong, so it is tested
 before it measures anything:
   - known-good: every answer key scored against itself is perfect
   - known-bad: a reader that leaves every box blank scores 0% on printed values
-  - one planted mistake of each kind is found, labelled and counted once
+  - one planted mistake of each kind is found, labeled and counted once
   - the whole run -> score pipeline works end to end with a fake API client
 """
 
@@ -22,7 +22,7 @@ from evals.evaluate import (
     MISSING, blank_reader_baseline, breakdown, compare_runs, field_group, field_type, flatten,
     printed_value, score_claim,
 )
-from evals.step4_run_eval import (
+from evals.model_selection import (
     build_report, check_comparable, choose, claims_for, cmd_compare, git_commit, load_run, run_one, run_setup,
     run_summary, summary_markdown,
 )
@@ -103,14 +103,14 @@ def test_a_value_written_into_a_blank_box_is_invented():
 
 
 def test_a_whole_box_invented_or_missed_is_compared_field_by_field():
-    # claim_0006 has no referring provider; pretend the LLM model read one.
+    # claim_0006 has no referring provider; pretend the LLM read one.
     ours = truth("claim_0006")
     ours["referring_provider"] = {"qualifier": "DN", "name": "JUAN YOUNG MD", "npi": "1914282573"}
     wrong = score_claim("claim_0006", truth("claim_0006"), ours).wrong
     assert [v.kind for v in wrong] == ["invented"] * 3
     assert MISSING not in [v.expected for v in wrong] + [v.got for v in wrong]
 
-    # claim_0038 has one; pretend the LLM model missed it entirely.
+    # claim_0038 has one; pretend the LLM missed it entirely.
     ours = truth("claim_0038")
     ours["referring_provider"] = None
     wrong = score_claim("claim_0038", truth("claim_0038"), ours).wrong
@@ -129,7 +129,7 @@ def test_one_skipped_service_line_shows_as_a_wrong_line_count():
 
 
 # =============================================================================
-# 3. Showing what the LLM model read
+# 3. Showing what the LLM read
 # =============================================================================
 
 
@@ -240,8 +240,8 @@ def test_an_api_error_is_logged_not_scored_so_the_next_run_retries_it(tmp_path):
 
 def test_page_images_can_be_rendered_by_several_threads_at_once():
     # PDFium is not thread-safe: without the lock in pdf_views.py, this test
-    # crashes the whole test run (exit code 3, no message), as Step 4's first
-    # image run did.
+    # crashes the whole test run (exit code 3, no message), as the first image
+    # run of model selection did.
     from concurrent.futures import ThreadPoolExecutor
 
     from intake.config import dev_cms1500_claim_ids
@@ -307,7 +307,7 @@ def test_the_whole_claim_is_timed_not_just_the_api_call(tmp_path):
 
 def test_the_summary_chooses_the_cheapest_of_equally_accurate_runs(tmp_path, monkeypatch):
     claims = ["claim_0006", "claim_0038"]
-    monkeypatch.setattr("evals.step4_run_eval.dev_cms1500_claim_ids", lambda: claims)
+    monkeypatch.setattr("evals.model_selection.dev_cms1500_claim_ids", lambda: claims)
     rows = []
     for name, model in (("opus_pdf_medium", "claude-opus-5-5"), ("haiku_pdf_medium", "claude-haiku-5-5")):
         setup = new_run(tmp_path / name, model)
@@ -325,7 +325,7 @@ def test_the_summary_chooses_the_cheapest_of_equally_accurate_runs(tmp_path, mon
 
 def test_nothing_is_chosen_while_a_run_is_incomplete_and_no_model_drops_out_silently(tmp_path, monkeypatch):
     claims = ["claim_0006", "claim_0038"]
-    monkeypatch.setattr("evals.step4_run_eval.dev_cms1500_claim_ids", lambda: claims)
+    monkeypatch.setattr("evals.model_selection.dev_cms1500_claim_ids", lambda: claims)
     rows = []
     for name, model, client in (("opus_pdf_medium", "claude-opus-5-5", FakeClient(claims)),
                                 ("haiku_pdf_medium", "claude-haiku-5-5", FakeClient(claims, stop_reason="max_tokens"))):
@@ -342,7 +342,7 @@ def test_nothing_is_chosen_while_a_run_is_incomplete_and_no_model_drops_out_sile
 
 
 def test_compare_refuses_two_runs_with_no_claim_in_common(tmp_path, monkeypatch):
-    monkeypatch.setattr("evals.step4_run_eval.STEP4_DIR", tmp_path)
+    monkeypatch.setattr("evals.model_selection.MODEL_SELECTION_DIR", tmp_path)
     for name, stop_reason in (("ok_run", "end_turn"), ("cut_off_run", "max_tokens")):
         setup = new_run(tmp_path / name)
         run_one(FakeClient(["claim_0006"], stop_reason=stop_reason), "claim_0006", setup, tmp_path / name)
@@ -355,7 +355,7 @@ def test_the_model_is_chosen_on_pooled_accuracy_not_on_one_lucky_run(monkeypatch
         return {"run": run, "model": model, "view": "pdf", "effort": "low", "claims": "all", "claims_expected": 2,
                 "claims_extracted": 2, "claims_failed": 0,
                 "printed_values_right": right, "printed_values_total": 100, "value_accuracy": right / 100,
-                "perfect_claims": 2 if right == 100 else 1, "invented_values": 0, "avg_cost": cost,
+                "perfect_claims": 2 if right == 100 else 1, "hallucinated_values": 0, "avg_cost": cost,
                 "avg_latency_s": 5.0, "_errors": Counter()}
 
     rows = [
@@ -365,7 +365,7 @@ def test_the_model_is_chosen_on_pooled_accuracy_not_on_one_lucky_run(monkeypatch
         row("claude-opus-5-5", "c", 100, 0.06),         # never wrong
         row("claude-opus-5-5", "d", 100, 0.05),
     ]
-    monkeypatch.setattr("evals.step4_run_eval.dev_cms1500_claim_ids", lambda: ["claim_0006", "claim_0038"])
+    monkeypatch.setattr("evals.model_selection.dev_cms1500_claim_ids", lambda: ["claim_0006", "claim_0038"])
     best, _ = choose(rows)
     assert (best["model"], best["run"]) == ("claude-opus-5-5", "d")  # best model, then its cheapest run
 
@@ -427,7 +427,7 @@ def test_a_run_answered_partly_by_a_fallback_model_is_never_chosen(monkeypatch):
         return {"run": run, "model": "claude-opus-5-5", "view": "pdf", "effort": "low", "claims": "all",
                 "claims_expected": 2, "claims_extracted": 2, "claims_failed": 0, "answers_from_other_model": fallback,
                 "printed_values_right": 100, "printed_values_total": 100, "value_accuracy": 1.0, "perfect_claims": 2,
-                "invented_values": 0, "avg_cost": cost, "avg_latency_s": 5.0, "_errors": Counter()}
+                "hallucinated_values": 0, "avg_cost": cost, "avg_latency_s": 5.0, "_errors": Counter()}
 
     best, _ = choose([row("cheap_but_fallback", 0.01, 1), row("clean", 0.05, 0)])
     assert best["run"] == "clean"
@@ -439,9 +439,9 @@ def test_a_run_that_cannot_read_scans_is_never_chosen(monkeypatch):
                 "claims_expected": extracted, "claims_extracted": extracted, "claims_failed": 0,
                 "printed_values_right": 50 * extracted,
                 "printed_values_total": 50 * extracted, "value_accuracy": 1.0, "perfect_claims": extracted,
-                "invented_values": 0, "avg_cost": cost, "avg_latency_s": 5.0, "_errors": Counter()}
+                "hallucinated_values": 0, "avg_cost": cost, "avg_latency_s": 5.0, "_errors": Counter()}
 
-    monkeypatch.setattr("evals.step4_run_eval.dev_cms1500_claim_ids", lambda: ["claim_0006", "claim_0252"])
+    monkeypatch.setattr("evals.model_selection.dev_cms1500_claim_ids", lambda: ["claim_0006", "claim_0252"])
     # layout: cheaper and perfect on the digital claim, but it cannot read the fax, so it has no row for all claims
     best, _ = choose([row("layout", "digital", 1, 0.01), row("image", "digital", 1, 0.05), row("image", "all", 2, 0.05)])
     assert best["view"] == "image"

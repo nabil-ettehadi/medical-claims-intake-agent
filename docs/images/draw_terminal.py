@@ -1,9 +1,10 @@
-"""Draw the terminal picture of the README: the screen of a real run of the command on two claims.
+"""Draw the terminal image of the README: the screen of a real run of the command on two claims.
 
 Run from the repository root:  python docs/images/draw_terminal.py
 It writes terminal.svg next to this file. The lines are the ones the command printed in that run (a digital
-CMS-1500 and a 2-page scanned UB-04 of the dev split, read by the LLM model for $0.439 in all), as they appear
-when the command is typed in a terminal and writes to its default output folder.
+CMS-1500 and a 2-page scanned UB-04 of the dev split, read by the LLM for $0.439 in all), as they appear
+when the command is typed in a terminal and writes to its default output folder. When the command's
+wording changes, these lines follow it; the costs, times and decisions stay those of that run.
 """
 from html import escape
 from pathlib import Path
@@ -11,12 +12,12 @@ from pathlib import Path
 COMMAND = "claim-intake incoming --max-cost 1.00"
 SCREEN = """\
 Looking at 2 files (by code, nothing is sent)
-2 of 2 files will be sent to the LLM model over the Claude API. Estimated cost: about $0.47. Limit: $1.00.
+2 of 2 files will be sent to the LLM over the Claude API. Estimated cost: about $0.47. Limit: $1.00.
 Continue? [y/N] y
 
 [1/2] claim_0005.pdf
   Format     digital PDF, 1 page
-  Route      the LLM model reads it, code checks it
+  Route      the LLM reads it, code checks it
   1 Sort     code  CMS-1500 (professional claim)
   2 Read     LLM   every box read (15.2 s)
   3 Check    code  no problem found
@@ -28,7 +29,7 @@ Continue? [y/N] y
 
 [2/2] claim_0201.pdf
   Format     scanned or faxed PDF, 2 pages
-  Route      the LLM model reads it, code checks it
+  Route      the LLM reads it, code checks it
   1 Sort     code  UB-04 (institutional claim)
   2 Read     LLM   every box read (18.6 s)
   3 Check    code  no problem found
@@ -56,7 +57,7 @@ def draw() -> str:
     height = BAR + 2 * PAD + LINE * len(lines) + SIZE
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
            f'viewBox="0 0 {width} {height}" font-family="{FONT}" font-size="{SIZE}">',
-           "<title>The command on two claims: each step, whether code or the LLM model did it, "
+           "<title>The command on two claims: each step, whether code or the LLM did it, "
            "and the decision</title>",
            f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="8" fill="{COLOR["window"]}" '
            f'stroke="{COLOR["edge"]}"/>',

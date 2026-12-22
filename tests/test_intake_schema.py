@@ -52,7 +52,7 @@ def test_schema_stays_within_api_limits():
     """The API rejects structured-output schemas with >16 union fields or >24 optional ones."""
     from anthropic import transform_schema
 
-    from evals.step2_schema import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS, count_limited_fields
+    from evals.schema_check import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS, count_limited_fields
 
     unions, optionals = count_limited_fields(transform_schema(Cms1500Claim))
     assert len(unions) <= MAX_UNION_FIELDS, unions
@@ -60,7 +60,7 @@ def test_schema_stays_within_api_limits():
 
 
 def test_blank_boxes_written_as_empty_strings_become_none():
-    """An LLM model writes "" for a blank box (design rule B); Python must store None."""
+    """An LLM writes "" for a blank box (design rule B); Python must store None."""
     name = schema.PersonName.model_validate_json(
         '{"last": "SMITH", "first": "JOHN", "middle_initial": "", "suffix": ""}'
     )
@@ -75,8 +75,8 @@ def test_checkbox_rejects_a_value_the_form_does_not_offer():
 
 
 def test_raw_schema_stays_within_api_limits():
-    """The raw schema (what the LLM model fills in) is what is actually sent to the API."""
-    from evals.step2_schema import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS, count_limited_fields
+    """The raw schema (what the LLM fills in) is what is actually sent to the API."""
+    from evals.schema_check import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS, count_limited_fields
     from intake.extractor import RAW_JSON_SCHEMA
 
     unions, optionals = count_limited_fields(RAW_JSON_SCHEMA)

@@ -1,7 +1,7 @@
-"""Building block 2: the output schema (the "contract") for a CMS-1500 claim.
+"""The output schema (the "contract") for a CMS-1500 claim.
 
 This file answers one question: what exactly should the extractor give back?
-It is written as Pydantic models (Python classes that describe data), and
+It is written as Pydantic models, and
 those models do three jobs at once:
 
   1. They DEFINE the output: every value, its name and its format. The LLM
@@ -10,7 +10,7 @@ those models do three jobs at once:
      them into this one.
   2. They VALIDATE that result (right types, no missing fields).
   3. They read the ANSWER KEY. Field names and nesting copy
-     data/ground_truth/*.json `fields`, so Step 4 can compare our output to
+     data/ground_truth/*.json `fields`, so the scorer can compare the output to
      the answer key path by path (e.g. `patient.name.last`).
 
 Scope: the core fields. Who the patient and insured are, who
@@ -24,14 +24,14 @@ Design rules, each with a reason:
      real claims are sometimes printed wrong (an NPI with a bad check digit,
      a deleted ICD-10 code, a missing member ID). If the schema rejected
      those, the claim could not be recorded as printed. Catching them is the
-     job of the checks (Step 5); finding coding and billing problems is
+     job of the checks (checks.py); finding coding and billing problems is
      future work.
   B. Every box may be blank, and blank is an answer we record. In Python a
-     blank box is None (like the answer key). An LLM model, however, writes
+     blank box is None (like the answer key). An LLM, however, writes
      an empty string "" for a blank box, so "" is accepted and turned into
      None. That keeps this schema within the limits of the API's structured
      outputs: the API compiles a schema into a grammar that constrains the
-     LLM model's output, and it allows at most 16 fields of the
+     LLM's output, and it allows at most 16 fields of the
      "this OR null" kind (a "union type") per request. Our schema has
      about 50 boxes that can be blank, so "" keeps it under the limit.
      Only 7 fields stay real unions: the 4 money/number fields and the 3
@@ -57,14 +57,14 @@ from intake.config import ground_truth_path
 
 
 def _blank_to_none(value):
-    """An LLM model writes "" for a blank box; Python stores None."""
+    """An LLM writes "" for a blank box; Python stores None."""
     return None if value == "" else value
 
 
 # Annotated[type, extras...] attaches extra behavior to a type:
 #   str | None            -> what Python stores (None = blank box)
 #   BeforeValidator(...)  -> runs first on the incoming value: "" becomes None
-#   WithJsonSchema(...)   -> what an LLM model is shown: a plain string, no union
+#   WithJsonSchema(...)   -> what an LLM is shown: a plain string, no union
 Text = Annotated[str | None, BeforeValidator(_blank_to_none), WithJsonSchema({"type": "string"})]
 
 
@@ -73,7 +73,7 @@ def Choice(*options: str):
 
     Literal[...] means "only these values". This is about shape, not
     correctness: the form physically offers only these boxes, so any other
-    value would be a misread. An LLM model may also answer "" (nothing checked).
+    value would be a misread. An LLM may also answer "" (nothing checked).
     """
     return Annotated[
         Literal[options] | None,
@@ -95,7 +95,7 @@ NPI = f"10-digit NPI exactly as printed, even if it looks invalid. {BLANK}"
 
 class _Base(BaseModel):
     # When we read an answer key, it has many more fields than we extract.
-    # extra="ignore" quietly drops the ones not listed here. (What an LLM model
+    # extra="ignore" quietly drops the ones not listed here. (What an LLM
     # sees is stricter: the SDK marks every object "additionalProperties: false".)
     model_config = ConfigDict(extra="ignore")
 

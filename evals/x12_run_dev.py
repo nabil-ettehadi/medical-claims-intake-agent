@@ -1,4 +1,4 @@
-"""The 837 route on the dev set: every dev claim's 837 file through the front door. Free: no LLM model.
+"""The 837 route on the dev set: every dev claim's 837 file through the front door. Free: no LLM.
 
     python -m evals.x12_run_dev      # results/x12_dev_837.md; review sheets in outputs/x12_dev/
 
@@ -14,8 +14,8 @@ still carries. What is measured, for each dev file taken through front_door.proc
   - false alarms     review items on a value no planted issue concerns
   - silent errors    a wrong value on a claim that is accepted
 
-Success criteria, fixed before running: every value right, every planted issue to a person, no false
-alarm, no silent error. Only dev claims are read here: final_eval.py measures the eval claims' 837 files.
+Success criteria: every value right, every planted issue to a person, no false alarm, no silent error.
+Only dev claims are read here: final_eval.py measures the eval claims' 837 files.
 """
 
 import json
@@ -26,7 +26,7 @@ from datetime import datetime
 from pathlib import Path
 
 from evals.evaluate import flatten
-from evals.step4_run_eval import RESULTS_DIR
+from evals.model_selection import RESULTS_DIR
 from intake.checks import run_checks, touches
 from intake.checks_ub04 import run_ub04_checks
 from intake.config import OUTPUT_DIR, REPO_ROOT, dev_claim_ids
@@ -109,8 +109,8 @@ def measure(claim_ids: list[str], sheets_dir: Path) -> dict:
                 n["planted a check can see, to a person"] += seen and bool(kinds)
                 if not seen:
                     not_checkable.append((claim_id, issue["type"]))
-                result_text = (f"to a person: {', '.join(kinds)}" if kinds else
-                               "MISSED" if seen else "MISSED (no check looks for this)")
+                result_text = (f"to a person: {', '.join(kinds)}" if kinds else "MISSED" if seen else
+                               "out of intake scope (code-list or billing rule; no check looks for it)")
                 if issue.get("breaks_x12_rules"):
                     n["X12 rule breaks"] += 1
                     n["X12 rule breaks found as file problems"] += FILE_PROBLEM in kinds
@@ -186,10 +186,10 @@ def main() -> None:
     lines = [
         "# The 837 route on the dev set",
         "",
-        f"Run on {datetime.now():%Y-%m-%d} with `python -m evals.x12_run_dev` (free: code only, no LLM model).",
+        f"Run on {datetime.now():%Y-%m-%d} with `python -m evals.x12_run_dev` (free: code only, no LLM).",
         f"Every dev claim's 837 file ({n['837P files']} 837P, {n['837I files']} 837I) taken through the front "
-        "door (`intake/front_door.py`): read by `intake/x12_reader.py`, checked by the same checks as a paper "
-        "form (Step 5), and decided by `review.review_electronic_claim`.",
+        "door (`intake/front_door.py`): read by `intake/x12_reader.py`, checked by the same rule checks as a "
+        "paper form, and decided by `review.review_electronic_claim`.",
         "",
         *summary_table(m),
         "",

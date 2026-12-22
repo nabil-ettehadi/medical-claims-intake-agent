@@ -5,9 +5,9 @@ Two kinds of tests:
      the inputs that must be REJECTED.
   2. The "perfect reader" test: for every CMS-1500 answer key, we write the
      values the way the form prints them, using the dataset generator's own
-     print-formatting functions. That is exactly what a flawless LLM model
+     print-formatting functions. That is exactly what a flawless LLM
      would return. to_claim() must turn it back into the answer key, with no
-     problems. If it does for all 120 claims, every mistake left in Step 4 is
+     problems. If it does for all 120 claims, every mistake left in model selection is
      a READING mistake, not a conversion mistake.
 """
 

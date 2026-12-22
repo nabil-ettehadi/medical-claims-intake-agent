@@ -1,16 +1,16 @@
-"""Step 1a: look at a claim the way a model would see it. No API calls, free.
+"""Save the three input views of a claim: what a model would see. No API calls, free.
 
 Run from the repo root:
-    python -m evals.step1_views                          # the two default claims
-    python -m evals.step1_views claim_0094 claim_0170     # any dev claims
+    python -m evals.input_views                          # the two default claims
+    python -m evals.input_views claim_0094 claim_0170     # any dev claims
 
-For each claim it writes to outputs/step1/<claim_id>/:
+For each claim it writes to outputs/input_views/<claim_id>/:
     plain_p1.txt    text, plain mode     (one file per page: _p1, _p2, ...)
     layout_p1.txt   text, layout mode
-    page_p1.png     picture of the page
+    page_p1.png     image of the page
 
-Open them side by side in VS Code / Cursor and ask yourself: if I were the
-model and saw only this, could I fill in the claim correctly?
+Side by side, they show what each view keeps of the form, and so whether a
+model given only that view could fill in the claim correctly.
 """
 
 import json
@@ -32,7 +32,7 @@ DEFAULT_CLAIMS = ["claim_0006", "claim_0038"]
 
 
 def save_views(claim_id: str) -> None:
-    out_dir = OUTPUT_DIR / "step1" / claim_id
+    out_dir = OUTPUT_DIR / "input_views" / claim_id
     out_dir.mkdir(parents=True, exist_ok=True)
 
     pdf = pdf_path(claim_id)
@@ -40,7 +40,6 @@ def save_views(claim_id: str) -> None:
     layout_pages = extract_text_pages(pdf, mode="layout")
     images = render_page_images(pdf)
 
-    # enumerate(..., start=1) gives page numbers 1, 2, 3... instead of 0, 1, 2...
     for page_no, (plain, layout, png) in enumerate(
         zip(plain_pages, layout_pages, images), start=1
     ):
@@ -64,9 +63,9 @@ def save_views(claim_id: str) -> None:
 def show_box_3(claim_id: str, plain_page: str, layout_page: str) -> None:
     """Print the line holding the birth date in both text views.
 
-    Box 3 has two checkboxes, M and F, and an "X" in one of them. On the
-    page, the position of the X tells you the sex. Let's see whether the
-    text views keep that position.
+    Box 3 has two checkboxes, M and F, and an "X" in one of them: on the
+    page, the position of the X gives the sex. This shows whether the text
+    views keep that position.
     """
     answer_key = json.loads(ground_truth_path(claim_id).read_text())
     patient = answer_key["fields"]["patient"]
@@ -75,13 +74,12 @@ def show_box_3(claim_id: str, plain_page: str, layout_page: str) -> None:
 
     print(f"\n    Box 3, answer key: born {patient['date_of_birth']}, sex {patient['sex']}")
     for name, page in [("plain ", plain_page), ("layout", layout_page)]:
-        # A page is one long string; splitlines() gives the lines; we keep
-        # the first line containing the birth date.
+        # the first line that holds the birth date
         line = next((ln for ln in page.splitlines() if printed_dob in ln), None)
-        # " ".join(line.split()) squeezes runs of spaces so the line fits.
+        # runs of spaces squeezed, so the line fits on the screen
         shown = " ".join(line.split()) if line else "(birth date not found)"
         print(f"    {name} text: {shown}")
-    print("    -> In plain text, which letter does the X belong to?")
+    print("    (The X's position tells the sex: compare it with M and F in both lines.)")
 
 
 # =============================================================================
@@ -90,12 +88,11 @@ def show_box_3(claim_id: str, plain_page: str, layout_page: str) -> None:
 
 
 def main() -> None:
-    # sys.argv[0] is the script name; anything after it is a claim id.
     claim_ids = sys.argv[1:] or DEFAULT_CLAIMS
     for claim_id in claim_ids:
         check_is_dev_claim(claim_id)
         save_views(claim_id)
-    print("\nOpen the files in outputs/step1/ and compare the views side by side.")
+    print("\nOpen the files in outputs/input_views/ and compare the views side by side.")
 
 
 if __name__ == "__main__":

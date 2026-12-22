@@ -96,7 +96,7 @@ def table(path: Path, r: random.Random) -> None:
 
 
 def box_form(path: Path, r: random.Random) -> None:
-    """Another boxed form (enrollment, prior authorization, intake): rows of labelled boxes, some filled in."""
+    """Another boxed form (enrollment, prior authorization, intake): rows of labeled boxes, some filled in."""
     c = _canvas(path)
     left, right = r.uniform(18, 45), PAGE_W - r.uniform(18, 45)
     y = PAGE_H - r.uniform(40, 110)

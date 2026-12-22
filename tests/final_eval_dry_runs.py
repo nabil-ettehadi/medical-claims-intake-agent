@@ -16,8 +16,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from evals import final_eval, step6_run_reread, step7_run_review, step7_run_review_ub04
-from evals.step5_run_checks_ub04 import chosen_run_name
+from evals import final_eval, reread_eval, review_eval, review_eval_ub04
+from evals.checks_eval_ub04 import chosen_run_name
 from intake.checks import run_checks
 from intake.checks_ub04 import run_ub04_checks
 from intake.config import dev_claim_ids, manifest
@@ -139,20 +139,20 @@ def faulty(folder: Path) -> None:
 
 
 def expected_rows() -> dict[str, dict]:
-    """The Step 7 rows of the chosen setups, as the step runners grade them (saved Step 4, 6 and 7 replies,
+    """The review-evaluation rows of the chosen setups, as the dev runners grade them (saved dev replies,
     decided by today's code). The CMS-1500 runs predate one sentence of the extraction schema's
     description, so their fingerprint check is skipped here; the UB-04 runs pass theirs."""
-    step7_run_review.check_saved = step7_run_review.check_saved_rereads = lambda: None
-    step7_run_review.check_run = lambda run_dir: (None, {p.stem: json.loads(p.read_text(encoding="utf-8"))
+    review_eval.check_saved = review_eval.check_saved_rereads = lambda: None
+    review_eval.check_run = lambda run_dir: (None, {p.stem: json.loads(p.read_text(encoding="utf-8"))
                                                           for p in (run_dir / "claims").glob("*.json")})
-    rows = {r["claim_id"]: r for r in step7_run_review.grade_all() if r["run"] == step6_run_reread.CHOSEN_RUN}
-    rows |= {r["claim_id"]: r for r in step7_run_review_ub04.grade_all() if r["run"] == chosen_run_name()}
+    rows = {r["claim_id"]: r for r in review_eval.grade_all() if r["run"] == reread_eval.CHOSEN_RUN}
+    rows |= {r["claim_id"]: r for r in review_eval_ub04.grade_all() if r["run"] == chosen_run_name()}
     return rows
 
 
 def replay(folder: Path) -> None:
-    """Every dev claim with the replies the LLM model gave on the dev runs. The decisions, the items, the
-    final claims and the costs must be the ones the Step 7 reports were built from."""
+    """Every dev claim with the replies the LLM gave on the dev runs. The decisions, the items, the
+    final claims and the costs must be the ones the review reports were built from."""
     claim_ids = dev_claim_ids()
     expected = expected_rows()
     run(claim_ids, folder, ReplayFake)
@@ -169,7 +169,7 @@ def replay(folder: Path) -> None:
         if not all(checks.values()):
             differ.append(f"{claim_id}: {[k for k, ok in checks.items() if not ok]} (cost {g['cost']:.6f} vs "
                           f"{row['cost']:.6f})")
-    print(f"\nClaims compared with the Step 7 rows: {len(claim_ids)}. Differences: {len(differ)}")
+    print(f"\nClaims compared with the review-evaluation rows: {len(claim_ids)}. Differences: {len(differ)}")
     print("\n".join(differ))
 
 

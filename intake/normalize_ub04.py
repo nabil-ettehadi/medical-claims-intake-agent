@@ -1,4 +1,4 @@
-"""Building block 3b for the UB-04: convert the two raw replies into the final schema.
+"""Normalization for the UB-04: convert the two raw replies into the final schema.
 
     RawUb04Claim (header + lines, as printed)  --to_ub04_claim()-->  Ub04Claim (answer-key formats)
 
@@ -217,10 +217,10 @@ def to_ub04_claim(raw: RawUb04Claim) -> tuple[Ub04Claim, list[Problem]]:
 
 
 # =============================================================================
-# 3. What the LLM model read for a final value (for error analysis)
+# 3. What the LLM read for a final value (for error analysis)
 # =============================================================================
 # Like printed_value in evals/evaluate.py for the CMS-1500: the raw text next to a wrong
-# value tells who made the mistake (raw text wrong: the LLM model misread;
+# value tells who made the mistake (raw text wrong: the LLM misread;
 # raw text right: the conversion got it wrong).
 
 # Final path -> the raw field(s) it comes from, in the header reply, for the

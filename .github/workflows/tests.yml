@@ -1,7 +1,7 @@
 # The tests, on Linux and Windows, at every push to main and every pull request. No API key is used or needed:
-# every request to the LLM model in the tests is answered by a fake or a saved reply. The tests that pin page
-# pictures run on Windows only, where the dataset and the measurements were made (tests/pictures.py): -rs lists
-# them elsewhere.
+# every request to the LLM in the tests is answered by a fake or a saved reply. The tests that pin page
+# images run on Windows only, the reference platform, where the dataset and the measurements were made
+# (tests/pictures.py): -rs lists them elsewhere.
 name: tests
 
 on:

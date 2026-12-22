@@ -1,13 +1,13 @@
-"""Building block 7a: independent evidence for every value.
+"""Verification: independent evidence for every value.
 
-The checks (Step 5) catch a value that breaks a rule, but many values cannot
+The rule checks catch a value that breaks a rule, but many values cannot
 break any rule: a name, a street, an ID, a checkbox. So every value gets a
 second, independent reading, and the two are compared:
 
     digital PDF   the text layer: code reads the typed text in each box,
                   by position (free, no API call)
     scan or fax   no text layer: a second blind reading of EVERY box, from
-                  close-ups (one API call, the Step 6 machinery)
+                  close-ups (one API call, the re-read's machinery)
 
     verify(client, claim_id, ...)  ->  Evidence (a whole second claim)
     disagreements(ours, evidence)  ->  the values where the two differ
@@ -121,7 +121,7 @@ def _block(runs: list[Run], region: Region) -> tuple[str, dict]:
 
 
 def read_text_layer(pdf) -> RawCms1500Claim:
-    """The claim as typed on a digital PDF, read by position: no LLM model involved. NoTypedText if nothing on
+    """The claim as typed on a digital PDF, read by position: no LLM involved. NoTypedText if nothing on
     it is typed in Courier."""
     runs = typed_runs(pdf)
     if not runs:
@@ -191,8 +191,8 @@ def read_text_layer(pdf) -> RawCms1500Claim:
 # =============================================================================
 # 2. The second reading of a scanned or faxed claim
 # =============================================================================
-# A scan has no text layer, so the LLM model reads every box once more from
-# close-ups (the Step 6 machinery, asked about every box). The questions never
+# A scan has no text layer, so the LLM reads every box once more from
+# close-ups (the re-read's machinery, asked about every box). The questions never
 # depend on the first reading: the second reading is blind.
 #
 # It takes a few requests, not one: an answer schema for the whole claim is too
@@ -292,7 +292,7 @@ def ask(client, plans: list, evidence: Evidence, model: str) -> list[tuple] | No
         evidence.output_tokens += response.usage.output_tokens
         evidence.cost += cost_in_dollars(response.usage, model)
         if response.stop_reason != "end_turn":
-            evidence.error = f"the LLM model stopped with stop_reason={response.stop_reason!r}"
+            evidence.error = f"the LLM stopped with stop_reason={response.stop_reason!r}"
             return None
         try:
             answers = plan.answer_model.model_validate_json(

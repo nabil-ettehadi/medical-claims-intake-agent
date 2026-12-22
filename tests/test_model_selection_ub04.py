@@ -1,4 +1,4 @@
-"""Tests for evals/step4_run_eval_ub04.py, with a fake client: no API calls.
+"""Tests for evals/model_selection_ub04.py, with a fake client: no API calls.
 
 Each claim's two calls go to the fake of tests/test_extractor_ub04.py, which
 answers like a flawless reader, or with the misreadings, stop reasons and API
@@ -12,7 +12,7 @@ from types import SimpleNamespace
 import anthropic
 import pytest
 
-from evals import step4_run_eval, step4_run_eval_ub04 as s4u
+from evals import model_selection, model_selection_ub04 as s4u
 from intake.config import MODEL, dev_ub04_claim_ids, has_text_layer, manifest, pdf_path
 from intake.extractor_ub04 import CALLS
 from intake.llm import cost_in_dollars
@@ -106,13 +106,13 @@ def test_a_word_changed_in_either_call_changes_the_setup(monkeypatch):
 def test_a_ub04_run_and_a_cms1500_run_are_never_taken_for_each_other(tmp_path):
     cms = tmp_path / "cms"
     (cms / "claims").mkdir(parents=True)
-    (cms / "settings.json").write_text(json.dumps({"setup": step4_run_eval.run_setup("pdf", "low"),
+    (cms / "settings.json").write_text(json.dumps({"setup": model_selection.run_setup("pdf", "low"),
                                                    "git_commit": "test", "started": "now"}))
     with pytest.raises(SystemExit, match="not a UB-04 run"):
         s4u.load_run(cms)
     new_run(tmp_path / "ub04")
     with pytest.raises(SystemExit, match="form: saved UB-04, now None"):
-        step4_run_eval.load_run(tmp_path / "ub04")
+        model_selection.load_run(tmp_path / "ub04")
 
 
 # =============================================================================
@@ -201,7 +201,7 @@ def test_a_call_answered_by_a_fallback_model_is_flagged(tmp_path):
     assert records[DIGITAL]["served_models"] == {"header": MODEL, "lines": "claude-opus-4-8"}
     assert "WARNING: answered by another model" in "\n".join(s4u.build_report("t", settings, records, scores, []))
     all_claims = next(r for r in s4u.run_summary(tmp_path) if r["claims"] == "all")
-    assert all_claims["answers_from_other_model"] == 1 and not step4_run_eval._complete(all_claims)
+    assert all_claims["answers_from_other_model"] == 1 and not model_selection._complete(all_claims)
 
 
 # =============================================================================
@@ -242,7 +242,7 @@ def _args(run, model=MODEL, effort="low", limit=None):
 @pytest.fixture
 def two_claims(tmp_path, monkeypatch):
     """The commands on two dev claims, a digital one and a scanned one, saved under tmp_path."""
-    monkeypatch.setattr(s4u, "STEP4_UB04_DIR", tmp_path / "step4_ub04")
+    monkeypatch.setattr(s4u, "MODEL_SELECTION_UB04_DIR", tmp_path / "model_selection_ub04")
     monkeypatch.setattr(s4u, "RESULTS_DIR", tmp_path / "results")
     monkeypatch.setattr(s4u, "dev_ub04_claim_ids", lambda: [DIGITAL, SCANNED])
 
@@ -255,7 +255,7 @@ def two_claims(tmp_path, monkeypatch):
 def test_a_run_resumes_without_paying_twice_and_never_mixes_setups(tmp_path, two_claims):
     first = two_claims(flawless(DIGITAL, SCANNED))
     s4u.cmd_run(_args("opus_pdf_low", limit=1))
-    saved = [p.stem for p in (tmp_path / "step4_ub04" / "opus_pdf_low" / "claims").glob("*.json")]
+    saved = [p.stem for p in (tmp_path / "model_selection_ub04" / "opus_pdf_low" / "claims").glob("*.json")]
     assert first.calls == 2 and saved == [DIGITAL]  # one claim, two calls
 
     second = two_claims(flawless(DIGITAL, SCANNED))
@@ -274,23 +274,23 @@ def test_the_summary_applies_the_selection_rule_to_the_ub04_runs(tmp_path, two_c
     s4u.cmd_run(_args("haiku_pdf_low", model=HAIKU))
 
     s4u.cmd_summary(None)  # both perfect: the cheaper model wins
-    summary = (tmp_path / "results" / "step4_ub04_dev_summary.md").read_text()
+    summary = (tmp_path / "results" / "model_selection_ub04_dev.md").read_text()
     assert "Chosen: **Haiku 5.5, pdf view, effort low**" in summary
     assert "| 2/2 | 0 |" in summary and "| 4/4 |" in summary  # perfect claims; calls with thinking
     total = 2 * sum(call_cost(call, model) for call in CALLS for model in (MODEL, HAIKU))  # 2 claims, 2 runs
     total += call_cost("header")  # the call that finished before the API error
     assert f"Total spent on these 2 runs: ${total:.2f}" in summary
-    csv_rows = list(csv.DictReader((tmp_path / "results" / "step4_ub04_dev_summary.csv").open(encoding="utf-8")))
+    csv_rows = list(csv.DictReader((tmp_path / "results" / "model_selection_ub04_dev.csv").open(encoding="utf-8")))
     assert len(csv_rows) == 6 and {r["claims"] for r in csv_rows} == {"scanned", "digital", "all"}
 
     # Haiku misreads two values: Opus is chosen, on pooled accuracy
-    haiku = tmp_path / "step4_ub04" / "haiku_pdf_low"
+    haiku = tmp_path / "model_selection_ub04" / "haiku_pdf_low"
     for path in (haiku / "claims").glob("*.json"):
         path.unlink()
     two_claims(Client({DIGITAL: misreading(DIGITAL), SCANNED: CallsFake(SCANNED)}))
     s4u.cmd_run(_args("haiku_pdf_low", model=HAIKU))
     s4u.cmd_summary(None)
-    summary = (tmp_path / "results" / "step4_ub04_dev_summary.md").read_text()
+    summary = (tmp_path / "results" / "model_selection_ub04_dev.md").read_text()
     assert "Chosen: **Opus 5.5, pdf view, effort low**" in summary
 
 
@@ -298,7 +298,7 @@ def test_the_summary_refuses_two_runs_of_one_setup(tmp_path, two_claims):
     two_claims(flawless(DIGITAL, SCANNED))
     s4u.cmd_run(_args("opus_pdf_low"))
     s4u.cmd_run(_args("opus_pdf_low_again"))
-    with pytest.raises(SystemExit, match="keep one per setup in outputs/step4_ub04"):
+    with pytest.raises(SystemExit, match="keep one per setup in outputs/model_selection_ub04"):
         s4u.cmd_summary(None)
     assert not (tmp_path / "results").exists()
 
@@ -312,7 +312,7 @@ def test_nothing_is_chosen_while_a_run_is_incomplete_and_no_model_drops_out_sile
     s4u.cmd_run(_args("sonnet_pdf_low", model="claude-sonnet-5-5"))  # one claim cut off
 
     s4u.cmd_summary(None)
-    summary = (tmp_path / "results" / "step4_ub04_dev_summary.md").read_text()
+    summary = (tmp_path / "results" / "model_selection_ub04_dev.md").read_text()
     assert "Chosen:" not in summary
     assert ("Not chosen yet: every run must be complete first. Incomplete: "
             "sonnet_pdf_low (incomplete: 1/2 claims, 1 failed); haiku_pdf_low (incomplete: 1/2 claims).") in summary

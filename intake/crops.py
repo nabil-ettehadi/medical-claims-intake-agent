@@ -1,4 +1,4 @@
-"""Building block 6b: cut a close-up of one box out of a claim page.
+"""Cut a close-up (field crop) of one box out of a claim page.
 
     crop_box(pdf_path, page_index, region, scanned)  ->  Crop (PNG bytes + size)
 
@@ -7,11 +7,11 @@ says, so a small margin is enough. On a scan or a fax it is not: the sheet
 may be tilted, shifted, and slightly scaled. The margin must cover the worst
 case, or the value could fall outside the crop.
 
-How far can a point move? Turning the page by an angle a about its centre
-moves a point at distance r from the centre by 2 * r * sin(a / 2), about
+How far can a point move? Turning the page by an angle a about its center
+moves a point at distance r from the center by 2 * r * sin(a / 2), about
 r * a: little near the middle, most at the corners. A shift moves every point equally; a scale
-error moves points in proportion to their distance from the centre. So the
-margin is computed per box, from its corner farthest from the centre:
+error moves points in proportion to their distance from the center. So the
+margin is computed per box, from its corner farthest from the center:
 
     margin = shift + r * (2 * sin(skew / 2) + scale) + context
 
@@ -124,5 +124,5 @@ def crop_box(pdf_path: Path, page_index: int, region: Region, scanned: bool) -> 
         image = page.render(scale=dpi / 72, crop=(rect[0], height - rect[3], width - rect[2], rect[1])).to_pil()
         pdf.close()
     buffer = io.BytesIO()
-    image.save(buffer, format="PNG")  # in colour: red form labels stand apart from black typed values
+    image.save(buffer, format="PNG")  # in color: red form labels stand apart from black typed values
     return Crop(buffer.getvalue(), image.width, image.height, dpi, rect)

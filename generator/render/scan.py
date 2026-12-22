@@ -2,7 +2,7 @@
 
 Paper claims still reach payers and billing offices through scanners and fax
 machines. Such a document has no text layer: a reader sees only pixels, with
-the defects of the device that captured them. Two capture types are modelled:
+the defects of the device that captured them. Two capture types are modeled:
 
     scan  an office scanner: grayscale, 150-200 dpi, JPEG-compressed, with lens
           blur, sensor noise, uneven lighting and worn toner
@@ -89,7 +89,7 @@ def placement(page: Image.Image, skew: float, shift: float, rng: np.random.Gener
     marks = page.point(lambda v: 255 if v < 200 else 0)          # 255 wherever something is printed
     margin, limit = MARGIN_IN * WORK_DPI, shift * WORK_DPI
     while True:
-        turned = marks.rotate(angle, expand=True)                 # rotated about the centre, nothing cut off
+        turned = marks.rotate(angle, expand=True)                 # rotated about the center, nothing cut off
         left, top, right, bottom = turned.getbbox()
         ox, oy = (turned.width - page.width) / 2, (turned.height - page.height) / 2
         # the shifts that keep the rotated marks inside the margins, in page pixels

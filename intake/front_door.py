@@ -9,7 +9,7 @@ A file's content says what it is, not its name:
                                                then the PDF route
     an X12 837 file    it starts with ISA      x12_reader.py reads every claim in it, and each is
                                                checked and decided (pipeline.process_x12_claim).
-                                               Code only: no LLM model, no cost.
+                                               Code only: no LLM, no cost.
     a PDF              %PDF                    the PDF route (pipeline.process_claim): sort, read,
                                                check, re-read, verify, decide. A secured
                                                (encrypted) PDF: a person looks at it
@@ -71,7 +71,7 @@ class Refused(ValueError):
 
 class NotWritten(Exception):
     """A file's claims were read, but a claim's folder could not be written (its review sheet, say): `results`
-    has them, so that what the LLM model's replies cost is not lost with the folder. The cause is the error's
+    has them, so that what the LLM's replies cost is not lost with the folder. The cause is the error's
     __cause__."""
 
     def __init__(self, results: list[IntakeResult]):
@@ -107,7 +107,7 @@ def process_file(path: Path | str, client=None, *, folder: Path | None = None,
     """Every claim in one file, checked and decided: one result for each claim (several for an 837
     batch file), or one result that sends the file to a person if no claim can be read from it.
 
-    `client` is the LLM model's client (llm.get_client()): needed for a PDF or a picture, not for an
+    `client` is the LLM's client (llm.get_client()): needed for a PDF or a picture, not for an
     837 file. `folder`, if given, gets a folder for each claim, folder/<claim id>: the review sheet of a
     claim a person must look at, and the PDF a picture file was made into. What an earlier run of a file
     with this name left there is removed first: only folders the front door made, holding only the files it
@@ -125,7 +125,7 @@ def process_file(path: Path | str, client=None, *, folder: Path | None = None,
     data = path.read_bytes()
     kind = sniff(data)
     if kind in (PDF_FILE, PICTURE) and client is None:
-        raise ValueError(f"{path.name} is a {kind}: the LLM model reads it, so pass its client")
+        raise ValueError(f"{path.name} is a {kind}: the LLM reads it, so pass its client")
     with ExitStack() as stack:
         pdf = path
         if kind == PICTURE:
@@ -147,7 +147,7 @@ def process_file(path: Path | str, client=None, *, folder: Path | None = None,
 
 def _routed(name: str, data: bytes, kind: str | None, pdf: Path, client, folder: Path | None,
             progress: Progress) -> list[IntakeResult]:
-    """The file down its route (process_file): code for an 837 file, the LLM model for a PDF or a picture (made
+    """The file down its route (process_file): code for an 837 file, the LLM for a PDF or a picture (made
     the PDF `pdf`)."""
     if kind == X12_FILE:
         return _x12_file(name, data, folder)

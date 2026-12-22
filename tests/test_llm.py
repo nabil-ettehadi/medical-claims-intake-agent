@@ -1,4 +1,4 @@
-"""Where the LLM model's client finds the API key (llm.get_client). No API call: a client is only made."""
+"""Where the LLM's client finds the API key (llm.get_client). No API call: a client is only made."""
 
 import os
 

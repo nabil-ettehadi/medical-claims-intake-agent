@@ -1,9 +1,9 @@
-"""Building block 6a: where each box sits on a CMS-1500 (02/12) form.
+"""Where each box sits on a CMS-1500 (02/12) form.
 
 The CMS-1500 is a standard form: every box is always in the same place. So,
 like any forms-processing system, we keep a template of the box positions,
-measured once from the form. Step 6 uses it to cut a close-up of a flagged
-box out of the page (crops.py).
+measured once from the form. The re-read uses it to cut a close-up of a
+flagged box out of the page (crops.py).
 
 Coordinates are PDF points (72 points = 1 inch) from the TOP-LEFT corner of
 a US Letter page (612 x 792 points), the way you read a form. A test
@@ -13,7 +13,7 @@ lies inside its box.
 Each region is the box as drawn on the form, including its printed label
 ("1a. INSURED'S I.D. NUMBER"). The label matters: on a scan the page can be
 tilted and shifted, so the crop gets a margin and may show part of the
-neighbouring boxes. The label tells the LLM model which box is meant.
+neighboring boxes. The label tells the LLM which box is meant.
 """
 
 from dataclasses import dataclass
@@ -24,7 +24,7 @@ LINES_PER_PAGE = 6             # box 24 has 6 service-line rows per page
 
 @dataclass(frozen=True)
 class Region:
-    name: str      # how the LLM model is told which box to read
+    name: str      # how the LLM is told which box to read
     x0: float      # left edge, points from the left of the page
     top: float     # top edge, points from the top of the page
     x1: float      # right edge
@@ -67,7 +67,7 @@ LAST_PAGE_BOXES = {"28", "29"}
 # =============================================================================
 # Rows are only 1/3 inch apart, less than a scan may shift the page, so a
 # crop of one row could show the wrong row. Instead a crop is one COLUMN,
-# from the column header down through all 6 rows, and the LLM model reads
+# from the column header down through all 6 rows, and the LLM reads
 # the column top to bottom: the position in its answer is the row.
 
 BOX24_TOP, BOX24_BOTTOM = 456, 624  # the column headers, then 6 rows of 24 points
@@ -93,7 +93,7 @@ def box24_column(field: str) -> Region:
 # =============================================================================
 # 3. Inside the boxes: where each typed value and each checkbox sits
 # =============================================================================
-# Used by the text-layer check (Step 7), which reads the typed text of a
+# Used by the text-layer reading (verify.py), which reads the typed text of a
 # digital PDF by position. A zone says where a typed value STARTS (its first
 # character), so a long value may run past the zone's right edge.
 

@@ -1,4 +1,4 @@
-"""Building block 8: read an electronic claim, an ASC X12 837 file. Plain code, no LLM model.
+"""The 837 reader: read an electronic claim, an ASC X12 837 file. Plain code, no LLM.
 
     read_837(data)  ->  X12File: every claim in the file, as a Cms1500Claim or a Ub04Claim
 

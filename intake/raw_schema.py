@@ -1,12 +1,12 @@
-"""Building block 3a: the RAW schema, what the LLM model returns.
+"""The raw schema: what the LLM returns, every value as printed.
 
-Step 2's schema (schema.py, `Cms1500Claim`) is the FINAL output: clean,
+The output schema (schema.py, `Cms1500Claim`) is the FINAL output: clean,
 normalized values in the answer key's formats (1963-11-16, E11.65, 171.00).
-We decided (option B) that the LLM model should not do those conversions.
-It only READS the form and copies each value exactly as printed; Python code
-(normalize.py) converts afterwards. So the LLM model gets this second schema:
+The LLM does not do those conversions: it only READS the form and copies
+each value exactly as printed, and Python code (normalize.py) converts
+afterwards ("copy, don't fix"). So the LLM gets this second schema:
 
-    PDF --(LLM model reads)--> RawCms1500Claim --(normalize.py)--> Cms1500Claim
+    PDF --(LLM reads)--> RawCms1500Claim --(normalize.py)--> Cms1500Claim
                                 "11 16 1963"                        "1963-11-16"
                                 "E1165"                             "E11.65"
                                 "171" + "00"                        171.0
@@ -14,13 +14,13 @@ It only READS the form and copies each value exactly as printed; Python code
 Why two schemas instead of one: each has one job. The raw schema is about
 READING (what is on the paper), the final schema is about MEANING (what the
 value is). When something is wrong, we can tell which side made the mistake:
-the raw value shows whether the LLM model misread the box, and the code
+the raw value shows whether the LLM misread the box, and the code
 shows whether the conversion was wrong.
 
 How the raw schema differs from the final one:
   - Every value is plain text, written as it appears. A blank box is "".
     There is no null anywhere, so this schema has ZERO union-type fields
-    (the API allows 16), and the LLM model never has to choose between ""
+    (the API allows 16), and the LLM never has to choose between ""
     and null.
   - Where the form prints parts in separate places, we ask for the parts:
     money is printed as dollars | cents in two columns, so we ask for two

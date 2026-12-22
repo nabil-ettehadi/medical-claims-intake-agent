@@ -4,9 +4,9 @@ Like tests/test_normalize.py:
   1. Small tests, one rule at a time, including the inputs that must be REJECTED.
   2. The "perfect reader" test: for every dev UB-04 answer key, write the values
      the way the form prints them, using the dataset generator's own
-     print-formatting functions: what a flawless LLM model would return.
+     print-formatting functions: what a flawless LLM would return.
      to_ub04_claim() must turn it back into the answer key, with no problems.
-     Then every mistake left in Step 4 is a READING mistake, not a conversion one.
+     Then every mistake left in model selection is a READING mistake, not a conversion one.
 """
 
 import json
@@ -202,7 +202,7 @@ def test_a_two_digit_birth_year_is_decided_by_the_statement_period():
 
 
 # =============================================================================
-# 4. What the LLM model read for each final value
+# 4. What the LLM read for each final value
 # =============================================================================
 
 

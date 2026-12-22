@@ -1,15 +1,15 @@
-"""Step 5 for the UB-04: measure the checks (intake/checks_ub04.py) on the dev UB-04 claims. Free: no API calls.
+"""Measure the UB-04 rule checks (intake/checks_ub04.py) on the dev UB-04 claims. Free: no API calls.
 
-    python -m evals.step5_run_checks_ub04   # prints the report, saves results/step5_ub04_dev_checks.md
+    python -m evals.checks_eval_ub04   # prints the report, saves results/checks_ub04_dev.md
 
-The same three questions as step5_run_checks.py (see there), using the 12 runs
-Step 4 saved in outputs/step4_ub04/:
+The same three questions as checks_eval.py (see there), using the 12
+model-selection runs saved in outputs/model_selection_ub04/:
 
   1. CORRECT CLAIMS  On the 40 answer keys (every value right), do the checks
                      stay quiet, except for the errors printed on the claims?
   2. SAVED MISREADS  Of the wrong values in the 12 saved runs, how many does a
                      check flag? Among them, the values read from boxes outside
-                     the field list (FL66, FL70, FL72, FL81CC) into a neighbour.
+                     the field list (FL66, FL70, FL72, FL81CC) into a neighbor.
   3. ONE-CHARACTER TEST  Start from the chosen setup's correct readings, change
                      one character into a look-alike, and count how often a
                      check flags the changed box.
@@ -22,9 +22,9 @@ from collections import Counter
 from datetime import datetime
 
 from evals.evaluate import MISSING
-from evals.step4_run_eval import MODEL_NAMES, RESULTS_DIR
-from evals.step4_run_eval_ub04 import STEP4_UB04_DIR, load_run
-from evals.step5_run_checks import LOOK_ALIKES, _rate, flag_keys, new_flags, plausible_swaps
+from evals.model_selection import MODEL_NAMES, RESULTS_DIR
+from evals.model_selection_ub04 import MODEL_SELECTION_UB04_DIR, load_run
+from evals.checks_eval import LOOK_ALIKES, _rate, flag_keys, new_flags, plausible_swaps
 from intake.checks import UNREADABLE, Flag, touches
 from intake.checks_ub04 import CHECKS, _original_medicare, run_ub04_checks
 from intake.claim_paths import flatten
@@ -39,7 +39,7 @@ from intake.schema_ub04 import Ub04Claim, load_ub04_answer_key
 # =============================================================================
 
 def flags_of_record(record: dict) -> list[Flag]:
-    """Run the checks on one claim saved by Step 4."""
+    """Run the checks on one claim saved by a model-selection run."""
     claim = Ub04Claim.model_validate(record["claim"])
     return run_ub04_checks(claim, [Problem(**p) for p in record["problems"]])
 
@@ -74,7 +74,7 @@ def unasked_values(claim_id: str) -> set:
 
 
 def run_dirs() -> list:
-    return [d for d in sorted(STEP4_UB04_DIR.iterdir()) if (d / "settings.json").exists()]
+    return [d for d in sorted(MODEL_SELECTION_UB04_DIR.iterdir()) if (d / "settings.json").exists()]
 
 
 # =============================================================================
@@ -116,7 +116,7 @@ def correct_claims_report(claim_ids: list[str]) -> list[str]:
 
 
 # =============================================================================
-# 3. Saved misreads from the Step 4 runs
+# 3. Saved misreads from the model-selection runs
 # =============================================================================
 
 
@@ -147,7 +147,7 @@ def saved_misreads_report(claim_ids: list[str]) -> list[str]:
                     n["mixups"] += 1
                     n["mixups_caught"] += bool(rules)
     lines = [
-        f"## 2. The wrong values in the {len(dirs)} saved Step 4 runs",
+        f"## 2. The wrong values in the {len(dirs)} saved model-selection runs",
         "",
         "A wrong value counts as caught when a new flag points at its box. A value of a list item the "
         "reader added (a row that is not on the form, its blank boxes and line number included) counts when "
@@ -175,7 +175,7 @@ def saved_misreads_report(claim_ids: list[str]) -> list[str]:
               "",
               "The field list leaves out FL66 (the ICD version, \"0\" on every claim), FL70 (patient's "
               "reason for visit), FL72 (external cause) and FL81CC (a qualifier and a code). A reader sometimes "
-              "puts what they print into a neighbouring field we do read: FL70's code into the admitting "
+              "puts what they print into a neighboring field we do read: FL70's code into the admitting "
               "diagnosis (FL69), the \"0\" into a POA indicator or as an extra diagnosis, FL81CC into an "
               "other physician (FL78-79). Counted here: wrong values equal to what those boxes print on the claim. "
               "The rules for them were written after seeing these mix-ups, so every one is caught by "
@@ -304,7 +304,7 @@ def chosen_run_name() -> str:
 
 
 def one_character_test(claim_ids: list[str]) -> list[str]:
-    run_dir = STEP4_UB04_DIR / chosen_run_name()
+    run_dir = MODEL_SELECTION_UB04_DIR / chosen_run_name()
     _, records, scores = load_run(run_dir)
     base_claims = [c for c in claim_ids if c in scores and scores[c].perfect]
     noticed, changes = Counter(), Counter()
@@ -353,12 +353,12 @@ def one_character_test(claim_ids: list[str]) -> list[str]:
 def main() -> None:
     claim_ids = dev_ub04_claim_ids()
     lines = [
-        "# Step 5 for the UB-04: rule-based checks on the dev set",
+        "# Rule-based checks for the UB-04, on the dev set",
         "",
         f"{len(CHECKS)} checks (intake/checks_ub04.py), plus values the converter could not read, from "
         "Medicare's instructions for the form (Claims Processing Manual, chapter 25). A flag means \"look at "
         "this box again\": the form may be misread, or printed wrong. Dev UB-04 claims only; no API calls. "
-        f"Generated by `python -m evals.step5_run_checks_ub04` on {datetime.now():%Y-%m-%d}.",
+        f"Generated by `python -m evals.checks_eval_ub04` on {datetime.now():%Y-%m-%d}.",
         "",
         *correct_claims_report(claim_ids),
         "",
@@ -370,13 +370,13 @@ def main() -> None:
         "",
         "A misread that still looks valid and agrees with every other box: a changed letter in a name or "
         "street, a changed digit in a birth date, an ID or a diagnosis code that "
-        "keeps its shape. Step 7 (confidence and human review) covers those.",
+        "keeps its shape. Verification and human review cover those.",
     ]
     markdown = "\n".join(lines) + "\n"
     RESULTS_DIR.mkdir(exist_ok=True)
-    (RESULTS_DIR / "step5_ub04_dev_checks.md").write_text(markdown, encoding="utf-8", newline="\n")
+    (RESULTS_DIR / "checks_ub04_dev.md").write_text(markdown, encoding="utf-8", newline="\n")
     print(markdown)
-    print(f"Saved step5_ub04_dev_checks.md to {RESULTS_DIR}")
+    print(f"Saved checks_ub04_dev.md to {RESULTS_DIR}")
 
 
 if __name__ == "__main__":

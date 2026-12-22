@@ -27,9 +27,10 @@ pip install -r requirements-lock.txt pytest-xdist==3.9.0
 ## Before a pull request
 
 - Run the tests: `python -m pytest -q -n auto`. They are free and need no API key, and the CI runs them on Linux
-  and Windows. The tests that pin page pictures run on Windows only, where the dataset and the measurements were
-  made ([tests/pictures.py](tests/pictures.py)).
-- A change to what the agent sends to the LLM model (a prompt, an answer format, the model or its settings)
+  and Windows. Windows is the reference platform: the dataset and the measurements were made there, and the
+  PDFs do not embed their standard fonts, which other systems render with other fonts. So the tests that pin
+  page images run on Windows only ([tests/pictures.py](tests/pictures.py)).
+- A change to what the agent sends to the LLM (a prompt, an answer format, the model or its settings)
   changes the measured results in `results/`. Say so in the pull request, and what you measured: the
   evaluations call the API and cost money (see
   [Run the tests and the evaluations](README.md#run-the-tests-and-the-evaluations)).

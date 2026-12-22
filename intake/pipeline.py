@@ -4,20 +4,20 @@
 
     1. SORT     which form: CMS-1500 or UB-04; a page    forms.py
                 that is neither goes to a person
-    2. READ     the whole claim                          extractor.py  (Step 3)
-    3. CHECK    it against rules                         checks.py     (Step 5)
-    4. RE-READ  the flagged boxes, blind; code decides   reread.py     (Step 6)
-    5. VERIFY   every value against an independent       verify.py     (Step 7)
+    2. READ     the whole claim                          extractor.py
+    3. CHECK    it against rules                         checks.py
+    4. RE-READ  the flagged boxes, blind; code decides   reread.py
+    5. VERIFY   every value against an independent       verify.py
                 reading: the text layer, or a second
                 blind reading of a scan
-    6. DECIDE   confidence per value; accept the claim,  review.py     (Step 7)
+    6. DECIDE   confidence per value; accept the claim,  review.py
                 or send it to a person with a short list
 
 A UB-04 takes the same steps with its own modules (extractor_ub04.py,
 checks_ub04.py, reread_ub04.py, verify_ub04.py) and its own chosen setup
 (config.UB04_VIEW and UB04_EFFORT).
 
-The LLM model only reads (steps 2, 4 and, for scans, 5). Code sorts, checks
+The LLM only reads (steps 2, 4 and, for scans, 5). Code sorts, checks
 and decides; a person approves anything in doubt.
 
 A claim that arrives as an electronic 837 file needs no reading:
@@ -143,7 +143,7 @@ def process_claim(client, claim_id: str, *, view: str | None = None, effort: str
 
 
 def process_x12_claim(claim_id: str, x12: X12Claim, file_problems: list[FileProblem]) -> IntakeResult:
-    """Check and decide, for one claim read from an 837 file (x12_reader.py). No LLM model, no cost.
+    """Check and decide, for one claim read from an 837 file (x12_reader.py). No LLM, no cost.
 
     Nothing is read from a picture, so there is no re-read and no independent reading: the same checks
     as for a paper form run on the claim, and review.review_electronic_claim decides. `file_problems`
@@ -217,6 +217,12 @@ def box_of_ub04(path: str, n_pages: int) -> tuple[str, int] | None:
     return "lines", target[2]  # a cell of the service-line table: the table of its page
 
 
+def items_to_check(review: ClaimReview) -> str:
+    """The first line of a review sheet: how many items to check, and how many values have low confidence."""
+    n = len(review.items)
+    return f"{n} item{'' if n == 1 else 's'} to check. Values with low confidence: {len(review.low)}."
+
+
 def write_review_sheet(claim_id: str, review: ClaimReview, folder: Path, *, form: str | None) -> Path | None:
     """A short Markdown sheet for the person who reviews the claim, with a close-up of each box.
     `form` is the claim's form (CMS1500 or UB04; None if not recognized), which says where its boxes are.
@@ -228,8 +234,7 @@ def write_review_sheet(claim_id: str, review: ClaimReview, folder: Path, *, form
     folder.mkdir(parents=True, exist_ok=True)
     pdf = pdf_path(claim_id)
     n_pages, scanned = page_count(str(pdf)), is_scanned(pdf)
-    lines = [f"# Review: {claim_id}", "", f"{len(review.items)} item(s) to check. Values with low confidence: "
-             f"{len(review.low)}.", ""]
+    lines = [f"# Review: {claim_id}", "", items_to_check(review), ""]
     for n, item in enumerate(review.items, start=1):
         lines += [f"## {n}. {item.kind}: {item.reason}", ""]
         lines += [f"- `{p}`: **{json.dumps(item.values.get(p))}**"
@@ -272,7 +277,7 @@ def write_x12_review_sheet(claim_id: str, review: ClaimReview, folder: Path, *, 
     lines = [f"# Review: {claim_id}", ""]
     if x12 is not None:
         lines += [f"An {x12.format} file, claim {x12.number} in the file (CLM01 {x12.clm01!r}).", ""]
-    lines += [f"{len(review.items)} item(s) to check. Values with low confidence: {len(review.low)}.", ""]
+    lines += [items_to_check(review), ""]
     for n, item in enumerate(review.items, start=1):
         lines += [f"## {n}. {item.kind}: {item.reason}", ""]
         lines += [f"- `{p}`: **{json.dumps(item.values.get(p))}**" for p in item.paths[:12]]

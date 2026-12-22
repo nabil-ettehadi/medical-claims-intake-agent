@@ -1,4 +1,4 @@
-"""The UB-04 schemas: the final one (schema_ub04.py) and the two raw ones the LLM model fills in.
+"""The UB-04 schemas: the final one (schema_ub04.py) and the two raw ones the LLM fills in.
 
 Like tests/test_intake_schema.py, the shape check reads every UB-04 answer key,
 eval ones too: the final run must not crash on a claim whose key does not fit.
@@ -15,7 +15,7 @@ import pytest
 from anthropic import transform_schema
 from pydantic import BaseModel, ValidationError
 
-from evals.step2_schema_ub04 import flat_shape_problems, limited_fields, objects_in
+from evals.schema_check_ub04 import flat_shape_problems, limited_fields, objects_in
 from generator.dataset import load_config
 from intake import schema_ub04
 from intake.claim_paths import flatten
@@ -178,7 +178,7 @@ def test_the_api_schema_is_the_sdks_with_each_list_item_written_in_place(model):
 @pytest.mark.parametrize("model", RAW_MODELS, ids=lambda m: m.__name__)
 def test_every_raw_value_is_text_and_says_where_it_is_printed(model):
     """Copied as printed: plain text everywhere, "" for a blank box, never null or a number. The
-    descriptions are the box-by-box instructions to the LLM model."""
+    descriptions are the box-by-box instructions to the LLM."""
     for where, obj in objects_in(api_schema(model)):
         assert obj["additionalProperties"] is False, where
         assert obj.get("description"), f"{where} has no description"

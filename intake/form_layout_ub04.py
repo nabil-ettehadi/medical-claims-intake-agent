@@ -1,10 +1,10 @@
-"""Building block 6a for the UB-04: where each box sits on a UB-04 (CMS-1450) form.
+"""Where each box sits on a UB-04 (CMS-1450) form.
 
 Like form_layout.py for the CMS-1500: the UB-04 is a standard form, so every
 form locator (FL) is always in the same place, and we keep a template of the
-box positions, measured once from the form. Step 6 cuts a close-up of a
+box positions, measured once from the form. The re-read cuts a close-up of a
 flagged box out of the page with it (crops.py, the same code as for the
-CMS-1500), and Step 7 reads the typed text of a digital claim by position
+CMS-1500), and verification reads the typed text of a digital claim by position
 with the zones of section 3.
 
 Coordinates are PDF points (72 points = 1 inch) from the TOP-LEFT corner of a
@@ -12,7 +12,7 @@ US Letter page (612 x 792 points). A test (tests/test_reread_ub04.py) checks
 that every printed value of the digital dev UB-04 claims lies inside its box.
 
 Each region is the box as drawn, with its printed FL number and label, which
-tell the LLM model which box is meant when a crop also shows its neighbours.
+tell the LLM which box is meant when a crop also shows its neighbors.
 Small boxes that sit side by side in one row (FL10 to FL17) share one region:
 a crop of one of them would show the others anyway.
 """
@@ -62,7 +62,7 @@ BOXES = {
 # numbers, could show the wrong row. Instead a crop is the whole table of a
 # page: the column headers (FL42 to FL49), the 22 numbered service lines and
 # line 23 (PAGE n OF m, CREATION DATE, TOTALS), with the row numbers printed
-# at the left edge. The LLM model gives each answer with its row number.
+# at the left edge. The LLM gives each answer with its row number.
 
 LINES_TOP, LINES_BOTTOM = 202, 212 + 23 * 10.6  # the column headers, then 23 rows of 10.6 points
 LINES = Region("the service-line table (boxes 42 to 49, with the row numbers 1 to 23 at its left edge)",
@@ -86,7 +86,7 @@ def region(box: str) -> Region:
 # =============================================================================
 # 3. Inside the boxes: where each typed value starts
 # =============================================================================
-# Used by the text-layer reading (Step 7, verify_ub04.py), which reads the
+# Used by the text-layer reading (verify_ub04.py), which reads the
 # typed text of a digital PDF by position, as form_layout.py section 3 does for
 # the CMS-1500. A zone says where a typed value STARTS (the first character, on
 # its baseline): a long value may run past the zone's right edge, and an amount
@@ -155,7 +155,7 @@ DIAGNOSIS_SLOT_WIDTH = (540 - 32) / 9
 
 
 def _diagnosis_slot(i: int) -> dict:
-    """FL67, slot i: 0 is the principal diagnosis (labelled 67), then A to H on the first row and I to
+    """FL67, slot i: 0 is the principal diagnosis (labeled 67), then A to H on the first row and I to
     Q on the second. The present-on-admission letter sits in a small box at the slot's right."""
     row, col = divmod(i, 9)
     x, top, w = 32 + col * DIAGNOSIS_SLOT_WIDTH, 590.8 + row * 12, DIAGNOSIS_SLOT_WIDTH

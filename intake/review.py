@@ -1,13 +1,13 @@
-"""Building block 7b: confidence for every value, and what a person must see.
+"""The review: confidence for every value, and what a person must see.
 
     review_claim(claim, flags, outcomes, evidence)  ->  ClaimReview
 
-Everything here is code: the LLM model never rates its own confidence. A
+Everything here is code: the LLM never rates its own confidence. A
 value's confidence comes from the evidence about it:
 
     high    no check fails on it, and the independent reading (text layer or
             second reading, verify.py) agrees
-    medium  the Step 6 re-read changed it: the two readings differed, and
+    medium  the blind re-read changed it: the two readings differed, and
             the second one passes the checks
     low     a check still fails on it, or the independent reading disagrees
 
@@ -15,10 +15,17 @@ A claim is ACCEPTED only if every value is high. Otherwise it goes to a
 person with a short list of review items: each says which values, what to
 look at, and what the other reading says.
 
-Two kinds of review item:
+Four kinds of review item:
     reading doubt   is this what the form says? check it against the image
+                    (pipeline.py also makes one for a PDF it cannot read, a
+                    form it does not recognize and a failed extraction)
     claim problem   the form really says this, and it is wrong (a check
                     fails and the text layer agrees): back to the provider
+    file problem    the file itself: an 837 file that breaks an X12 rule or
+                    holds what the reader does not map, or a file no route
+                    can read (front_door.py)
+    random audit    an accepted claim a person checks anyway, picked by
+                    audited(); its values stay high
 
 The same rules for both forms: a UB-04 claim (verify_ub04.py) gets its own
 values, independent reading and check titles.
@@ -26,8 +33,7 @@ values, independent reading and check titles.
 A claim that arrives as an electronic 837 file is not read from a picture,
 so nothing about it is a reading doubt (review_electronic_claim): every
 value is high unless a check fails on it (a claim problem) or the file
-itself has a problem the reader reports (a third kind of item, the file
-problem: a broken X12 rule, or something the reader does not map).
+itself has a problem the reader reports (a file problem).
 """
 
 import hashlib
@@ -52,7 +58,7 @@ FILE_PROBLEM = "file problem"  # the file itself: an 837 file that breaks an X12
 @dataclass
 class ReviewItem:
     kind: str                  # READING_DOUBT, CLAIM_PROBLEM, AUDIT or FILE_PROBLEM
-    confidence: str            # of the values concerned: LOW or MEDIUM
+    confidence: str            # of the values concerned: LOW or MEDIUM (HIGH for a random audit)
     reason: str                # for the person, in words
     paths: list[str]           # the values concerned
     values: dict               # path -> the value we would submit
@@ -77,8 +83,8 @@ def _concerns(item: ReviewItem, path: str) -> bool:
 
 
 def audited(claim_id: str, rate: float) -> bool:
-    """A fixed random share of accepted claims goes to a person anyway, to measure
-    the silent error rate. The same claim is always (or never) picked."""
+    """A fixed share of accepted claims goes to a person anyway, to measure the silent error
+    rate. A hash of the claim id picks them, so the same claim is always (or never) picked."""
     draw = int(hashlib.sha256(claim_id.encode("utf-8")).hexdigest()[:8], 16) / 0xFFFFFFFF
     return draw < rate
 
@@ -113,7 +119,7 @@ def review_claim(claim: Cms1500Claim | Ub04Claim, flags: list[Flag], outcomes: l
         items.append(ReviewItem(CLAIM_PROBLEM if printed else READING_DOUBT, LOW, f"{title}: {flag.message}",
                                 paths, {p: ours.get(p) for p in paths}))
 
-    # 2. Values the Step 6 re-read changed (on a UB-04, also list items it removed: blank on the form)
+    # 2. Values the blind re-read changed (on a UB-04, also list items it removed: blank on the form)
     for outcome in outcomes:
         if outcome.status == "changed":
             paths = [p for p in ours if any(touches(p, f) for f in outcome.flag.paths)]

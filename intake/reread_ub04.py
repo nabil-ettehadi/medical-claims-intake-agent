@@ -1,23 +1,23 @@
-"""Building block 6c for the UB-04: re-read the flagged boxes, blind, and let code decide.
+"""The blind re-read for the UB-04: read the flagged boxes again, blind, and let code decide.
 
     reread_ub04_claim(client, claim_id, first reading, flags)  ->  RereadResult
 
 The same design as reread.py for the CMS-1500 (read its docstring first): one
 extra API call with close-ups of just the flagged boxes, asked BLIND (never
 the first reading, the check that fired, or why), then a decision in code,
-flag by flag: confirmed, changed, unstable or not re-read. One round only.
+flag by flag: confirmed, changed, unstable or not re-read. Bounded to one round.
 
 What is new for the UB-04:
 
   1. Its own box map (form_layout_ub04.py) and questions. A close-up of the
      service lines is the whole table of a page, and each answer comes with its
      printed row number, so code can check that no row was skipped.
-  2. Questions that name the neighbouring box. The first readings of Step 4
+  2. Questions that name the neighboring box. The first readings of model selection
      sometimes put a value of a box we don't extract into a box we do: the
      patient's reason for visit (FL70) into the admitting diagnosis (FL69), the
      ICD version "0" (FL66) into a POA indicator or as an extra diagnosis, the
      FL81CC taxonomy code into an other physician (FL78-79). The question for
-     each of those boxes says which neighbour is another box.
+     each of those boxes says which neighbor is another box.
   3. Removing a list item. When a flagged item of a list (a diagnosis slot, a
      value code, a payer row, ...) is read again and its box is blank on the
      form, the first reading added an item that is not there. If it is the last
@@ -329,7 +329,7 @@ def filled_raw(raw: dict) -> dict:
 
 
 def prompt_fingerprint() -> str:
-    """A short hash of everything the re-read can tell the LLM model: the prompts, the wording of
+    """A short hash of everything the re-read can tell the LLM: the prompts, the wording of
     every question, the box names, and the raw-schema descriptions the answers reuse."""
     words = {
         "prompts": [SYSTEM_PROMPT, USER_INSTRUCTION, COLUMN, COLUMN_EACH, AS_PRINTED, DATE, NO_DECIMAL],
@@ -349,7 +349,7 @@ def prompt_fingerprint() -> str:
 
 def plan_reread(claim_id: str, flags: list[Flag], first_raw: dict, *, model: str = MODEL,
                 effort: str = UB04_EFFORT) -> RereadPlan:
-    """The re-read of the flagged boxes of one claim (`first_raw`: as saved by Step 4)."""
+    """The re-read of the flagged boxes of one claim (`first_raw`: as saved by model selection)."""
     items = plan_items(flags, filled_raw(first_raw), page_count(str(pdf_path(claim_id))))
     return build_plan(claim_id, items, model=model, effort=effort)
 
@@ -666,7 +666,7 @@ def reread_ub04_claim(client, claim_id: str, first_raw: dict, first_claim: Ub04C
     result.input_tokens, result.output_tokens = response.usage.input_tokens, response.usage.output_tokens
     result.cost = cost_in_dollars(response.usage, model)
     if response.stop_reason != "end_turn":
-        return nothing_reread(f"the LLM model stopped with stop_reason={response.stop_reason!r}")
+        return nothing_reread(f"the LLM stopped with stop_reason={response.stop_reason!r}")
     try:
         answers = plan.answer_model.model_validate_json(
             "".join(block.text for block in response.content if block.type == "text"))
