@@ -1,0 +1,539 @@
+{
+ "claim_id": "claim_0114",
+ "output": {
+  "claim_id": "claim_0114",
+  "source": "PDF",
+  "form": "UB-04",
+  "decision": "accept",
+  "claim": {
+   "billing_provider": {
+    "name": "ST ELIAS HOSPITAL",
+    "address": {
+     "line1": "1327 HEALTH PKWY",
+     "city": "PITTSBURGH",
+     "state": "PA",
+     "zip": "15237"
+    },
+    "phone": "(412) 555-0149",
+    "npi": "2738832874"
+   },
+   "patient_control_number": "00907287729",
+   "medical_record_number": "45943404",
+   "type_of_bill": "0111",
+   "federal_tax_id": "41-9941176",
+   "statement_period": {
+    "from": "2026-10-04",
+    "through": "2026-10-06"
+   },
+   "patient": {
+    "name": {
+     "last": "KOWALSKI",
+     "first": "EUGENE",
+     "middle_initial": "L",
+     "suffix": null
+    },
+    "address": {
+     "line1": "2090 PRAIRIE TRL",
+     "city": "PITTSBURGH",
+     "state": "PA",
+     "zip": "15222"
+    },
+    "date_of_birth": "1988-04-23",
+    "sex": "M"
+   },
+   "admission": {
+    "date": "2026-10-04",
+    "hour": "12",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "19",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 2.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2089.0,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 4178.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 17.0,
+     "total_charges": 1535.78,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 4.0,
+     "total_charges": 397.72,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 23.0,
+     "total_charges": 1190.71,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 12.0,
+     "total_charges": 717.96,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 772.56,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 2700.95,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0730",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 555.0,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 12048.68,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "HIGHMARK BLUE CROSS BLUE SHIELD",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "KOWALSKI",
+      "first": "EUGENE",
+      "middle_initial": "L",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "AAG202462208",
+     "group_name": "CITY OF RIVERTON",
+     "group_number": "RF386588"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "A08.4",
+    "poa": "Y"
+   },
+   "other_diagnoses": [
+    {
+     "code": "E86.0",
+     "poa": "N"
+    },
+    {
+     "code": "E87.1",
+     "poa": "Y"
+    }
+   ],
+   "admitting_diagnosis": "R10.9",
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1588849806",
+    "last": "ROBINSON",
+    "first": "RALPH"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes[0].code": "high",
+   "value_codes[0].amount": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "high",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "high",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].total_charges": "high",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].total_charges": "high",
+   "service_lines[4].non_covered_charges": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].revenue_code": "high",
+   "service_lines[5].hcpcs": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].rate": "high",
+   "service_lines[5].service_date": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].total_charges": "high",
+   "service_lines[5].non_covered_charges": "high",
+   "service_lines[6].line_number": "high",
+   "service_lines[6].revenue_code": "high",
+   "service_lines[6].hcpcs": "high",
+   "service_lines[6].modifiers": "high",
+   "service_lines[6].rate": "high",
+   "service_lines[6].service_date": "high",
+   "service_lines[6].units": "high",
+   "service_lines[6].total_charges": "high",
+   "service_lines[6].non_covered_charges": "high",
+   "service_lines[7].line_number": "high",
+   "service_lines[7].revenue_code": "high",
+   "service_lines[7].hcpcs": "high",
+   "service_lines[7].modifiers": "high",
+   "service_lines[7].rate": "high",
+   "service_lines[7].service_date": "high",
+   "service_lines[7].units": "high",
+   "service_lines[7].total_charges": "high",
+   "service_lines[7].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses[0].code": "high",
+   "other_diagnoses[0].poa": "high",
+   "other_diagnoses[1].code": "high",
+   "other_diagnoses[1].poa": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider": "high",
+   "other_providers": "high"
+  },
+  "review_items": [],
+  "cost": 0.0823
+ },
+ "form_reason": "the title \"UB-04 CMS-1450\" is in place on page 1, and it looks like a UB-04 (similarity 0.99 with a UB-04, 0.30 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "ST ELIAS HOSPITAL",
+    "address": {
+     "line1": "1327 HEALTH PKWY",
+     "city": "PITTSBURGH",
+     "state": "PA",
+     "zip": "15237"
+    },
+    "phone": "(412) 555-0149",
+    "npi": "2738832874"
+   },
+   "patient_control_number": "00907287729",
+   "medical_record_number": "45943404",
+   "type_of_bill": "0111",
+   "federal_tax_id": "41-9941176",
+   "statement_period": {
+    "from": "2026-10-04",
+    "through": "2026-10-06"
+   },
+   "patient": {
+    "name": {
+     "last": "KOWALSKI",
+     "first": "EUGENE",
+     "middle_initial": "L",
+     "suffix": null
+    },
+    "address": {
+     "line1": "2090 PRAIRIE TRL",
+     "city": "PITTSBURGH",
+     "state": "PA",
+     "zip": "15222"
+    },
+    "date_of_birth": "1988-04-23",
+    "sex": "M"
+   },
+   "admission": {
+    "date": "2026-10-04",
+    "hour": "12",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "19",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 2.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2089.0,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 4178.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 17.0,
+     "total_charges": 1535.78,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 4.0,
+     "total_charges": 397.72,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 23.0,
+     "total_charges": 1190.71,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 12.0,
+     "total_charges": 717.96,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 772.56,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 2700.95,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0730",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 555.0,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 12048.68,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "HIGHMARK BLUE CROSS BLUE SHIELD",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "KOWALSKI",
+      "first": "EUGENE",
+      "middle_initial": "L",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "AAG202462208",
+     "group_name": "CITY OF RIVERTON",
+     "group_number": "RF386588"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "A08.4",
+    "poa": "Y"
+   },
+   "other_diagnoses": [
+    {
+     "code": "E86.0",
+     "poa": "N"
+    },
+    {
+     "code": "E87.1",
+     "poa": "Y"
+    }
+   ],
+   "admitting_diagnosis": "R10.9",
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1588849806",
+    "last": "ROBINSON",
+    "first": "RALPH"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "a9e601ee77cb",
+  "c56a5ee5be90"
+ ],
+ "paid_now": 2,
+ "seconds": 7.32,
+ "time": "2026-12-17T19:31:27"
+}

@@ -1,0 +1,391 @@
+{
+ "claim_id": "claim_0092",
+ "output": {
+  "claim_id": "claim_0092",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "review",
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5)",
+    "address": {
+     "line1": "PO BOX 76030",
+     "line2": null,
+     "city": "MADISON",
+     "state": "WI",
+     "zip": "53708"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "1X82KX5HV10",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "CARTER",
+     "first": "LUIS",
+     "middle_initial": "J",
+     "suffix": null
+    },
+    "date_of_birth": "1953-01-16",
+    "sex": "M",
+    "address": {
+     "line1": "312 MONROE BLVD",
+     "line2": null,
+     "city": "KANSAS CITY",
+     "state": "MO",
+     "zip": "64131"
+    },
+    "relationship_to_insured": null,
+    "account_number": "ACCT113938"
+   },
+   "diagnosis_codes": [
+    "K80.10"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-07-17",
+     "date_to": "2026-07-17",
+     "place_of_service": "21",
+     "procedure_code": "47562",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 2971.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1489763247"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "629733929",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "ST LUCIA HOSPITAL",
+    "address": {
+     "line1": "2711 MEDICAL CENTER DR",
+     "line2": null,
+     "city": "KANSAS CITY",
+     "state": "MO",
+     "zip": "64111"
+    },
+    "npi": "2886224239"
+   },
+   "billing_provider": {
+    "name": "SUMMIT SURGICAL ASSOCIATES LLC",
+    "address": {
+     "line1": "5260 WILLOW RD",
+     "line2": null,
+     "city": "KANSAS CITY",
+     "state": "MO",
+     "zip": "64106"
+    },
+    "phone": "(816) 555-0103",
+    "npi": "2694824121"
+   },
+   "total_charge": 2971.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [
+   {
+    "kind": "random audit",
+    "confidence": "high",
+    "reason": "random audit of an accepted claim: check every value",
+    "paths": [
+     "amount_paid",
+     "billing_provider.address.city",
+     "billing_provider.address.line1",
+     "billing_provider.address.line2",
+     "billing_provider.address.state",
+     "billing_provider.address.zip",
+     "billing_provider.name",
+     "billing_provider.npi",
+     "billing_provider.phone",
+     "diagnosis_codes[0]",
+     "federal_tax_id.number",
+     "federal_tax_id.type",
+     "insurance_type",
+     "insured.date_of_birth",
+     "insured.id",
+     "insured.insurance_plan_name",
+     "insured.name",
+     "insured.policy_group_or_feca_number",
+     "insured.sex",
+     "patient.account_number",
+     "patient.address.city",
+     "patient.address.line1",
+     "patient.address.line2",
+     "patient.address.state",
+     "patient.address.zip",
+     "patient.date_of_birth",
+     "patient.name.first",
+     "patient.name.last",
+     "patient.name.middle_initial",
+     "patient.name.suffix",
+     "patient.relationship_to_insured",
+     "patient.sex",
+     "payer.address.city",
+     "payer.address.line1",
+     "payer.address.line2",
+     "payer.address.state",
+     "payer.address.zip",
+     "payer.name",
+     "referring_provider",
+     "service_facility.address.city",
+     "service_facility.address.line1",
+     "service_facility.address.line2",
+     "service_facility.address.state",
+     "service_facility.address.zip",
+     "service_facility.name",
+     "service_facility.npi",
+     "service_lines[0].charges",
+     "service_lines[0].date_from",
+     "service_lines[0].date_to",
+     "service_lines[0].diagnosis_pointers",
+     "service_lines[0].line_number",
+     "service_lines[0].modifiers",
+     "service_lines[0].place_of_service",
+     "service_lines[0].procedure_code",
+     "service_lines[0].rendering_provider_npi",
+     "service_lines[0].units",
+     "total_charge"
+    ],
+    "values": {
+     "payer.name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5)",
+     "payer.address.line1": "PO BOX 76030",
+     "payer.address.line2": null,
+     "payer.address.city": "MADISON",
+     "payer.address.state": "WI",
+     "payer.address.zip": "53708",
+     "insurance_type": "MEDICARE",
+     "insured.id": "1X82KX5HV10",
+     "insured.name": null,
+     "insured.date_of_birth": null,
+     "insured.sex": null,
+     "insured.policy_group_or_feca_number": "NONE",
+     "insured.insurance_plan_name": null,
+     "patient.name.last": "CARTER",
+     "patient.name.first": "LUIS",
+     "patient.name.middle_initial": "J",
+     "patient.name.suffix": null,
+     "patient.date_of_birth": "1953-01-16",
+     "patient.sex": "M",
+     "patient.address.line1": "312 MONROE BLVD",
+     "patient.address.line2": null,
+     "patient.address.city": "KANSAS CITY",
+     "patient.address.state": "MO",
+     "patient.address.zip": "64131",
+     "patient.relationship_to_insured": null,
+     "patient.account_number": "ACCT113938",
+     "service_lines[0].line_number": 1,
+     "service_lines[0].date_from": "2026-07-17",
+     "service_lines[0].date_to": "2026-07-17",
+     "service_lines[0].place_of_service": "21",
+     "service_lines[0].procedure_code": "47562",
+     "service_lines[0].modifiers": [],
+     "service_lines[0].diagnosis_pointers": [
+      "A"
+     ],
+     "service_lines[0].charges": 2971.0,
+     "service_lines[0].units": 1.0,
+     "service_lines[0].rendering_provider_npi": "1489763247",
+     "referring_provider": null,
+     "federal_tax_id.number": "629733929",
+     "federal_tax_id.type": "EIN",
+     "service_facility.name": "ST LUCIA HOSPITAL",
+     "service_facility.address.line1": "2711 MEDICAL CENTER DR",
+     "service_facility.address.line2": null,
+     "service_facility.address.city": "KANSAS CITY",
+     "service_facility.address.state": "MO",
+     "service_facility.address.zip": "64111",
+     "service_facility.npi": "2886224239",
+     "billing_provider.name": "SUMMIT SURGICAL ASSOCIATES LLC",
+     "billing_provider.address.line1": "5260 WILLOW RD",
+     "billing_provider.address.line2": null,
+     "billing_provider.address.city": "KANSAS CITY",
+     "billing_provider.address.state": "MO",
+     "billing_provider.address.zip": "64106",
+     "billing_provider.phone": "(816) 555-0103",
+     "billing_provider.npi": "2694824121",
+     "total_charge": 2971.0,
+     "amount_paid": null,
+     "diagnosis_codes[0]": "K80.10"
+    },
+    "other_reading": {}
+   }
+  ],
+  "cost": 0.0536
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.99 with a CMS-1500, 0.40 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - WISCONSIN PHYSICIANS SERVICE (J5)",
+    "address": {
+     "line1": "PO BOX 76030",
+     "line2": null,
+     "city": "MADISON",
+     "state": "WI",
+     "zip": "53708"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "1X82KX5HV10",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "CARTER",
+     "first": "LUIS",
+     "middle_initial": "J",
+     "suffix": null
+    },
+    "date_of_birth": "1953-01-16",
+    "sex": "M",
+    "address": {
+     "line1": "312 MONROE BLVD",
+     "line2": null,
+     "city": "KANSAS CITY",
+     "state": "MO",
+     "zip": "64131"
+    },
+    "relationship_to_insured": null,
+    "account_number": "ACCT113938"
+   },
+   "diagnosis_codes": [
+    "K80.10"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-07-17",
+     "date_to": "2026-07-17",
+     "place_of_service": "21",
+     "procedure_code": "47562",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 2971.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1489763247"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "629733929",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "ST LUCIA HOSPITAL",
+    "address": {
+     "line1": "2711 MEDICAL CENTER DR",
+     "line2": null,
+     "city": "KANSAS CITY",
+     "state": "MO",
+     "zip": "64111"
+    },
+    "npi": "2886224239"
+   },
+   "billing_provider": {
+    "name": "SUMMIT SURGICAL ASSOCIATES LLC",
+    "address": {
+     "line1": "5260 WILLOW RD",
+     "line2": null,
+     "city": "KANSAS CITY",
+     "state": "MO",
+     "zip": "64106"
+    },
+    "phone": "(816) 555-0103",
+    "npi": "2694824121"
+   },
+   "total_charge": 2971.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "d809868c45ca"
+ ],
+ "paid_now": 1,
+ "seconds": 6.56,
+ "time": "2026-12-17T19:26:29"
+}

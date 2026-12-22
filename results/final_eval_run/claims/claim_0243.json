@@ -1,0 +1,618 @@
+{
+ "claim_id": "claim_0243",
+ "output": {
+  "claim_id": "claim_0243",
+  "source": "scanned PDF",
+  "form": "UB-04",
+  "decision": "review",
+  "claim": {
+   "billing_provider": {
+    "name": "BRIDGEWATER COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "4170 UNION WAY",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "phone": "(704) 555-0141",
+    "npi": "2020167989"
+   },
+   "patient_control_number": "624160372346",
+   "medical_record_number": "659683",
+   "type_of_bill": "0111",
+   "federal_tax_id": "58-8287404",
+   "statement_period": {
+    "from": "2026-06-30",
+    "through": "2026-07-08"
+   },
+   "patient": {
+    "name": {
+     "last": "WILLIAMS-BROWN",
+     "first": "YESENIA",
+     "middle_initial": "K",
+     "suffix": null
+    },
+    "address": {
+     "line1": "7845 PARK LN",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "date_of_birth": "1967-12-18",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-06-30",
+    "hour": "09",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "16",
+   "patient_discharge_status": "06",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 8.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2378.0,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 19024.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 31.0,
+     "total_charges": 3691.48,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 11.0,
+     "total_charges": 1275.23,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 623.84,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 7.0,
+     "total_charges": 1089.2,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 923.8,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0324",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 432.99,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0410",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 13.0,
+     "total_charges": 1390.87,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 3298.9,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 31750.31,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "NC MEDICAID",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "WILLIAMS-BROWN",
+      "first": "YESENIA",
+      "middle_initial": "K",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "6903831147",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "U07.1",
+    "poa": "Y"
+   },
+   "other_diagnoses": [
+    {
+     "code": "J12.82",
+     "poa": "Y"
+    },
+    {
+     "code": "J96.01",
+     "poa": "Y"
+    },
+    {
+     "code": "Z95.1",
+     "poa": null
+    },
+    {
+     "code": "Z87.891",
+     "poa": null
+    },
+    {
+     "code": "I25.10",
+     "poa": "Y"
+    }
+   ],
+   "admitting_diagnosis": "R50.9",
+   "pps_code": "177",
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1709542900",
+    "last": "ABDULLAH",
+    "first": "DAVID"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes[0].code": "high",
+   "value_codes[0].amount": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "high",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "high",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].total_charges": "high",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].total_charges": "high",
+   "service_lines[4].non_covered_charges": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].revenue_code": "high",
+   "service_lines[5].hcpcs": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].rate": "high",
+   "service_lines[5].service_date": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].total_charges": "high",
+   "service_lines[5].non_covered_charges": "high",
+   "service_lines[6].line_number": "high",
+   "service_lines[6].revenue_code": "high",
+   "service_lines[6].hcpcs": "high",
+   "service_lines[6].modifiers": "high",
+   "service_lines[6].rate": "high",
+   "service_lines[6].service_date": "high",
+   "service_lines[6].units": "high",
+   "service_lines[6].total_charges": "high",
+   "service_lines[6].non_covered_charges": "high",
+   "service_lines[7].line_number": "high",
+   "service_lines[7].revenue_code": "high",
+   "service_lines[7].hcpcs": "high",
+   "service_lines[7].modifiers": "high",
+   "service_lines[7].rate": "high",
+   "service_lines[7].service_date": "high",
+   "service_lines[7].units": "high",
+   "service_lines[7].total_charges": "high",
+   "service_lines[7].non_covered_charges": "high",
+   "service_lines[8].line_number": "high",
+   "service_lines[8].revenue_code": "high",
+   "service_lines[8].hcpcs": "high",
+   "service_lines[8].modifiers": "high",
+   "service_lines[8].rate": "high",
+   "service_lines[8].service_date": "high",
+   "service_lines[8].units": "high",
+   "service_lines[8].total_charges": "high",
+   "service_lines[8].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses[0].code": "high",
+   "other_diagnoses[0].poa": "high",
+   "other_diagnoses[1].code": "high",
+   "other_diagnoses[1].poa": "high",
+   "other_diagnoses[2].code": "high",
+   "other_diagnoses[2].poa": "high",
+   "other_diagnoses[3].code": "high",
+   "other_diagnoses[3].poa": "high",
+   "other_diagnoses[4].code": "high",
+   "other_diagnoses[4].poa": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "low",
+   "principal_procedure": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider": "high",
+   "other_providers": "high"
+  },
+  "review_items": [
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "pps_code"
+    ],
+    "values": {
+     "pps_code": "177"
+    },
+    "other_reading": {
+     "pps_code": "I77"
+    }
+   }
+  ],
+  "cost": 0.2606
+ },
+ "form_reason": "page 1 looks like a UB-04 (similarity 0.78 with a UB-04, 0.28 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "BRIDGEWATER COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "4170 UNION WAY",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "phone": "(704) 555-0141",
+    "npi": "2020167989"
+   },
+   "patient_control_number": "624160372346",
+   "medical_record_number": "659683",
+   "type_of_bill": "0111",
+   "federal_tax_id": "58-8287404",
+   "statement_period": {
+    "from": "2026-06-30",
+    "through": "2026-07-08"
+   },
+   "patient": {
+    "name": {
+     "last": "WILLIAMS-BROWN",
+     "first": "YESENIA",
+     "middle_initial": "K",
+     "suffix": null
+    },
+    "address": {
+     "line1": "7845 PARK LN",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "date_of_birth": "1967-12-18",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-06-30",
+    "hour": "09",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "16",
+   "patient_discharge_status": "06",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 8.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2378.0,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 19024.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 31.0,
+     "total_charges": 3691.48,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 11.0,
+     "total_charges": 1275.23,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 623.84,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 7.0,
+     "total_charges": 1089.2,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 923.8,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0324",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 432.99,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0410",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 13.0,
+     "total_charges": 1390.87,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 3298.9,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 31750.31,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "NC MEDICAID",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "WILLIAMS-BROWN",
+      "first": "YESENIA",
+      "middle_initial": "K",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "6903831147",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "U07.1",
+    "poa": "Y"
+   },
+   "other_diagnoses": [
+    {
+     "code": "J12.82",
+     "poa": "Y"
+    },
+    {
+     "code": "J96.01",
+     "poa": "Y"
+    },
+    {
+     "code": "Z95.1",
+     "poa": null
+    },
+    {
+     "code": "Z87.891",
+     "poa": null
+    },
+    {
+     "code": "I25.10",
+     "poa": "Y"
+    }
+   ],
+   "admitting_diagnosis": "R50.9",
+   "pps_code": "177",
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1709542900",
+    "last": "ABDULLAH",
+    "first": "DAVID"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "2d23ad361d63",
+  "e8c8b918de67",
+  "c57de7bb7a18",
+  "f5fe8b7a63a1",
+  "ba5f7c5992bd"
+ ],
+ "paid_now": 5,
+ "seconds": 29.05,
+ "time": "2026-12-17T19:34:22"
+}

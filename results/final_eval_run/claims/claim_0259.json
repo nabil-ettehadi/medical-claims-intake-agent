@@ -1,0 +1,296 @@
+{
+ "claim_id": "claim_0259",
+ "output": {
+  "claim_id": "claim_0259",
+  "source": "scanned PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "CARESOURCE GEORGIA",
+    "address": {
+     "line1": "PO BOX 525270",
+     "line2": null,
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30303"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "206287402",
+    "name": {
+     "last": "O'DONNELL",
+     "first": "DOROTHY",
+     "middle_initial": "A",
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "CARESOURCE GEORGIA MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "O'DONNELL",
+     "first": "DOROTHY",
+     "middle_initial": "A",
+     "suffix": null
+    },
+    "date_of_birth": "1977-01-31",
+    "sex": "F",
+    "address": {
+     "line1": "915 GROVE TRL",
+     "line2": null,
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30318"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT5295976"
+   },
+   "diagnosis_codes": [
+    "R05.9",
+    "R50.9"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-07-30",
+     "date_to": "2026-07-30",
+     "place_of_service": "23",
+     "procedure_code": "71046",
+     "modifiers": [
+      "26"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 74.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1396922621"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DK",
+    "name": "JESSICA P HARRIS MD",
+    "npi": "1279300572"
+   },
+   "federal_tax_id": {
+    "number": "719865293",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "NORTHGATE COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "2766 HOSPITAL DR",
+     "line2": null,
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30303"
+    },
+    "npi": "2675758652"
+   },
+   "billing_provider": {
+    "name": "ATLANTA IMAGING PHYSICIANS PC",
+    "address": {
+     "line1": "1712 FAIRVIEW BLVD",
+     "line2": null,
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30309"
+    },
+    "phone": "(404) 555-0117",
+    "npi": "2052918879"
+   },
+   "total_charge": 74.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "referring_provider.qualifier": "high",
+   "referring_provider.name": "high",
+   "referring_provider.npi": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high",
+   "diagnosis_codes[1]": "high"
+  },
+  "review_items": [],
+  "cost": 0.1572
+ },
+ "form_reason": "page 1 looks like a CMS-1500 (similarity 0.78 with a CMS-1500, 0.29 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "CARESOURCE GEORGIA",
+    "address": {
+     "line1": "PO BOX 525270",
+     "line2": null,
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30303"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "206287402",
+    "name": {
+     "last": "O'DONNELL",
+     "first": "DOROTHY",
+     "middle_initial": "A",
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "CARESOURCE GEORGIA MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "O'DONNELL",
+     "first": "DOROTHY",
+     "middle_initial": "A",
+     "suffix": null
+    },
+    "date_of_birth": "1977-01-31",
+    "sex": "F",
+    "address": {
+     "line1": "915 GROVE TRL",
+     "line2": null,
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30318"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT5295976"
+   },
+   "diagnosis_codes": [
+    "R05.9",
+    "R50.9"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-07-30",
+     "date_to": "2026-07-30",
+     "place_of_service": "23",
+     "procedure_code": "71046",
+     "modifiers": [
+      "26"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 74.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1396922621"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DK",
+    "name": "JESSICA P HARRIS MD",
+    "npi": "1279300572"
+   },
+   "federal_tax_id": {
+    "number": "719865293",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "NORTHGATE COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "2766 HOSPITAL DR",
+     "line2": null,
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30303"
+    },
+    "npi": "2675758652"
+   },
+   "billing_provider": {
+    "name": "ATLANTA IMAGING PHYSICIANS PC",
+    "address": {
+     "line1": "1712 FAIRVIEW BLVD",
+     "line2": null,
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30309"
+    },
+    "phone": "(404) 555-0117",
+    "npi": "2052918879"
+   },
+   "total_charge": 74.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "53222600b364",
+  "f401ad263a99",
+  "7e10f0d20302"
+ ],
+ "paid_now": 3,
+ "seconds": 13.97,
+ "time": "2026-12-17T19:29:11"
+}

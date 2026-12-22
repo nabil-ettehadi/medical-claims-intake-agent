@@ -1,0 +1,393 @@
+{
+ "claim_id": "claim_0016",
+ "output": {
+  "claim_id": "claim_0016",
+  "source": "PDF",
+  "form": "UB-04",
+  "decision": "review",
+  "claim": {
+   "billing_provider": {
+    "name": "MAPLEWOOD HEALTH SYSTEM",
+    "address": {
+     "line1": "4430 HEALTH PKWY",
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30303"
+    },
+    "phone": "(404) 555-0127",
+    "npi": "2159309683"
+   },
+   "patient_control_number": "22655164",
+   "medical_record_number": "MR269175916",
+   "type_of_bill": "0131",
+   "federal_tax_id": "39-7872827",
+   "statement_period": {
+    "from": "2026-09-11",
+    "through": "2026-09-11"
+   },
+   "patient": {
+    "name": {
+     "last": "BROWN",
+     "first": "PATRICIA",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "address": {
+     "line1": "7436 W OAK BLVD APT 310",
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30309"
+    },
+    "date_of_birth": "2000-12-08",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-09-11",
+    "hour": "01",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": null,
+   "patient_discharge_status": "01",
+   "value_codes": [],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-09-11",
+     "units": 3.0,
+     "total_charges": 313.56,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0450",
+     "hcpcs": "99283",
+     "modifiers": [
+      "25"
+     ],
+     "rate": null,
+     "service_date": "2026-09-11",
+     "units": 1.0,
+     "total_charges": 1871.29,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0450",
+     "hcpcs": "12002",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-09-11",
+     "units": 1.0,
+     "total_charges": 1264.73,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 3449.58,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "OSCAR HEALTH",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "BROWN",
+      "first": "ROSA",
+      "middle_initial": null,
+      "suffix": null
+     },
+     "relationship_code": "19",
+     "unique_id": "OSC67380209",
+     "group_name": "COPPERLEAF HOSPITALITY",
+     "group_number": "768479"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "S01.81XA",
+    "poa": null
+   },
+   "other_diagnoses": [],
+   "admitting_diagnosis": null,
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1994816381",
+    "last": "WALKER",
+    "first": "ANDREW"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "medium",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "high",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "high",
+   "service_lines[2].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses": "high",
+   "admitting_diagnosis": "medium",
+   "pps_code": "high",
+   "principal_procedure": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider": "high",
+   "other_providers": "high"
+  },
+  "review_items": [
+   {
+    "kind": "reading doubt",
+    "confidence": "medium",
+    "reason": "changed by the re-read: the first reading was admitting_diagnosis = 'S01.81XA', type_of_bill = '0131'",
+    "paths": [
+     "type_of_bill",
+     "admitting_diagnosis"
+    ],
+    "values": {
+     "type_of_bill": "0131",
+     "admitting_diagnosis": null
+    },
+    "other_reading": {}
+   }
+  ],
+  "cost": 0.0774
+ },
+ "form_reason": "the title \"UB-04 CMS-1450\" is in place on page 1, and it looks like a UB-04 (similarity 0.97 with a UB-04, 0.28 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "MAPLEWOOD HEALTH SYSTEM",
+    "address": {
+     "line1": "4430 HEALTH PKWY",
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30303"
+    },
+    "phone": "(404) 555-0127",
+    "npi": "2159309683"
+   },
+   "patient_control_number": "22655164",
+   "medical_record_number": "MR269175916",
+   "type_of_bill": "0131",
+   "federal_tax_id": "39-7872827",
+   "statement_period": {
+    "from": "2026-09-11",
+    "through": "2026-09-11"
+   },
+   "patient": {
+    "name": {
+     "last": "BROWN",
+     "first": "PATRICIA",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "address": {
+     "line1": "7436 W OAK BLVD APT 310",
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30309"
+    },
+    "date_of_birth": "2000-12-08",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-09-11",
+    "hour": "01",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": null,
+   "patient_discharge_status": "01",
+   "value_codes": [],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-09-11",
+     "units": 3.0,
+     "total_charges": 313.56,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0450",
+     "hcpcs": "99283",
+     "modifiers": [
+      "25"
+     ],
+     "rate": null,
+     "service_date": "2026-09-11",
+     "units": 1.0,
+     "total_charges": 1871.29,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0450",
+     "hcpcs": "12002",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-09-11",
+     "units": 1.0,
+     "total_charges": 1264.73,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 3449.58,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "OSCAR HEALTH",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "BROWN",
+      "first": "ROSA",
+      "middle_initial": null,
+      "suffix": null
+     },
+     "relationship_code": "19",
+     "unique_id": "OSC67380209",
+     "group_name": "COPPERLEAF HOSPITALITY",
+     "group_number": "768479"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "S01.81XA",
+    "poa": null
+   },
+   "other_diagnoses": [],
+   "admitting_diagnosis": "S01.81XA",
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1994816381",
+    "last": "WALKER",
+    "first": "ANDREW"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "error": null,
+  "flags": [
+   {
+    "rule": "inpatient_boxes",
+    "paths": [
+     "admitting_diagnosis",
+     "type_of_bill"
+    ],
+    "message": "admitting diagnosis S01.81XA (FL69) on an outpatient bill (0131)"
+   }
+  ]
+ },
+ "reread": {
+  "error": null,
+  "outcomes": [
+   {
+    "rule": "inpatient_boxes",
+    "paths": [
+     "admitting_diagnosis",
+     "type_of_bill"
+    ],
+    "status": "changed"
+   }
+  ]
+ },
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "75b24db009fd",
+  "dd2b76d90b10",
+  "bf507fe5fa2f"
+ ],
+ "paid_now": 3,
+ "seconds": 8.86,
+ "time": "2026-12-17T19:30:28"
+}

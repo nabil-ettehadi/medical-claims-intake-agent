@@ -1,0 +1,277 @@
+{
+ "claim_id": "claim_0126",
+ "output": {
+  "claim_id": "claim_0126",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "ROCKY MOUNTAIN HEALTH PLANS",
+    "address": {
+     "line1": "PO BOX 97855",
+     "line2": null,
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80202"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "0734162720",
+    "name": {
+     "last": "REYES",
+     "first": "MEI",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "ROCKY MOUNTAIN HEALTH PLANS MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "REYES",
+     "first": "MEI",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "date_of_birth": "1968-05-28",
+    "sex": "F",
+    "address": {
+     "line1": "2707 HIGH RD",
+     "line2": null,
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80205"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "16551097"
+   },
+   "diagnosis_codes": [
+    "R55"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-03-21",
+     "date_to": "2026-03-21",
+     "place_of_service": "23",
+     "procedure_code": "99284",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 468.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1228833269"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "454358399",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "ST GABRIEL HOSPITAL",
+    "address": {
+     "line1": "1406 WELLNESS WAY",
+     "line2": null,
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80202"
+    },
+    "npi": "2837509852"
+   },
+   "billing_provider": {
+    "name": "DENVER EMERGENCY MEDICINE GROUP INC",
+    "address": {
+     "line1": "4629 ELM RD",
+     "line2": null,
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80205"
+    },
+    "phone": "(303) 555-0146",
+    "npi": "2928184698"
+   },
+   "total_charge": 468.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [],
+  "cost": 0.0536
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.99 with a CMS-1500, 0.40 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "ROCKY MOUNTAIN HEALTH PLANS",
+    "address": {
+     "line1": "PO BOX 97855",
+     "line2": null,
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80202"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "0734162720",
+    "name": {
+     "last": "REYES",
+     "first": "MEI",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "ROCKY MOUNTAIN HEALTH PLANS MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "REYES",
+     "first": "MEI",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "date_of_birth": "1968-05-28",
+    "sex": "F",
+    "address": {
+     "line1": "2707 HIGH RD",
+     "line2": null,
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80205"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "16551097"
+   },
+   "diagnosis_codes": [
+    "R55"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-03-21",
+     "date_to": "2026-03-21",
+     "place_of_service": "23",
+     "procedure_code": "99284",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 468.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1228833269"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "454358399",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "ST GABRIEL HOSPITAL",
+    "address": {
+     "line1": "1406 WELLNESS WAY",
+     "line2": null,
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80202"
+    },
+    "npi": "2837509852"
+   },
+   "billing_provider": {
+    "name": "DENVER EMERGENCY MEDICINE GROUP INC",
+    "address": {
+     "line1": "4629 ELM RD",
+     "line2": null,
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80205"
+    },
+    "phone": "(303) 555-0146",
+    "npi": "2928184698"
+   },
+   "total_charge": 468.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "9a3cc4ec48e6"
+ ],
+ "paid_now": 1,
+ "seconds": 6.49,
+ "time": "2026-12-17T19:26:50"
+}

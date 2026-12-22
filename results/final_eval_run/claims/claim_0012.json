@@ -1,0 +1,251 @@
+{
+ "claim_id": "claim_0012",
+ "output": {
+  "claim_id": "claim_0012",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+    "address": {
+     "line1": "PO BOX 72504",
+     "line2": null,
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43215"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "VNW226326238",
+    "name": {
+     "last": "VON ESSEN",
+     "first": "KAREN",
+     "middle_initial": "K",
+     "suffix": null
+    },
+    "date_of_birth": "1988-01-21",
+    "sex": "F",
+    "policy_group_or_feca_number": "ZN541673",
+    "insurance_plan_name": "BCBS PPO"
+   },
+   "patient": {
+    "name": {
+     "last": "VON ESSEN",
+     "first": "STEPHANIE",
+     "middle_initial": "T",
+     "suffix": null
+    },
+    "date_of_birth": "2019-05-03",
+    "sex": "F",
+    "address": {
+     "line1": "8489 MARKET WAY",
+     "line2": null,
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43215"
+    },
+    "relationship_to_insured": "child",
+    "account_number": "PT032877"
+   },
+   "diagnosis_codes": [
+    "Z00.129"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-05-04",
+     "date_to": "2026-05-04",
+     "place_of_service": "11",
+     "procedure_code": "99393",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 250.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1280893458"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "277874648",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "COLUMBUS CHILDRENS CLINIC PC",
+    "address": {
+     "line1": "5706 VALLEY CT",
+     "line2": null,
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43215"
+    },
+    "phone": "(614) 555-0129",
+    "npi": "2503201115"
+   },
+   "total_charge": 250.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [],
+  "cost": 0.0533
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.98 with a CMS-1500, 0.42 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+    "address": {
+     "line1": "PO BOX 72504",
+     "line2": null,
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43215"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "VNW226326238",
+    "name": {
+     "last": "VON ESSEN",
+     "first": "KAREN",
+     "middle_initial": "K",
+     "suffix": null
+    },
+    "date_of_birth": "1988-01-21",
+    "sex": "F",
+    "policy_group_or_feca_number": "ZN541673",
+    "insurance_plan_name": "BCBS PPO"
+   },
+   "patient": {
+    "name": {
+     "last": "VON ESSEN",
+     "first": "STEPHANIE",
+     "middle_initial": "T",
+     "suffix": null
+    },
+    "date_of_birth": "2019-05-03",
+    "sex": "F",
+    "address": {
+     "line1": "8489 MARKET WAY",
+     "line2": null,
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43215"
+    },
+    "relationship_to_insured": "child",
+    "account_number": "PT032877"
+   },
+   "diagnosis_codes": [
+    "Z00.129"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-05-04",
+     "date_to": "2026-05-04",
+     "place_of_service": "11",
+     "procedure_code": "99393",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 250.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1280893458"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "277874648",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "COLUMBUS CHILDRENS CLINIC PC",
+    "address": {
+     "line1": "5706 VALLEY CT",
+     "line2": null,
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43215"
+    },
+    "phone": "(614) 555-0129",
+    "npi": "2503201115"
+   },
+   "total_charge": 250.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "66a32731c157"
+ ],
+ "paid_now": 1,
+ "seconds": 6.53,
+ "time": "2026-12-17T19:25:22"
+}

@@ -1,0 +1,372 @@
+{
+ "claim_id": "claim_0289",
+ "output": {
+  "claim_id": "claim_0289",
+  "source": "scanned PDF",
+  "form": "CMS-1500",
+  "decision": "review",
+  "claim": {
+   "payer": {
+    "name": "NEBRASKA TOTAL CARE",
+    "address": {
+     "line1": "PO BOX 52837",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68102"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "257172991209",
+    "name": {
+     "last": "MARTINEZ",
+     "first": "ARTHUR",
+     "middle_initial": "S",
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "NEBRASKA TOTAL CARE MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "MARTINEZ",
+     "first": "ARTHUR",
+     "middle_initial": "S",
+     "suffix": null
+    },
+    "date_of_birth": "1999-10-31",
+    "sex": "M",
+    "address": {
+     "line1": "4672 MAGNOLIA TRL",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68134"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "ACCT701409421"
+   },
+   "diagnosis_codes": [
+    "R55",
+    "E86.0",
+    "I10"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-04-29",
+     "date_to": "2026-04-29",
+     "place_of_service": "23",
+     "procedure_code": "99283",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B",
+      "E"
+     ],
+     "charges": 334.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1026407191"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-04-29",
+     "date_to": "2026-04-29",
+     "place_of_service": "23",
+     "procedure_code": "93010",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 37.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1026407191"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "932163657",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "CEDAR HILLS COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "3279 MONROE AVE",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68102"
+    },
+    "npi": "2195571825"
+   },
+   "billing_provider": {
+    "name": "OMAHA EMERGENCY MEDICINE GROUP LLC",
+    "address": {
+     "line1": "4369 JEFFERSON TRL",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68114"
+    },
+    "phone": "(402) 555-0103",
+    "npi": "2568405544"
+   },
+   "total_charge": 371.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "low",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "low",
+   "diagnosis_codes[1]": "low",
+   "diagnosis_codes[2]": "low"
+  },
+  "review_items": [
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "Diagnosis pointers refer to a listed diagnosis: pointer E has no diagnosis: box 21 lists 3",
+    "paths": [
+     "service_lines[0].diagnosis_pointers",
+     "diagnosis_codes[0]",
+     "diagnosis_codes[1]",
+     "diagnosis_codes[2]"
+    ],
+    "values": {
+     "service_lines[0].diagnosis_pointers": [
+      "A",
+      "B",
+      "E"
+     ],
+     "diagnosis_codes[0]": "R55",
+     "diagnosis_codes[1]": "E86.0",
+     "diagnosis_codes[2]": "I10"
+    },
+    "other_reading": {}
+   }
+  ],
+  "cost": 0.1688
+ },
+ "form_reason": "page 1 looks like a CMS-1500 (similarity 0.87 with a CMS-1500, 0.36 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "NEBRASKA TOTAL CARE",
+    "address": {
+     "line1": "PO BOX 52837",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68102"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "257172991209",
+    "name": {
+     "last": "MARTINEZ",
+     "first": "ARTHUR",
+     "middle_initial": "S",
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "NEBRASKA TOTAL CARE MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "MARTINEZ",
+     "first": "ARTHUR",
+     "middle_initial": "S",
+     "suffix": null
+    },
+    "date_of_birth": "1999-10-31",
+    "sex": "M",
+    "address": {
+     "line1": "4672 MAGNOLIA TRL",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68134"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "ACCT701409421"
+   },
+   "diagnosis_codes": [
+    "R55",
+    "E86.0",
+    "I10"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-04-29",
+     "date_to": "2026-04-29",
+     "place_of_service": "23",
+     "procedure_code": "99283",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B",
+      "E"
+     ],
+     "charges": 334.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1026407191"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-04-29",
+     "date_to": "2026-04-29",
+     "place_of_service": "23",
+     "procedure_code": "93010",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 37.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1026407191"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "932163657",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "CEDAR HILLS COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "3279 MONROE AVE",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68102"
+    },
+    "npi": "2195571825"
+   },
+   "billing_provider": {
+    "name": "OMAHA EMERGENCY MEDICINE GROUP LLC",
+    "address": {
+     "line1": "4369 JEFFERSON TRL",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68114"
+    },
+    "phone": "(402) 555-0103",
+    "npi": "2568405544"
+   },
+   "total_charge": 371.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": [
+   {
+    "rule": "pointers",
+    "paths": [
+     "service_lines[0].diagnosis_pointers",
+     "diagnosis_codes"
+    ],
+    "message": "pointer E has no diagnosis: box 21 lists 3"
+   }
+  ]
+ },
+ "reread": {
+  "error": null,
+  "outcomes": [
+   {
+    "rule": "pointers",
+    "paths": [
+     "service_lines[0].diagnosis_pointers",
+     "diagnosis_codes"
+    ],
+    "status": "confirmed"
+   }
+  ]
+ },
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "db7ff4b5a9bb",
+  "ef48cd73ac7d",
+  "6dd9cd7776ba",
+  "1f732b384b5c"
+ ],
+ "paid_now": 4,
+ "seconds": 19.7,
+ "time": "2026-12-17T19:30:13"
+}

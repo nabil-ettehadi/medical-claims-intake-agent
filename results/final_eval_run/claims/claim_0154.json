@@ -1,0 +1,442 @@
+{
+ "claim_id": "claim_0154",
+ "output": {
+  "claim_id": "claim_0154",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "AMBETTER FROM CENTENE",
+    "address": {
+     "line1": "PO BOX 473212",
+     "line2": null,
+     "city": "FARMINGTON",
+     "state": "MO",
+     "zip": "63640"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "U767853146",
+    "name": {
+     "last": "PHAM",
+     "first": "LUCAS",
+     "middle_initial": "R",
+     "suffix": null
+    },
+    "date_of_birth": "1983-10-16",
+    "sex": "M",
+    "policy_group_or_feca_number": "126000",
+    "insurance_plan_name": "AMBETTER BALANCED CARE"
+   },
+   "patient": {
+    "name": {
+     "last": "PHAM",
+     "first": "LUCAS",
+     "middle_initial": "R",
+     "suffix": null
+    },
+    "date_of_birth": "1983-10-16",
+    "sex": "M",
+    "address": {
+     "line1": "7665 MAGNOLIA WAY",
+     "line2": null,
+     "city": "BALTIMORE",
+     "state": "MD",
+     "zip": "21224"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT1146473"
+   },
+   "diagnosis_codes": [
+    "I50.23",
+    "N17.9"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-05-07",
+     "date_to": "2026-05-07",
+     "place_of_service": "21",
+     "procedure_code": "99222",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 350.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1209149834"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-05-08",
+     "date_to": "2026-05-08",
+     "place_of_service": "21",
+     "procedure_code": "99232",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 185.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1209149834"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-05-09",
+     "date_to": "2026-05-09",
+     "place_of_service": "21",
+     "procedure_code": "99232",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 185.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1209149834"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-05-10",
+     "date_to": "2026-05-10",
+     "place_of_service": "21",
+     "procedure_code": "99233",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 270.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1209149834"
+    },
+    {
+     "line_number": 5,
+     "date_from": "2026-05-11",
+     "date_to": "2026-05-11",
+     "place_of_service": "21",
+     "procedure_code": "99239",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 249.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1209149834"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "863394388",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "PINECREST MEMORIAL HOSPITAL",
+    "address": {
+     "line1": "3241 VALLEY ST",
+     "line2": null,
+     "city": "BALTIMORE",
+     "state": "MD",
+     "zip": "21224"
+    },
+    "npi": "2575205093"
+   },
+   "billing_provider": {
+    "name": "HIGHLAND PARK HOSPITALIST GROUP INC",
+    "address": {
+     "line1": "7453 W MAGNOLIA RD",
+     "line2": null,
+     "city": "BALTIMORE",
+     "state": "MD",
+     "zip": "21201"
+    },
+    "phone": "(410) 555-0100",
+    "npi": "2088015047"
+   },
+   "total_charge": 1239.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].date_from": "high",
+   "service_lines[2].date_to": "high",
+   "service_lines[2].place_of_service": "high",
+   "service_lines[2].procedure_code": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].diagnosis_pointers": "high",
+   "service_lines[2].charges": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].rendering_provider_npi": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].date_from": "high",
+   "service_lines[3].date_to": "high",
+   "service_lines[3].place_of_service": "high",
+   "service_lines[3].procedure_code": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].diagnosis_pointers": "high",
+   "service_lines[3].charges": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].rendering_provider_npi": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].date_from": "high",
+   "service_lines[4].date_to": "high",
+   "service_lines[4].place_of_service": "high",
+   "service_lines[4].procedure_code": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].diagnosis_pointers": "high",
+   "service_lines[4].charges": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high",
+   "diagnosis_codes[1]": "high"
+  },
+  "review_items": [],
+  "cost": 0.0635
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.98 with a CMS-1500, 0.42 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "AMBETTER FROM CENTENE",
+    "address": {
+     "line1": "PO BOX 473212",
+     "line2": null,
+     "city": "FARMINGTON",
+     "state": "MO",
+     "zip": "63640"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "U767853146",
+    "name": {
+     "last": "PHAM",
+     "first": "LUCAS",
+     "middle_initial": "R",
+     "suffix": null
+    },
+    "date_of_birth": "1983-10-16",
+    "sex": "M",
+    "policy_group_or_feca_number": "126000",
+    "insurance_plan_name": "AMBETTER BALANCED CARE"
+   },
+   "patient": {
+    "name": {
+     "last": "PHAM",
+     "first": "LUCAS",
+     "middle_initial": "R",
+     "suffix": null
+    },
+    "date_of_birth": "1983-10-16",
+    "sex": "M",
+    "address": {
+     "line1": "7665 MAGNOLIA WAY",
+     "line2": null,
+     "city": "BALTIMORE",
+     "state": "MD",
+     "zip": "21224"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT1146473"
+   },
+   "diagnosis_codes": [
+    "I50.23",
+    "N17.9"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-05-07",
+     "date_to": "2026-05-07",
+     "place_of_service": "21",
+     "procedure_code": "99222",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 350.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1209149834"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-05-08",
+     "date_to": "2026-05-08",
+     "place_of_service": "21",
+     "procedure_code": "99232",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 185.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1209149834"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-05-09",
+     "date_to": "2026-05-09",
+     "place_of_service": "21",
+     "procedure_code": "99232",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 185.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1209149834"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-05-10",
+     "date_to": "2026-05-10",
+     "place_of_service": "21",
+     "procedure_code": "99233",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 270.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1209149834"
+    },
+    {
+     "line_number": 5,
+     "date_from": "2026-05-11",
+     "date_to": "2026-05-11",
+     "place_of_service": "21",
+     "procedure_code": "99239",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 249.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1209149834"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "863394388",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "PINECREST MEMORIAL HOSPITAL",
+    "address": {
+     "line1": "3241 VALLEY ST",
+     "line2": null,
+     "city": "BALTIMORE",
+     "state": "MD",
+     "zip": "21224"
+    },
+    "npi": "2575205093"
+   },
+   "billing_provider": {
+    "name": "HIGHLAND PARK HOSPITALIST GROUP INC",
+    "address": {
+     "line1": "7453 W MAGNOLIA RD",
+     "line2": null,
+     "city": "BALTIMORE",
+     "state": "MD",
+     "zip": "21201"
+    },
+    "phone": "(410) 555-0100",
+    "npi": "2088015047"
+   },
+   "total_charge": 1239.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "6d191f7d7d78"
+ ],
+ "paid_now": 1,
+ "seconds": 8.58,
+ "time": "2026-12-17T19:27:17"
+}

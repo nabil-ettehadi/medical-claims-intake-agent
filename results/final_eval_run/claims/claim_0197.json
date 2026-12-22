@@ -1,0 +1,277 @@
+{
+ "claim_id": "claim_0197",
+ "output": {
+  "claim_id": "claim_0197",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "VIRGINIA CARDINAL CARE",
+    "address": {
+     "line1": "PO BOX 758569",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23219"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "653706069833",
+    "name": {
+     "last": "KOWALSKI",
+     "first": "DAVID",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "VIRGINIA CARDINAL CARE"
+   },
+   "patient": {
+    "name": {
+     "last": "KOWALSKI",
+     "first": "DAVID",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1967-04-07",
+    "sex": "M",
+    "address": {
+     "line1": "2191 S BIRCH BLVD APT 230",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23219"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "A768702"
+   },
+   "diagnosis_codes": [
+    "J02.9"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-04-28",
+     "date_to": "2026-04-28",
+     "place_of_service": "20",
+     "procedure_code": "99213",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 220.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1535447852"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "528248101",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "RICHMOND WALK-IN CLINIC PA",
+    "address": {
+     "line1": "8678 W BROAD WAY",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23233"
+    },
+    "npi": null
+   },
+   "billing_provider": {
+    "name": "RICHMOND WALK-IN CLINIC PA",
+    "address": {
+     "line1": "8678 W BROAD WAY",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23233"
+    },
+    "phone": "(804) 555-0113",
+    "npi": "2882456850"
+   },
+   "total_charge": 220.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [],
+  "cost": 0.0536
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.99 with a CMS-1500, 0.41 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "VIRGINIA CARDINAL CARE",
+    "address": {
+     "line1": "PO BOX 758569",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23219"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "653706069833",
+    "name": {
+     "last": "KOWALSKI",
+     "first": "DAVID",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "VIRGINIA CARDINAL CARE"
+   },
+   "patient": {
+    "name": {
+     "last": "KOWALSKI",
+     "first": "DAVID",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1967-04-07",
+    "sex": "M",
+    "address": {
+     "line1": "2191 S BIRCH BLVD APT 230",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23219"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "A768702"
+   },
+   "diagnosis_codes": [
+    "J02.9"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-04-28",
+     "date_to": "2026-04-28",
+     "place_of_service": "20",
+     "procedure_code": "99213",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 220.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1535447852"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "528248101",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "RICHMOND WALK-IN CLINIC PA",
+    "address": {
+     "line1": "8678 W BROAD WAY",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23233"
+    },
+    "npi": null
+   },
+   "billing_provider": {
+    "name": "RICHMOND WALK-IN CLINIC PA",
+    "address": {
+     "line1": "8678 W BROAD WAY",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23233"
+    },
+    "phone": "(804) 555-0113",
+    "npi": "2882456850"
+   },
+   "total_charge": 220.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "70fedfe6fe05"
+ ],
+ "paid_now": 1,
+ "seconds": 6.01,
+ "time": "2026-12-17T19:27:51"
+}

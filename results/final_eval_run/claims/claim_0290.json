@@ -1,0 +1,438 @@
+{
+ "claim_id": "claim_0290",
+ "output": {
+  "claim_id": "claim_0290",
+  "source": "scanned PDF",
+  "form": "UB-04",
+  "decision": "accept",
+  "claim": {
+   "billing_provider": {
+    "name": "LAKEVIEW COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "7527 WILLOW AVE",
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43085"
+    },
+    "phone": "(614) 555-0131",
+    "npi": "2886604984"
+   },
+   "patient_control_number": "168094809645",
+   "medical_record_number": "MR619980",
+   "type_of_bill": "0131",
+   "federal_tax_id": "95-3269839",
+   "statement_period": {
+    "from": "2026-01-27",
+    "through": "2026-01-27"
+   },
+   "patient": {
+    "name": {
+     "last": "WATSON",
+     "first": "JUAN",
+     "middle_initial": "M",
+     "suffix": null
+    },
+    "address": {
+     "line1": "2876 JEFFERSON LN UNIT 328",
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43215"
+    },
+    "date_of_birth": "1964-05-25",
+    "sex": "M"
+   },
+   "admission": {
+    "date": null,
+    "hour": null,
+    "type": "3",
+    "point_of_origin": "2"
+   },
+   "discharge_hour": null,
+   "patient_discharge_status": "01",
+   "value_codes": [],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-01-27",
+     "units": 3.0,
+     "total_charges": 228.12,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0272",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-01-27",
+     "units": 1.0,
+     "total_charges": 109.53,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0370",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-01-27",
+     "units": 1.0,
+     "total_charges": 2779.04,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0710",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-01-27",
+     "units": 1.0,
+     "total_charges": 1982.56,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0750",
+     "hcpcs": "45378",
+     "modifiers": [
+      "33"
+     ],
+     "rate": null,
+     "service_date": "2026-01-27",
+     "units": 1.0,
+     "total_charges": 3081.16,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 8180.41,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "CIGNA HEALTHCARE",
+     "health_plan_id": "62308",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "WATSON",
+      "first": "JUAN",
+      "middle_initial": "M",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "U1118009501",
+     "group_name": "LAKESHORE RETAIL GROUP",
+     "group_number": "7122732"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "Z12.11",
+    "poa": null
+   },
+   "other_diagnoses": [],
+   "admitting_diagnosis": null,
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1609937184",
+    "last": "TAYLOR",
+    "first": "CARLOS"
+   },
+   "operating_provider": null,
+   "other_providers": [
+    {
+     "qualifier": "DN",
+     "npi": "1406655716",
+     "last": "JOHNSON",
+     "first": "FATIMA"
+    }
+   ]
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "high",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "high",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].total_charges": "high",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].total_charges": "high",
+   "service_lines[4].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider": "high",
+   "other_providers[0].qualifier": "high",
+   "other_providers[0].npi": "high",
+   "other_providers[0].last": "high",
+   "other_providers[0].first": "high"
+  },
+  "review_items": [],
+  "cost": 0.2519
+ },
+ "form_reason": "page 1 looks like a UB-04 (similarity 0.84 with a UB-04, 0.30 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "LAKEVIEW COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "7527 WILLOW AVE",
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43085"
+    },
+    "phone": "(614) 555-0131",
+    "npi": "2886604984"
+   },
+   "patient_control_number": "168094809645",
+   "medical_record_number": "MR619980",
+   "type_of_bill": "0131",
+   "federal_tax_id": "95-3269839",
+   "statement_period": {
+    "from": "2026-01-27",
+    "through": "2026-01-27"
+   },
+   "patient": {
+    "name": {
+     "last": "WATSON",
+     "first": "JUAN",
+     "middle_initial": "M",
+     "suffix": null
+    },
+    "address": {
+     "line1": "2876 JEFFERSON LN UNIT 328",
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43215"
+    },
+    "date_of_birth": "1964-05-25",
+    "sex": "M"
+   },
+   "admission": {
+    "date": null,
+    "hour": null,
+    "type": "3",
+    "point_of_origin": "2"
+   },
+   "discharge_hour": null,
+   "patient_discharge_status": "01",
+   "value_codes": [],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-01-27",
+     "units": 3.0,
+     "total_charges": 228.12,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0272",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-01-27",
+     "units": 1.0,
+     "total_charges": 109.53,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0370",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-01-27",
+     "units": 1.0,
+     "total_charges": 2779.04,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0710",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-01-27",
+     "units": 1.0,
+     "total_charges": 1982.56,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0750",
+     "hcpcs": "45378",
+     "modifiers": [
+      "33"
+     ],
+     "rate": null,
+     "service_date": "2026-01-27",
+     "units": 1.0,
+     "total_charges": 3081.16,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 8180.41,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "CIGNA HEALTHCARE",
+     "health_plan_id": "62308",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "WATSON",
+      "first": "JUAN",
+      "middle_initial": "M",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "U1118009501",
+     "group_name": "LAKESHORE RETAIL GROUP",
+     "group_number": "7122732"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "Z12.11",
+    "poa": null
+   },
+   "other_diagnoses": [],
+   "admitting_diagnosis": null,
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1609937184",
+    "last": "TAYLOR",
+    "first": "CARLOS"
+   },
+   "operating_provider": null,
+   "other_providers": [
+    {
+     "qualifier": "DN",
+     "npi": "1406655716",
+     "last": "JOHNSON",
+     "first": "FATIMA"
+    }
+   ]
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "3b0b4363d887",
+  "1dde30ba7c66",
+  "78bfe97e4c17",
+  "4b091dbab6a1",
+  "83bff4e4209c"
+ ],
+ "paid_now": 5,
+ "seconds": 31.09,
+ "time": "2026-12-17T19:36:56"
+}

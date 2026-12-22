@@ -1,0 +1,385 @@
+{
+ "claim_id": "claim_0069",
+ "output": {
+  "claim_id": "claim_0069",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - PALMETTO GBA (JM)",
+    "address": {
+     "line1": "PO BOX 97008",
+     "line2": null,
+     "city": "COLUMBIA",
+     "state": "SC",
+     "zip": "29202"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "1Q80NE4YV27",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "WASHINGTON",
+     "first": "BRIAN",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1951-09-03",
+    "sex": "M",
+    "address": {
+     "line1": "2400 JACKSON PL STE 375",
+     "line2": null,
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28202"
+    },
+    "relationship_to_insured": null,
+    "account_number": "675531228"
+   },
+   "diagnosis_codes": [
+    "I12.9",
+    "N18.4"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-09-23",
+     "date_to": "2026-09-23",
+     "place_of_service": "11",
+     "procedure_code": "99215",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 392.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1965771102"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-09-23",
+     "date_to": "2026-09-23",
+     "place_of_service": "11",
+     "procedure_code": "80048",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 57.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1965771102"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-09-23",
+     "date_to": "2026-09-23",
+     "place_of_service": "11",
+     "procedure_code": "85025",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "B"
+     ],
+     "charges": 46.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1965771102"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-09-23",
+     "date_to": "2026-09-23",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 21.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1965771102"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "953217611",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "RIVERSIDE INTERNAL MEDICINE PA",
+    "address": {
+     "line1": "4184 BROAD DR",
+     "line2": null,
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "npi": null
+   },
+   "billing_provider": {
+    "name": "RIVERSIDE INTERNAL MEDICINE PA",
+    "address": {
+     "line1": "4184 BROAD DR",
+     "line2": null,
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "phone": "(704) 555-0140",
+    "npi": "2463295164"
+   },
+   "total_charge": 516.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].date_from": "high",
+   "service_lines[2].date_to": "high",
+   "service_lines[2].place_of_service": "high",
+   "service_lines[2].procedure_code": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].diagnosis_pointers": "high",
+   "service_lines[2].charges": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].rendering_provider_npi": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].date_from": "high",
+   "service_lines[3].date_to": "high",
+   "service_lines[3].place_of_service": "high",
+   "service_lines[3].procedure_code": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].diagnosis_pointers": "high",
+   "service_lines[3].charges": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high",
+   "diagnosis_codes[1]": "high"
+  },
+  "review_items": [],
+  "cost": 0.06
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.99 with a CMS-1500, 0.41 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - PALMETTO GBA (JM)",
+    "address": {
+     "line1": "PO BOX 97008",
+     "line2": null,
+     "city": "COLUMBIA",
+     "state": "SC",
+     "zip": "29202"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "1Q80NE4YV27",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "WASHINGTON",
+     "first": "BRIAN",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1951-09-03",
+    "sex": "M",
+    "address": {
+     "line1": "2400 JACKSON PL STE 375",
+     "line2": null,
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28202"
+    },
+    "relationship_to_insured": null,
+    "account_number": "675531228"
+   },
+   "diagnosis_codes": [
+    "I12.9",
+    "N18.4"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-09-23",
+     "date_to": "2026-09-23",
+     "place_of_service": "11",
+     "procedure_code": "99215",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 392.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1965771102"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-09-23",
+     "date_to": "2026-09-23",
+     "place_of_service": "11",
+     "procedure_code": "80048",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 57.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1965771102"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-09-23",
+     "date_to": "2026-09-23",
+     "place_of_service": "11",
+     "procedure_code": "85025",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "B"
+     ],
+     "charges": 46.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1965771102"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-09-23",
+     "date_to": "2026-09-23",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 21.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1965771102"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "953217611",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "RIVERSIDE INTERNAL MEDICINE PA",
+    "address": {
+     "line1": "4184 BROAD DR",
+     "line2": null,
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "npi": null
+   },
+   "billing_provider": {
+    "name": "RIVERSIDE INTERNAL MEDICINE PA",
+    "address": {
+     "line1": "4184 BROAD DR",
+     "line2": null,
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "phone": "(704) 555-0140",
+    "npi": "2463295164"
+   },
+   "total_charge": 516.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "369aabceff8d"
+ ],
+ "paid_now": 1,
+ "seconds": 8.47,
+ "time": "2026-12-17T19:26:08"
+}

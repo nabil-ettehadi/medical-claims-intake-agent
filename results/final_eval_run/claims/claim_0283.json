@@ -1,0 +1,876 @@
+{
+ "claim_id": "claim_0283",
+ "output": {
+  "claim_id": "claim_0283",
+  "source": "scanned PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - PALMETTO GBA (JM)",
+    "address": {
+     "line1": "PO BOX 072587",
+     "line2": null,
+     "city": "COLUMBIA",
+     "state": "SC",
+     "zip": "29202"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "7QR0WC9MT97",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "DE LA ROSA",
+     "first": "JOSEPH",
+     "middle_initial": "B",
+     "suffix": null
+    },
+    "date_of_birth": "1947-01-24",
+    "sex": "M",
+    "address": {
+     "line1": "2877 PRAIRIE RD",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23233"
+    },
+    "relationship_to_insured": null,
+    "account_number": "ACCT4186054"
+   },
+   "diagnosis_codes": [
+    "M54.16"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-01-12",
+     "date_to": "2026-01-12",
+     "place_of_service": "11",
+     "procedure_code": "97162",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 255.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-01-12",
+     "date_to": "2026-01-12",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 297.0,
+     "units": 3.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-01-12",
+     "date_to": "2026-01-12",
+     "place_of_service": "11",
+     "procedure_code": "97112",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 102.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-01-15",
+     "date_to": "2026-01-15",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 5,
+     "date_from": "2026-01-15",
+     "date_to": "2026-01-15",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 94.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 6,
+     "date_from": "2026-01-15",
+     "date_to": "2026-01-15",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 106.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 7,
+     "date_from": "2026-01-15",
+     "date_to": "2026-01-15",
+     "place_of_service": "11",
+     "procedure_code": "97112",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 102.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 8,
+     "date_from": "2026-01-20",
+     "date_to": "2026-01-20",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 9,
+     "date_from": "2026-01-20",
+     "date_to": "2026-01-20",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 188.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 10,
+     "date_from": "2026-01-20",
+     "date_to": "2026-01-20",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 106.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 11,
+     "date_from": "2026-01-20",
+     "date_to": "2026-01-20",
+     "place_of_service": "11",
+     "procedure_code": "97112",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 102.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 12,
+     "date_from": "2026-01-23",
+     "date_to": "2026-01-23",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 13,
+     "date_from": "2026-01-23",
+     "date_to": "2026-01-23",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 188.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 14,
+     "date_from": "2026-01-23",
+     "date_to": "2026-01-23",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 212.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 15,
+     "date_from": "2026-01-23",
+     "date_to": "2026-01-23",
+     "place_of_service": "11",
+     "procedure_code": "97112",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 102.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DN",
+    "name": "MASON R RAMIREZ DO",
+    "npi": "1419440890"
+   },
+   "federal_tax_id": {
+    "number": "582061937",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "STONEBRIDGE PHYSICAL THERAPY PC",
+    "address": {
+     "line1": "8199 HICKORY PL",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23219"
+    },
+    "npi": null
+   },
+   "billing_provider": {
+    "name": "STONEBRIDGE PHYSICAL THERAPY PC",
+    "address": {
+     "line1": "8199 HICKORY PL",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23219"
+    },
+    "phone": "(804) 555-0138",
+    "npi": "2445603097"
+   },
+   "total_charge": 2448.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].date_from": "high",
+   "service_lines[2].date_to": "high",
+   "service_lines[2].place_of_service": "high",
+   "service_lines[2].procedure_code": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].diagnosis_pointers": "high",
+   "service_lines[2].charges": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].rendering_provider_npi": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].date_from": "high",
+   "service_lines[3].date_to": "high",
+   "service_lines[3].place_of_service": "high",
+   "service_lines[3].procedure_code": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].diagnosis_pointers": "high",
+   "service_lines[3].charges": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].rendering_provider_npi": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].date_from": "high",
+   "service_lines[4].date_to": "high",
+   "service_lines[4].place_of_service": "high",
+   "service_lines[4].procedure_code": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].diagnosis_pointers": "high",
+   "service_lines[4].charges": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].rendering_provider_npi": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].date_from": "high",
+   "service_lines[5].date_to": "high",
+   "service_lines[5].place_of_service": "high",
+   "service_lines[5].procedure_code": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].diagnosis_pointers": "high",
+   "service_lines[5].charges": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].rendering_provider_npi": "high",
+   "service_lines[6].line_number": "high",
+   "service_lines[6].date_from": "high",
+   "service_lines[6].date_to": "high",
+   "service_lines[6].place_of_service": "high",
+   "service_lines[6].procedure_code": "high",
+   "service_lines[6].modifiers": "high",
+   "service_lines[6].diagnosis_pointers": "high",
+   "service_lines[6].charges": "high",
+   "service_lines[6].units": "high",
+   "service_lines[6].rendering_provider_npi": "high",
+   "service_lines[7].line_number": "high",
+   "service_lines[7].date_from": "high",
+   "service_lines[7].date_to": "high",
+   "service_lines[7].place_of_service": "high",
+   "service_lines[7].procedure_code": "high",
+   "service_lines[7].modifiers": "high",
+   "service_lines[7].diagnosis_pointers": "high",
+   "service_lines[7].charges": "high",
+   "service_lines[7].units": "high",
+   "service_lines[7].rendering_provider_npi": "high",
+   "service_lines[8].line_number": "high",
+   "service_lines[8].date_from": "high",
+   "service_lines[8].date_to": "high",
+   "service_lines[8].place_of_service": "high",
+   "service_lines[8].procedure_code": "high",
+   "service_lines[8].modifiers": "high",
+   "service_lines[8].diagnosis_pointers": "high",
+   "service_lines[8].charges": "high",
+   "service_lines[8].units": "high",
+   "service_lines[8].rendering_provider_npi": "high",
+   "service_lines[9].line_number": "high",
+   "service_lines[9].date_from": "high",
+   "service_lines[9].date_to": "high",
+   "service_lines[9].place_of_service": "high",
+   "service_lines[9].procedure_code": "high",
+   "service_lines[9].modifiers": "high",
+   "service_lines[9].diagnosis_pointers": "high",
+   "service_lines[9].charges": "high",
+   "service_lines[9].units": "high",
+   "service_lines[9].rendering_provider_npi": "high",
+   "service_lines[10].line_number": "high",
+   "service_lines[10].date_from": "high",
+   "service_lines[10].date_to": "high",
+   "service_lines[10].place_of_service": "high",
+   "service_lines[10].procedure_code": "high",
+   "service_lines[10].modifiers": "high",
+   "service_lines[10].diagnosis_pointers": "high",
+   "service_lines[10].charges": "high",
+   "service_lines[10].units": "high",
+   "service_lines[10].rendering_provider_npi": "high",
+   "service_lines[11].line_number": "high",
+   "service_lines[11].date_from": "high",
+   "service_lines[11].date_to": "high",
+   "service_lines[11].place_of_service": "high",
+   "service_lines[11].procedure_code": "high",
+   "service_lines[11].modifiers": "high",
+   "service_lines[11].diagnosis_pointers": "high",
+   "service_lines[11].charges": "high",
+   "service_lines[11].units": "high",
+   "service_lines[11].rendering_provider_npi": "high",
+   "service_lines[12].line_number": "high",
+   "service_lines[12].date_from": "high",
+   "service_lines[12].date_to": "high",
+   "service_lines[12].place_of_service": "high",
+   "service_lines[12].procedure_code": "high",
+   "service_lines[12].modifiers": "high",
+   "service_lines[12].diagnosis_pointers": "high",
+   "service_lines[12].charges": "high",
+   "service_lines[12].units": "high",
+   "service_lines[12].rendering_provider_npi": "high",
+   "service_lines[13].line_number": "high",
+   "service_lines[13].date_from": "high",
+   "service_lines[13].date_to": "high",
+   "service_lines[13].place_of_service": "high",
+   "service_lines[13].procedure_code": "high",
+   "service_lines[13].modifiers": "high",
+   "service_lines[13].diagnosis_pointers": "high",
+   "service_lines[13].charges": "high",
+   "service_lines[13].units": "high",
+   "service_lines[13].rendering_provider_npi": "high",
+   "service_lines[14].line_number": "high",
+   "service_lines[14].date_from": "high",
+   "service_lines[14].date_to": "high",
+   "service_lines[14].place_of_service": "high",
+   "service_lines[14].procedure_code": "high",
+   "service_lines[14].modifiers": "high",
+   "service_lines[14].diagnosis_pointers": "high",
+   "service_lines[14].charges": "high",
+   "service_lines[14].units": "high",
+   "service_lines[14].rendering_provider_npi": "high",
+   "referring_provider.qualifier": "high",
+   "referring_provider.name": "high",
+   "referring_provider.npi": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [],
+  "cost": 0.2754
+ },
+ "form_reason": "page 1 looks like a CMS-1500 (similarity 0.87 with a CMS-1500, 0.36 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - PALMETTO GBA (JM)",
+    "address": {
+     "line1": "PO BOX 072587",
+     "line2": null,
+     "city": "COLUMBIA",
+     "state": "SC",
+     "zip": "29202"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "7QR0WC9MT97",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "DE LA ROSA",
+     "first": "JOSEPH",
+     "middle_initial": "B",
+     "suffix": null
+    },
+    "date_of_birth": "1947-01-24",
+    "sex": "M",
+    "address": {
+     "line1": "2877 PRAIRIE RD",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23233"
+    },
+    "relationship_to_insured": null,
+    "account_number": "ACCT4186054"
+   },
+   "diagnosis_codes": [
+    "M54.16"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-01-12",
+     "date_to": "2026-01-12",
+     "place_of_service": "11",
+     "procedure_code": "97162",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 255.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-01-12",
+     "date_to": "2026-01-12",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 297.0,
+     "units": 3.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-01-12",
+     "date_to": "2026-01-12",
+     "place_of_service": "11",
+     "procedure_code": "97112",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 102.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-01-15",
+     "date_to": "2026-01-15",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 5,
+     "date_from": "2026-01-15",
+     "date_to": "2026-01-15",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 94.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 6,
+     "date_from": "2026-01-15",
+     "date_to": "2026-01-15",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 106.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 7,
+     "date_from": "2026-01-15",
+     "date_to": "2026-01-15",
+     "place_of_service": "11",
+     "procedure_code": "97112",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 102.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 8,
+     "date_from": "2026-01-20",
+     "date_to": "2026-01-20",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 9,
+     "date_from": "2026-01-20",
+     "date_to": "2026-01-20",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 188.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 10,
+     "date_from": "2026-01-20",
+     "date_to": "2026-01-20",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 106.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 11,
+     "date_from": "2026-01-20",
+     "date_to": "2026-01-20",
+     "place_of_service": "11",
+     "procedure_code": "97112",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 102.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 12,
+     "date_from": "2026-01-23",
+     "date_to": "2026-01-23",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 13,
+     "date_from": "2026-01-23",
+     "date_to": "2026-01-23",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 188.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 14,
+     "date_from": "2026-01-23",
+     "date_to": "2026-01-23",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 212.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1919215024"
+    },
+    {
+     "line_number": 15,
+     "date_from": "2026-01-23",
+     "date_to": "2026-01-23",
+     "place_of_service": "11",
+     "procedure_code": "97112",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 102.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1919215024"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DN",
+    "name": "MASON R RAMIREZ DO",
+    "npi": "1419440890"
+   },
+   "federal_tax_id": {
+    "number": "582061937",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "STONEBRIDGE PHYSICAL THERAPY PC",
+    "address": {
+     "line1": "8199 HICKORY PL",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23219"
+    },
+    "npi": null
+   },
+   "billing_provider": {
+    "name": "STONEBRIDGE PHYSICAL THERAPY PC",
+    "address": {
+     "line1": "8199 HICKORY PL",
+     "line2": null,
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23219"
+    },
+    "phone": "(804) 555-0138",
+    "npi": "2445603097"
+   },
+   "total_charge": 2448.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "10857376d485",
+  "c2da5b90c739",
+  "54eb81264bf6",
+  "ebdb6c702292",
+  "02400bf9ba75"
+ ],
+ "paid_now": 5,
+ "seconds": 36.45,
+ "time": "2026-12-17T19:30:09"
+}

@@ -1,0 +1,282 @@
+{
+ "claim_id": "claim_0233",
+ "output": {
+  "claim_id": "claim_0233",
+  "source": "scanned PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+    "address": {
+     "line1": "PO BOX 455465",
+     "line2": null,
+     "city": "COLUMBIA",
+     "state": "SC",
+     "zip": "29202"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "6WK9GT2NX79",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "BROWN",
+     "first": "ROBERT",
+     "middle_initial": "L",
+     "suffix": null
+    },
+    "date_of_birth": "1944-02-05",
+    "sex": "M",
+    "address": {
+     "line1": "4393 FOREST WAY UNIT 82",
+     "line2": null,
+     "city": "BIRMINGHAM",
+     "state": "AL",
+     "zip": "35209"
+    },
+    "relationship_to_insured": null,
+    "account_number": "ACCT233636624"
+   },
+   "diagnosis_codes": [
+    "M25.562"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-07-09",
+     "date_to": "2026-07-09",
+     "place_of_service": "22",
+     "procedure_code": "73721",
+     "modifiers": [
+      "26",
+      "LT"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 193.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1732109917"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DK",
+    "name": "OLIVIA LEWIS PA-C",
+    "npi": "1368789370"
+   },
+   "federal_tax_id": {
+    "number": "813812908",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "MAPLEWOOD COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "9592 HICKORY BLVD",
+     "line2": null,
+     "city": "BIRMINGHAM",
+     "state": "AL",
+     "zip": "35216"
+    },
+    "npi": "2009999394"
+   },
+   "billing_provider": {
+    "name": "PINECREST RADIOLOGY ASSOCIATES LLC",
+    "address": {
+     "line1": "492 GROVE LN",
+     "line2": null,
+     "city": "BIRMINGHAM",
+     "state": "AL",
+     "zip": "35216"
+    },
+    "phone": "(205) 555-0141",
+    "npi": "2153977576"
+   },
+   "total_charge": 193.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "referring_provider.qualifier": "high",
+   "referring_provider.name": "high",
+   "referring_provider.npi": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [],
+  "cost": 0.1572
+ },
+ "form_reason": "page 1 looks like a CMS-1500 (similarity 0.88 with a CMS-1500, 0.34 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - PALMETTO GBA (JJ)",
+    "address": {
+     "line1": "PO BOX 455465",
+     "line2": null,
+     "city": "COLUMBIA",
+     "state": "SC",
+     "zip": "29202"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "6WK9GT2NX79",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "BROWN",
+     "first": "ROBERT",
+     "middle_initial": "L",
+     "suffix": null
+    },
+    "date_of_birth": "1944-02-05",
+    "sex": "M",
+    "address": {
+     "line1": "4393 FOREST WAY UNIT 82",
+     "line2": null,
+     "city": "BIRMINGHAM",
+     "state": "AL",
+     "zip": "35209"
+    },
+    "relationship_to_insured": null,
+    "account_number": "ACCT233636624"
+   },
+   "diagnosis_codes": [
+    "M25.562"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-07-09",
+     "date_to": "2026-07-09",
+     "place_of_service": "22",
+     "procedure_code": "73721",
+     "modifiers": [
+      "26",
+      "LT"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 193.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1732109917"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DK",
+    "name": "OLIVIA LEWIS PA-C",
+    "npi": "1368789370"
+   },
+   "federal_tax_id": {
+    "number": "813812908",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "MAPLEWOOD COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "9592 HICKORY BLVD",
+     "line2": null,
+     "city": "BIRMINGHAM",
+     "state": "AL",
+     "zip": "35216"
+    },
+    "npi": "2009999394"
+   },
+   "billing_provider": {
+    "name": "PINECREST RADIOLOGY ASSOCIATES LLC",
+    "address": {
+     "line1": "492 GROVE LN",
+     "line2": null,
+     "city": "BIRMINGHAM",
+     "state": "AL",
+     "zip": "35216"
+    },
+    "phone": "(205) 555-0141",
+    "npi": "2153977576"
+   },
+   "total_charge": 193.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "82c4fa06ed6b",
+  "08996d6359fe",
+  "b757e4a2cf2e"
+ ],
+ "paid_now": 3,
+ "seconds": 16.74,
+ "time": "2026-12-17T19:28:43"
+}

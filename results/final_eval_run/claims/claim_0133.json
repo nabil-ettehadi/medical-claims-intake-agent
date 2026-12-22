@@ -1,0 +1,923 @@
+{
+ "claim_id": "claim_0133",
+ "output": {
+  "claim_id": "claim_0133",
+  "source": "PDF",
+  "form": "UB-04",
+  "decision": "accept",
+  "claim": {
+   "billing_provider": {
+    "name": "GREENVALLEY MEMORIAL HOSPITAL",
+    "address": {
+     "line1": "9583 HIGH PL",
+     "city": "ALBUQUERQUE",
+     "state": "NM",
+     "zip": "87110"
+    },
+    "phone": "(505) 555-0110",
+    "npi": "2448145021"
+   },
+   "patient_control_number": "1032307656",
+   "medical_record_number": "M2828758",
+   "type_of_bill": "0111",
+   "federal_tax_id": "74-1820058",
+   "statement_period": {
+    "from": "2026-08-20",
+    "through": "2026-08-27"
+   },
+   "patient": {
+    "name": {
+     "last": "HALL",
+     "first": "YESENIA",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "address": {
+     "line1": "6401 JEFFERSON AVE",
+     "city": "ALBUQUERQUE",
+     "state": "NM",
+     "zip": "87120"
+    },
+    "date_of_birth": "1941-01-15",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-08-20",
+    "hour": "14",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "10",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 7.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2552.0,
+     "service_date": null,
+     "units": 7.0,
+     "total_charges": 17864.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 45.0,
+     "total_charges": 5806.8,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0251",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 6.0,
+     "total_charges": 430.32,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0260",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 799.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 11.0,
+     "total_charges": 259.6,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 670.88,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 5.0,
+     "total_charges": 252.9,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0307",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 327.78,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0402",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 1040.48,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 10,
+     "revenue_code": "0412",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 888.4,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 11,
+     "revenue_code": "0430",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 477.78,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 12,
+     "revenue_code": "0434",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 393.5,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 13,
+     "revenue_code": "0440",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 409.42,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 14,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 3621.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 15,
+     "revenue_code": "0460",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 284.98,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 16,
+     "revenue_code": "0730",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 555.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 17,
+     "revenue_code": "0942",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 203.74,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 34285.58,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "MEDICARE PART A",
+     "health_plan_id": null,
+     "prior_payments": null
+    },
+    {
+     "name": "AARP MEDICARE SUPPLEMENT",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "HALL",
+      "first": "YESENIA",
+      "middle_initial": "N",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "7NJ9RX1DY37",
+     "group_name": null,
+     "group_number": null
+    },
+    {
+     "name": {
+      "last": "HALL",
+      "first": "YESENIA",
+      "middle_initial": "N",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "172254501",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "N17.9",
+    "poa": "Y"
+   },
+   "other_diagnoses": [
+    {
+     "code": "E87.1",
+     "poa": "Y"
+    },
+    {
+     "code": "E86.0",
+     "poa": "N"
+    },
+    {
+     "code": "E11.9",
+     "poa": "Y"
+    },
+    {
+     "code": "E55.9",
+     "poa": "Y"
+    },
+    {
+     "code": "Z79.84",
+     "poa": null
+    },
+    {
+     "code": "D64.9",
+     "poa": "Y"
+    },
+    {
+     "code": "E03.9",
+     "poa": "Y"
+    },
+    {
+     "code": "F41.1",
+     "poa": "Y"
+    }
+   ],
+   "admitting_diagnosis": "N17.9",
+   "pps_code": "683",
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1530558414",
+    "last": "WATSON",
+    "first": "ANTHONY"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes[0].code": "high",
+   "value_codes[0].amount": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "high",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "high",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].total_charges": "high",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].total_charges": "high",
+   "service_lines[4].non_covered_charges": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].revenue_code": "high",
+   "service_lines[5].hcpcs": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].rate": "high",
+   "service_lines[5].service_date": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].total_charges": "high",
+   "service_lines[5].non_covered_charges": "high",
+   "service_lines[6].line_number": "high",
+   "service_lines[6].revenue_code": "high",
+   "service_lines[6].hcpcs": "high",
+   "service_lines[6].modifiers": "high",
+   "service_lines[6].rate": "high",
+   "service_lines[6].service_date": "high",
+   "service_lines[6].units": "high",
+   "service_lines[6].total_charges": "high",
+   "service_lines[6].non_covered_charges": "high",
+   "service_lines[7].line_number": "high",
+   "service_lines[7].revenue_code": "high",
+   "service_lines[7].hcpcs": "high",
+   "service_lines[7].modifiers": "high",
+   "service_lines[7].rate": "high",
+   "service_lines[7].service_date": "high",
+   "service_lines[7].units": "high",
+   "service_lines[7].total_charges": "high",
+   "service_lines[7].non_covered_charges": "high",
+   "service_lines[8].line_number": "high",
+   "service_lines[8].revenue_code": "high",
+   "service_lines[8].hcpcs": "high",
+   "service_lines[8].modifiers": "high",
+   "service_lines[8].rate": "high",
+   "service_lines[8].service_date": "high",
+   "service_lines[8].units": "high",
+   "service_lines[8].total_charges": "high",
+   "service_lines[8].non_covered_charges": "high",
+   "service_lines[9].line_number": "high",
+   "service_lines[9].revenue_code": "high",
+   "service_lines[9].hcpcs": "high",
+   "service_lines[9].modifiers": "high",
+   "service_lines[9].rate": "high",
+   "service_lines[9].service_date": "high",
+   "service_lines[9].units": "high",
+   "service_lines[9].total_charges": "high",
+   "service_lines[9].non_covered_charges": "high",
+   "service_lines[10].line_number": "high",
+   "service_lines[10].revenue_code": "high",
+   "service_lines[10].hcpcs": "high",
+   "service_lines[10].modifiers": "high",
+   "service_lines[10].rate": "high",
+   "service_lines[10].service_date": "high",
+   "service_lines[10].units": "high",
+   "service_lines[10].total_charges": "high",
+   "service_lines[10].non_covered_charges": "high",
+   "service_lines[11].line_number": "high",
+   "service_lines[11].revenue_code": "high",
+   "service_lines[11].hcpcs": "high",
+   "service_lines[11].modifiers": "high",
+   "service_lines[11].rate": "high",
+   "service_lines[11].service_date": "high",
+   "service_lines[11].units": "high",
+   "service_lines[11].total_charges": "high",
+   "service_lines[11].non_covered_charges": "high",
+   "service_lines[12].line_number": "high",
+   "service_lines[12].revenue_code": "high",
+   "service_lines[12].hcpcs": "high",
+   "service_lines[12].modifiers": "high",
+   "service_lines[12].rate": "high",
+   "service_lines[12].service_date": "high",
+   "service_lines[12].units": "high",
+   "service_lines[12].total_charges": "high",
+   "service_lines[12].non_covered_charges": "high",
+   "service_lines[13].line_number": "high",
+   "service_lines[13].revenue_code": "high",
+   "service_lines[13].hcpcs": "high",
+   "service_lines[13].modifiers": "high",
+   "service_lines[13].rate": "high",
+   "service_lines[13].service_date": "high",
+   "service_lines[13].units": "high",
+   "service_lines[13].total_charges": "high",
+   "service_lines[13].non_covered_charges": "high",
+   "service_lines[14].line_number": "high",
+   "service_lines[14].revenue_code": "high",
+   "service_lines[14].hcpcs": "high",
+   "service_lines[14].modifiers": "high",
+   "service_lines[14].rate": "high",
+   "service_lines[14].service_date": "high",
+   "service_lines[14].units": "high",
+   "service_lines[14].total_charges": "high",
+   "service_lines[14].non_covered_charges": "high",
+   "service_lines[15].line_number": "high",
+   "service_lines[15].revenue_code": "high",
+   "service_lines[15].hcpcs": "high",
+   "service_lines[15].modifiers": "high",
+   "service_lines[15].rate": "high",
+   "service_lines[15].service_date": "high",
+   "service_lines[15].units": "high",
+   "service_lines[15].total_charges": "high",
+   "service_lines[15].non_covered_charges": "high",
+   "service_lines[16].line_number": "high",
+   "service_lines[16].revenue_code": "high",
+   "service_lines[16].hcpcs": "high",
+   "service_lines[16].modifiers": "high",
+   "service_lines[16].rate": "high",
+   "service_lines[16].service_date": "high",
+   "service_lines[16].units": "high",
+   "service_lines[16].total_charges": "high",
+   "service_lines[16].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "payers[1].name": "high",
+   "payers[1].health_plan_id": "high",
+   "payers[1].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "insureds[1].name.last": "high",
+   "insureds[1].name.first": "high",
+   "insureds[1].name.middle_initial": "high",
+   "insureds[1].name.suffix": "high",
+   "insureds[1].relationship_code": "high",
+   "insureds[1].unique_id": "high",
+   "insureds[1].group_name": "high",
+   "insureds[1].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses[0].code": "high",
+   "other_diagnoses[0].poa": "high",
+   "other_diagnoses[1].code": "high",
+   "other_diagnoses[1].poa": "high",
+   "other_diagnoses[2].code": "high",
+   "other_diagnoses[2].poa": "high",
+   "other_diagnoses[3].code": "high",
+   "other_diagnoses[3].poa": "high",
+   "other_diagnoses[4].code": "high",
+   "other_diagnoses[4].poa": "high",
+   "other_diagnoses[5].code": "high",
+   "other_diagnoses[5].poa": "high",
+   "other_diagnoses[6].code": "high",
+   "other_diagnoses[6].poa": "high",
+   "other_diagnoses[7].code": "high",
+   "other_diagnoses[7].poa": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider": "high",
+   "other_providers": "high"
+  },
+  "review_items": [],
+  "cost": 0.0988
+ },
+ "form_reason": "the title \"UB-04 CMS-1450\" is in place on page 1, and it looks like a UB-04 (similarity 0.98 with a UB-04, 0.34 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "GREENVALLEY MEMORIAL HOSPITAL",
+    "address": {
+     "line1": "9583 HIGH PL",
+     "city": "ALBUQUERQUE",
+     "state": "NM",
+     "zip": "87110"
+    },
+    "phone": "(505) 555-0110",
+    "npi": "2448145021"
+   },
+   "patient_control_number": "1032307656",
+   "medical_record_number": "M2828758",
+   "type_of_bill": "0111",
+   "federal_tax_id": "74-1820058",
+   "statement_period": {
+    "from": "2026-08-20",
+    "through": "2026-08-27"
+   },
+   "patient": {
+    "name": {
+     "last": "HALL",
+     "first": "YESENIA",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "address": {
+     "line1": "6401 JEFFERSON AVE",
+     "city": "ALBUQUERQUE",
+     "state": "NM",
+     "zip": "87120"
+    },
+    "date_of_birth": "1941-01-15",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-08-20",
+    "hour": "14",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "10",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 7.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2552.0,
+     "service_date": null,
+     "units": 7.0,
+     "total_charges": 17864.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 45.0,
+     "total_charges": 5806.8,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0251",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 6.0,
+     "total_charges": 430.32,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0260",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 799.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 11.0,
+     "total_charges": 259.6,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 670.88,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 5.0,
+     "total_charges": 252.9,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0307",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 327.78,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0402",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 1040.48,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 10,
+     "revenue_code": "0412",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 888.4,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 11,
+     "revenue_code": "0430",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 477.78,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 12,
+     "revenue_code": "0434",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 393.5,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 13,
+     "revenue_code": "0440",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 409.42,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 14,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 3621.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 15,
+     "revenue_code": "0460",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 284.98,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 16,
+     "revenue_code": "0730",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 555.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 17,
+     "revenue_code": "0942",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 203.74,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 34285.58,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "MEDICARE PART A",
+     "health_plan_id": null,
+     "prior_payments": null
+    },
+    {
+     "name": "AARP MEDICARE SUPPLEMENT",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "HALL",
+      "first": "YESENIA",
+      "middle_initial": "N",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "7NJ9RX1DY37",
+     "group_name": null,
+     "group_number": null
+    },
+    {
+     "name": {
+      "last": "HALL",
+      "first": "YESENIA",
+      "middle_initial": "N",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "172254501",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "N17.9",
+    "poa": "Y"
+   },
+   "other_diagnoses": [
+    {
+     "code": "E87.1",
+     "poa": "Y"
+    },
+    {
+     "code": "E86.0",
+     "poa": "N"
+    },
+    {
+     "code": "E11.9",
+     "poa": "Y"
+    },
+    {
+     "code": "E55.9",
+     "poa": "Y"
+    },
+    {
+     "code": "Z79.84",
+     "poa": null
+    },
+    {
+     "code": "D64.9",
+     "poa": "Y"
+    },
+    {
+     "code": "E03.9",
+     "poa": "Y"
+    },
+    {
+     "code": "F41.1",
+     "poa": "Y"
+    }
+   ],
+   "admitting_diagnosis": "N17.9",
+   "pps_code": "683",
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1530558414",
+    "last": "WATSON",
+    "first": "ANTHONY"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "5c04429e1c08",
+  "d6f9aded171b"
+ ],
+ "paid_now": 2,
+ "seconds": 10.95,
+ "time": "2026-12-17T19:31:45"
+}

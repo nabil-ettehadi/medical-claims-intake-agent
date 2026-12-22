@@ -1,0 +1,583 @@
+{
+ "claim_id": "claim_0273",
+ "output": {
+  "claim_id": "claim_0273",
+  "source": "scanned PDF",
+  "form": "UB-04",
+  "decision": "accept",
+  "claim": {
+   "billing_provider": {
+    "name": "MAPLEWOOD REGIONAL MEDICAL CENTER",
+    "address": {
+     "line1": "404 HOSPITAL DR",
+     "city": "BIRMINGHAM",
+     "state": "AL",
+     "zip": "35209"
+    },
+    "phone": "(205) 555-0140",
+    "npi": "2331450819"
+   },
+   "patient_control_number": "5606598167",
+   "medical_record_number": "MR53296674",
+   "type_of_bill": "0111",
+   "federal_tax_id": "88-0172658",
+   "statement_period": {
+    "from": "2026-06-09",
+    "through": "2026-06-12"
+   },
+   "patient": {
+    "name": {
+     "last": "RAMIREZ",
+     "first": "FATIMA",
+     "middle_initial": "A",
+     "suffix": null
+    },
+    "address": {
+     "line1": "2066 PINE PL",
+     "city": "BIRMINGHAM",
+     "state": "AL",
+     "zip": "35203"
+    },
+    "date_of_birth": "1970-08-27",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-06-09",
+    "hour": "10",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "09",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 3.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2641.0,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 7923.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 53.0,
+     "total_charges": 3113.75,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 939.7,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 17.0,
+     "total_charges": 673.37,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 2029.2,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 519.9,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0324",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 829.02,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0410",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 1552.64,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 3341.99,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 10,
+     "revenue_code": "0730",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 555.0,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 21477.57,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "UNITEDHEALTHCARE",
+     "health_plan_id": "87726",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "RAMIREZ",
+      "first": "FATIMA",
+      "middle_initial": "A",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "451280065",
+     "group_name": "SUMMIT RIDGE ENGINEERING",
+     "group_number": "282755"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "J18.9",
+    "poa": "Y"
+   },
+   "other_diagnoses": [],
+   "admitting_diagnosis": "R05.9",
+   "pps_code": "195",
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1561354378",
+    "last": "WILSON",
+    "first": "ARJUN"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes[0].code": "high",
+   "value_codes[0].amount": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "high",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "high",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].total_charges": "high",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].total_charges": "high",
+   "service_lines[4].non_covered_charges": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].revenue_code": "high",
+   "service_lines[5].hcpcs": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].rate": "high",
+   "service_lines[5].service_date": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].total_charges": "high",
+   "service_lines[5].non_covered_charges": "high",
+   "service_lines[6].line_number": "high",
+   "service_lines[6].revenue_code": "high",
+   "service_lines[6].hcpcs": "high",
+   "service_lines[6].modifiers": "high",
+   "service_lines[6].rate": "high",
+   "service_lines[6].service_date": "high",
+   "service_lines[6].units": "high",
+   "service_lines[6].total_charges": "high",
+   "service_lines[6].non_covered_charges": "high",
+   "service_lines[7].line_number": "high",
+   "service_lines[7].revenue_code": "high",
+   "service_lines[7].hcpcs": "high",
+   "service_lines[7].modifiers": "high",
+   "service_lines[7].rate": "high",
+   "service_lines[7].service_date": "high",
+   "service_lines[7].units": "high",
+   "service_lines[7].total_charges": "high",
+   "service_lines[7].non_covered_charges": "high",
+   "service_lines[8].line_number": "high",
+   "service_lines[8].revenue_code": "high",
+   "service_lines[8].hcpcs": "high",
+   "service_lines[8].modifiers": "high",
+   "service_lines[8].rate": "high",
+   "service_lines[8].service_date": "high",
+   "service_lines[8].units": "high",
+   "service_lines[8].total_charges": "high",
+   "service_lines[8].non_covered_charges": "high",
+   "service_lines[9].line_number": "high",
+   "service_lines[9].revenue_code": "high",
+   "service_lines[9].hcpcs": "high",
+   "service_lines[9].modifiers": "high",
+   "service_lines[9].rate": "high",
+   "service_lines[9].service_date": "high",
+   "service_lines[9].units": "high",
+   "service_lines[9].total_charges": "high",
+   "service_lines[9].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider": "high",
+   "other_providers": "high"
+  },
+  "review_items": [],
+  "cost": 0.2599
+ },
+ "form_reason": "page 1 looks like a UB-04 (similarity 0.80 with a UB-04, 0.25 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "MAPLEWOOD REGIONAL MEDICAL CENTER",
+    "address": {
+     "line1": "404 HOSPITAL DR",
+     "city": "BIRMINGHAM",
+     "state": "AL",
+     "zip": "35209"
+    },
+    "phone": "(205) 555-0140",
+    "npi": "2331450819"
+   },
+   "patient_control_number": "5606598167",
+   "medical_record_number": "MR53296674",
+   "type_of_bill": "0111",
+   "federal_tax_id": "88-0172658",
+   "statement_period": {
+    "from": "2026-06-09",
+    "through": "2026-06-12"
+   },
+   "patient": {
+    "name": {
+     "last": "RAMIREZ",
+     "first": "FATIMA",
+     "middle_initial": "A",
+     "suffix": null
+    },
+    "address": {
+     "line1": "2066 PINE PL",
+     "city": "BIRMINGHAM",
+     "state": "AL",
+     "zip": "35203"
+    },
+    "date_of_birth": "1970-08-27",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-06-09",
+    "hour": "10",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "09",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 3.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2641.0,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 7923.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 53.0,
+     "total_charges": 3113.75,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 939.7,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 17.0,
+     "total_charges": 673.37,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 2029.2,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 519.9,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0324",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 829.02,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0410",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 1552.64,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 3341.99,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 10,
+     "revenue_code": "0730",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 555.0,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 21477.57,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "UNITEDHEALTHCARE",
+     "health_plan_id": "87726",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "RAMIREZ",
+      "first": "FATIMA",
+      "middle_initial": "A",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "451280065",
+     "group_name": "SUMMIT RIDGE ENGINEERING",
+     "group_number": "282755"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "J18.9",
+    "poa": "Y"
+   },
+   "other_diagnoses": [],
+   "admitting_diagnosis": "R05.9",
+   "pps_code": "195",
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1561354378",
+    "last": "WILSON",
+    "first": "ARJUN"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "e896255fb2b4",
+  "9c8ba68f18e7",
+  "661b2e711dfd",
+  "84a87e17abe1",
+  "5b8bc96a5fcd"
+ ],
+ "paid_now": 5,
+ "seconds": 29.46,
+ "time": "2026-12-17T19:36:22"
+}

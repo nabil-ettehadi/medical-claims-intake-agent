@@ -1,0 +1,611 @@
+{
+ "claim_id": "claim_0195",
+ "output": {
+  "claim_id": "claim_0195",
+  "source": "PDF",
+  "form": "UB-04",
+  "decision": "accept",
+  "claim": {
+   "billing_provider": {
+    "name": "FAIRMONT REGIONAL MEDICAL CENTER",
+    "address": {
+     "line1": "3060 CHURCH DR",
+     "city": "MILWAUKEE",
+     "state": "WI",
+     "zip": "53215"
+    },
+    "phone": "(414) 555-0124",
+    "npi": "2819632672"
+   },
+   "patient_control_number": "42220131287",
+   "medical_record_number": "453720345",
+   "type_of_bill": "0131",
+   "federal_tax_id": "54-2267456",
+   "statement_period": {
+    "from": "2026-05-04",
+    "through": "2026-05-04"
+   },
+   "patient": {
+    "name": {
+     "last": "KING",
+     "first": "DEBORAH",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "address": {
+     "line1": "778 LAUREL DR",
+     "city": "MILWAUKEE",
+     "state": "WI",
+     "zip": "53202"
+    },
+    "date_of_birth": "1957-06-29",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-05-04",
+    "hour": "23",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": null,
+   "patient_discharge_status": "01",
+   "value_codes": [],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0258",
+     "hcpcs": "J7030",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 43.34,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0260",
+     "hcpcs": "96374",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 419.88,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0260",
+     "hcpcs": "96375",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 167.05,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0260",
+     "hcpcs": "96361",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 167.05,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0300",
+     "hcpcs": "81003",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 49.66,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0301",
+     "hcpcs": "80053",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 189.62,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0305",
+     "hcpcs": "85025",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 108.36,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0352",
+     "hcpcs": "74177",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 3521.6,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0450",
+     "hcpcs": "99284",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 2121.99,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 10,
+     "revenue_code": "0636",
+     "hcpcs": "J2405",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 4.0,
+     "total_charges": 21.68,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 11,
+     "revenue_code": "0636",
+     "hcpcs": "J1885",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 28.9,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 6839.13,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "HUMANA MEDICARE",
+     "health_plan_id": "61101",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "KING",
+      "first": "DEBORAH",
+      "middle_initial": null,
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "H31213780",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "R10.9",
+    "poa": null
+   },
+   "other_diagnoses": [
+    {
+     "code": "E86.0",
+     "poa": null
+    }
+   ],
+   "admitting_diagnosis": null,
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1315632509",
+    "last": "ROBERTS",
+    "first": "JOSEPH"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "high",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "high",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].total_charges": "high",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].total_charges": "high",
+   "service_lines[4].non_covered_charges": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].revenue_code": "high",
+   "service_lines[5].hcpcs": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].rate": "high",
+   "service_lines[5].service_date": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].total_charges": "high",
+   "service_lines[5].non_covered_charges": "high",
+   "service_lines[6].line_number": "high",
+   "service_lines[6].revenue_code": "high",
+   "service_lines[6].hcpcs": "high",
+   "service_lines[6].modifiers": "high",
+   "service_lines[6].rate": "high",
+   "service_lines[6].service_date": "high",
+   "service_lines[6].units": "high",
+   "service_lines[6].total_charges": "high",
+   "service_lines[6].non_covered_charges": "high",
+   "service_lines[7].line_number": "high",
+   "service_lines[7].revenue_code": "high",
+   "service_lines[7].hcpcs": "high",
+   "service_lines[7].modifiers": "high",
+   "service_lines[7].rate": "high",
+   "service_lines[7].service_date": "high",
+   "service_lines[7].units": "high",
+   "service_lines[7].total_charges": "high",
+   "service_lines[7].non_covered_charges": "high",
+   "service_lines[8].line_number": "high",
+   "service_lines[8].revenue_code": "high",
+   "service_lines[8].hcpcs": "high",
+   "service_lines[8].modifiers": "high",
+   "service_lines[8].rate": "high",
+   "service_lines[8].service_date": "high",
+   "service_lines[8].units": "high",
+   "service_lines[8].total_charges": "high",
+   "service_lines[8].non_covered_charges": "high",
+   "service_lines[9].line_number": "high",
+   "service_lines[9].revenue_code": "high",
+   "service_lines[9].hcpcs": "high",
+   "service_lines[9].modifiers": "high",
+   "service_lines[9].rate": "high",
+   "service_lines[9].service_date": "high",
+   "service_lines[9].units": "high",
+   "service_lines[9].total_charges": "high",
+   "service_lines[9].non_covered_charges": "high",
+   "service_lines[10].line_number": "high",
+   "service_lines[10].revenue_code": "high",
+   "service_lines[10].hcpcs": "high",
+   "service_lines[10].modifiers": "high",
+   "service_lines[10].rate": "high",
+   "service_lines[10].service_date": "high",
+   "service_lines[10].units": "high",
+   "service_lines[10].total_charges": "high",
+   "service_lines[10].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses[0].code": "high",
+   "other_diagnoses[0].poa": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider": "high",
+   "other_providers": "high"
+  },
+  "review_items": [],
+  "cost": 0.0857
+ },
+ "form_reason": "the title \"UB-04 CMS-1450\" is in place on page 1, and it looks like a UB-04 (similarity 0.98 with a UB-04, 0.29 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "FAIRMONT REGIONAL MEDICAL CENTER",
+    "address": {
+     "line1": "3060 CHURCH DR",
+     "city": "MILWAUKEE",
+     "state": "WI",
+     "zip": "53215"
+    },
+    "phone": "(414) 555-0124",
+    "npi": "2819632672"
+   },
+   "patient_control_number": "42220131287",
+   "medical_record_number": "453720345",
+   "type_of_bill": "0131",
+   "federal_tax_id": "54-2267456",
+   "statement_period": {
+    "from": "2026-05-04",
+    "through": "2026-05-04"
+   },
+   "patient": {
+    "name": {
+     "last": "KING",
+     "first": "DEBORAH",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "address": {
+     "line1": "778 LAUREL DR",
+     "city": "MILWAUKEE",
+     "state": "WI",
+     "zip": "53202"
+    },
+    "date_of_birth": "1957-06-29",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-05-04",
+    "hour": "23",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": null,
+   "patient_discharge_status": "01",
+   "value_codes": [],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0258",
+     "hcpcs": "J7030",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 43.34,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0260",
+     "hcpcs": "96374",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 419.88,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0260",
+     "hcpcs": "96375",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 167.05,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0260",
+     "hcpcs": "96361",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 167.05,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0300",
+     "hcpcs": "81003",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 49.66,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0301",
+     "hcpcs": "80053",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 189.62,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0305",
+     "hcpcs": "85025",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 108.36,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0352",
+     "hcpcs": "74177",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 3521.6,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0450",
+     "hcpcs": "99284",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 2121.99,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 10,
+     "revenue_code": "0636",
+     "hcpcs": "J2405",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 4.0,
+     "total_charges": 21.68,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 11,
+     "revenue_code": "0636",
+     "hcpcs": "J1885",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-05-04",
+     "units": 1.0,
+     "total_charges": 28.9,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 6839.13,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "HUMANA MEDICARE",
+     "health_plan_id": "61101",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "KING",
+      "first": "DEBORAH",
+      "middle_initial": null,
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "H31213780",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "R10.9",
+    "poa": null
+   },
+   "other_diagnoses": [
+    {
+     "code": "E86.0",
+     "poa": null
+    }
+   ],
+   "admitting_diagnosis": null,
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1315632509",
+    "last": "ROBERTS",
+    "first": "JOSEPH"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "bc29cecc6249",
+  "4f79df42fb0e"
+ ],
+ "paid_now": 2,
+ "seconds": 6.71,
+ "time": "2026-12-17T19:32:13"
+}

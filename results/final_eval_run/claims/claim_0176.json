@@ -1,0 +1,449 @@
+{
+ "claim_id": "claim_0176",
+ "output": {
+  "claim_id": "claim_0176",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "review",
+  "claim": {
+   "payer": {
+    "name": "CIGNA HEALTHCARE",
+    "address": {
+     "line1": "PO BOX 54418",
+     "line2": null,
+     "city": "CHATTANOOGA",
+     "state": "TN",
+     "zip": "37422"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "U8066482901",
+    "name": {
+     "last": "JONES",
+     "first": "NGOC",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1983-10-09",
+    "sex": "F",
+    "policy_group_or_feca_number": "1543153",
+    "insurance_plan_name": "CIGNA OPEN ACCESS PLUS"
+   },
+   "patient": {
+    "name": {
+     "last": "JONES",
+     "first": "NGOC",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1983-10-09",
+    "sex": "F",
+    "address": {
+     "line1": "3570 E PARK BLVD",
+     "line2": null,
+     "city": "SACRAMENTO",
+     "state": "CA",
+     "zip": "95823"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "238560630"
+   },
+   "diagnosis_codes": [
+    "S52.501A",
+    "W01.0XXA"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "20",
+     "procedure_code": "25600",
+     "modifiers": [
+      "RT"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 712.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1645484662"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "20",
+     "procedure_code": "73110",
+     "modifiers": [
+      "RT"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 206.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1645484662"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "935410905",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "SILVER CREEK ORTHOPEDIC GROUP PA",
+    "address": {
+     "line1": "9339 MILL LN",
+     "line2": null,
+     "city": "SACRAMENTO",
+     "state": "CA",
+     "zip": "95823"
+    },
+    "phone": "(916) 555-0147",
+    "npi": "2790382628"
+   },
+   "total_charge": 918.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high",
+   "diagnosis_codes[1]": "high"
+  },
+  "review_items": [
+   {
+    "kind": "random audit",
+    "confidence": "high",
+    "reason": "random audit of an accepted claim: check every value",
+    "paths": [
+     "amount_paid",
+     "billing_provider.address.city",
+     "billing_provider.address.line1",
+     "billing_provider.address.line2",
+     "billing_provider.address.state",
+     "billing_provider.address.zip",
+     "billing_provider.name",
+     "billing_provider.npi",
+     "billing_provider.phone",
+     "diagnosis_codes[0]",
+     "diagnosis_codes[1]",
+     "federal_tax_id.number",
+     "federal_tax_id.type",
+     "insurance_type",
+     "insured.date_of_birth",
+     "insured.id",
+     "insured.insurance_plan_name",
+     "insured.name.first",
+     "insured.name.last",
+     "insured.name.middle_initial",
+     "insured.name.suffix",
+     "insured.policy_group_or_feca_number",
+     "insured.sex",
+     "patient.account_number",
+     "patient.address.city",
+     "patient.address.line1",
+     "patient.address.line2",
+     "patient.address.state",
+     "patient.address.zip",
+     "patient.date_of_birth",
+     "patient.name.first",
+     "patient.name.last",
+     "patient.name.middle_initial",
+     "patient.name.suffix",
+     "patient.relationship_to_insured",
+     "patient.sex",
+     "payer.address.city",
+     "payer.address.line1",
+     "payer.address.line2",
+     "payer.address.state",
+     "payer.address.zip",
+     "payer.name",
+     "referring_provider",
+     "service_facility",
+     "service_lines[0].charges",
+     "service_lines[0].date_from",
+     "service_lines[0].date_to",
+     "service_lines[0].diagnosis_pointers",
+     "service_lines[0].line_number",
+     "service_lines[0].modifiers",
+     "service_lines[0].place_of_service",
+     "service_lines[0].procedure_code",
+     "service_lines[0].rendering_provider_npi",
+     "service_lines[0].units",
+     "service_lines[1].charges",
+     "service_lines[1].date_from",
+     "service_lines[1].date_to",
+     "service_lines[1].diagnosis_pointers",
+     "service_lines[1].line_number",
+     "service_lines[1].modifiers",
+     "service_lines[1].place_of_service",
+     "service_lines[1].procedure_code",
+     "service_lines[1].rendering_provider_npi",
+     "service_lines[1].units",
+     "total_charge"
+    ],
+    "values": {
+     "payer.name": "CIGNA HEALTHCARE",
+     "payer.address.line1": "PO BOX 54418",
+     "payer.address.line2": null,
+     "payer.address.city": "CHATTANOOGA",
+     "payer.address.state": "TN",
+     "payer.address.zip": "37422",
+     "insurance_type": "GROUP HEALTH PLAN",
+     "insured.id": "U8066482901",
+     "insured.name.last": "JONES",
+     "insured.name.first": "NGOC",
+     "insured.name.middle_initial": null,
+     "insured.name.suffix": null,
+     "insured.date_of_birth": "1983-10-09",
+     "insured.sex": "F",
+     "insured.policy_group_or_feca_number": "1543153",
+     "insured.insurance_plan_name": "CIGNA OPEN ACCESS PLUS",
+     "patient.name.last": "JONES",
+     "patient.name.first": "NGOC",
+     "patient.name.middle_initial": null,
+     "patient.name.suffix": null,
+     "patient.date_of_birth": "1983-10-09",
+     "patient.sex": "F",
+     "patient.address.line1": "3570 E PARK BLVD",
+     "patient.address.line2": null,
+     "patient.address.city": "SACRAMENTO",
+     "patient.address.state": "CA",
+     "patient.address.zip": "95823",
+     "patient.relationship_to_insured": "self",
+     "patient.account_number": "238560630",
+     "service_lines[0].line_number": 1,
+     "service_lines[0].date_from": "2026-08-26",
+     "service_lines[0].date_to": "2026-08-26",
+     "service_lines[0].place_of_service": "20",
+     "service_lines[0].procedure_code": "25600",
+     "service_lines[0].modifiers": [
+      "RT"
+     ],
+     "service_lines[0].diagnosis_pointers": [
+      "A"
+     ],
+     "service_lines[0].charges": 712.0,
+     "service_lines[0].units": 1.0,
+     "service_lines[0].rendering_provider_npi": "1645484662",
+     "service_lines[1].line_number": 2,
+     "service_lines[1].date_from": "2026-08-26",
+     "service_lines[1].date_to": "2026-08-26",
+     "service_lines[1].place_of_service": "20",
+     "service_lines[1].procedure_code": "73110",
+     "service_lines[1].modifiers": [
+      "RT"
+     ],
+     "service_lines[1].diagnosis_pointers": [
+      "A"
+     ],
+     "service_lines[1].charges": 206.0,
+     "service_lines[1].units": 1.0,
+     "service_lines[1].rendering_provider_npi": "1645484662",
+     "referring_provider": null,
+     "federal_tax_id.number": "935410905",
+     "federal_tax_id.type": "EIN",
+     "service_facility": null,
+     "billing_provider.name": "SILVER CREEK ORTHOPEDIC GROUP PA",
+     "billing_provider.address.line1": "9339 MILL LN",
+     "billing_provider.address.line2": null,
+     "billing_provider.address.city": "SACRAMENTO",
+     "billing_provider.address.state": "CA",
+     "billing_provider.address.zip": "95823",
+     "billing_provider.phone": "(916) 555-0147",
+     "billing_provider.npi": "2790382628",
+     "total_charge": 918.0,
+     "amount_paid": null,
+     "diagnosis_codes[0]": "S52.501A",
+     "diagnosis_codes[1]": "W01.0XXA"
+    },
+    "other_reading": {}
+   }
+  ],
+  "cost": 0.0553
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.99 with a CMS-1500, 0.41 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "CIGNA HEALTHCARE",
+    "address": {
+     "line1": "PO BOX 54418",
+     "line2": null,
+     "city": "CHATTANOOGA",
+     "state": "TN",
+     "zip": "37422"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "U8066482901",
+    "name": {
+     "last": "JONES",
+     "first": "NGOC",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1983-10-09",
+    "sex": "F",
+    "policy_group_or_feca_number": "1543153",
+    "insurance_plan_name": "CIGNA OPEN ACCESS PLUS"
+   },
+   "patient": {
+    "name": {
+     "last": "JONES",
+     "first": "NGOC",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1983-10-09",
+    "sex": "F",
+    "address": {
+     "line1": "3570 E PARK BLVD",
+     "line2": null,
+     "city": "SACRAMENTO",
+     "state": "CA",
+     "zip": "95823"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "238560630"
+   },
+   "diagnosis_codes": [
+    "S52.501A",
+    "W01.0XXA"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "20",
+     "procedure_code": "25600",
+     "modifiers": [
+      "RT"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 712.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1645484662"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "20",
+     "procedure_code": "73110",
+     "modifiers": [
+      "RT"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 206.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1645484662"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "935410905",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "SILVER CREEK ORTHOPEDIC GROUP PA",
+    "address": {
+     "line1": "9339 MILL LN",
+     "line2": null,
+     "city": "SACRAMENTO",
+     "state": "CA",
+     "zip": "95823"
+    },
+    "phone": "(916) 555-0147",
+    "npi": "2790382628"
+   },
+   "total_charge": 918.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "db171684dbf1"
+ ],
+ "paid_now": 1,
+ "seconds": 6.6,
+ "time": "2026-12-17T19:27:37"
+}

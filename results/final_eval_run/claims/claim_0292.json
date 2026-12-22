@@ -1,0 +1,317 @@
+{
+ "claim_id": "claim_0292",
+ "output": {
+  "claim_id": "claim_0292",
+  "source": "scanned PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "TRICARE WEST REGION (TRIWEST)",
+    "address": {
+     "line1": "PO BOX 895197",
+     "line2": null,
+     "city": "PHOENIX",
+     "state": "AZ",
+     "zip": "85072"
+    }
+   },
+   "insurance_type": "TRICARE",
+   "insured": {
+    "id": "64801125056",
+    "name": {
+     "last": "MARTIN",
+     "first": "MASON",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "date_of_birth": "1988-04-22",
+    "sex": "M",
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "TRICARE PRIME"
+   },
+   "patient": {
+    "name": {
+     "last": "MARTIN",
+     "first": "MASON",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "date_of_birth": "1988-04-22",
+    "sex": "M",
+    "address": {
+     "line1": "6617 FAIRVIEW PL",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68134"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "610933"
+   },
+   "diagnosis_codes": [
+    "R55"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-08-09",
+     "date_to": "2026-08-09",
+     "place_of_service": "23",
+     "procedure_code": "99285",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 616.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1021911072"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-08-09",
+     "date_to": "2026-08-09",
+     "place_of_service": "23",
+     "procedure_code": "93010",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 29.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1021911072"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "932163657",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "RIVERSIDE REGIONAL MEDICAL CENTER",
+    "address": {
+     "line1": "206 CENTER CT",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68134"
+    },
+    "npi": "2718559554"
+   },
+   "billing_provider": {
+    "name": "OMAHA EMERGENCY MEDICINE GROUP LLC",
+    "address": {
+     "line1": "4369 JEFFERSON TRL",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68114"
+    },
+    "phone": "(402) 555-0103",
+    "npi": "2568405544"
+   },
+   "total_charge": 645.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [],
+  "cost": 0.1584
+ },
+ "form_reason": "page 1 looks like a CMS-1500 (similarity 0.89 with a CMS-1500, 0.34 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "TRICARE WEST REGION (TRIWEST)",
+    "address": {
+     "line1": "PO BOX 895197",
+     "line2": null,
+     "city": "PHOENIX",
+     "state": "AZ",
+     "zip": "85072"
+    }
+   },
+   "insurance_type": "TRICARE",
+   "insured": {
+    "id": "64801125056",
+    "name": {
+     "last": "MARTIN",
+     "first": "MASON",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "date_of_birth": "1988-04-22",
+    "sex": "M",
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "TRICARE PRIME"
+   },
+   "patient": {
+    "name": {
+     "last": "MARTIN",
+     "first": "MASON",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "date_of_birth": "1988-04-22",
+    "sex": "M",
+    "address": {
+     "line1": "6617 FAIRVIEW PL",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68134"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "610933"
+   },
+   "diagnosis_codes": [
+    "R55"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-08-09",
+     "date_to": "2026-08-09",
+     "place_of_service": "23",
+     "procedure_code": "99285",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 616.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1021911072"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-08-09",
+     "date_to": "2026-08-09",
+     "place_of_service": "23",
+     "procedure_code": "93010",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 29.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1021911072"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "932163657",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "RIVERSIDE REGIONAL MEDICAL CENTER",
+    "address": {
+     "line1": "206 CENTER CT",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68134"
+    },
+    "npi": "2718559554"
+   },
+   "billing_provider": {
+    "name": "OMAHA EMERGENCY MEDICINE GROUP LLC",
+    "address": {
+     "line1": "4369 JEFFERSON TRL",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68114"
+    },
+    "phone": "(402) 555-0103",
+    "npi": "2568405544"
+   },
+   "total_charge": 645.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "94105e1fd6f8",
+  "5d289d7d7136",
+  "a555deb12c2e"
+ ],
+ "paid_now": 3,
+ "seconds": 17.0,
+ "time": "2026-12-17T19:30:16"
+}

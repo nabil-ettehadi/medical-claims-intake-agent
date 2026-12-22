@@ -1,0 +1,445 @@
+{
+ "claim_id": "claim_0117",
+ "output": {
+  "claim_id": "claim_0117",
+  "source": "PDF",
+  "form": "UB-04",
+  "decision": "accept",
+  "claim": {
+   "billing_provider": {
+    "name": "FAIRMONT MEMORIAL HOSPITAL",
+    "address": {
+     "line1": "3755 HEALTH PKWY",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28202"
+    },
+    "phone": "(704) 555-0114",
+    "npi": "2339914394"
+   },
+   "patient_control_number": "082199085931",
+   "medical_record_number": "MR6089672",
+   "type_of_bill": "0131",
+   "federal_tax_id": "75-9193140",
+   "statement_period": {
+    "from": "2026-04-13",
+    "through": "2026-04-13"
+   },
+   "patient": {
+    "name": {
+     "last": "WILSON",
+     "first": "LISA",
+     "middle_initial": "M",
+     "suffix": null
+    },
+    "address": {
+     "line1": "4693 MAGNOLIA WAY STE 445",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28202"
+    },
+    "date_of_birth": "1986-07-07",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-04-13",
+    "hour": "19",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": null,
+   "patient_discharge_status": "01",
+   "value_codes": [],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0301",
+     "hcpcs": "80053",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 184.02,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0301",
+     "hcpcs": "84484",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 249.74,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0305",
+     "hcpcs": "85025",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 105.16,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0324",
+     "hcpcs": "71046",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 368.04,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0450",
+     "hcpcs": "99285",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 3373.74,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0730",
+     "hcpcs": "93005",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 162.11,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 4442.81,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "WELLCARE OF NORTH CAROLINA",
+     "health_plan_id": "84222",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "WILSON",
+      "first": "LISA",
+      "middle_initial": "M",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "493230032124",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "R07.9",
+    "poa": null
+   },
+   "other_diagnoses": [],
+   "admitting_diagnosis": null,
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1688492366",
+    "last": "KOWALSKI",
+    "first": "OLIVIA"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "high",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "high",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].total_charges": "high",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].total_charges": "high",
+   "service_lines[4].non_covered_charges": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].revenue_code": "high",
+   "service_lines[5].hcpcs": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].rate": "high",
+   "service_lines[5].service_date": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].total_charges": "high",
+   "service_lines[5].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider": "high",
+   "other_providers": "high"
+  },
+  "review_items": [],
+  "cost": 0.0782
+ },
+ "form_reason": "the title \"UB-04 CMS-1450\" is in place on page 1, and it looks like a UB-04 (similarity 0.98 with a UB-04, 0.28 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "FAIRMONT MEMORIAL HOSPITAL",
+    "address": {
+     "line1": "3755 HEALTH PKWY",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28202"
+    },
+    "phone": "(704) 555-0114",
+    "npi": "2339914394"
+   },
+   "patient_control_number": "082199085931",
+   "medical_record_number": "MR6089672",
+   "type_of_bill": "0131",
+   "federal_tax_id": "75-9193140",
+   "statement_period": {
+    "from": "2026-04-13",
+    "through": "2026-04-13"
+   },
+   "patient": {
+    "name": {
+     "last": "WILSON",
+     "first": "LISA",
+     "middle_initial": "M",
+     "suffix": null
+    },
+    "address": {
+     "line1": "4693 MAGNOLIA WAY STE 445",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28202"
+    },
+    "date_of_birth": "1986-07-07",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-04-13",
+    "hour": "19",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": null,
+   "patient_discharge_status": "01",
+   "value_codes": [],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0301",
+     "hcpcs": "80053",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 184.02,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0301",
+     "hcpcs": "84484",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 249.74,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0305",
+     "hcpcs": "85025",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 105.16,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0324",
+     "hcpcs": "71046",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 368.04,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0450",
+     "hcpcs": "99285",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 3373.74,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0730",
+     "hcpcs": "93005",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-04-13",
+     "units": 1.0,
+     "total_charges": 162.11,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 4442.81,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "WELLCARE OF NORTH CAROLINA",
+     "health_plan_id": "84222",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "WILSON",
+      "first": "LISA",
+      "middle_initial": "M",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "493230032124",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "R07.9",
+    "poa": null
+   },
+   "other_diagnoses": [],
+   "admitting_diagnosis": null,
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1688492366",
+    "last": "KOWALSKI",
+    "first": "OLIVIA"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "25a003d6f1bb",
+  "ea345f273d7e"
+ ],
+ "paid_now": 2,
+ "seconds": 7.35,
+ "time": "2026-12-17T19:31:34"
+}

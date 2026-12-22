@@ -1,0 +1,689 @@
+{
+ "claim_id": "claim_0196",
+ "output": {
+  "claim_id": "claim_0196",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+    "address": {
+     "line1": "PO BOX 95494",
+     "line2": null,
+     "city": "MILWAUKEE",
+     "state": "WI",
+     "zip": "53202"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "DEK115808145",
+    "name": {
+     "last": "NOWAK",
+     "first": "AHMED",
+     "middle_initial": "S",
+     "suffix": null
+    },
+    "date_of_birth": "1978-08-21",
+    "sex": "M",
+    "policy_group_or_feca_number": "ML126199",
+    "insurance_plan_name": "BCBS BLUECARD PPO"
+   },
+   "patient": {
+    "name": {
+     "last": "PETERSON",
+     "first": "SARAH",
+     "middle_initial": "W",
+     "suffix": null
+    },
+    "date_of_birth": "1979-09-28",
+    "sex": "F",
+    "address": {
+     "line1": "7217 FOREST AVE",
+     "line2": null,
+     "city": "MILWAUKEE",
+     "state": "WI",
+     "zip": "53215"
+    },
+    "relationship_to_insured": "spouse",
+    "account_number": "998030516"
+   },
+   "diagnosis_codes": [
+    "M25.561"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-10-06",
+     "date_to": "2026-10-06",
+     "place_of_service": "11",
+     "procedure_code": "97161",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 242.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-10-06",
+     "date_to": "2026-10-06",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 208.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-10-06",
+     "date_to": "2026-10-06",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 99.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-10-06",
+     "date_to": "2026-10-06",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 112.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 5,
+     "date_from": "2026-10-13",
+     "date_to": "2026-10-13",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 104.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 6,
+     "date_from": "2026-10-13",
+     "date_to": "2026-10-13",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 7,
+     "date_from": "2026-10-16",
+     "date_to": "2026-10-16",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 208.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 8,
+     "date_from": "2026-10-16",
+     "date_to": "2026-10-16",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 9,
+     "date_from": "2026-10-20",
+     "date_to": "2026-10-20",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 312.0,
+     "units": 3.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 10,
+     "date_from": "2026-10-20",
+     "date_to": "2026-10-20",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 99.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 11,
+     "date_from": "2026-10-20",
+     "date_to": "2026-10-20",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 224.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1104913169"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DN",
+    "name": "ISABELLA A WRIGHT DO",
+    "npi": "1820404634"
+   },
+   "federal_tax_id": {
+    "number": "564912868",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "MILWAUKEE SPORTS AND SPINE REHAB PLLC",
+    "address": {
+     "line1": "5733 JACKSON AVE",
+     "line2": null,
+     "city": "MILWAUKEE",
+     "state": "WI",
+     "zip": "53215"
+    },
+    "phone": "(414) 555-0137",
+    "npi": "2704668807"
+   },
+   "total_charge": 2004.0,
+   "amount_paid": 50.0
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].date_from": "high",
+   "service_lines[2].date_to": "high",
+   "service_lines[2].place_of_service": "high",
+   "service_lines[2].procedure_code": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].diagnosis_pointers": "high",
+   "service_lines[2].charges": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].rendering_provider_npi": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].date_from": "high",
+   "service_lines[3].date_to": "high",
+   "service_lines[3].place_of_service": "high",
+   "service_lines[3].procedure_code": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].diagnosis_pointers": "high",
+   "service_lines[3].charges": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].rendering_provider_npi": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].date_from": "high",
+   "service_lines[4].date_to": "high",
+   "service_lines[4].place_of_service": "high",
+   "service_lines[4].procedure_code": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].diagnosis_pointers": "high",
+   "service_lines[4].charges": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].rendering_provider_npi": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].date_from": "high",
+   "service_lines[5].date_to": "high",
+   "service_lines[5].place_of_service": "high",
+   "service_lines[5].procedure_code": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].diagnosis_pointers": "high",
+   "service_lines[5].charges": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].rendering_provider_npi": "high",
+   "service_lines[6].line_number": "high",
+   "service_lines[6].date_from": "high",
+   "service_lines[6].date_to": "high",
+   "service_lines[6].place_of_service": "high",
+   "service_lines[6].procedure_code": "high",
+   "service_lines[6].modifiers": "high",
+   "service_lines[6].diagnosis_pointers": "high",
+   "service_lines[6].charges": "high",
+   "service_lines[6].units": "high",
+   "service_lines[6].rendering_provider_npi": "high",
+   "service_lines[7].line_number": "high",
+   "service_lines[7].date_from": "high",
+   "service_lines[7].date_to": "high",
+   "service_lines[7].place_of_service": "high",
+   "service_lines[7].procedure_code": "high",
+   "service_lines[7].modifiers": "high",
+   "service_lines[7].diagnosis_pointers": "high",
+   "service_lines[7].charges": "high",
+   "service_lines[7].units": "high",
+   "service_lines[7].rendering_provider_npi": "high",
+   "service_lines[8].line_number": "high",
+   "service_lines[8].date_from": "high",
+   "service_lines[8].date_to": "high",
+   "service_lines[8].place_of_service": "high",
+   "service_lines[8].procedure_code": "high",
+   "service_lines[8].modifiers": "high",
+   "service_lines[8].diagnosis_pointers": "high",
+   "service_lines[8].charges": "high",
+   "service_lines[8].units": "high",
+   "service_lines[8].rendering_provider_npi": "high",
+   "service_lines[9].line_number": "high",
+   "service_lines[9].date_from": "high",
+   "service_lines[9].date_to": "high",
+   "service_lines[9].place_of_service": "high",
+   "service_lines[9].procedure_code": "high",
+   "service_lines[9].modifiers": "high",
+   "service_lines[9].diagnosis_pointers": "high",
+   "service_lines[9].charges": "high",
+   "service_lines[9].units": "high",
+   "service_lines[9].rendering_provider_npi": "high",
+   "service_lines[10].line_number": "high",
+   "service_lines[10].date_from": "high",
+   "service_lines[10].date_to": "high",
+   "service_lines[10].place_of_service": "high",
+   "service_lines[10].procedure_code": "high",
+   "service_lines[10].modifiers": "high",
+   "service_lines[10].diagnosis_pointers": "high",
+   "service_lines[10].charges": "high",
+   "service_lines[10].units": "high",
+   "service_lines[10].rendering_provider_npi": "high",
+   "referring_provider.qualifier": "high",
+   "referring_provider.name": "high",
+   "referring_provider.npi": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [],
+  "cost": 0.093
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.98 with a CMS-1500, 0.41 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "ANTHEM BLUE CROSS AND BLUE SHIELD",
+    "address": {
+     "line1": "PO BOX 95494",
+     "line2": null,
+     "city": "MILWAUKEE",
+     "state": "WI",
+     "zip": "53202"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "DEK115808145",
+    "name": {
+     "last": "NOWAK",
+     "first": "AHMED",
+     "middle_initial": "S",
+     "suffix": null
+    },
+    "date_of_birth": "1978-08-21",
+    "sex": "M",
+    "policy_group_or_feca_number": "ML126199",
+    "insurance_plan_name": "BCBS BLUECARD PPO"
+   },
+   "patient": {
+    "name": {
+     "last": "PETERSON",
+     "first": "SARAH",
+     "middle_initial": "W",
+     "suffix": null
+    },
+    "date_of_birth": "1979-09-28",
+    "sex": "F",
+    "address": {
+     "line1": "7217 FOREST AVE",
+     "line2": null,
+     "city": "MILWAUKEE",
+     "state": "WI",
+     "zip": "53215"
+    },
+    "relationship_to_insured": "spouse",
+    "account_number": "998030516"
+   },
+   "diagnosis_codes": [
+    "M25.561"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-10-06",
+     "date_to": "2026-10-06",
+     "place_of_service": "11",
+     "procedure_code": "97161",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 242.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-10-06",
+     "date_to": "2026-10-06",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 208.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-10-06",
+     "date_to": "2026-10-06",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 99.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-10-06",
+     "date_to": "2026-10-06",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 112.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 5,
+     "date_from": "2026-10-13",
+     "date_to": "2026-10-13",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 104.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 6,
+     "date_from": "2026-10-13",
+     "date_to": "2026-10-13",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 7,
+     "date_from": "2026-10-16",
+     "date_to": "2026-10-16",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 208.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 8,
+     "date_from": "2026-10-16",
+     "date_to": "2026-10-16",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 9,
+     "date_from": "2026-10-20",
+     "date_to": "2026-10-20",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 312.0,
+     "units": 3.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 10,
+     "date_from": "2026-10-20",
+     "date_to": "2026-10-20",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 99.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1104913169"
+    },
+    {
+     "line_number": 11,
+     "date_from": "2026-10-20",
+     "date_to": "2026-10-20",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 224.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1104913169"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DN",
+    "name": "ISABELLA A WRIGHT DO",
+    "npi": "1820404634"
+   },
+   "federal_tax_id": {
+    "number": "564912868",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "MILWAUKEE SPORTS AND SPINE REHAB PLLC",
+    "address": {
+     "line1": "5733 JACKSON AVE",
+     "line2": null,
+     "city": "MILWAUKEE",
+     "state": "WI",
+     "zip": "53215"
+    },
+    "phone": "(414) 555-0137",
+    "npi": "2704668807"
+   },
+   "total_charge": 2004.0,
+   "amount_paid": 50.0
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "84348d6e29a9"
+ ],
+ "paid_now": 1,
+ "seconds": 12.87,
+ "time": "2026-12-17T19:27:58"
+}

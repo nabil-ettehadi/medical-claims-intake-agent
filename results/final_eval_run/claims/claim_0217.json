@@ -1,0 +1,497 @@
+{
+ "claim_id": "claim_0217",
+ "output": {
+  "claim_id": "claim_0217",
+  "source": "scanned PDF",
+  "form": "UB-04",
+  "decision": "accept",
+  "claim": {
+   "billing_provider": {
+    "name": "KANSAS CITY GENERAL HOSPITAL",
+    "address": {
+     "line1": "4800 HOSPITAL DR",
+     "city": "KANSAS CITY",
+     "state": "MO",
+     "zip": "64111"
+    },
+    "phone": "(816) 555-0144",
+    "npi": "2841062559"
+   },
+   "patient_control_number": "720751673",
+   "medical_record_number": "MR21212334",
+   "type_of_bill": "0111",
+   "federal_tax_id": "83-4293499",
+   "statement_period": {
+    "from": "2026-06-25",
+    "through": "2026-06-27"
+   },
+   "patient": {
+    "name": {
+     "last": "GRAY",
+     "first": "FATIMA",
+     "middle_initial": "D",
+     "suffix": null
+    },
+    "address": {
+     "line1": "4907 LINCOLN BLVD",
+     "city": "KANSAS CITY",
+     "state": "MO",
+     "zip": "64106"
+    },
+    "date_of_birth": "2006-12-29",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-06-25",
+    "hour": "20",
+    "type": "2",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "15",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 2.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0122",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2385.0,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 4770.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 58.0,
+     "total_charges": 9365.26,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 7.0,
+     "total_charges": 631.05,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 1258.1,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0300",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 15.0,
+     "total_charges": 3733.8,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0720",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 7278.34,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 27036.55,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "BLUE CROSS AND BLUE SHIELD OF KANSAS CITY",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "GRAY",
+      "first": "FATIMA",
+      "middle_initial": "D",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "RHA360069905",
+     "group_name": "PIONEER FREIGHT SYSTEMS",
+     "group_number": "FR777332"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "O80",
+    "poa": null
+   },
+   "other_diagnoses": [
+    {
+     "code": "Z37.0",
+     "poa": null
+    },
+    {
+     "code": "Z3A.39",
+     "poa": null
+    }
+   ],
+   "admitting_diagnosis": "O80",
+   "pps_code": "807",
+   "principal_procedure": {
+    "code": "10E0XZZ",
+    "date": "2026-06-25"
+   },
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1028691040",
+    "last": "BENNETT",
+    "first": "MINH"
+   },
+   "operating_provider": {
+    "npi": "1028691040",
+    "last": "BENNETT",
+    "first": "MINH"
+   },
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes[0].code": "high",
+   "value_codes[0].amount": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "high",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "high",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].total_charges": "high",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].total_charges": "high",
+   "service_lines[4].non_covered_charges": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].revenue_code": "high",
+   "service_lines[5].hcpcs": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].rate": "high",
+   "service_lines[5].service_date": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].total_charges": "high",
+   "service_lines[5].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses[0].code": "high",
+   "other_diagnoses[0].poa": "high",
+   "other_diagnoses[1].code": "high",
+   "other_diagnoses[1].poa": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure.code": "high",
+   "principal_procedure.date": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider.npi": "high",
+   "operating_provider.last": "high",
+   "operating_provider.first": "high",
+   "other_providers": "high"
+  },
+  "review_items": [],
+  "cost": 0.2559
+ },
+ "form_reason": "page 1 looks like a UB-04 (similarity 0.72 with a UB-04, 0.29 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "KANSAS CITY GENERAL HOSPITAL",
+    "address": {
+     "line1": "4800 HOSPITAL DR",
+     "city": "KANSAS CITY",
+     "state": "MO",
+     "zip": "64111"
+    },
+    "phone": "(816) 555-0144",
+    "npi": "2841062559"
+   },
+   "patient_control_number": "720751673",
+   "medical_record_number": "MR21212334",
+   "type_of_bill": "0111",
+   "federal_tax_id": "83-4293499",
+   "statement_period": {
+    "from": "2026-06-25",
+    "through": "2026-06-27"
+   },
+   "patient": {
+    "name": {
+     "last": "GRAY",
+     "first": "FATIMA",
+     "middle_initial": "D",
+     "suffix": null
+    },
+    "address": {
+     "line1": "4907 LINCOLN BLVD",
+     "city": "KANSAS CITY",
+     "state": "MO",
+     "zip": "64106"
+    },
+    "date_of_birth": "2006-12-29",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-06-25",
+    "hour": "20",
+    "type": "2",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "15",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 2.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0122",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2385.0,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 4770.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 58.0,
+     "total_charges": 9365.26,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 7.0,
+     "total_charges": 631.05,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 1258.1,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0300",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 15.0,
+     "total_charges": 3733.8,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0720",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 7278.34,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 27036.55,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "BLUE CROSS AND BLUE SHIELD OF KANSAS CITY",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "GRAY",
+      "first": "FATIMA",
+      "middle_initial": "D",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "RHA360069905",
+     "group_name": "PIONEER FREIGHT SYSTEMS",
+     "group_number": "FR777332"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "O80",
+    "poa": null
+   },
+   "other_diagnoses": [
+    {
+     "code": "Z37.0",
+     "poa": null
+    },
+    {
+     "code": "Z3A.39",
+     "poa": null
+    }
+   ],
+   "admitting_diagnosis": "O80",
+   "pps_code": "807",
+   "principal_procedure": {
+    "code": "10E0XZZ",
+    "date": "2026-06-25"
+   },
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1028691040",
+    "last": "BENNETT",
+    "first": "MINH"
+   },
+   "operating_provider": {
+    "npi": "1028691040",
+    "last": "BENNETT",
+    "first": "MINH"
+   },
+   "other_providers": []
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "cca0f200467f",
+  "4c182907e91b",
+  "039b5f31a6db",
+  "566b4356b94a",
+  "ca3ce7a4b88a"
+ ],
+ "paid_now": 5,
+ "seconds": 27.82,
+ "time": "2026-12-17T19:32:46"
+}

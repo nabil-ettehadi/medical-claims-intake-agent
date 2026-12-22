@@ -1,0 +1,335 @@
+{
+ "claim_id": "claim_0122",
+ "output": {
+  "claim_id": "claim_0122",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "TEXAS MEDICAID",
+    "address": {
+     "line1": "PO BOX 66938",
+     "line2": null,
+     "city": "AUSTIN",
+     "state": "TX",
+     "zip": "78701"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "120289712",
+    "name": {
+     "last": "SAINT-JOHN",
+     "first": "LUCAS",
+     "middle_initial": "E",
+     "suffix": "II"
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "TEXAS MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "SAINT-JOHN",
+     "first": "LUCAS",
+     "middle_initial": "E",
+     "suffix": "II"
+    },
+    "date_of_birth": "1964-08-09",
+    "sex": "M",
+    "address": {
+     "line1": "9255 MAIN PL",
+     "line2": null,
+     "city": "AUSTIN",
+     "state": "TX",
+     "zip": "78701"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "A561735"
+   },
+   "diagnosis_codes": [
+    "M17.12"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-04-02",
+     "date_to": "2026-04-02",
+     "place_of_service": "11",
+     "procedure_code": "99214",
+     "modifiers": [
+      "25"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 337.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1802028237"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-04-02",
+     "date_to": "2026-04-02",
+     "place_of_service": "11",
+     "procedure_code": "20610",
+     "modifiers": [
+      "LT"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 331.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1802028237"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-04-02",
+     "date_to": "2026-04-02",
+     "place_of_service": "11",
+     "procedure_code": "J3301",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 60.0,
+     "units": 4.0,
+     "rendering_provider_npi": "1802028237"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "518138135",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "HARBOR POINT ORTHOPEDIC GROUP INC",
+    "address": {
+     "line1": "8775 PARK ST",
+     "line2": null,
+     "city": "AUSTIN",
+     "state": "TX",
+     "zip": "78701"
+    },
+    "phone": "(512) 555-0117",
+    "npi": "2127345660"
+   },
+   "total_charge": 728.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].date_from": "high",
+   "service_lines[2].date_to": "high",
+   "service_lines[2].place_of_service": "high",
+   "service_lines[2].procedure_code": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].diagnosis_pointers": "high",
+   "service_lines[2].charges": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [],
+  "cost": 0.057
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.99 with a CMS-1500, 0.41 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "TEXAS MEDICAID",
+    "address": {
+     "line1": "PO BOX 66938",
+     "line2": null,
+     "city": "AUSTIN",
+     "state": "TX",
+     "zip": "78701"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "120289712",
+    "name": {
+     "last": "SAINT-JOHN",
+     "first": "LUCAS",
+     "middle_initial": "E",
+     "suffix": "II"
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "TEXAS MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "SAINT-JOHN",
+     "first": "LUCAS",
+     "middle_initial": "E",
+     "suffix": "II"
+    },
+    "date_of_birth": "1964-08-09",
+    "sex": "M",
+    "address": {
+     "line1": "9255 MAIN PL",
+     "line2": null,
+     "city": "AUSTIN",
+     "state": "TX",
+     "zip": "78701"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "A561735"
+   },
+   "diagnosis_codes": [
+    "M17.12"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-04-02",
+     "date_to": "2026-04-02",
+     "place_of_service": "11",
+     "procedure_code": "99214",
+     "modifiers": [
+      "25"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 337.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1802028237"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-04-02",
+     "date_to": "2026-04-02",
+     "place_of_service": "11",
+     "procedure_code": "20610",
+     "modifiers": [
+      "LT"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 331.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1802028237"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-04-02",
+     "date_to": "2026-04-02",
+     "place_of_service": "11",
+     "procedure_code": "J3301",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 60.0,
+     "units": 4.0,
+     "rendering_provider_npi": "1802028237"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "518138135",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "HARBOR POINT ORTHOPEDIC GROUP INC",
+    "address": {
+     "line1": "8775 PARK ST",
+     "line2": null,
+     "city": "AUSTIN",
+     "state": "TX",
+     "zip": "78701"
+    },
+    "phone": "(512) 555-0117",
+    "npi": "2127345660"
+   },
+   "total_charge": 728.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "be27e9e0a4ac"
+ ],
+ "paid_now": 1,
+ "seconds": 7.73,
+ "time": "2026-12-17T19:26:51"
+}

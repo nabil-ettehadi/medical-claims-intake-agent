@@ -1,0 +1,372 @@
+{
+ "claim_id": "claim_0268",
+ "output": {
+  "claim_id": "claim_0268",
+  "source": "scanned PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "UNITEDHEALTHCARE",
+    "address": {
+     "line1": "PO BOX 63371",
+     "line2": null,
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30374"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "450219810",
+    "name": {
+     "last": "GRAY",
+     "first": "WALTER",
+     "middle_initial": "M",
+     "suffix": null
+    },
+    "date_of_birth": "1962-06-11",
+    "sex": "M",
+    "policy_group_or_feca_number": "034940",
+    "insurance_plan_name": "UHC CHOICE PLUS"
+   },
+   "patient": {
+    "name": {
+     "last": "GRAY",
+     "first": "WALTER",
+     "middle_initial": "M",
+     "suffix": null
+    },
+    "date_of_birth": "1962-06-11",
+    "sex": "M",
+    "address": {
+     "line1": "5092 MONROE CT",
+     "line2": null,
+     "city": "TAMPA",
+     "state": "FL",
+     "zip": "33602"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT98536347"
+   },
+   "diagnosis_codes": [
+    "E11.9",
+    "E78.5"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "11",
+     "procedure_code": "99214",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 251.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1582155937"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "11",
+     "procedure_code": "83036",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 51.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1582155937"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "11",
+     "procedure_code": "80061",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "B"
+     ],
+     "charges": 65.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1582155937"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 19.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1582155937"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "544961836",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "JACKSON FAMILY PRACTICE INC",
+    "address": {
+     "line1": "8371 WASHINGTON PL",
+     "line2": null,
+     "city": "TAMPA",
+     "state": "FL",
+     "zip": "33606"
+    },
+    "phone": "(813) 555-0101",
+    "npi": "2427382306"
+   },
+   "total_charge": 386.0,
+   "amount_paid": 75.0
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].date_from": "high",
+   "service_lines[2].date_to": "high",
+   "service_lines[2].place_of_service": "high",
+   "service_lines[2].procedure_code": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].diagnosis_pointers": "high",
+   "service_lines[2].charges": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].rendering_provider_npi": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].date_from": "high",
+   "service_lines[3].date_to": "high",
+   "service_lines[3].place_of_service": "high",
+   "service_lines[3].procedure_code": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].diagnosis_pointers": "high",
+   "service_lines[3].charges": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high",
+   "diagnosis_codes[1]": "high"
+  },
+  "review_items": [],
+  "cost": 0.1617
+ },
+ "form_reason": "page 1 looks like a CMS-1500 (similarity 0.79 with a CMS-1500, 0.32 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "UNITEDHEALTHCARE",
+    "address": {
+     "line1": "PO BOX 63371",
+     "line2": null,
+     "city": "ATLANTA",
+     "state": "GA",
+     "zip": "30374"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "450219810",
+    "name": {
+     "last": "GRAY",
+     "first": "WALTER",
+     "middle_initial": "M",
+     "suffix": null
+    },
+    "date_of_birth": "1962-06-11",
+    "sex": "M",
+    "policy_group_or_feca_number": "034940",
+    "insurance_plan_name": "UHC CHOICE PLUS"
+   },
+   "patient": {
+    "name": {
+     "last": "GRAY",
+     "first": "WALTER",
+     "middle_initial": "M",
+     "suffix": null
+    },
+    "date_of_birth": "1962-06-11",
+    "sex": "M",
+    "address": {
+     "line1": "5092 MONROE CT",
+     "line2": null,
+     "city": "TAMPA",
+     "state": "FL",
+     "zip": "33602"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT98536347"
+   },
+   "diagnosis_codes": [
+    "E11.9",
+    "E78.5"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "11",
+     "procedure_code": "99214",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 251.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1582155937"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "11",
+     "procedure_code": "83036",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 51.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1582155937"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "11",
+     "procedure_code": "80061",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "B"
+     ],
+     "charges": 65.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1582155937"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-08-26",
+     "date_to": "2026-08-26",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 19.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1582155937"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "544961836",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "JACKSON FAMILY PRACTICE INC",
+    "address": {
+     "line1": "8371 WASHINGTON PL",
+     "line2": null,
+     "city": "TAMPA",
+     "state": "FL",
+     "zip": "33606"
+    },
+    "phone": "(813) 555-0101",
+    "npi": "2427382306"
+   },
+   "total_charge": 386.0,
+   "amount_paid": 75.0
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "cc62e802a182",
+  "8fb96410c4af",
+  "ae0a395f6699"
+ ],
+ "paid_now": 3,
+ "seconds": 14.64,
+ "time": "2026-12-17T19:29:18"
+}

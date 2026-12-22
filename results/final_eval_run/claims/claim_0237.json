@@ -1,0 +1,982 @@
+{
+ "claim_id": "claim_0237",
+ "output": {
+  "claim_id": "claim_0237",
+  "source": "scanned PDF",
+  "form": "UB-04",
+  "decision": "review",
+  "claim": {
+   "billing_provider": {
+    "name": "NORTHGATE COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "1962 HEALTH PKWY",
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80202"
+    },
+    "phone": "(303) 555-0128",
+    "npi": "2985061508"
+   },
+   "patient_control_number": "759349892627",
+   "medical_record_number": "4315462",
+   "type_of_bill": "0111",
+   "federal_tax_id": "88-3665044",
+   "statement_period": {
+    "from": "2026-02-15",
+    "through": "2026-02-17"
+   },
+   "patient": {
+    "name": {
+     "last": "SAINT-JOHN",
+     "first": "GEORGE",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "address": {
+     "line1": "5772 OAK BLVD",
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80220"
+    },
+    "date_of_birth": "1948-02-23",
+    "sex": "M"
+   },
+   "admission": {
+    "date": "2026-02-15",
+    "hour": "18",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "15",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 2.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2276.0,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 4552.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 50.0,
+     "total_charges": 4576.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 6.0,
+     "total_charges": 429.48,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 11.0,
+     "total_charges": 838.97,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 9.0,
+     "total_charges": 547.38,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 1397.6,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0402",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 709.48,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0412",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 7.0,
+     "total_charges": 543.34,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 2695.58,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 16289.83,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "HUMANA MEDICARE",
+     "health_plan_id": "61101",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "SAINT-JOHN",
+      "first": "GEORGE",
+      "middle_initial": "N",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "H76428425",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "A08.4",
+    "poa": "Y"
+   },
+   "other_diagnoses": [
+    {
+     "code": "E86.0",
+     "poa": "Y"
+    },
+    {
+     "code": "E87.1",
+     "poa": "Y"
+    },
+    {
+     "code": "I10",
+     "poa": "Y"
+    },
+    {
+     "code": "E66.9",
+     "poa": "Y"
+    },
+    {
+     "code": "I25.10",
+     "poa": "Y"
+    }
+   ],
+   "admitting_diagnosis": "R10.9",
+   "pps_code": "392",
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1188313591",
+    "last": "SANCHEZ",
+    "first": "TERRELL"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes[0].code": "high",
+   "value_codes[0].amount": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "low",
+   "service_lines[0].total_charges": "low",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "low",
+   "service_lines[1].total_charges": "low",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "low",
+   "service_lines[2].total_charges": "low",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "low",
+   "service_lines[3].total_charges": "low",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "low",
+   "service_lines[4].total_charges": "low",
+   "service_lines[4].non_covered_charges": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].revenue_code": "high",
+   "service_lines[5].hcpcs": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].rate": "high",
+   "service_lines[5].service_date": "high",
+   "service_lines[5].units": "low",
+   "service_lines[5].total_charges": "low",
+   "service_lines[5].non_covered_charges": "high",
+   "service_lines[6].line_number": "high",
+   "service_lines[6].revenue_code": "high",
+   "service_lines[6].hcpcs": "high",
+   "service_lines[6].modifiers": "high",
+   "service_lines[6].rate": "high",
+   "service_lines[6].service_date": "high",
+   "service_lines[6].units": "low",
+   "service_lines[6].total_charges": "low",
+   "service_lines[6].non_covered_charges": "high",
+   "service_lines[7].line_number": "high",
+   "service_lines[7].revenue_code": "high",
+   "service_lines[7].hcpcs": "high",
+   "service_lines[7].modifiers": "high",
+   "service_lines[7].rate": "high",
+   "service_lines[7].service_date": "high",
+   "service_lines[7].units": "low",
+   "service_lines[7].total_charges": "low",
+   "service_lines[7].non_covered_charges": "high",
+   "service_lines[8].line_number": "high",
+   "service_lines[8].revenue_code": "high",
+   "service_lines[8].hcpcs": "high",
+   "service_lines[8].modifiers": "high",
+   "service_lines[8].rate": "high",
+   "service_lines[8].service_date": "high",
+   "service_lines[8].units": "low",
+   "service_lines[8].total_charges": "low",
+   "service_lines[8].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses[0].code": "high",
+   "other_diagnoses[0].poa": "high",
+   "other_diagnoses[1].code": "high",
+   "other_diagnoses[1].poa": "high",
+   "other_diagnoses[2].code": "high",
+   "other_diagnoses[2].poa": "high",
+   "other_diagnoses[3].code": "high",
+   "other_diagnoses[3].poa": "high",
+   "other_diagnoses[4].code": "high",
+   "other_diagnoses[4].poa": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider": "high",
+   "other_providers": "high"
+  },
+  "review_items": [
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[0].total_charges"
+    ],
+    "values": {
+     "service_lines[0].total_charges": 4552.0
+    },
+    "other_reading": {
+     "service_lines[0].total_charges": null
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[0].units"
+    ],
+    "values": {
+     "service_lines[0].units": 2.0
+    },
+    "other_reading": {
+     "service_lines[0].units": null
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[1].total_charges"
+    ],
+    "values": {
+     "service_lines[1].total_charges": 4576.0
+    },
+    "other_reading": {
+     "service_lines[1].total_charges": 4552.0
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[1].units"
+    ],
+    "values": {
+     "service_lines[1].units": 50.0
+    },
+    "other_reading": {
+     "service_lines[1].units": 2.0
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[2].total_charges"
+    ],
+    "values": {
+     "service_lines[2].total_charges": 429.48
+    },
+    "other_reading": {
+     "service_lines[2].total_charges": 4576.0
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[2].units"
+    ],
+    "values": {
+     "service_lines[2].units": 6.0
+    },
+    "other_reading": {
+     "service_lines[2].units": 50.0
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[3].total_charges"
+    ],
+    "values": {
+     "service_lines[3].total_charges": 838.97
+    },
+    "other_reading": {
+     "service_lines[3].total_charges": 429.48
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[3].units"
+    ],
+    "values": {
+     "service_lines[3].units": 11.0
+    },
+    "other_reading": {
+     "service_lines[3].units": 6.0
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[4].total_charges"
+    ],
+    "values": {
+     "service_lines[4].total_charges": 547.38
+    },
+    "other_reading": {
+     "service_lines[4].total_charges": 838.97
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[4].units"
+    ],
+    "values": {
+     "service_lines[4].units": 9.0
+    },
+    "other_reading": {
+     "service_lines[4].units": 11.0
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[5].total_charges"
+    ],
+    "values": {
+     "service_lines[5].total_charges": 1397.6
+    },
+    "other_reading": {
+     "service_lines[5].total_charges": 547.38
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[5].units"
+    ],
+    "values": {
+     "service_lines[5].units": 10.0
+    },
+    "other_reading": {
+     "service_lines[5].units": 9.0
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[6].total_charges"
+    ],
+    "values": {
+     "service_lines[6].total_charges": 709.48
+    },
+    "other_reading": {
+     "service_lines[6].total_charges": 1397.6
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[6].units"
+    ],
+    "values": {
+     "service_lines[6].units": 1.0
+    },
+    "other_reading": {
+     "service_lines[6].units": 10.0
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[7].total_charges"
+    ],
+    "values": {
+     "service_lines[7].total_charges": 543.34
+    },
+    "other_reading": {
+     "service_lines[7].total_charges": 709.48
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[7].units"
+    ],
+    "values": {
+     "service_lines[7].units": 7.0
+    },
+    "other_reading": {
+     "service_lines[7].units": 1.0
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[8].total_charges"
+    ],
+    "values": {
+     "service_lines[8].total_charges": 2695.58
+    },
+    "other_reading": {
+     "service_lines[8].total_charges": 543.34
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[8].units"
+    ],
+    "values": {
+     "service_lines[8].units": 1.0
+    },
+    "other_reading": {
+     "service_lines[8].units": 7.0
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[9].hcpcs"
+    ],
+    "values": {
+     "service_lines[9].hcpcs": null
+    },
+    "other_reading": {
+     "service_lines[9].hcpcs": null
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[9].line_number"
+    ],
+    "values": {
+     "service_lines[9].line_number": null
+    },
+    "other_reading": {
+     "service_lines[9].line_number": 10
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[9].modifiers"
+    ],
+    "values": {
+     "service_lines[9].modifiers": null
+    },
+    "other_reading": {
+     "service_lines[9].modifiers": []
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[9].non_covered_charges"
+    ],
+    "values": {
+     "service_lines[9].non_covered_charges": null
+    },
+    "other_reading": {
+     "service_lines[9].non_covered_charges": null
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[9].rate"
+    ],
+    "values": {
+     "service_lines[9].rate": null
+    },
+    "other_reading": {
+     "service_lines[9].rate": null
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[9].revenue_code"
+    ],
+    "values": {
+     "service_lines[9].revenue_code": null
+    },
+    "other_reading": {
+     "service_lines[9].revenue_code": null
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[9].service_date"
+    ],
+    "values": {
+     "service_lines[9].service_date": null
+    },
+    "other_reading": {
+     "service_lines[9].service_date": null
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[9].total_charges"
+    ],
+    "values": {
+     "service_lines[9].total_charges": null
+    },
+    "other_reading": {
+     "service_lines[9].total_charges": 2695.58
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "service_lines[9].units"
+    ],
+    "values": {
+     "service_lines[9].units": null
+    },
+    "other_reading": {
+     "service_lines[9].units": 1.0
+    }
+   }
+  ],
+  "cost": 0.2655
+ },
+ "form_reason": "page 1 looks like a UB-04 (similarity 0.82 with a UB-04, 0.25 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "NORTHGATE COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "1962 HEALTH PKWY",
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80202"
+    },
+    "phone": "(303) 555-0128",
+    "npi": "2985061508"
+   },
+   "patient_control_number": "759349892627",
+   "medical_record_number": "4315462",
+   "type_of_bill": "0111",
+   "federal_tax_id": "88-3665044",
+   "statement_period": {
+    "from": "2026-02-15",
+    "through": "2026-02-17"
+   },
+   "patient": {
+    "name": {
+     "last": "SAINT-JOHN",
+     "first": "GEORGE",
+     "middle_initial": "N",
+     "suffix": null
+    },
+    "address": {
+     "line1": "5772 OAK BLVD",
+     "city": "DENVER",
+     "state": "CO",
+     "zip": "80220"
+    },
+    "date_of_birth": "1948-02-23",
+    "sex": "M"
+   },
+   "admission": {
+    "date": "2026-02-15",
+    "hour": "18",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "15",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 2.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2276.0,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 4552.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 50.0,
+     "total_charges": 4576.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 6.0,
+     "total_charges": 429.48,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 11.0,
+     "total_charges": 838.97,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 9.0,
+     "total_charges": 547.38,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 1397.6,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0402",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 709.48,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0412",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 7.0,
+     "total_charges": 543.34,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 2695.58,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 16289.83,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "HUMANA MEDICARE",
+     "health_plan_id": "61101",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "SAINT-JOHN",
+      "first": "GEORGE",
+      "middle_initial": "N",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "H76428425",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "A08.4",
+    "poa": "Y"
+   },
+   "other_diagnoses": [
+    {
+     "code": "E86.0",
+     "poa": "Y"
+    },
+    {
+     "code": "E87.1",
+     "poa": "Y"
+    },
+    {
+     "code": "I10",
+     "poa": "Y"
+    },
+    {
+     "code": "E66.9",
+     "poa": "Y"
+    },
+    {
+     "code": "I25.10",
+     "poa": "Y"
+    }
+   ],
+   "admitting_diagnosis": "R10.9",
+   "pps_code": "392",
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1188313591",
+    "last": "SANCHEZ",
+    "first": "TERRELL"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "d3d6710674b2",
+  "30a99c5b4101",
+  "451d31a34191",
+  "1ee9dead4cef",
+  "23c118291555"
+ ],
+ "paid_now": 5,
+ "seconds": 33.39,
+ "time": "2026-12-17T19:34:21"
+}

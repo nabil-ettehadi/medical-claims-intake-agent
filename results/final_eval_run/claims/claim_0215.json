@@ -1,0 +1,393 @@
+{
+ "claim_id": "claim_0215",
+ "output": {
+  "claim_id": "claim_0215",
+  "source": "scanned PDF",
+  "form": "CMS-1500",
+  "decision": "review",
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - FIRST COAST SERVICE OPTIONS (JN)",
+    "address": {
+     "line1": "PO BOX 685571",
+     "line2": null,
+     "city": "JACKSONVILLE",
+     "state": "FL",
+     "zip": "32231"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "7WW7HX5NP54",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "PEREZ",
+     "first": "DEBORAH",
+     "middle_initial": "B",
+     "suffix": null
+    },
+    "date_of_birth": "1954-01-31",
+    "sex": "F",
+    "address": {
+     "line1": "7819 PRAIRIE WAY",
+     "line2": null,
+     "city": "TAMPA",
+     "state": "FL",
+     "zip": "33602"
+    },
+    "relationship_to_insured": null,
+    "account_number": "442917201"
+   },
+   "diagnosis_codes": [
+    "E11.65",
+    "Z79.4",
+    "Z79.84",
+    "E66.9",
+    "Z68.30"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-07-06",
+     "date_to": "2026-07-06",
+     "place_of_service": "11",
+     "procedure_code": "99214",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "charges": 324.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1361718780"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-07-06",
+     "date_to": "2026-07-06",
+     "place_of_service": "11",
+     "procedure_code": "83036",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 66.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1361718780"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-07-06",
+     "date_to": "2026-07-06",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 24.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1361718780"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "619876911",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "TAMPA FAMILY MEDICINE",
+    "address": {
+     "line1": "105 S SPRING CT",
+     "line2": null,
+     "city": "TAMPA",
+     "state": "FL",
+     "zip": "33612"
+    },
+    "npi": null
+   },
+   "billing_provider": {
+    "name": "TAMPA FAMILY MEDICINE",
+    "address": {
+     "line1": "105 S SPRING CT",
+     "line2": null,
+     "city": "TAMPA",
+     "state": "FL",
+     "zip": "33612"
+    },
+    "phone": "(813) 555-0128",
+    "npi": "2837667619"
+   },
+   "total_charge": 414.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].date_from": "high",
+   "service_lines[2].date_to": "high",
+   "service_lines[2].place_of_service": "high",
+   "service_lines[2].procedure_code": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].diagnosis_pointers": "high",
+   "service_lines[2].charges": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "medium",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high",
+   "diagnosis_codes[1]": "high",
+   "diagnosis_codes[2]": "high",
+   "diagnosis_codes[3]": "high",
+   "diagnosis_codes[4]": "high"
+  },
+  "review_items": [
+   {
+    "kind": "reading doubt",
+    "confidence": "medium",
+    "reason": "changed by the re-read: the first reading was billing_provider.npi = '2837687619'",
+    "paths": [
+     "billing_provider.npi"
+    ],
+    "values": {
+     "billing_provider.npi": "2837667619"
+    },
+    "other_reading": {}
+   }
+  ],
+  "cost": 0.1708
+ },
+ "form_reason": "page 1 looks like a CMS-1500 (similarity 0.77 with a CMS-1500, 0.30 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - FIRST COAST SERVICE OPTIONS (JN)",
+    "address": {
+     "line1": "PO BOX 685571",
+     "line2": null,
+     "city": "JACKSONVILLE",
+     "state": "FL",
+     "zip": "32231"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "7WW7HX5NP54",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "PEREZ",
+     "first": "DEBORAH",
+     "middle_initial": "B",
+     "suffix": null
+    },
+    "date_of_birth": "1954-01-31",
+    "sex": "F",
+    "address": {
+     "line1": "7819 PRAIRIE WAY",
+     "line2": null,
+     "city": "TAMPA",
+     "state": "FL",
+     "zip": "33602"
+    },
+    "relationship_to_insured": null,
+    "account_number": "442917201"
+   },
+   "diagnosis_codes": [
+    "E11.65",
+    "Z79.4",
+    "Z79.84",
+    "E66.9",
+    "Z68.30"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-07-06",
+     "date_to": "2026-07-06",
+     "place_of_service": "11",
+     "procedure_code": "99214",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "charges": 324.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1361718780"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-07-06",
+     "date_to": "2026-07-06",
+     "place_of_service": "11",
+     "procedure_code": "83036",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 66.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1361718780"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-07-06",
+     "date_to": "2026-07-06",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 24.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1361718780"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "619876911",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "TAMPA FAMILY MEDICINE",
+    "address": {
+     "line1": "105 S SPRING CT",
+     "line2": null,
+     "city": "TAMPA",
+     "state": "FL",
+     "zip": "33612"
+    },
+    "npi": null
+   },
+   "billing_provider": {
+    "name": "TAMPA FAMILY MEDICINE",
+    "address": {
+     "line1": "105 S SPRING CT",
+     "line2": null,
+     "city": "TAMPA",
+     "state": "FL",
+     "zip": "33612"
+    },
+    "phone": "(813) 555-0128",
+    "npi": "2837687619"
+   },
+   "total_charge": 414.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": [
+   {
+    "rule": "npi",
+    "paths": [
+     "billing_provider.npi"
+    ],
+    "message": "2837687619 is not a valid NPI (10 digits with a correct check digit)"
+   }
+  ]
+ },
+ "reread": {
+  "error": null,
+  "outcomes": [
+   {
+    "rule": "npi",
+    "paths": [
+     "billing_provider.npi"
+    ],
+    "status": "changed"
+   }
+  ]
+ },
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "025cc4c6ca39",
+  "b4195eb14da7",
+  "e90b585ac8b3",
+  "4bfbedecf6e8"
+ ],
+ "paid_now": 4,
+ "seconds": 22.42,
+ "time": "2026-12-17T19:06:28"
+}

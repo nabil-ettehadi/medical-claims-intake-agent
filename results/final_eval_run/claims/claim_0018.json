@@ -1,0 +1,406 @@
+{
+ "claim_id": "claim_0018",
+ "output": {
+  "claim_id": "claim_0018",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "UCARE",
+    "address": {
+     "line1": "PO BOX 54750",
+     "line2": null,
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55401"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "308449815995",
+    "name": {
+     "last": "AL-RASHID",
+     "first": "EMMA",
+     "middle_initial": "P",
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "UCARE MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "AL-RASHID",
+     "first": "EMMA",
+     "middle_initial": "P",
+     "suffix": null
+    },
+    "date_of_birth": "1981-07-24",
+    "sex": "F",
+    "address": {
+     "line1": "6289 RIVER CT",
+     "line2": null,
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55407"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "ACCT860428053"
+   },
+   "diagnosis_codes": [
+    "E11.40",
+    "E66.9",
+    "Z68.30",
+    "E78.5"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-10-23",
+     "date_to": "2026-10-23",
+     "place_of_service": "11",
+     "procedure_code": "99213",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "charges": 185.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1281443493"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-10-23",
+     "date_to": "2026-10-23",
+     "place_of_service": "11",
+     "procedure_code": "83036",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 55.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1281443493"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-10-23",
+     "date_to": "2026-10-23",
+     "place_of_service": "11",
+     "procedure_code": "80061",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "D"
+     ],
+     "charges": 70.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1281443493"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-10-23",
+     "date_to": "2026-10-23",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 20.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1281443493"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "865125225",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "MINNEAPOLIS FAMILY MEDICINE",
+    "address": {
+     "line1": "4232 PRAIRIE LN",
+     "line2": null,
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55419"
+    },
+    "npi": null
+   },
+   "billing_provider": {
+    "name": "MINNEAPOLIS FAMILY MEDICINE",
+    "address": {
+     "line1": "4232 PRAIRIE LN",
+     "line2": null,
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55419"
+    },
+    "phone": "(612) 555-0133",
+    "npi": "2780486314"
+   },
+   "total_charge": 330.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].date_from": "high",
+   "service_lines[2].date_to": "high",
+   "service_lines[2].place_of_service": "high",
+   "service_lines[2].procedure_code": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].diagnosis_pointers": "high",
+   "service_lines[2].charges": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].rendering_provider_npi": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].date_from": "high",
+   "service_lines[3].date_to": "high",
+   "service_lines[3].place_of_service": "high",
+   "service_lines[3].procedure_code": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].diagnosis_pointers": "high",
+   "service_lines[3].charges": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high",
+   "diagnosis_codes[1]": "high",
+   "diagnosis_codes[2]": "high",
+   "diagnosis_codes[3]": "high"
+  },
+  "review_items": [],
+  "cost": 0.0607
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.99 with a CMS-1500, 0.40 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "UCARE",
+    "address": {
+     "line1": "PO BOX 54750",
+     "line2": null,
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55401"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "308449815995",
+    "name": {
+     "last": "AL-RASHID",
+     "first": "EMMA",
+     "middle_initial": "P",
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "UCARE MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "AL-RASHID",
+     "first": "EMMA",
+     "middle_initial": "P",
+     "suffix": null
+    },
+    "date_of_birth": "1981-07-24",
+    "sex": "F",
+    "address": {
+     "line1": "6289 RIVER CT",
+     "line2": null,
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55407"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "ACCT860428053"
+   },
+   "diagnosis_codes": [
+    "E11.40",
+    "E66.9",
+    "Z68.30",
+    "E78.5"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-10-23",
+     "date_to": "2026-10-23",
+     "place_of_service": "11",
+     "procedure_code": "99213",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "charges": 185.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1281443493"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-10-23",
+     "date_to": "2026-10-23",
+     "place_of_service": "11",
+     "procedure_code": "83036",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 55.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1281443493"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-10-23",
+     "date_to": "2026-10-23",
+     "place_of_service": "11",
+     "procedure_code": "80061",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "D"
+     ],
+     "charges": 70.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1281443493"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-10-23",
+     "date_to": "2026-10-23",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 20.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1281443493"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "865125225",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "MINNEAPOLIS FAMILY MEDICINE",
+    "address": {
+     "line1": "4232 PRAIRIE LN",
+     "line2": null,
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55419"
+    },
+    "npi": null
+   },
+   "billing_provider": {
+    "name": "MINNEAPOLIS FAMILY MEDICINE",
+    "address": {
+     "line1": "4232 PRAIRIE LN",
+     "line2": null,
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55419"
+    },
+    "phone": "(612) 555-0133",
+    "npi": "2780486314"
+   },
+   "total_charge": 330.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "a7acdf7a6d66"
+ ],
+ "paid_now": 1,
+ "seconds": 8.47,
+ "time": "2026-12-17T19:25:30"
+}

@@ -1,0 +1,512 @@
+{
+ "claim_id": "claim_0266",
+ "output": {
+  "claim_id": "claim_0266",
+  "source": "scanned PDF",
+  "form": "UB-04",
+  "decision": "review",
+  "claim": {
+   "billing_provider": {
+    "name": "STONEBRIDGE HEALTH SYSTEM",
+    "address": {
+     "line1": "7036 MAPLE ST",
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55419"
+    },
+    "phone": "(612) 555-0108",
+    "npi": "2744774532"
+   },
+   "patient_control_number": "927381664",
+   "medical_record_number": "MR4015060",
+   "type_of_bill": "0111",
+   "federal_tax_id": "58-2973657",
+   "statement_period": {
+    "from": "2026-06-08",
+    "through": "2026-06-10"
+   },
+   "patient": {
+    "name": {
+     "last": "YOUNG",
+     "first": "LISA",
+     "middle_initial": "H",
+     "suffix": null
+    },
+    "address": {
+     "line1": "6303 MARKET ST",
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55401"
+    },
+    "date_of_birth": "1990-02-21",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-06-08",
+    "hour": "20",
+    "type": "2",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "19",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 2.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0122",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2003.0,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 4006.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 45.0,
+     "total_charges": 2745.9,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 772.8,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 9.0,
+     "total_charges": 762.84,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0300",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 19.0,
+     "total_charges": 4405.15,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0720",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 6219.51,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 18912.2,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "MINNESOTA MEDICAL ASSISTANCE",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "YOUNG",
+      "first": "LISA",
+      "middle_initial": "H",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "753668714",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "O80",
+    "poa": null
+   },
+   "other_diagnoses": [
+    {
+     "code": "Z37.0",
+     "poa": null
+    },
+    {
+     "code": "Z3A.39",
+     "poa": null
+    }
+   ],
+   "admitting_diagnosis": "O80",
+   "pps_code": "807",
+   "principal_procedure": {
+    "code": "10E0XZZ",
+    "date": "2026-06-09"
+   },
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1074853387",
+    "last": "ROBINSON",
+    "first": "ROBERT"
+   },
+   "operating_provider": {
+    "npi": "1074853387",
+    "last": "ROBINSON",
+    "first": "ROBERT"
+   },
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "low",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes[0].code": "high",
+   "value_codes[0].amount": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "high",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "high",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].total_charges": "high",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].total_charges": "high",
+   "service_lines[4].non_covered_charges": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].revenue_code": "high",
+   "service_lines[5].hcpcs": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].rate": "high",
+   "service_lines[5].service_date": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].total_charges": "high",
+   "service_lines[5].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses[0].code": "high",
+   "other_diagnoses[0].poa": "high",
+   "other_diagnoses[1].code": "high",
+   "other_diagnoses[1].poa": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure.code": "high",
+   "principal_procedure.date": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider.npi": "high",
+   "operating_provider.last": "high",
+   "operating_provider.first": "high",
+   "other_providers": "high"
+  },
+  "review_items": [
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "medical_record_number"
+    ],
+    "values": {
+     "medical_record_number": "MR4015060"
+    },
+    "other_reading": {
+     "medical_record_number": "M84015060"
+    }
+   }
+  ],
+  "cost": 0.2545
+ },
+ "form_reason": "page 1 looks like a UB-04 (similarity 0.84 with a UB-04, 0.29 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "STONEBRIDGE HEALTH SYSTEM",
+    "address": {
+     "line1": "7036 MAPLE ST",
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55419"
+    },
+    "phone": "(612) 555-0108",
+    "npi": "2744774532"
+   },
+   "patient_control_number": "927381664",
+   "medical_record_number": "MR4015060",
+   "type_of_bill": "0111",
+   "federal_tax_id": "58-2973657",
+   "statement_period": {
+    "from": "2026-06-08",
+    "through": "2026-06-10"
+   },
+   "patient": {
+    "name": {
+     "last": "YOUNG",
+     "first": "LISA",
+     "middle_initial": "H",
+     "suffix": null
+    },
+    "address": {
+     "line1": "6303 MARKET ST",
+     "city": "MINNEAPOLIS",
+     "state": "MN",
+     "zip": "55401"
+    },
+    "date_of_birth": "1990-02-21",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-06-08",
+    "hour": "20",
+    "type": "2",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "19",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 2.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0122",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2003.0,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 4006.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 45.0,
+     "total_charges": 2745.9,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 8.0,
+     "total_charges": 772.8,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 9.0,
+     "total_charges": 762.84,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0300",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 19.0,
+     "total_charges": 4405.15,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0720",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 6219.51,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 18912.2,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "MINNESOTA MEDICAL ASSISTANCE",
+     "health_plan_id": null,
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "YOUNG",
+      "first": "LISA",
+      "middle_initial": "H",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "753668714",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "O80",
+    "poa": null
+   },
+   "other_diagnoses": [
+    {
+     "code": "Z37.0",
+     "poa": null
+    },
+    {
+     "code": "Z3A.39",
+     "poa": null
+    }
+   ],
+   "admitting_diagnosis": "O80",
+   "pps_code": "807",
+   "principal_procedure": {
+    "code": "10E0XZZ",
+    "date": "2026-06-09"
+   },
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1074853387",
+    "last": "ROBINSON",
+    "first": "ROBERT"
+   },
+   "operating_provider": {
+    "npi": "1074853387",
+    "last": "ROBINSON",
+    "first": "ROBERT"
+   },
+   "other_providers": []
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "77b3667ac660",
+  "c86acdb94284",
+  "5ce5cb11059b",
+  "07d58985d7e8",
+  "3fa6cb159496"
+ ],
+ "paid_now": 5,
+ "seconds": 32.82,
+ "time": "2026-12-17T19:35:53"
+}

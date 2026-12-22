@@ -1,0 +1,570 @@
+{
+ "claim_id": "claim_0056",
+ "output": {
+  "claim_id": "claim_0056",
+  "source": "PDF",
+  "form": "UB-04",
+  "decision": "accept",
+  "claim": {
+   "billing_provider": {
+    "name": "SILVER CREEK COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "3390 WELLNESS WAY",
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43085"
+    },
+    "phone": "(614) 555-0107",
+    "npi": "2481677773"
+   },
+   "patient_control_number": "19010912",
+   "medical_record_number": "MR590705",
+   "type_of_bill": "0111",
+   "federal_tax_id": "54-1012592",
+   "statement_period": {
+    "from": "2026-01-19",
+    "through": "2026-01-20"
+   },
+   "patient": {
+    "name": {
+     "last": "BROOKS",
+     "first": "AVA",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "address": {
+     "line1": "6152 MEADOWBROOK WAY UNIT 104",
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43201"
+    },
+    "date_of_birth": "2000-07-29",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-01-19",
+    "hour": "10",
+    "type": "2",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "13",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 1.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0122",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2008.0,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 2008.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 40.0,
+     "total_charges": 4440.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 237.14,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 22.0,
+     "total_charges": 656.04,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0300",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 15.0,
+     "total_charges": 1334.7,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0370",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 2004.81,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0720",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 4887.19,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 15567.88,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "UNITEDHEALTHCARE",
+     "health_plan_id": "87726",
+     "prior_payments": null
+    },
+    {
+     "name": "AETNA",
+     "health_plan_id": "60054",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "BROOKS",
+      "first": "AVA",
+      "middle_initial": null,
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "912249399",
+     "group_name": "SUMMIT RIDGE ENGINEERING",
+     "group_number": "143820"
+    },
+    {
+     "name": {
+      "last": "BROOKS",
+      "first": "CARLOS",
+      "middle_initial": "F",
+      "suffix": null
+     },
+     "relationship_code": "01",
+     "unique_id": "W536595728",
+     "group_name": "SUMMIT RIDGE ENGINEERING",
+     "group_number": "571204037246239"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "O80",
+    "poa": null
+   },
+   "other_diagnoses": [
+    {
+     "code": "Z37.0",
+     "poa": null
+    },
+    {
+     "code": "Z3A.39",
+     "poa": null
+    }
+   ],
+   "admitting_diagnosis": "O80",
+   "pps_code": "807",
+   "principal_procedure": {
+    "code": "10E0XZZ",
+    "date": "2026-01-19"
+   },
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1763214131",
+    "last": "HUSSAIN",
+    "first": "ARTHUR"
+   },
+   "operating_provider": {
+    "npi": "1763214131",
+    "last": "HUSSAIN",
+    "first": "ARTHUR"
+   },
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes[0].code": "high",
+   "value_codes[0].amount": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "high",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "high",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].total_charges": "high",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].total_charges": "high",
+   "service_lines[4].non_covered_charges": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].revenue_code": "high",
+   "service_lines[5].hcpcs": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].rate": "high",
+   "service_lines[5].service_date": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].total_charges": "high",
+   "service_lines[5].non_covered_charges": "high",
+   "service_lines[6].line_number": "high",
+   "service_lines[6].revenue_code": "high",
+   "service_lines[6].hcpcs": "high",
+   "service_lines[6].modifiers": "high",
+   "service_lines[6].rate": "high",
+   "service_lines[6].service_date": "high",
+   "service_lines[6].units": "high",
+   "service_lines[6].total_charges": "high",
+   "service_lines[6].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "payers[1].name": "high",
+   "payers[1].health_plan_id": "high",
+   "payers[1].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "insureds[1].name.last": "high",
+   "insureds[1].name.first": "high",
+   "insureds[1].name.middle_initial": "high",
+   "insureds[1].name.suffix": "high",
+   "insureds[1].relationship_code": "high",
+   "insureds[1].unique_id": "high",
+   "insureds[1].group_name": "high",
+   "insureds[1].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses[0].code": "high",
+   "other_diagnoses[0].poa": "high",
+   "other_diagnoses[1].code": "high",
+   "other_diagnoses[1].poa": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure.code": "high",
+   "principal_procedure.date": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider.npi": "high",
+   "operating_provider.last": "high",
+   "operating_provider.first": "high",
+   "other_providers": "high"
+  },
+  "review_items": [],
+  "cost": 0.0837
+ },
+ "form_reason": "the title \"UB-04 CMS-1450\" is in place on page 1, and it looks like a UB-04 (similarity 0.97 with a UB-04, 0.41 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "SILVER CREEK COMMUNITY HOSPITAL",
+    "address": {
+     "line1": "3390 WELLNESS WAY",
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43085"
+    },
+    "phone": "(614) 555-0107",
+    "npi": "2481677773"
+   },
+   "patient_control_number": "19010912",
+   "medical_record_number": "MR590705",
+   "type_of_bill": "0111",
+   "federal_tax_id": "54-1012592",
+   "statement_period": {
+    "from": "2026-01-19",
+    "through": "2026-01-20"
+   },
+   "patient": {
+    "name": {
+     "last": "BROOKS",
+     "first": "AVA",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "address": {
+     "line1": "6152 MEADOWBROOK WAY UNIT 104",
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43201"
+    },
+    "date_of_birth": "2000-07-29",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-01-19",
+    "hour": "10",
+    "type": "2",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "13",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 1.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0122",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2008.0,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 2008.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 40.0,
+     "total_charges": 4440.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 237.14,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 22.0,
+     "total_charges": 656.04,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0300",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 15.0,
+     "total_charges": 1334.7,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0370",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 2004.81,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0720",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 4887.19,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 15567.88,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "UNITEDHEALTHCARE",
+     "health_plan_id": "87726",
+     "prior_payments": null
+    },
+    {
+     "name": "AETNA",
+     "health_plan_id": "60054",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "BROOKS",
+      "first": "AVA",
+      "middle_initial": null,
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "912249399",
+     "group_name": "SUMMIT RIDGE ENGINEERING",
+     "group_number": "143820"
+    },
+    {
+     "name": {
+      "last": "BROOKS",
+      "first": "CARLOS",
+      "middle_initial": "F",
+      "suffix": null
+     },
+     "relationship_code": "01",
+     "unique_id": "W536595728",
+     "group_name": "SUMMIT RIDGE ENGINEERING",
+     "group_number": "571204037246239"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "O80",
+    "poa": null
+   },
+   "other_diagnoses": [
+    {
+     "code": "Z37.0",
+     "poa": null
+    },
+    {
+     "code": "Z3A.39",
+     "poa": null
+    }
+   ],
+   "admitting_diagnosis": "O80",
+   "pps_code": "807",
+   "principal_procedure": {
+    "code": "10E0XZZ",
+    "date": "2026-01-19"
+   },
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1763214131",
+    "last": "HUSSAIN",
+    "first": "ARTHUR"
+   },
+   "operating_provider": {
+    "npi": "1763214131",
+    "last": "HUSSAIN",
+    "first": "ARTHUR"
+   },
+   "other_providers": []
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "e48ac85de015",
+  "659cb1254f29"
+ ],
+ "paid_now": 2,
+ "seconds": 7.85,
+ "time": "2026-12-17T19:30:52"
+}

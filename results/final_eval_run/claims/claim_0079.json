@@ -1,0 +1,365 @@
+{
+ "claim_id": "claim_0079",
+ "output": {
+  "claim_id": "claim_0079",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "CIGNA HEALTHCARE",
+    "address": {
+     "line1": "PO BOX 10653",
+     "line2": null,
+     "city": "CHATTANOOGA",
+     "state": "TN",
+     "zip": "37422"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "U3147252301",
+    "name": {
+     "last": "BENNETT",
+     "first": "LISA",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1985-03-30",
+    "sex": "F",
+    "policy_group_or_feca_number": "2039817",
+    "insurance_plan_name": "CIGNA OPEN ACCESS PLUS"
+   },
+   "patient": {
+    "name": {
+     "last": "BENNETT",
+     "first": "LISA",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1985-03-30",
+    "sex": "F",
+    "address": {
+     "line1": "597 MAPLE TRL",
+     "line2": null,
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43085"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT844939"
+   },
+   "diagnosis_codes": [
+    "Z00.00"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-06-16",
+     "date_to": "2026-06-16",
+     "place_of_service": "11",
+     "procedure_code": "99396",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 286.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1513643522"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-06-16",
+     "date_to": "2026-06-16",
+     "place_of_service": "11",
+     "procedure_code": "80061",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 69.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1513643522"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-06-16",
+     "date_to": "2026-06-16",
+     "place_of_service": "11",
+     "procedure_code": "80053",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 74.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1513643522"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-06-16",
+     "date_to": "2026-06-16",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 20.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1513643522"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "365666125",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "COLUMBUS FAMILY MEDICINE INC",
+    "address": {
+     "line1": "5745 WALNUT AVE",
+     "line2": null,
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43085"
+    },
+    "phone": "(614) 555-0111",
+    "npi": "2893171944"
+   },
+   "total_charge": 449.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].date_from": "high",
+   "service_lines[2].date_to": "high",
+   "service_lines[2].place_of_service": "high",
+   "service_lines[2].procedure_code": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].diagnosis_pointers": "high",
+   "service_lines[2].charges": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].rendering_provider_npi": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].date_from": "high",
+   "service_lines[3].date_to": "high",
+   "service_lines[3].place_of_service": "high",
+   "service_lines[3].procedure_code": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].diagnosis_pointers": "high",
+   "service_lines[3].charges": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [],
+  "cost": 0.0594
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.99 with a CMS-1500, 0.42 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "CIGNA HEALTHCARE",
+    "address": {
+     "line1": "PO BOX 10653",
+     "line2": null,
+     "city": "CHATTANOOGA",
+     "state": "TN",
+     "zip": "37422"
+    }
+   },
+   "insurance_type": "GROUP HEALTH PLAN",
+   "insured": {
+    "id": "U3147252301",
+    "name": {
+     "last": "BENNETT",
+     "first": "LISA",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1985-03-30",
+    "sex": "F",
+    "policy_group_or_feca_number": "2039817",
+    "insurance_plan_name": "CIGNA OPEN ACCESS PLUS"
+   },
+   "patient": {
+    "name": {
+     "last": "BENNETT",
+     "first": "LISA",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1985-03-30",
+    "sex": "F",
+    "address": {
+     "line1": "597 MAPLE TRL",
+     "line2": null,
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43085"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT844939"
+   },
+   "diagnosis_codes": [
+    "Z00.00"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-06-16",
+     "date_to": "2026-06-16",
+     "place_of_service": "11",
+     "procedure_code": "99396",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 286.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1513643522"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-06-16",
+     "date_to": "2026-06-16",
+     "place_of_service": "11",
+     "procedure_code": "80061",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 69.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1513643522"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-06-16",
+     "date_to": "2026-06-16",
+     "place_of_service": "11",
+     "procedure_code": "80053",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 74.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1513643522"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-06-16",
+     "date_to": "2026-06-16",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 20.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1513643522"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "365666125",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "COLUMBUS FAMILY MEDICINE INC",
+    "address": {
+     "line1": "5745 WALNUT AVE",
+     "line2": null,
+     "city": "COLUMBUS",
+     "state": "OH",
+     "zip": "43085"
+    },
+    "phone": "(614) 555-0111",
+    "npi": "2893171944"
+   },
+   "total_charge": 449.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "77b96ec8e5a5"
+ ],
+ "paid_now": 1,
+ "seconds": 7.95,
+ "time": "2026-12-17T19:26:16"
+}

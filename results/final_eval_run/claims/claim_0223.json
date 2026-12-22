@@ -1,0 +1,648 @@
+{
+ "claim_id": "claim_0223",
+ "output": {
+  "claim_id": "claim_0223",
+  "source": "scanned PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "IDAHO MEDICAID",
+    "address": {
+     "line1": "PO BOX 352597",
+     "line2": null,
+     "city": "BOISE",
+     "state": "ID",
+     "zip": "83702"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "065603981108",
+    "name": {
+     "last": "COHEN",
+     "first": "EMILY",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "IDAHO MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "COHEN",
+     "first": "EMILY",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1962-03-18",
+    "sex": "F",
+    "address": {
+     "line1": "1837 MAPLE TRL",
+     "line2": null,
+     "city": "BOISE",
+     "state": "ID",
+     "zip": "83706"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT479292"
+   },
+   "diagnosis_codes": [
+    "M54.16"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-03-17",
+     "date_to": "2026-03-17",
+     "place_of_service": "11",
+     "procedure_code": "97162",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 254.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-03-17",
+     "date_to": "2026-03-17",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 99.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-03-17",
+     "date_to": "2026-03-17",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 186.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-03-17",
+     "date_to": "2026-03-17",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 212.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 5,
+     "date_from": "2026-03-19",
+     "date_to": "2026-03-19",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 99.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 6,
+     "date_from": "2026-03-19",
+     "date_to": "2026-03-19",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 93.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 7,
+     "date_from": "2026-03-23",
+     "date_to": "2026-03-23",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 8,
+     "date_from": "2026-03-23",
+     "date_to": "2026-03-23",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 186.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 9,
+     "date_from": "2026-03-25",
+     "date_to": "2026-03-25",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 297.0,
+     "units": 3.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 10,
+     "date_from": "2026-03-25",
+     "date_to": "2026-03-25",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 186.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1323041602"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DN",
+    "name": "MASON THOMAS NP",
+    "npi": "1493143295"
+   },
+   "federal_tax_id": {
+    "number": "864573491",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "CEDAR HILLS PHYSICAL THERAPY INC",
+    "address": {
+     "line1": "6599 FRANKLIN RD",
+     "line2": null,
+     "city": "BOISE",
+     "state": "ID",
+     "zip": "83706"
+    },
+    "phone": "(208) 555-0105",
+    "npi": "2139584819"
+   },
+   "total_charge": 1810.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].date_from": "high",
+   "service_lines[2].date_to": "high",
+   "service_lines[2].place_of_service": "high",
+   "service_lines[2].procedure_code": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].diagnosis_pointers": "high",
+   "service_lines[2].charges": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].rendering_provider_npi": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].date_from": "high",
+   "service_lines[3].date_to": "high",
+   "service_lines[3].place_of_service": "high",
+   "service_lines[3].procedure_code": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].diagnosis_pointers": "high",
+   "service_lines[3].charges": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].rendering_provider_npi": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].date_from": "high",
+   "service_lines[4].date_to": "high",
+   "service_lines[4].place_of_service": "high",
+   "service_lines[4].procedure_code": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].diagnosis_pointers": "high",
+   "service_lines[4].charges": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].rendering_provider_npi": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].date_from": "high",
+   "service_lines[5].date_to": "high",
+   "service_lines[5].place_of_service": "high",
+   "service_lines[5].procedure_code": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].diagnosis_pointers": "high",
+   "service_lines[5].charges": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].rendering_provider_npi": "high",
+   "service_lines[6].line_number": "high",
+   "service_lines[6].date_from": "high",
+   "service_lines[6].date_to": "high",
+   "service_lines[6].place_of_service": "high",
+   "service_lines[6].procedure_code": "high",
+   "service_lines[6].modifiers": "high",
+   "service_lines[6].diagnosis_pointers": "high",
+   "service_lines[6].charges": "high",
+   "service_lines[6].units": "high",
+   "service_lines[6].rendering_provider_npi": "high",
+   "service_lines[7].line_number": "high",
+   "service_lines[7].date_from": "high",
+   "service_lines[7].date_to": "high",
+   "service_lines[7].place_of_service": "high",
+   "service_lines[7].procedure_code": "high",
+   "service_lines[7].modifiers": "high",
+   "service_lines[7].diagnosis_pointers": "high",
+   "service_lines[7].charges": "high",
+   "service_lines[7].units": "high",
+   "service_lines[7].rendering_provider_npi": "high",
+   "service_lines[8].line_number": "high",
+   "service_lines[8].date_from": "high",
+   "service_lines[8].date_to": "high",
+   "service_lines[8].place_of_service": "high",
+   "service_lines[8].procedure_code": "high",
+   "service_lines[8].modifiers": "high",
+   "service_lines[8].diagnosis_pointers": "high",
+   "service_lines[8].charges": "high",
+   "service_lines[8].units": "high",
+   "service_lines[8].rendering_provider_npi": "high",
+   "service_lines[9].line_number": "high",
+   "service_lines[9].date_from": "high",
+   "service_lines[9].date_to": "high",
+   "service_lines[9].place_of_service": "high",
+   "service_lines[9].procedure_code": "high",
+   "service_lines[9].modifiers": "high",
+   "service_lines[9].diagnosis_pointers": "high",
+   "service_lines[9].charges": "high",
+   "service_lines[9].units": "high",
+   "service_lines[9].rendering_provider_npi": "high",
+   "referring_provider.qualifier": "high",
+   "referring_provider.name": "high",
+   "referring_provider.npi": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [],
+  "cost": 0.2186
+ },
+ "form_reason": "page 1 looks like a CMS-1500 (similarity 0.79 with a CMS-1500, 0.30 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "IDAHO MEDICAID",
+    "address": {
+     "line1": "PO BOX 352597",
+     "line2": null,
+     "city": "BOISE",
+     "state": "ID",
+     "zip": "83702"
+    }
+   },
+   "insurance_type": "MEDICAID",
+   "insured": {
+    "id": "065603981108",
+    "name": {
+     "last": "COHEN",
+     "first": "EMILY",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "IDAHO MEDICAID"
+   },
+   "patient": {
+    "name": {
+     "last": "COHEN",
+     "first": "EMILY",
+     "middle_initial": null,
+     "suffix": null
+    },
+    "date_of_birth": "1962-03-18",
+    "sex": "F",
+    "address": {
+     "line1": "1837 MAPLE TRL",
+     "line2": null,
+     "city": "BOISE",
+     "state": "ID",
+     "zip": "83706"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT479292"
+   },
+   "diagnosis_codes": [
+    "M54.16"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-03-17",
+     "date_to": "2026-03-17",
+     "place_of_service": "11",
+     "procedure_code": "97162",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 254.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-03-17",
+     "date_to": "2026-03-17",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 99.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-03-17",
+     "date_to": "2026-03-17",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "59",
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 186.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-03-17",
+     "date_to": "2026-03-17",
+     "place_of_service": "11",
+     "procedure_code": "97530",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 212.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 5,
+     "date_from": "2026-03-19",
+     "date_to": "2026-03-19",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 99.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 6,
+     "date_from": "2026-03-19",
+     "date_to": "2026-03-19",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 93.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 7,
+     "date_from": "2026-03-23",
+     "date_to": "2026-03-23",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 198.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 8,
+     "date_from": "2026-03-23",
+     "date_to": "2026-03-23",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 186.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 9,
+     "date_from": "2026-03-25",
+     "date_to": "2026-03-25",
+     "place_of_service": "11",
+     "procedure_code": "97110",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 297.0,
+     "units": 3.0,
+     "rendering_provider_npi": "1323041602"
+    },
+    {
+     "line_number": 10,
+     "date_from": "2026-03-25",
+     "date_to": "2026-03-25",
+     "place_of_service": "11",
+     "procedure_code": "97140",
+     "modifiers": [
+      "GP"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 186.0,
+     "units": 2.0,
+     "rendering_provider_npi": "1323041602"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DN",
+    "name": "MASON THOMAS NP",
+    "npi": "1493143295"
+   },
+   "federal_tax_id": {
+    "number": "864573491",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "CEDAR HILLS PHYSICAL THERAPY INC",
+    "address": {
+     "line1": "6599 FRANKLIN RD",
+     "line2": null,
+     "city": "BOISE",
+     "state": "ID",
+     "zip": "83706"
+    },
+    "phone": "(208) 555-0105",
+    "npi": "2139584819"
+   },
+   "total_charge": 1810.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "45fedf3104f3",
+  "3b7864546b8b",
+  "f54f510f679c",
+  "15b4dd432f3e"
+ ],
+ "paid_now": 4,
+ "seconds": 24.55,
+ "time": "2026-12-17T19:28:23"
+}

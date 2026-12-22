@@ -1,0 +1,374 @@
+{
+ "claim_id": "claim_0278",
+ "output": {
+  "claim_id": "claim_0278",
+  "source": "scanned PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "TRICARE WEST REGION (TRIWEST)",
+    "address": {
+     "line1": "PO BOX 02335",
+     "line2": null,
+     "city": "PHOENIX",
+     "state": "AZ",
+     "zip": "85072"
+    }
+   },
+   "insurance_type": "TRICARE",
+   "insured": {
+    "id": "00185774731",
+    "name": {
+     "last": "MARTIN",
+     "first": "SUSAN",
+     "middle_initial": "S",
+     "suffix": null
+    },
+    "date_of_birth": "1970-08-19",
+    "sex": "F",
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "TRICARE SELECT"
+   },
+   "patient": {
+    "name": {
+     "last": "MARTIN",
+     "first": "SUSAN",
+     "middle_initial": "S",
+     "suffix": null
+    },
+    "date_of_birth": "1970-08-19",
+    "sex": "F",
+    "address": {
+     "line1": "7078 ORCHARD DR",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68114"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT981645"
+   },
+   "diagnosis_codes": [
+    "I12.9",
+    "N18.30"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-07-23",
+     "date_to": "2026-07-23",
+     "place_of_service": "11",
+     "procedure_code": "99215",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 373.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1631066267"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-07-23",
+     "date_to": "2026-07-23",
+     "place_of_service": "11",
+     "procedure_code": "80048",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 54.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1631066267"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-07-23",
+     "date_to": "2026-07-23",
+     "place_of_service": "11",
+     "procedure_code": "85025",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "B"
+     ],
+     "charges": 44.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1631066267"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-07-23",
+     "date_to": "2026-07-23",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 20.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1631066267"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "383156636",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "HIGHLAND PARK INTERNAL MEDICINE PLLC",
+    "address": {
+     "line1": "2328 BROAD ST",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68114"
+    },
+    "phone": "(402) 555-0138",
+    "npi": "2614125195"
+   },
+   "total_charge": 491.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name.last": "high",
+   "insured.name.first": "high",
+   "insured.name.middle_initial": "high",
+   "insured.name.suffix": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].date_from": "high",
+   "service_lines[1].date_to": "high",
+   "service_lines[1].place_of_service": "high",
+   "service_lines[1].procedure_code": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].diagnosis_pointers": "high",
+   "service_lines[1].charges": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].rendering_provider_npi": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].date_from": "high",
+   "service_lines[2].date_to": "high",
+   "service_lines[2].place_of_service": "high",
+   "service_lines[2].procedure_code": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].diagnosis_pointers": "high",
+   "service_lines[2].charges": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].rendering_provider_npi": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].date_from": "high",
+   "service_lines[3].date_to": "high",
+   "service_lines[3].place_of_service": "high",
+   "service_lines[3].procedure_code": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].diagnosis_pointers": "high",
+   "service_lines[3].charges": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].rendering_provider_npi": "high",
+   "referring_provider": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high",
+   "diagnosis_codes[1]": "high"
+  },
+  "review_items": [],
+  "cost": 0.1619
+ },
+ "form_reason": "page 1 looks like a CMS-1500 (similarity 0.90 with a CMS-1500, 0.36 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "TRICARE WEST REGION (TRIWEST)",
+    "address": {
+     "line1": "PO BOX 02335",
+     "line2": null,
+     "city": "PHOENIX",
+     "state": "AZ",
+     "zip": "85072"
+    }
+   },
+   "insurance_type": "TRICARE",
+   "insured": {
+    "id": "00185774731",
+    "name": {
+     "last": "MARTIN",
+     "first": "SUSAN",
+     "middle_initial": "S",
+     "suffix": null
+    },
+    "date_of_birth": "1970-08-19",
+    "sex": "F",
+    "policy_group_or_feca_number": null,
+    "insurance_plan_name": "TRICARE SELECT"
+   },
+   "patient": {
+    "name": {
+     "last": "MARTIN",
+     "first": "SUSAN",
+     "middle_initial": "S",
+     "suffix": null
+    },
+    "date_of_birth": "1970-08-19",
+    "sex": "F",
+    "address": {
+     "line1": "7078 ORCHARD DR",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68114"
+    },
+    "relationship_to_insured": "self",
+    "account_number": "PT981645"
+   },
+   "diagnosis_codes": [
+    "I12.9",
+    "N18.30"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-07-23",
+     "date_to": "2026-07-23",
+     "place_of_service": "11",
+     "procedure_code": "99215",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 373.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1631066267"
+    },
+    {
+     "line_number": 2,
+     "date_from": "2026-07-23",
+     "date_to": "2026-07-23",
+     "place_of_service": "11",
+     "procedure_code": "80048",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A",
+      "B"
+     ],
+     "charges": 54.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1631066267"
+    },
+    {
+     "line_number": 3,
+     "date_from": "2026-07-23",
+     "date_to": "2026-07-23",
+     "place_of_service": "11",
+     "procedure_code": "85025",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "B"
+     ],
+     "charges": 44.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1631066267"
+    },
+    {
+     "line_number": 4,
+     "date_from": "2026-07-23",
+     "date_to": "2026-07-23",
+     "place_of_service": "11",
+     "procedure_code": "36415",
+     "modifiers": [],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 20.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1631066267"
+    }
+   ],
+   "referring_provider": null,
+   "federal_tax_id": {
+    "number": "383156636",
+    "type": "EIN"
+   },
+   "service_facility": null,
+   "billing_provider": {
+    "name": "HIGHLAND PARK INTERNAL MEDICINE PLLC",
+    "address": {
+     "line1": "2328 BROAD ST",
+     "line2": null,
+     "city": "OMAHA",
+     "state": "NE",
+     "zip": "68114"
+    },
+    "phone": "(402) 555-0138",
+    "npi": "2614125195"
+   },
+   "total_charge": 491.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "020647f0222a",
+  "124e636eaa2d",
+  "989d9b748f11"
+ ],
+ "paid_now": 3,
+ "seconds": 17.29,
+ "time": "2026-12-17T19:29:33"
+}

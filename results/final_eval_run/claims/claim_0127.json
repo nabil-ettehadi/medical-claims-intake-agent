@@ -1,0 +1,280 @@
+{
+ "claim_id": "claim_0127",
+ "output": {
+  "claim_id": "claim_0127",
+  "source": "PDF",
+  "form": "CMS-1500",
+  "decision": "accept",
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - CGS ADMINISTRATORS (J15)",
+    "address": {
+     "line1": "PO BOX 340362",
+     "line2": null,
+     "city": "NASHVILLE",
+     "state": "TN",
+     "zip": "37202"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "6XJ0FD9MK50",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "WANG",
+     "first": "MARTHA",
+     "middle_initial": "C",
+     "suffix": null
+    },
+    "date_of_birth": "1959-07-24",
+    "sex": "F",
+    "address": {
+     "line1": "6251 HIGHLAND WAY",
+     "line2": null,
+     "city": "LOUISVILLE",
+     "state": "KY",
+     "zip": "40202"
+    },
+    "relationship_to_insured": null,
+    "account_number": "3966622"
+   },
+   "diagnosis_codes": [
+    "M25.561"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-10-20",
+     "date_to": "2026-10-20",
+     "place_of_service": "22",
+     "procedure_code": "73721",
+     "modifiers": [
+      "26",
+      "RT"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 177.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1330550744"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DK",
+    "name": "LINDA D JOHNSON DO",
+    "npi": "1439159611"
+   },
+   "federal_tax_id": {
+    "number": "387329212",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "SUMMIT HEALTH SYSTEM",
+    "address": {
+     "line1": "2802 SPRING CT",
+     "line2": null,
+     "city": "LOUISVILLE",
+     "state": "KY",
+     "zip": "40220"
+    },
+    "npi": "2503684583"
+   },
+   "billing_provider": {
+    "name": "RIVERSIDE RADIOLOGY ASSOCIATES PA",
+    "address": {
+     "line1": "4802 CHESTNUT PL",
+     "line2": null,
+     "city": "LOUISVILLE",
+     "state": "KY",
+     "zip": "40205"
+    },
+    "phone": "(502) 555-0115",
+    "npi": "2853769042"
+   },
+   "total_charge": 177.0,
+   "amount_paid": null
+  },
+  "confidence": {
+   "payer.name": "high",
+   "payer.address.line1": "high",
+   "payer.address.line2": "high",
+   "payer.address.city": "high",
+   "payer.address.state": "high",
+   "payer.address.zip": "high",
+   "insurance_type": "high",
+   "insured.id": "high",
+   "insured.name": "high",
+   "insured.date_of_birth": "high",
+   "insured.sex": "high",
+   "insured.policy_group_or_feca_number": "high",
+   "insured.insurance_plan_name": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "patient.address.line1": "high",
+   "patient.address.line2": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.relationship_to_insured": "high",
+   "patient.account_number": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].date_from": "high",
+   "service_lines[0].date_to": "high",
+   "service_lines[0].place_of_service": "high",
+   "service_lines[0].procedure_code": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].diagnosis_pointers": "high",
+   "service_lines[0].charges": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].rendering_provider_npi": "high",
+   "referring_provider.qualifier": "high",
+   "referring_provider.name": "high",
+   "referring_provider.npi": "high",
+   "federal_tax_id.number": "high",
+   "federal_tax_id.type": "high",
+   "service_facility.name": "high",
+   "service_facility.address.line1": "high",
+   "service_facility.address.line2": "high",
+   "service_facility.address.city": "high",
+   "service_facility.address.state": "high",
+   "service_facility.address.zip": "high",
+   "service_facility.npi": "high",
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.line2": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "total_charge": "high",
+   "amount_paid": "high",
+   "diagnosis_codes[0]": "high"
+  },
+  "review_items": [],
+  "cost": 0.054
+ },
+ "form_reason": "the title \"HEALTH INSURANCE CLAIM FORM\" is in place on page 1, and it looks like a CMS-1500 (similarity 0.99 with a CMS-1500, 0.40 with a UB-04)",
+ "first_reading": {
+  "claim": {
+   "payer": {
+    "name": "MEDICARE PART B - CGS ADMINISTRATORS (J15)",
+    "address": {
+     "line1": "PO BOX 340362",
+     "line2": null,
+     "city": "NASHVILLE",
+     "state": "TN",
+     "zip": "37202"
+    }
+   },
+   "insurance_type": "MEDICARE",
+   "insured": {
+    "id": "6XJ0FD9MK50",
+    "name": null,
+    "date_of_birth": null,
+    "sex": null,
+    "policy_group_or_feca_number": "NONE",
+    "insurance_plan_name": null
+   },
+   "patient": {
+    "name": {
+     "last": "WANG",
+     "first": "MARTHA",
+     "middle_initial": "C",
+     "suffix": null
+    },
+    "date_of_birth": "1959-07-24",
+    "sex": "F",
+    "address": {
+     "line1": "6251 HIGHLAND WAY",
+     "line2": null,
+     "city": "LOUISVILLE",
+     "state": "KY",
+     "zip": "40202"
+    },
+    "relationship_to_insured": null,
+    "account_number": "3966622"
+   },
+   "diagnosis_codes": [
+    "M25.561"
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "date_from": "2026-10-20",
+     "date_to": "2026-10-20",
+     "place_of_service": "22",
+     "procedure_code": "73721",
+     "modifiers": [
+      "26",
+      "RT"
+     ],
+     "diagnosis_pointers": [
+      "A"
+     ],
+     "charges": 177.0,
+     "units": 1.0,
+     "rendering_provider_npi": "1330550744"
+    }
+   ],
+   "referring_provider": {
+    "qualifier": "DK",
+    "name": "LINDA D JOHNSON DO",
+    "npi": "1439159611"
+   },
+   "federal_tax_id": {
+    "number": "387329212",
+    "type": "EIN"
+   },
+   "service_facility": {
+    "name": "SUMMIT HEALTH SYSTEM",
+    "address": {
+     "line1": "2802 SPRING CT",
+     "line2": null,
+     "city": "LOUISVILLE",
+     "state": "KY",
+     "zip": "40220"
+    },
+    "npi": "2503684583"
+   },
+   "billing_provider": {
+    "name": "RIVERSIDE RADIOLOGY ASSOCIATES PA",
+    "address": {
+     "line1": "4802 CHESTNUT PL",
+     "line2": null,
+     "city": "LOUISVILLE",
+     "state": "KY",
+     "zip": "40205"
+    },
+    "phone": "(502) 555-0115",
+    "npi": "2853769042"
+   },
+   "total_charge": 177.0,
+   "amount_paid": null
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "text layer",
+  "error": null
+ },
+ "replies": [
+  "71c8448f9602"
+ ],
+ "paid_now": 1,
+ "seconds": 5.67,
+ "time": "2026-12-17T19:26:49"
+}

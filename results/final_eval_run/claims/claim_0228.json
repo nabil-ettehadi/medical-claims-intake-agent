@@ -1,0 +1,339 @@
+{
+ "claim_id": "claim_0228",
+ "output": {
+  "claim_id": "claim_0228",
+  "source": "scanned PDF",
+  "form": "UB-04",
+  "decision": "review",
+  "claim": {
+   "billing_provider": {
+    "name": "STONEBRIDGE REGIONAL MEDICAL CENTER",
+    "address": {
+     "line1": "4146 HEALTH PRWY",
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23233"
+    },
+    "phone": "(804) 555-0136",
+    "npi": "2842154462"
+   },
+   "patient_control_number": "768542412017",
+   "medical_record_number": "MR40983290",
+   "type_of_bill": "0131",
+   "federal_tax_id": "47-4001246",
+   "statement_period": {
+    "from": "2026-11-13",
+    "through": "2026-11-13"
+   },
+   "patient": {
+    "name": {
+     "last": "PARK",
+     "first": "HIEU",
+     "middle_initial": "D",
+     "suffix": null
+    },
+    "address": {
+     "line1": "8876 VALLEY PL",
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23233"
+    },
+    "date_of_birth": "1997-04-18",
+    "sex": "M"
+   },
+   "admission": {
+    "date": null,
+    "hour": null,
+    "type": "3",
+    "point_of_origin": "2"
+   },
+   "discharge_hour": null,
+   "patient_discharge_status": "01",
+   "value_codes": [],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0351",
+     "hcpcs": "70450",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-11-13",
+     "units": 1.0,
+     "total_charges": 2244.35,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 2244.35,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "UNITEDHEALTHCARE",
+     "health_plan_id": "87726",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "PARK",
+      "first": "HIEU",
+      "middle_initial": "D",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "883665775",
+     "group_name": "CITY OF RIVERTON",
+     "group_number": "364402"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "R51.9",
+    "poa": null
+   },
+   "other_diagnoses": [],
+   "admitting_diagnosis": null,
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1810539654",
+    "last": "RIVERA",
+    "first": "ANA"
+   },
+   "operating_provider": null,
+   "other_providers": [
+    {
+     "qualifier": "DN",
+     "npi": "1068102304",
+     "last": "LOPEZ",
+     "first": "GLORIA"
+    }
+   ]
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "low",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "high",
+   "service_lines[0].non_covered_charges": "high",
+   "total_charges": "high",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider": "high",
+   "other_providers[0].qualifier": "low",
+   "other_providers[0].npi": "high",
+   "other_providers[0].last": "high",
+   "other_providers[0].first": "high"
+  },
+  "review_items": [
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "billing_provider.address.line1"
+    ],
+    "values": {
+     "billing_provider.address.line1": "4146 HEALTH PRWY"
+    },
+    "other_reading": {
+     "billing_provider.address.line1": "4146 HEALTH PKWY"
+    }
+   },
+   {
+    "kind": "reading doubt",
+    "confidence": "low",
+    "reason": "a second reading disagrees",
+    "paths": [
+     "other_providers[0].qualifier"
+    ],
+    "values": {
+     "other_providers[0].qualifier": "DN"
+    },
+    "other_reading": {
+     "other_providers[0].qualifier": "DK"
+    }
+   }
+  ],
+  "cost": 0.2442
+ },
+ "form_reason": "page 1 looks like a UB-04 (similarity 0.84 with a UB-04, 0.30 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "STONEBRIDGE REGIONAL MEDICAL CENTER",
+    "address": {
+     "line1": "4146 HEALTH PRWY",
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23233"
+    },
+    "phone": "(804) 555-0136",
+    "npi": "2842154462"
+   },
+   "patient_control_number": "768542412017",
+   "medical_record_number": "MR40983290",
+   "type_of_bill": "0131",
+   "federal_tax_id": "47-4001246",
+   "statement_period": {
+    "from": "2026-11-13",
+    "through": "2026-11-13"
+   },
+   "patient": {
+    "name": {
+     "last": "PARK",
+     "first": "HIEU",
+     "middle_initial": "D",
+     "suffix": null
+    },
+    "address": {
+     "line1": "8876 VALLEY PL",
+     "city": "RICHMOND",
+     "state": "VA",
+     "zip": "23233"
+    },
+    "date_of_birth": "1997-04-18",
+    "sex": "M"
+   },
+   "admission": {
+    "date": null,
+    "hour": null,
+    "type": "3",
+    "point_of_origin": "2"
+   },
+   "discharge_hour": null,
+   "patient_discharge_status": "01",
+   "value_codes": [],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0351",
+     "hcpcs": "70450",
+     "modifiers": [],
+     "rate": null,
+     "service_date": "2026-11-13",
+     "units": 1.0,
+     "total_charges": 2244.35,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 2244.35,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "UNITEDHEALTHCARE",
+     "health_plan_id": "87726",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "PARK",
+      "first": "HIEU",
+      "middle_initial": "D",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "883665775",
+     "group_name": "CITY OF RIVERTON",
+     "group_number": "364402"
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "R51.9",
+    "poa": null
+   },
+   "other_diagnoses": [],
+   "admitting_diagnosis": null,
+   "pps_code": null,
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1810539654",
+    "last": "RIVERA",
+    "first": "ANA"
+   },
+   "operating_provider": null,
+   "other_providers": [
+    {
+     "qualifier": "DN",
+     "npi": "1068102304",
+     "last": "LOPEZ",
+     "first": "GLORIA"
+    }
+   ]
+  },
+  "error": null,
+  "flags": []
+ },
+ "reread": null,
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "4a275e56e623",
+  "4face2c9fd81",
+  "b0977e48d3d6",
+  "736f218134b2",
+  "72ff56d01a79"
+ ],
+ "paid_now": 5,
+ "seconds": 30.63,
+ "time": "2026-12-17T19:33:20"
+}

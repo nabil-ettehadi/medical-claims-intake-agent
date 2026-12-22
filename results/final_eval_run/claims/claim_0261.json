@@ -1,0 +1,742 @@
+{
+ "claim_id": "claim_0261",
+ "output": {
+  "claim_id": "claim_0261",
+  "source": "scanned PDF",
+  "form": "UB-04",
+  "decision": "review",
+  "claim": {
+   "billing_provider": {
+    "name": "WESTSIDE HEALTH SYSTEM",
+    "address": {
+     "line1": "3336 MEDICAL CENTER DR",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "phone": "(704) 555-0111",
+    "npi": "2853876920"
+   },
+   "patient_control_number": "86409612398",
+   "medical_record_number": "M373808039",
+   "type_of_bill": "0111",
+   "federal_tax_id": "47-4181565",
+   "statement_period": {
+    "from": "2026-05-11",
+    "through": "2026-05-16"
+   },
+   "patient": {
+    "name": {
+     "last": "SMITH",
+     "first": "SARAH",
+     "middle_initial": "F",
+     "suffix": null
+    },
+    "address": {
+     "line1": "6786 LINCOLN PL APT 44",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "date_of_birth": "1962-11-11",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-05-11",
+    "hour": "01",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "19",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 5.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2554.0,
+     "service_date": null,
+     "units": 5.0,
+     "total_charges": 12770.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 51.0,
+     "total_charges": 6519.84,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 638.5,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 23.0,
+     "total_charges": 2237.67,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 858.5,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 412.74,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0324",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 933.98,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0402",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 1088.9,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0410",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 16.0,
+     "total_charges": 1928.8,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 10,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 2598.87,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 11,
+     "revenue_code": "0730",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 555.0,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 30542.8,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "HEALTHY BLUE",
+     "health_plan_id": "36498",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "SMITH",
+      "first": "SARAH",
+      "middle_initial": "F",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "7479115114",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "J18.9",
+    "poa": "Y"
+   },
+   "other_diagnoses": [
+    {
+     "code": "F17.210",
+     "poa": "Y"
+    },
+    {
+     "code": "I10",
+     "poa": "Y"
+    },
+    {
+     "code": "E78.5",
+     "poa": "Y"
+    },
+    {
+     "code": "K21.9",
+     "poa": "Y"
+    },
+    {
+     "code": "D64.9",
+     "poa": "Y"
+    }
+   ],
+   "admitting_diagnosis": "R05.9",
+   "pps_code": "195",
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1501989424",
+    "last": "HALL",
+    "first": "AVA"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "confidence": {
+   "billing_provider.name": "high",
+   "billing_provider.address.line1": "high",
+   "billing_provider.address.city": "high",
+   "billing_provider.address.state": "high",
+   "billing_provider.address.zip": "high",
+   "billing_provider.phone": "high",
+   "billing_provider.npi": "high",
+   "patient_control_number": "high",
+   "medical_record_number": "high",
+   "type_of_bill": "high",
+   "federal_tax_id": "high",
+   "statement_period.from": "high",
+   "statement_period.through": "high",
+   "patient.name.last": "high",
+   "patient.name.first": "high",
+   "patient.name.middle_initial": "high",
+   "patient.name.suffix": "high",
+   "patient.address.line1": "high",
+   "patient.address.city": "high",
+   "patient.address.state": "high",
+   "patient.address.zip": "high",
+   "patient.date_of_birth": "high",
+   "patient.sex": "high",
+   "admission.date": "high",
+   "admission.hour": "high",
+   "admission.type": "high",
+   "admission.point_of_origin": "high",
+   "discharge_hour": "high",
+   "patient_discharge_status": "high",
+   "value_codes[0].code": "high",
+   "value_codes[0].amount": "high",
+   "service_lines[0].line_number": "high",
+   "service_lines[0].revenue_code": "high",
+   "service_lines[0].hcpcs": "high",
+   "service_lines[0].modifiers": "high",
+   "service_lines[0].rate": "high",
+   "service_lines[0].service_date": "high",
+   "service_lines[0].units": "high",
+   "service_lines[0].total_charges": "medium",
+   "service_lines[0].non_covered_charges": "high",
+   "service_lines[1].line_number": "high",
+   "service_lines[1].revenue_code": "high",
+   "service_lines[1].hcpcs": "high",
+   "service_lines[1].modifiers": "high",
+   "service_lines[1].rate": "high",
+   "service_lines[1].service_date": "high",
+   "service_lines[1].units": "high",
+   "service_lines[1].total_charges": "medium",
+   "service_lines[1].non_covered_charges": "high",
+   "service_lines[2].line_number": "high",
+   "service_lines[2].revenue_code": "high",
+   "service_lines[2].hcpcs": "high",
+   "service_lines[2].modifiers": "high",
+   "service_lines[2].rate": "high",
+   "service_lines[2].service_date": "high",
+   "service_lines[2].units": "high",
+   "service_lines[2].total_charges": "medium",
+   "service_lines[2].non_covered_charges": "high",
+   "service_lines[3].line_number": "high",
+   "service_lines[3].revenue_code": "high",
+   "service_lines[3].hcpcs": "high",
+   "service_lines[3].modifiers": "high",
+   "service_lines[3].rate": "high",
+   "service_lines[3].service_date": "high",
+   "service_lines[3].units": "high",
+   "service_lines[3].total_charges": "medium",
+   "service_lines[3].non_covered_charges": "high",
+   "service_lines[4].line_number": "high",
+   "service_lines[4].revenue_code": "high",
+   "service_lines[4].hcpcs": "high",
+   "service_lines[4].modifiers": "high",
+   "service_lines[4].rate": "high",
+   "service_lines[4].service_date": "high",
+   "service_lines[4].units": "high",
+   "service_lines[4].total_charges": "medium",
+   "service_lines[4].non_covered_charges": "high",
+   "service_lines[5].line_number": "high",
+   "service_lines[5].revenue_code": "high",
+   "service_lines[5].hcpcs": "high",
+   "service_lines[5].modifiers": "high",
+   "service_lines[5].rate": "high",
+   "service_lines[5].service_date": "high",
+   "service_lines[5].units": "high",
+   "service_lines[5].total_charges": "medium",
+   "service_lines[5].non_covered_charges": "high",
+   "service_lines[6].line_number": "high",
+   "service_lines[6].revenue_code": "high",
+   "service_lines[6].hcpcs": "high",
+   "service_lines[6].modifiers": "high",
+   "service_lines[6].rate": "high",
+   "service_lines[6].service_date": "high",
+   "service_lines[6].units": "high",
+   "service_lines[6].total_charges": "medium",
+   "service_lines[6].non_covered_charges": "high",
+   "service_lines[7].line_number": "high",
+   "service_lines[7].revenue_code": "high",
+   "service_lines[7].hcpcs": "high",
+   "service_lines[7].modifiers": "high",
+   "service_lines[7].rate": "high",
+   "service_lines[7].service_date": "high",
+   "service_lines[7].units": "high",
+   "service_lines[7].total_charges": "medium",
+   "service_lines[7].non_covered_charges": "high",
+   "service_lines[8].line_number": "high",
+   "service_lines[8].revenue_code": "high",
+   "service_lines[8].hcpcs": "high",
+   "service_lines[8].modifiers": "high",
+   "service_lines[8].rate": "high",
+   "service_lines[8].service_date": "high",
+   "service_lines[8].units": "high",
+   "service_lines[8].total_charges": "medium",
+   "service_lines[8].non_covered_charges": "high",
+   "service_lines[9].line_number": "high",
+   "service_lines[9].revenue_code": "high",
+   "service_lines[9].hcpcs": "high",
+   "service_lines[9].modifiers": "high",
+   "service_lines[9].rate": "high",
+   "service_lines[9].service_date": "high",
+   "service_lines[9].units": "high",
+   "service_lines[9].total_charges": "medium",
+   "service_lines[9].non_covered_charges": "high",
+   "service_lines[10].line_number": "high",
+   "service_lines[10].revenue_code": "high",
+   "service_lines[10].hcpcs": "high",
+   "service_lines[10].modifiers": "high",
+   "service_lines[10].rate": "high",
+   "service_lines[10].service_date": "high",
+   "service_lines[10].units": "high",
+   "service_lines[10].total_charges": "medium",
+   "service_lines[10].non_covered_charges": "high",
+   "total_charges": "medium",
+   "total_non_covered_charges": "high",
+   "payers[0].name": "high",
+   "payers[0].health_plan_id": "high",
+   "payers[0].prior_payments": "high",
+   "insureds[0].name.last": "high",
+   "insureds[0].name.first": "high",
+   "insureds[0].name.middle_initial": "high",
+   "insureds[0].name.suffix": "high",
+   "insureds[0].relationship_code": "high",
+   "insureds[0].unique_id": "high",
+   "insureds[0].group_name": "high",
+   "insureds[0].group_number": "high",
+   "principal_diagnosis.code": "high",
+   "principal_diagnosis.poa": "high",
+   "other_diagnoses[0].code": "high",
+   "other_diagnoses[0].poa": "high",
+   "other_diagnoses[1].code": "high",
+   "other_diagnoses[1].poa": "high",
+   "other_diagnoses[2].code": "high",
+   "other_diagnoses[2].poa": "high",
+   "other_diagnoses[3].code": "high",
+   "other_diagnoses[3].poa": "high",
+   "other_diagnoses[4].code": "high",
+   "other_diagnoses[4].poa": "high",
+   "admitting_diagnosis": "high",
+   "pps_code": "high",
+   "principal_procedure": "high",
+   "other_procedures": "high",
+   "attending_provider.npi": "high",
+   "attending_provider.last": "high",
+   "attending_provider.first": "high",
+   "operating_provider": "high",
+   "other_providers": "high"
+  },
+  "review_items": [
+   {
+    "kind": "reading doubt",
+    "confidence": "medium",
+    "reason": "changed by the re-read: the first reading was total_charges = 30542.8, service_lines[0].total_charges = 12770.0, service_lines[1].total_charges = 6519.84, service_lines[2].total_charges = 638.5, service_lines[3].total_charges = 2237.67, service_lines[4].total_charges = 858.5, service_lines[5].total_charges = 412.74, service_lines[6].total_charges = 933.98, service_lines[7].total_charges = 1068.9, service_lines[8].total_charges = 1928.8, service_lines[9].total_charges = 2598.87, service_lines[10].total_charges = 555.0",
+    "paths": [
+     "service_lines[0].total_charges",
+     "service_lines[1].total_charges",
+     "service_lines[2].total_charges",
+     "service_lines[3].total_charges",
+     "service_lines[4].total_charges",
+     "service_lines[5].total_charges",
+     "service_lines[6].total_charges",
+     "service_lines[7].total_charges",
+     "service_lines[8].total_charges",
+     "service_lines[9].total_charges",
+     "service_lines[10].total_charges",
+     "total_charges"
+    ],
+    "values": {
+     "service_lines[0].total_charges": 12770.0,
+     "service_lines[1].total_charges": 6519.84,
+     "service_lines[2].total_charges": 638.5,
+     "service_lines[3].total_charges": 2237.67,
+     "service_lines[4].total_charges": 858.5,
+     "service_lines[5].total_charges": 412.74,
+     "service_lines[6].total_charges": 933.98,
+     "service_lines[7].total_charges": 1088.9,
+     "service_lines[8].total_charges": 1928.8,
+     "service_lines[9].total_charges": 2598.87,
+     "service_lines[10].total_charges": 555.0,
+     "total_charges": 30542.8
+    },
+    "other_reading": {}
+   }
+  ],
+  "cost": 0.2956
+ },
+ "form_reason": "page 1 looks like a UB-04 (similarity 0.84 with a UB-04, 0.31 with a CMS-1500)",
+ "first_reading": {
+  "claim": {
+   "billing_provider": {
+    "name": "WESTSIDE HEALTH SYSTEM",
+    "address": {
+     "line1": "3336 MEDICAL CENTER DR",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "phone": "(704) 555-0111",
+    "npi": "2853876920"
+   },
+   "patient_control_number": "86409612398",
+   "medical_record_number": "M373808039",
+   "type_of_bill": "0111",
+   "federal_tax_id": "47-4181565",
+   "statement_period": {
+    "from": "2026-05-11",
+    "through": "2026-05-16"
+   },
+   "patient": {
+    "name": {
+     "last": "SMITH",
+     "first": "SARAH",
+     "middle_initial": "F",
+     "suffix": null
+    },
+    "address": {
+     "line1": "6786 LINCOLN PL APT 44",
+     "city": "CHARLOTTE",
+     "state": "NC",
+     "zip": "28205"
+    },
+    "date_of_birth": "1962-11-11",
+    "sex": "F"
+   },
+   "admission": {
+    "date": "2026-05-11",
+    "hour": "01",
+    "type": "1",
+    "point_of_origin": "1"
+   },
+   "discharge_hour": "19",
+   "patient_discharge_status": "01",
+   "value_codes": [
+    {
+     "code": "80",
+     "amount": 5.0
+    }
+   ],
+   "service_lines": [
+    {
+     "line_number": 1,
+     "revenue_code": "0120",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": 2554.0,
+     "service_date": null,
+     "units": 5.0,
+     "total_charges": 12770.0,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 2,
+     "revenue_code": "0250",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 51.0,
+     "total_charges": 6519.84,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 3,
+     "revenue_code": "0258",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 638.5,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 4,
+     "revenue_code": "0270",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 23.0,
+     "total_charges": 2237.67,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 5,
+     "revenue_code": "0301",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 10.0,
+     "total_charges": 858.5,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 6,
+     "revenue_code": "0305",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 412.74,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 7,
+     "revenue_code": "0324",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 2.0,
+     "total_charges": 933.98,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 8,
+     "revenue_code": "0402",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 1068.9,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 9,
+     "revenue_code": "0410",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 16.0,
+     "total_charges": 1928.8,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 10,
+     "revenue_code": "0450",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 1.0,
+     "total_charges": 2598.87,
+     "non_covered_charges": null
+    },
+    {
+     "line_number": 11,
+     "revenue_code": "0730",
+     "hcpcs": null,
+     "modifiers": [],
+     "rate": null,
+     "service_date": null,
+     "units": 3.0,
+     "total_charges": 555.0,
+     "non_covered_charges": null
+    }
+   ],
+   "total_charges": 30542.8,
+   "total_non_covered_charges": null,
+   "payers": [
+    {
+     "name": "HEALTHY BLUE",
+     "health_plan_id": "36498",
+     "prior_payments": null
+    }
+   ],
+   "insureds": [
+    {
+     "name": {
+      "last": "SMITH",
+      "first": "SARAH",
+      "middle_initial": "F",
+      "suffix": null
+     },
+     "relationship_code": "18",
+     "unique_id": "7479115114",
+     "group_name": null,
+     "group_number": null
+    }
+   ],
+   "principal_diagnosis": {
+    "code": "J18.9",
+    "poa": "Y"
+   },
+   "other_diagnoses": [
+    {
+     "code": "F17.210",
+     "poa": "Y"
+    },
+    {
+     "code": "I10",
+     "poa": "Y"
+    },
+    {
+     "code": "E78.5",
+     "poa": "Y"
+    },
+    {
+     "code": "K21.9",
+     "poa": "Y"
+    },
+    {
+     "code": "D64.9",
+     "poa": "Y"
+    }
+   ],
+   "admitting_diagnosis": "R05.9",
+   "pps_code": "195",
+   "principal_procedure": null,
+   "other_procedures": [],
+   "attending_provider": {
+    "npi": "1501989424",
+    "last": "HALL",
+    "first": "AVA"
+   },
+   "operating_provider": null,
+   "other_providers": []
+  },
+  "error": null,
+  "flags": [
+   {
+    "rule": "total",
+    "paths": [
+     "total_charges",
+     "service_lines[0].total_charges",
+     "service_lines[1].total_charges",
+     "service_lines[2].total_charges",
+     "service_lines[3].total_charges",
+     "service_lines[4].total_charges",
+     "service_lines[5].total_charges",
+     "service_lines[6].total_charges",
+     "service_lines[7].total_charges",
+     "service_lines[8].total_charges",
+     "service_lines[9].total_charges",
+     "service_lines[10].total_charges"
+    ],
+    "message": "line charges add up to 30522.80, but the total is 30542.80"
+   }
+  ]
+ },
+ "reread": {
+  "error": null,
+  "outcomes": [
+   {
+    "rule": "total",
+    "paths": [
+     "total_charges",
+     "service_lines[0].total_charges",
+     "service_lines[1].total_charges",
+     "service_lines[2].total_charges",
+     "service_lines[3].total_charges",
+     "service_lines[4].total_charges",
+     "service_lines[5].total_charges",
+     "service_lines[6].total_charges",
+     "service_lines[7].total_charges",
+     "service_lines[8].total_charges",
+     "service_lines[9].total_charges",
+     "service_lines[10].total_charges"
+    ],
+    "status": "changed"
+   }
+  ]
+ },
+ "evidence": {
+  "kind": "second reading",
+  "error": null
+ },
+ "replies": [
+  "5d1a855646b9",
+  "58b389f59a53",
+  "1e4c355e8b77",
+  "2129e5774404",
+  "e45502b71398",
+  "7c8d9df6b73e"
+ ],
+ "paid_now": 6,
+ "seconds": 37.78,
+ "time": "2026-12-17T19:35:31"
+}
