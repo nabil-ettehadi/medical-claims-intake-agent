@@ -10,11 +10,11 @@ import json
 
 import pytest
 
-from intake import schema
 from generator.dataset import load_config
+from intake import schema
+from intake.claim_paths import flatten
 from intake.config import GROUND_TRUTH_DIR, REPO_ROOT
 from intake.schema import Cms1500Claim, load_answer_key
-from intake.evaluate import flatten
 
 CMS1500_IDS = sorted(
     p.stem for p in GROUND_TRUTH_DIR.glob("claim_*.json")
@@ -52,7 +52,7 @@ def test_schema_stays_within_api_limits():
     """The API rejects structured-output schemas with >16 union fields or >24 optional ones."""
     from anthropic import transform_schema
 
-    from intake.step2_schema import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS, count_limited_fields
+    from evals.step2_schema import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS, count_limited_fields
 
     unions, optionals = count_limited_fields(transform_schema(Cms1500Claim))
     assert len(unions) <= MAX_UNION_FIELDS, unions
@@ -76,8 +76,8 @@ def test_checkbox_rejects_a_value_the_form_does_not_offer():
 
 def test_raw_schema_stays_within_api_limits():
     """The raw schema (what the LLM model fills in) is what is actually sent to the API."""
+    from evals.step2_schema import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS, count_limited_fields
     from intake.extractor import RAW_JSON_SCHEMA
-    from intake.step2_schema import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS, count_limited_fields
 
     unions, optionals = count_limited_fields(RAW_JSON_SCHEMA)
     assert len(unions) <= MAX_UNION_FIELDS, unions

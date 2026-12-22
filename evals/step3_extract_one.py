@@ -1,9 +1,9 @@
 """Step 3: extract ONE claim and compare it with the answer key, value by value.
 
 Run from the repo root:
-    python -m intake.step3_extract_one                       # claim_0006, default view and effort
-    python -m intake.step3_extract_one claim_0038            # the 2-page claim
-    python -m intake.step3_extract_one claim_0038 --effort high --mismatches-only
+    python -m evals.step3_extract_one                       # claim_0006, default view and effort
+    python -m evals.step3_extract_one claim_0038            # the 2-page claim
+    python -m evals.step3_extract_one claim_0038 --effort high --mismatches-only
 
 Cost: one API call, roughly $0.05-0.15 depending on the claim and effort.
 
@@ -23,12 +23,12 @@ import json
 import sys
 from dataclasses import asdict
 
+from evals.evaluate import score_claim
 from intake.config import DEFAULT_EFFORT, DEFAULT_VIEW, MODEL, MODELS, OUTPUT_DIR, check_is_dev_claim
 from intake.extractor import extract_claim
 from intake.llm import get_client
 from intake.pdf_views import VIEWS
 from intake.schema import load_answer_key
-from intake.evaluate import score_claim
 
 # =============================================================================
 # 1. Comparing the extraction with the answer key

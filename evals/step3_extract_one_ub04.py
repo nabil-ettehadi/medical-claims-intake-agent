@@ -1,8 +1,8 @@
 """Step 3 for the UB-04: extract claims and compare them with the answer key, value by value.
 
 Run from the repo root:
-    python -m intake.step3_extract_one_ub04 claim_0053                    # default model, view and effort
-    python -m intake.step3_extract_one_ub04 claim_0053 claim_0211 --mismatches-only
+    python -m evals.step3_extract_one_ub04 claim_0053                    # default model, view and effort
+    python -m evals.step3_extract_one_ub04 claim_0053 claim_0211 --mismatches-only
 
 Cost: two API calls per claim (header boxes, service lines), side by side.
 
@@ -22,14 +22,14 @@ import json
 import sys
 from dataclasses import asdict
 
+from evals.evaluate import score_claim
+from evals.step3_extract_one import short
 from intake.config import DEFAULT_EFFORT, DEFAULT_VIEW, MODEL, MODELS, OUTPUT_DIR, check_is_dev_claim
-from intake.evaluate import score_claim
 from intake.extractor_ub04 import Ub04ExtractionResult, extract_ub04_claim
 from intake.llm import get_client
 from intake.normalize_ub04 import printed_as, raw_flat_of
 from intake.pdf_views import VIEWS
 from intake.schema_ub04 import load_ub04_answer_key
-from intake.step3_extract_one import short
 
 OUT_DIR = OUTPUT_DIR / "step3_ub04"
 

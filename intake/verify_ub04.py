@@ -22,9 +22,9 @@ reading found.
 from typing import get_origin
 
 from intake.checks_ub04 import _problem_paths
+from intake.claim_paths import flatten
 from intake.config import MODEL, UB04_EFFORT, pdf_path
 from intake.crops import is_scanned
-from intake.evaluate import flatten
 from intake.form_layout_ub04 import (DIAGNOSIS_SLOTS, HEADER_ZONES, INSURED_ROWS, LINE_CELLS, LINE_COLUMNS,
                                      LINES_PER_PAGE, PAYER_ROWS, PHYSICIAN_ROWS, PROCEDURE_SLOTS, TOTALS_ROW,
                                      VALUE_CODE_SLOTS, line_cell)

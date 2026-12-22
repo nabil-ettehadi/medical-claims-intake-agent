@@ -1,4 +1,4 @@
-"""Tests for intake/step4_run_eval_ub04.py, with a fake client: no API calls.
+"""Tests for evals/step4_run_eval_ub04.py, with a fake client: no API calls.
 
 Each claim's two calls go to the fake of tests/test_extractor_ub04.py, which
 answers like a flawless reader, or with the misreadings, stop reasons and API
@@ -12,7 +12,7 @@ from types import SimpleNamespace
 import anthropic
 import pytest
 
-from intake import step4_run_eval, step4_run_eval_ub04 as s4u
+from evals import step4_run_eval, step4_run_eval_ub04 as s4u
 from intake.config import MODEL, dev_ub04_claim_ids, has_text_layer, manifest, pdf_path
 from intake.extractor_ub04 import CALLS
 from intake.llm import cost_in_dollars

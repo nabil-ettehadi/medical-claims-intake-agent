@@ -18,8 +18,8 @@ import numpy as np
 import pytest
 from PIL import Image, ImageOps
 
-from intake import (extractor, form_layout, pdf_views, reread, step4_run_eval, step5_run_checks, step6_run_reread,
-                    step7_run_review)
+from evals import step4_run_eval, step5_run_checks, step6_run_reread, step7_run_review
+from intake import extractor, form_layout, pdf_views, reread
 from intake.config import DEFAULT_EFFORT, MODEL, dev_cms1500_claim_ids, pdf_path
 from intake.crops import is_scanned
 from intake.form_layout import BOX24_COLUMNS, LINES_PER_PAGE

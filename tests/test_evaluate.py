@@ -17,19 +17,19 @@ import anthropic
 import httpx2
 import pytest
 
-from intake.config import GROUND_TRUTH_DIR, MODEL, dev_cms1500_claim_ids, ground_truth_path, has_text_layer, pdf_path
-from intake.evaluate import (
+from evals.evaluate import (
     MISSING, blank_reader_baseline, breakdown, compare_runs, field_group, field_type, flatten,
     printed_value, score_claim,
 )
-from intake.pdf_views import content_blocks, read_pdf_bytes, to_base64
-from intake.schema import load_answer_key
-from intake.extractor import extract_claim
-from intake.llm import cost_in_dollars
-from intake.step4_run_eval import (
+from evals.step4_run_eval import (
     build_report, check_comparable, choose, claims_for, cmd_compare, git_commit, load_run, run_one, run_setup,
     run_summary, summary_markdown,
 )
+from intake.config import GROUND_TRUTH_DIR, MODEL, dev_cms1500_claim_ids, ground_truth_path, has_text_layer, pdf_path
+from intake.extractor import extract_claim
+from intake.llm import cost_in_dollars
+from intake.pdf_views import content_blocks, read_pdf_bytes, to_base64
+from intake.schema import load_answer_key
 from tests.test_normalize import printed_as_on_form
 
 CMS1500_IDS = sorted(
@@ -281,7 +281,7 @@ def test_the_whole_claim_is_timed_not_just_the_api_call(tmp_path):
 
 def test_the_summary_chooses_the_cheapest_of_equally_accurate_runs(tmp_path, monkeypatch):
     claims = ["claim_0006", "claim_0038"]
-    monkeypatch.setattr("intake.step4_run_eval.dev_cms1500_claim_ids", lambda: claims)
+    monkeypatch.setattr("evals.step4_run_eval.dev_cms1500_claim_ids", lambda: claims)
     rows = []
     for name, model in (("opus_pdf_medium", "claude-opus-5-5"), ("haiku_pdf_medium", "claude-haiku-5-5")):
         setup = new_run(tmp_path / name, model)
@@ -299,7 +299,7 @@ def test_the_summary_chooses_the_cheapest_of_equally_accurate_runs(tmp_path, mon
 
 def test_nothing_is_chosen_while_a_run_is_incomplete_and_no_model_drops_out_silently(tmp_path, monkeypatch):
     claims = ["claim_0006", "claim_0038"]
-    monkeypatch.setattr("intake.step4_run_eval.dev_cms1500_claim_ids", lambda: claims)
+    monkeypatch.setattr("evals.step4_run_eval.dev_cms1500_claim_ids", lambda: claims)
     rows = []
     for name, model, client in (("opus_pdf_medium", "claude-opus-5-5", FakeClient(claims)),
                                 ("haiku_pdf_medium", "claude-haiku-5-5", FakeClient(claims, stop_reason="max_tokens"))):
@@ -316,7 +316,7 @@ def test_nothing_is_chosen_while_a_run_is_incomplete_and_no_model_drops_out_sile
 
 
 def test_compare_refuses_two_runs_with_no_claim_in_common(tmp_path, monkeypatch):
-    monkeypatch.setattr("intake.step4_run_eval.STEP4_DIR", tmp_path)
+    monkeypatch.setattr("evals.step4_run_eval.STEP4_DIR", tmp_path)
     for name, stop_reason in (("ok_run", "end_turn"), ("cut_off_run", "max_tokens")):
         setup = new_run(tmp_path / name)
         run_one(FakeClient(["claim_0006"], stop_reason=stop_reason), "claim_0006", setup, tmp_path / name)
@@ -339,7 +339,7 @@ def test_the_model_is_chosen_on_pooled_accuracy_not_on_one_lucky_run(monkeypatch
         row("claude-opus-5-5", "c", 100, 0.06),         # never wrong
         row("claude-opus-5-5", "d", 100, 0.05),
     ]
-    monkeypatch.setattr("intake.step4_run_eval.dev_cms1500_claim_ids", lambda: ["claim_0006", "claim_0038"])
+    monkeypatch.setattr("evals.step4_run_eval.dev_cms1500_claim_ids", lambda: ["claim_0006", "claim_0038"])
     best, _ = choose(rows)
     assert (best["model"], best["run"]) == ("claude-opus-5-5", "d")  # best model, then its cheapest run
 
@@ -415,7 +415,7 @@ def test_a_run_that_cannot_read_scans_is_never_chosen(monkeypatch):
                 "printed_values_total": 50 * extracted, "value_accuracy": 1.0, "perfect_claims": extracted,
                 "invented_values": 0, "avg_cost": cost, "avg_latency_s": 5.0, "_errors": Counter()}
 
-    monkeypatch.setattr("intake.step4_run_eval.dev_cms1500_claim_ids", lambda: ["claim_0006", "claim_0252"])
+    monkeypatch.setattr("evals.step4_run_eval.dev_cms1500_claim_ids", lambda: ["claim_0006", "claim_0252"])
     # layout: cheaper and perfect on the digital claim, but it cannot read the fax, so it has no row for all claims
     best, _ = choose([row("layout", "digital", 1, 0.01), row("image", "digital", 1, 0.05), row("image", "all", 2, 0.05)])
     assert best["view"] == "image"

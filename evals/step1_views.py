@@ -1,8 +1,8 @@
 """Step 1a: look at a claim the way a model would see it. No API calls, free.
 
 Run from the repo root:
-    python -m intake.step1_views                          # the two default claims
-    python -m intake.step1_views claim_0094 claim_0170     # any dev claims
+    python -m evals.step1_views                          # the two default claims
+    python -m evals.step1_views claim_0094 claim_0170     # any dev claims
 
 For each claim it writes to outputs/step1/<claim_id>/:
     plain_p1.txt    text, plain mode     (one file per page: _p1, _p2, ...)

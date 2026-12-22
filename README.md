@@ -201,15 +201,15 @@ review sheet in `folder`, with a close-up of each box to check.
 python -m pytest -q                      # 7,000+ tests
 ```
 
-**Run the evaluations.** The `intake/step*.py` scripts build and measure each part on the dev claims, and
-`intake/final_eval.py` runs the final evaluation. The commands that call the API say so in the script's
+**Run the evaluations.** The `evals/step*.py` scripts build and measure each part on the dev claims, and
+`evals/final_eval.py` runs the final evaluation. The commands that call the API say so in the script's
 description. The replies of the LLM model are not in the repository, so steps 5 to 7 need the Step 4 runs
 first (about $48 for all of them). The final evaluation costs about $26 and does not need them:
 
 ```bash
-python -m intake.x12_run_dev             # the 837 route on the dev claims (free)
-python -m intake.final_eval run          # the whole agent on the eval claims (COSTS MONEY)
-python -m intake.final_eval report       # writes results/final_eval.md (free, after the run)
+python -m evals.x12_run_dev              # the 837 route on the dev claims (free)
+python -m evals.final_eval run           # the whole agent on the eval claims (COSTS MONEY)
+python -m evals.final_eval report        # writes results/final_eval.md (free, after the run)
 ```
 
 ## Repository layout
@@ -227,6 +227,7 @@ intake/                     <- the agent
   review.py                 <- 6. decide
   x12_reader.py             <- the reader of X12 837 files
   config.py, llm.py         <- the model, its settings and prices; the API client
+evals/                      <- the measurements: never imported by the agent
   evaluate.py, step*.py     <- the scorer, and one script per development step
   final_eval.py             <- the final evaluation
 results/                    <- every measurement, as a report

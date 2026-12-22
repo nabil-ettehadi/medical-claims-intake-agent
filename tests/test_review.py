@@ -303,7 +303,7 @@ def test_box_of():
 
 
 def test_a_saved_second_reading_replays_to_the_same_evidence():
-    from intake.step7_run_review import ReplayClient
+    from evals.step7_run_review import ReplayClient
     evidence, _ = second(TWO_PAGE_SCAN)
     saved = {"served_model": evidence.served_model, "input_tokens": evidence.input_tokens,
              "output_tokens": evidence.output_tokens, "answers": evidence.answers, "error": None}

@@ -27,9 +27,9 @@ from pydantic import BaseModel, ValidationError
 from pypdf import PdfReader
 
 from intake.checks import _problem_paths, touches
+from intake.claim_paths import align, flatten
 from intake.config import DEFAULT_EFFORT, MODEL, pdf_path
 from intake.crops import is_scanned
-from intake.evaluate import align, flatten
 from intake.form_layout import (BILLING_NPI, BILLING_PHONE, BLOCKS, CHARGE_CENTS_X, CHECKBOXES, DIAGNOSIS_SLOTS,
                                 FACILITY_NPI, LINES_PER_PAGE, MONEY_ZONES, VALUE_ZONES, Region, box24_cell)
 from intake.llm import cost_in_dollars

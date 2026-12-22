@@ -69,7 +69,7 @@ CALLS = {
 # The raw schemas in the form the API receives them, computed once when the module is imported.
 RAW_JSON_SCHEMAS = {call: api_schema(model) for call, (model, _) in CALLS.items()}
 
-# The API errors on which a runner stops (step4_run_eval.run_one): the request or the key is
+# The API errors on which a runner stops (run_one in evals/step4_run_eval.py): the request or the key is
 # wrong, so every claim would fail the same way. A runner retries any other API error.
 STOPPING_ERRORS = (anthropic.BadRequestError, anthropic.AuthenticationError,
                    anthropic.PermissionDeniedError, anthropic.NotFoundError)

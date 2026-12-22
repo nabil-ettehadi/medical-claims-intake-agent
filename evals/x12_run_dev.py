@@ -1,6 +1,6 @@
 """The 837 route on the dev set: every dev claim's 837 file through the front door. Free: no LLM model.
 
-    python -m intake.x12_run_dev      # results/x12_dev_837.md; review sheets in outputs/x12_dev/
+    python -m evals.x12_run_dev      # results/x12_dev_837.md; review sheets in outputs/x12_dev/
 
 Every claim of the dataset also comes as an 837 file (data/x12/claim_NNNN.837), with an answer key
 (claim_NNNN.json): the values a correct reading of the file gives, and the planted issues the file
@@ -25,16 +25,16 @@ from collections import Counter
 from datetime import datetime
 from pathlib import Path
 
+from evals.evaluate import flatten
+from evals.step4_run_eval import RESULTS_DIR
 from intake.checks import run_checks, touches
 from intake.checks_ub04 import run_ub04_checks
 from intake.config import OUTPUT_DIR, REPO_ROOT, dev_claim_ids
-from intake.evaluate import flatten
 from intake.front_door import process_file
 from intake.pipeline import to_json
 from intake.review import ACCEPT, FILE_PROBLEM
 from intake.schema import Cms1500Claim
 from intake.schema_ub04 import Ub04Claim
-from intake.step4_run_eval import RESULTS_DIR
 
 X12_DIR = REPO_ROOT / "data" / "x12"
 SHEETS_DIR = OUTPUT_DIR / "x12_dev" / "review_sheets"
@@ -186,7 +186,7 @@ def main() -> None:
     lines = [
         "# The 837 route on the dev set",
         "",
-        f"Run on {datetime.now():%Y-%m-%d} with `python -m intake.x12_run_dev` (free: code only, no LLM model).",
+        f"Run on {datetime.now():%Y-%m-%d} with `python -m evals.x12_run_dev` (free: code only, no LLM model).",
         f"Every dev claim's 837 file ({n['837P files']} 837P, {n['837I files']} 837I) taken through the front "
         "door (`intake/front_door.py`): read by `intake/x12_reader.py`, checked by the same checks as a paper "
         "form (Step 5), and decided by `review.review_electronic_claim`.",

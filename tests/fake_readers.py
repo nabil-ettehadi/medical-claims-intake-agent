@@ -1,4 +1,4 @@
-"""Fake clients for dry runs of the final evaluation (intake/final_eval.py). No API call.
+"""Fake clients for dry runs of the final evaluation (evals/final_eval.py). No API call.
 
 Each one answers the requests of ONE claim (final_eval.run asks connect(claim_id) for a client), with
 real SDK reply objects (BetaMessage), so its replies go through the same code as real ones: saved by

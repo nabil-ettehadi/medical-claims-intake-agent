@@ -15,8 +15,8 @@ import pytest
 
 from generator.render.common import fmt_mmddyy, fmt_mmddyyyy, name_lfm, nodot, split_money
 from generator.render.ub04 import _hcpcs_text
+from intake.claim_paths import flatten
 from intake.config import dev_ub04_claim_ids, ground_truth_path
-from intake.evaluate import flatten
 from intake.normalize import ConversionError
 from intake.normalize_ub04 import printed_as, raw_flat_of, raw_sources, split_hcpcs_rate, to_ub04_claim
 from intake.raw_schema_ub04 import RawUb04Claim

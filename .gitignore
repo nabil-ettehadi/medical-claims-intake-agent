@@ -18,5 +18,5 @@ Thumbs.db
 # Secrets: the Claude API key lives here (copy .env.example to .env)
 .env
 
-# Outputs written by the intake scripts (regenerate by re-running them)
+# Outputs written by the agent and the evaluation scripts (regenerate by re-running them)
 outputs/

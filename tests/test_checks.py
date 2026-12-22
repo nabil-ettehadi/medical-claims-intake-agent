@@ -9,11 +9,11 @@ import json
 
 import pytest
 
+from evals.step5_run_checks import final_path, plausible_swaps
 from intake.checks import CHECKS, STATES, Flag, run_checks, touches, valid_npi
 from intake.config import dev_cms1500_claim_ids, ground_truth_path, manifest
 from intake.normalize import Problem
 from intake.schema import Cms1500Claim, load_answer_key
-from intake.step5_run_checks import final_path, plausible_swaps
 from intake.zip_prefixes import EXCEPTIONS, PREFIX_STATES, RANGES, states_for_zip
 
 CLEAN = "claim_0006"     # commercial, patient is the insured, 3 lines, 3 diagnoses, no planted issue

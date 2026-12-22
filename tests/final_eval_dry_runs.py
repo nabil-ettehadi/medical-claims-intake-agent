@@ -1,4 +1,4 @@
-"""Dry runs of the final evaluation (intake/final_eval.py) with fake clients: no API call, no cost.
+"""Dry runs of the final evaluation (evals/final_eval.py) with fake clients: no API call, no cost.
 
     python -m tests.final_eval_dry_runs perfect FOLDER   # D2: a perfect reader, every dev claim
     python -m tests.final_eval_dry_runs faulty FOLDER    # D3: planted misreadings, some no safeguard can see
@@ -16,7 +16,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from intake import final_eval, step6_run_reread, step7_run_review, step7_run_review_ub04
+from evals import final_eval, step6_run_reread, step7_run_review, step7_run_review_ub04
+from evals.step5_run_checks_ub04 import chosen_run_name
 from intake.checks import run_checks
 from intake.checks_ub04 import run_ub04_checks
 from intake.config import dev_claim_ids, manifest
@@ -27,7 +28,6 @@ from intake.reread_ub04 import SYSTEM_PROMPT as REREAD_UB04_PROMPT
 from intake.review import ACCEPT, AUDIT, REVIEW
 from intake.schema import load_answer_key
 from intake.schema_ub04 import load_ub04_answer_key
-from intake.step5_run_checks_ub04 import chosen_run_name
 from tests.fake_readers import BlankFake, ReaderFake, ReplayFake, printed
 
 ROWS = manifest()

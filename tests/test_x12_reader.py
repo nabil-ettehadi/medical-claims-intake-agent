@@ -13,8 +13,8 @@ import re
 import pytest
 
 from intake.checks import run_checks, touches
+from intake.claim_paths import flatten
 from intake.config import REPO_ROOT, dev_claim_ids
-from intake.evaluate import flatten
 from intake.schema import Cms1500Claim
 from intake.schema_ub04 import Ub04Claim
 from intake.x12_reader import read_837

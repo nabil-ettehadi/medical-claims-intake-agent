@@ -1,7 +1,7 @@
 """Step 2 for the UB-04: the schemas, checked against the answer keys and the API.
 
-    python -m intake.step2_schema_ub04 check   # free: shape and API limits, the dev answer keys, one example
-    python -m intake.step2_schema_ub04 probe   # a few cents: does the API accept both raw schemas?
+    python -m evals.step2_schema_ub04 check   # free: shape and API limits, the dev answer keys, one example
+    python -m evals.step2_schema_ub04 probe   # a few cents: does the API accept both raw schemas?
 
 check
   1. Saves the schemas to outputs/step2_ub04/: the final one, and the two raw
@@ -28,12 +28,12 @@ import time
 
 import anthropic
 
+from evals.step2_schema import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS
+from intake.claim_paths import flatten
 from intake.config import MODELS, OUTPUT_DIR, SERVER_FALLBACK_MODELS, dev_ub04_claim_ids, ground_truth_path
-from intake.evaluate import flatten
 from intake.llm import cost_in_dollars, get_client
 from intake.raw_schema_ub04 import RawUb04Header, RawUb04Lines, api_schema
 from intake.schema_ub04 import Ub04Claim, load_ub04_answer_key
-from intake.step2_schema import MAX_OPTIONAL_FIELDS, MAX_UNION_FIELDS
 
 OUT_DIR = OUTPUT_DIR / "step2_ub04"
 EXAMPLE_CLAIM = "claim_0053"  # a dev inpatient stay: value codes, procedures, an operating physician

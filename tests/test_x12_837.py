@@ -24,7 +24,7 @@ import pytest
 from generator.render.x12_837 import (COBA_IDS, KEY_FIELDS, KNOWN_PAYER_IDS, RULES, amount, answer_key, composite,
                                       made_up_digits, project, seg, split_clinician, write_837, zip_plus_4)
 from generator.reference.geography import MAC_BY_STATE
-from intake.evaluate import flatten
+from intake.claim_paths import flatten
 from intake.schema import Cms1500Claim
 from intake.schema_ub04 import Ub04Claim
 

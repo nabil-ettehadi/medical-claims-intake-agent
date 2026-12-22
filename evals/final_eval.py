@@ -1,10 +1,10 @@
 """The final evaluation: the agent, end to end, on the held-out eval claims.
 
-    python -m intake.final_eval estimate      # what the run will cost, from the dev runs (free)
-    python -m intake.final_eval run --pilot   # the first 3 claims of each group (COSTS MONEY)
-    python -m intake.final_eval run           # every eval claim not done yet (COSTS MONEY)
-    python -m intake.final_eval status        # spent so far, cost and time per claim, errors (free)
-    python -m intake.final_eval report        # results/final_eval.md, with the eval 837 files (free)
+    python -m evals.final_eval estimate      # what the run will cost, from the dev runs (free)
+    python -m evals.final_eval run --pilot   # the first 3 claims of each group (COSTS MONEY)
+    python -m evals.final_eval run           # every eval claim not done yet (COSTS MONEY)
+    python -m evals.final_eval status        # spent so far, cost and time per claim, errors (free)
+    python -m evals.final_eval report        # results/final_eval.md, with the eval 837 files (free)
 
     run --limit 36                  # another spending limit (dollars) than SPEND_LIMIT
     run --replies-from FOLDER       # a new evaluation that starts with the replies saved in FOLDER
@@ -65,13 +65,15 @@ import anthropic
 from anthropic._models import construct_type  # how the SDK builds a reply (anthropic pinned in requirements.txt)
 from anthropic.types.beta import BetaMessage
 
-from intake import (step4_run_eval, step4_run_eval_ub04, step6_run_reread, step6_run_reread_ub04,
-                    step7_run_review, step7_run_review_ub04, verify, verify_ub04, x12_run_dev)
+from evals import (step4_run_eval, step4_run_eval_ub04, step6_run_reread, step6_run_reread_ub04,
+                   step7_run_review, step7_run_review_ub04, x12_run_dev)
+from evals.evaluate import MISSING, score_claim
+from evals.step4_run_eval import RESULTS_DIR, check_setup
+from intake import verify, verify_ub04
 from intake.checks import run_checks, touches
 from intake.checks_ub04 import run_ub04_checks
 from intake.config import (AUDIT_RATE, DEFAULT_EFFORT, DEFAULT_VIEW, MODEL, OUTPUT_DIR, PRICES_PER_MTOK,
                            REPO_ROOT, SPLITS_DIR, UB04_EFFORT, UB04_VIEW, manifest, pdf_path)
-from intake.evaluate import MISSING, score_claim
 from intake.forms import CMS1500, UB04
 from intake.front_door import process_file
 from intake.llm import get_client, request_fingerprint
@@ -79,7 +81,6 @@ from intake.pipeline import to_json
 from intake.review import ACCEPT, AUDIT, REVIEW
 from intake.schema import load_answer_key
 from intake.schema_ub04 import load_ub04_answer_key
-from intake.step4_run_eval import RESULTS_DIR, check_setup
 
 EVAL_DIR = OUTPUT_DIR / "final_eval"
 SPEND_LIMIT = 34.00   # dollars. The estimate is about $28; at most WORKERS claims are still running when
@@ -102,8 +103,8 @@ REJECTED_ERRORS = (anthropic.BadRequestError, anthropic.ContentTooLargeError, an
 # left is a rejected request too; a network down fails every call).
 MAX_FAILED = {REJECTED: 2, CRASHED: 2, API_ERROR: 10}
 # This runner's own files: they grade and keep the replies, and decide nothing about a claim, so they may
-# change during an evaluation. Every other file of intake/ and data/ may not.
-RUNNER_FILES = ("intake/final_eval.py", "intake/x12_run_dev.py")
+# change during an evaluation. Every other file of intake/, evals/ and data/ may not.
+RUNNER_FILES = ("evals/final_eval.py", "evals/x12_run_dev.py")
 
 _print_lock = threading.Lock()  # several threads print progress and log errors; one at a time
 
@@ -158,9 +159,9 @@ def _git(*args: str) -> subprocess.CompletedProcess:
 
 
 def code_changes(since: str | None = None) -> str:
-    """What is not committed in the code and data the agent runs on (intake/ and data/, except
+    """What is not committed in the code and data of the evaluation (intake/, evals/ and data/, except
     RUNNER_FILES), or (with `since`, a commit) what changed there since that commit: '' if nothing."""
-    paths = ["--", "intake", "data", *(f":(exclude){f}" for f in RUNNER_FILES)]
+    paths = ["--", "intake", "evals", "data", *(f":(exclude){f}" for f in RUNNER_FILES)]
     out = _git("diff", "--name-only", since, "HEAD", *paths) if since else _git("status", "--porcelain", *paths)
     if out.returncode != 0:
         return f"git failed: {out.stderr.strip()}"
@@ -426,7 +427,7 @@ def cmd_run(args) -> None:
     # may hit the rate limit, so allow more retries (as in every dev run).
     client = get_client().with_options(max_retries=6)
     run(claim_ids, EVAL_DIR, lambda _claim_id: client, limit=args.limit, replies_from=args.replies_from)
-    print("\nNext: python -m intake.final_eval status")
+    print("\nNext: python -m evals.final_eval status")
 
 
 # =============================================================================
@@ -655,7 +656,7 @@ def report_lines(folder: Path, claim_ids: list[str], title: str, *, x12: dict | 
         f"{settings['started'][:10]}"
         + (f", starting with the {settings['replies_copied']} replies saved by an earlier run of the same setup"
            if settings.get("replies_from") else "")
-        + f". Generated by `python -m intake.final_eval report` on {datetime.now():%Y-%m-%d}.",
+        + f". Generated by `python -m evals.final_eval report` on {datetime.now():%Y-%m-%d}.",
     ]
     if missing:
         lines += ["", f"**Incomplete: {len(missing)} of {len(claim_ids)} claims have no result ("
@@ -768,7 +769,7 @@ def check_report(folder: Path, claim_ids: list[str], allow_missing: bool) -> Non
     missing = [c for c in claim_ids if not (folder / "claims" / f"{c}.json").exists()]
     if missing and not allow_missing:
         raise SystemExit(f"{len(missing)} of {len(claim_ids)} claims have no result yet: run them first "
-                         "(python -m intake.final_eval run). The report covers the whole split; if some claim "
+                         "(python -m evals.final_eval run). The report covers the whole split; if some claim "
                          "can never be run, --allow-missing reports it as missing.")
 
 

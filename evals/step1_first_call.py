@@ -1,9 +1,9 @@
 """Step 1b: ask the LLM model the same questions about a claim, once per view.
 
 Run from the repo root:
-    python -m intake.step1_first_call --count-only      # free: token counts only
-    python -m intake.step1_first_call                   # real calls (well under $1 for both claims)
-    python -m intake.step1_first_call claim_0094 --views pdf image
+    python -m evals.step1_first_call --count-only      # free: token counts only
+    python -m evals.step1_first_call                   # real calls (well under $1 for both claims)
+    python -m evals.step1_first_call claim_0094 --views pdf image
 
 What it does, for each claim:
   A. Counts the input tokens each view costs (the count_tokens endpoint is free).
@@ -21,6 +21,7 @@ import json
 import sys
 import time
 
+from evals.step1_views import DEFAULT_CLAIMS
 from intake.config import (
     MODEL,
     OUTPUT_DIR,
@@ -31,7 +32,6 @@ from intake.config import (
 )
 from intake.llm import cost_in_dollars, get_client
 from intake.pdf_views import VIEWS, content_blocks
-from intake.step1_views import DEFAULT_CLAIMS
 
 ALL_VIEWS = VIEWS
 

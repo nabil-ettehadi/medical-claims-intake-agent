@@ -10,6 +10,7 @@ from types import SimpleNamespace
 import pypdfium2 as pdfium
 import pytest
 
+from evals.step6_run_reread_ub04 import grade, harmed
 from intake import reread_ub04
 from intake.checks import UNREADABLE, Flag
 from intake.checks_ub04 import run_ub04_checks
@@ -23,7 +24,6 @@ from intake.reread import MISSING, FlagOutcome
 from intake.reread_ub04 import (HEADER_ITEMS, LISTS, MONEY_COLUMNS, REMOVED, _target, apply_answers, decide_flag,
                                 filled_raw, plan_items, plan_reread, reread_ub04_claim, value_at)
 from intake.schema_ub04 import load_ub04_answer_key
-from intake.step6_run_reread_ub04 import grade, harmed
 from tests.test_normalize_ub04 import printed_as_on_form
 from tests.test_reread import _moved
 
@@ -776,7 +776,7 @@ def _saved_job(tmp_path, monkeypatch, claim_id: str, first_raw: dict, *, stale_s
     """A Step 6 job for `first_raw`, with its re-read saved the way the runner saves it."""
     from dataclasses import asdict
 
-    from intake import step6_run_reread_ub04 as runner
+    from evals import step6_run_reread_ub04 as runner
     monkeypatch.setattr(runner, "STEP6_UB04_DIR", tmp_path)
     claim, problems, flags = first_reading(first_raw)
     record = {"raw": first_raw, "claim": claim.model_dump(mode="json"), "problems": [asdict(p) for p in problems]}

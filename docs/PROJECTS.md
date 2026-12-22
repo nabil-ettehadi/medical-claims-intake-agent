@@ -226,7 +226,7 @@ printed value right (75 of 75, and 164 of 164) and were accepted, for $0.44 in a
 
 ## Final evaluation on held-out claims
 
-The whole agent ([intake/final_eval.py](../intake/final_eval.py)) ran on the 210 claims of the eval split, with
+The whole agent ([evals/final_eval.py](../evals/final_eval.py)) ran on the 210 claims of the eval split, with
 the setups chosen on the dev split. The random audit is set aside, so that it cannot hide an error.
 
 | Claims | Accepted, dev | Accepted, eval | Wrong values, eval | On accepted claims | Cost per claim | Time per claim |

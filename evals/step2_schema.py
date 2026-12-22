@@ -1,7 +1,7 @@
 """Step 2: check the schema against the answer keys. No API calls, free.
 
 Run from the repo root:
-    python -m intake.step2_schema
+    python -m evals.step2_schema
 
 It does four things:
   1. Saves the schema twice to outputs/step2/: as Pydantic writes it, and as
@@ -18,8 +18,8 @@ import json
 
 from anthropic import transform_schema
 
+from intake.claim_paths import flatten
 from intake.config import OUTPUT_DIR, dev_claim_ids, ground_truth_path
-from intake.evaluate import flatten
 from intake.schema import Cms1500Claim, load_answer_key
 
 EXAMPLE_CLAIM = "claim_0006"
@@ -30,7 +30,7 @@ EXAMPLE_CLAIM = "claim_0006"
 # Comparing two nested JSON objects is easiest when both are flattened into
 # one level of "path -> value" pairs:
 #     {"patient": {"name": {"last": "HUSSAIN"}}}  ->  {"patient.name.last": "HUSSAIN"}
-# flatten() now lives in evaluate.py (Step 4), the module that grades these paths.
+# flatten() lives in intake/claim_paths.py (the agent uses it too); evaluate.py (Step 4) grades these paths.
 
 # =============================================================================
 # 2. Save the schema (as an LLM model would see it) and check the API limits

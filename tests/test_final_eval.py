@@ -1,4 +1,4 @@
-"""Tests for the final evaluation runner (intake/final_eval.py). No API call: fake clients
+"""Tests for the final evaluation runner (evals/final_eval.py). No API call: fake clients
 (tests/fake_readers.py) answer like a perfect reader, a faulty one, or not at all.
 
 What must hold before a paid run: the eval sends exactly the requests chosen on dev; every reply is
@@ -15,10 +15,10 @@ import pytest
 from anthropic._models import construct_type
 from anthropic.types.beta import BetaMessage
 
-from intake import final_eval, x12_run_dev
+from evals import final_eval, x12_run_dev
 from intake.checks import Flag, run_checks
 from intake.checks_ub04 import run_ub04_checks
-from intake.config import AUDIT_RATE, MODEL, dev_claim_ids, manifest
+from intake.config import AUDIT_RATE, MODEL, REPO_ROOT, dev_claim_ids, manifest
 from intake.forms import CMS1500, UB04
 from intake.review import ACCEPT, AUDIT, CLAIM_PROBLEM, READING_DOUBT, REVIEW
 from intake.schema import load_answer_key
@@ -354,9 +354,10 @@ def test_the_runner_files_may_change_and_the_agent_files_may_not(monkeypatch):
     final_eval.code_changes()
     final_eval.code_changes(since="abc1234")
     for args in calls:
-        assert {"intake", "data"} <= set(args)
+        assert {"intake", "evals", "data"} <= set(args)
         assert {f":(exclude){f}" for f in final_eval.RUNNER_FILES} <= set(args)
-    assert set(final_eval.RUNNER_FILES) == {"intake/final_eval.py", "intake/x12_run_dev.py"}
+    assert set(final_eval.RUNNER_FILES) == {"evals/final_eval.py", "evals/x12_run_dev.py"}
+    assert all((REPO_ROOT / path).is_file() for path in final_eval.RUNNER_FILES)
 
 
 def test_the_report_waits_for_every_claim_and_the_code_they_were_run_with(tmp_path, monkeypatch):

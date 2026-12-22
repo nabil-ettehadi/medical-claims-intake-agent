@@ -10,16 +10,16 @@ import json
 
 import pytest
 
+from evals.evaluate import MISSING, ValueResult
+from evals.step5_run_checks_ub04 import (
+    caught_by, chosen_run_name, field_label, filled_rows, final_boxes, item_path, raw_key, unasked_values,
+)
 from intake.checks import Flag
 from intake.checks_ub04 import CHECKS, bill_type, is_inpatient, run_ub04_checks
 from intake.config import dev_ub04_claim_ids, ground_truth_path
-from intake.evaluate import MISSING, ValueResult
 from intake.normalize import Problem
 from intake.schema_ub04 import (
     Diagnosis, OtherPhysician, Physician, Procedure, Ub04Claim, ValueCode, load_ub04_answer_key,
-)
-from intake.step5_run_checks_ub04 import (
-    caught_by, chosen_run_name, field_label, filled_rows, final_boxes, item_path, raw_key, unasked_values,
 )
 
 INPATIENT = "claim_0059"   # 0111, Medicare Part A, a hip replacement (0SRD0J9) with its surgeon, 1 room line

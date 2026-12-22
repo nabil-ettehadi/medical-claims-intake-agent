@@ -15,14 +15,14 @@ import pytest
 from anthropic import transform_schema
 from pydantic import BaseModel, ValidationError
 
+from evals.step2_schema_ub04 import flat_shape_problems, limited_fields, objects_in
 from generator.dataset import load_config
 from intake import schema_ub04
+from intake.claim_paths import flatten
 from intake.config import GROUND_TRUTH_DIR, REPO_ROOT, dev_ub04_claim_ids
-from intake.evaluate import flatten
 from intake.raw_schema_ub04 import RawUb04Header, RawUb04Lines, api_schema
 from intake.schema import _Base
 from intake.schema_ub04 import StatementPeriod, Ub04Claim, load_ub04_answer_key
-from intake.step2_schema_ub04 import flat_shape_problems, limited_fields, objects_in
 
 UB04_IDS = sorted(
     p.stem for p in GROUND_TRUTH_DIR.glob("claim_*.json")

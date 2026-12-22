@@ -13,6 +13,7 @@ from types import SimpleNamespace
 import pypdfium2 as pdfium
 import pytest
 
+from evals.step6_run_reread import grade
 from intake import reread
 from intake.checks import UNREADABLE, Flag, run_checks
 from intake.checks import run_checks as checks_run  # the real checks, when a test replaces run_checks
@@ -26,7 +27,6 @@ from intake.raw_schema import RawCms1500Claim
 from intake.reread import (HEADER_ITEMS, MISSING, _target, decide_flag, get_at, plan_items, plan_reread,
                            reread_claim, set_at)
 from intake.schema import load_answer_key
-from intake.step6_run_reread import grade
 from tests.test_normalize import printed_as_on_form
 
 CLEAN = "claim_0006"        # digital, 1 page, 3 lines, diagnoses L57.0 D49.2 L82.1, no planted issue
@@ -509,7 +509,7 @@ def _saved_job(tmp_path, monkeypatch, first_raw: dict, answer_raw: dict | None =
     """A Step 6 job for `first_raw`, with its re-read saved the way the runner saves it."""
     from dataclasses import asdict
 
-    from intake import step6_run_reread as runner
+    from evals import step6_run_reread as runner
     monkeypatch.setattr(runner, "STEP6_DIR", tmp_path)
     claim, problems, flags = first_reading(first_raw)
     record = {"raw": first_raw, "claim": claim.model_dump(mode="json"), "problems": [asdict(p) for p in problems]}
@@ -558,7 +558,7 @@ def test_a_saved_failure_replays_as_not_re_read(tmp_path, monkeypatch):
 
 
 def test_step7_uses_the_replayed_decision_and_refuses_a_stale_re_read(tmp_path, monkeypatch):
-    from intake import step7_run_review
+    from evals import step7_run_review
     runner, job = _saved_job(tmp_path, monkeypatch, misread(CLEAN, wrong_diagnosis), stale_status="unstable")
     claim, flags, outcomes, cost = step7_run_review.finished(job.run, CLEAN, job.record)
     assert [o.status for o in outcomes] == ["changed"] and flags == [] and cost > 0

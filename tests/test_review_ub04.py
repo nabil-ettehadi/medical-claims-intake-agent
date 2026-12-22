@@ -9,6 +9,9 @@ import json
 import pytest
 
 from generator.render.ub04 import render_ub04
+from evals.evaluate import score_claim
+from evals.step7_run_review import ReplayClient
+from evals.step7_run_review_ub04 import caught, never_flagged
 from intake import pipeline
 from intake.checks import Flag
 from intake.checks_ub04 import run_ub04_checks
@@ -23,9 +26,6 @@ from intake.reread import FlagOutcome, page_count
 from intake.reread_ub04 import HEADER_ITEMS, LISTS, REMOVED, plan_reread
 from intake.review import ACCEPT, CLAIM_PROBLEM, HIGH, LOW, MEDIUM, READING_DOUBT, REVIEW, review_claim
 from intake.schema_ub04 import load_ub04_answer_key
-from intake.evaluate import score_claim
-from intake.step7_run_review import ReplayClient
-from intake.step7_run_review_ub04 import caught, never_flagged
 from intake.verify import SECOND_READING, TEXT_LAYER
 from intake.verify_ub04 import (TOP_BOXES, blank_raw, disagreements, plan_items, plan_second_reading,
                                 read_text_layer, second_reading, text_layer)

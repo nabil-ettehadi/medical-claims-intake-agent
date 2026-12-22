@@ -23,7 +23,7 @@ rate.
 
 import re
 
-from intake.evaluate import flatten
+from intake.claim_paths import flatten
 from intake.normalize import (
     EMPTY_NAME,
     ConversionError,
@@ -219,7 +219,7 @@ def to_ub04_claim(raw: RawUb04Claim) -> tuple[Ub04Claim, list[Problem]]:
 # =============================================================================
 # 3. What the LLM model read for a final value (for error analysis)
 # =============================================================================
-# Like evaluate.printed_value for the CMS-1500: the raw text next to a wrong
+# Like printed_value in evals/evaluate.py for the CMS-1500: the raw text next to a wrong
 # value tells who made the mistake (raw text wrong: the LLM model misread;
 # raw text right: the conversion got it wrong).
 
