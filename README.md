@@ -43,8 +43,16 @@ held-out evaluation with fingerprinted, replayable LLM replies
 
 ## Try it (5 minutes)
 
-Requires Python 3.12+ and [pipx](https://pipx.pypa.io) (or see [Install](#install)). No API key is needed for
-this:
+Requires Python 3.12+ and [pipx](https://pipx.pypa.io), which installs the command in an environment of its
+own (or use pip in a virtual environment, as in [Install](#install)). pipx does not come with Python: install it
+once, then open a new terminal ([other ways to install it](https://pipx.pypa.io/stable/how-to/install-pipx.html)):
+
+```bash
+python -m pip install --user pipx
+python -m pipx ensurepath                     # puts pipx's commands on your PATH
+```
+
+No API key is needed for this:
 
 ```bash
 git clone https://github.com/nabil-ettehadi/medical-claims-intake-agent.git
@@ -199,7 +207,8 @@ How the claims are made, what is in them and their limits: [docs/DATASET.md](doc
 
 ## Install
 
-Requires **Python 3.12+**. The command alone, with [pipx](https://pipx.pypa.io):
+Requires **Python 3.12+**. The command alone, with [pipx](https://pipx.pypa.io) (to install pipx, see
+[Try it](#try-it-5-minutes)):
 
 ```bash
 pipx install git+https://github.com/nabil-ettehadi/medical-claims-intake-agent
